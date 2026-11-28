@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Freilesen</title>
+  <meta name="description" content="Link einfügen und Artikel im Lesemodus öffnen." />
+  <meta name="theme-color" content="#111111" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Freilesen" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <button class="logo" id="homeBtn" aria-label="Startseite">frei<span>lesen</span></button>
+    <button class="iconBtn" id="themeBtn" aria-label="Hell/Dunkel umschalten">☾</button>
+  </header>
+
+  <main>
+    <section id="home" class="view">
+      <h1>Lies, was du willst.</h1>
+      <p class="sub">Link von der Bezahlseite einfügen – fertig.</p>
+
+      <form id="form" class="inputCard" autocomplete="off">
+        <input id="url" type="url" inputmode="url" placeholder="https://www.zeitung.de/artikel…" required />
+        <div class="row">
+          <button type="button" class="ghost" id="pasteBtn">Einfügen</button>
+          <button type="submit" class="primary">Lesen →</button>
+        </div>
+      </form>
+
+      <div id="historyWrap" hidden>
+        <div class="sectionHead">
+          <h2>Zuletzt gelesen</h2>
+          <button class="link" id="clearHistory">Leeren</button>
+        </div>
+        <ul id="history" class="history"></ul>
+      </div>
+
+      <details class="help">
+        <summary>Als App auf dem iPhone nutzen</summary>
+        <ol>
+          <li>Diese Seite in <b>Safari</b> öffnen.</li>
+          <li>Unten auf <b>Teilen</b> tippen → <b>Zum Home-Bildschirm</b>.</li>
+          <li>Ab jetzt startet „Freilesen“ wie eine normale App.</li>
+        </ol>
+        <p><b>Noch schneller:</b> Lesezeichen anlegen und als Adresse dieses Bookmarklet eintragen. Auf einer Artikelseite antippen → Artikel öffnet sich direkt in Freilesen:</p>
+        <code id="bookmarklet" class="code"></code>
+        <button class="ghost small" id="copyBm">Bookmarklet kopieren</button>
+      </details>
+    </section>
+
+    <section id="reader" class="view" hidden>
+      <div class="sourceBar">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-src="reader">Lesemodus</button>
+          <button class="tab" data-src="archive">archive.today</button>
+          <button class="tab" data-src="wayback">Wayback</button>
+          <button class="tab" data-src="original">Original</button>
+        </div>
+      </div>
+
+      <div id="status" class="status" hidden></div>
+
+      <article id="article" class="article"></article>
+
+      <div class="readerFoot">
+        <button class="ghost small" id="fontMinus">A−</button>
+        <button class="ghost small" id="fontPlus">A+</button>
+        <button class="ghost small" id="shareBtn">Teilen</button>
+        <button class="ghost small" id="copyText">Text kopieren</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -65,63 +65,121 @@
   }
 
   // ---------- Lesemodus ----------
-  async function fetchReader(target) {
+  // Holt das HTML einer Seite über den Reader-Dienst (umgeht CORS) und
+  // extrahiert mit Mozilla Readability nur den eigentlichen Artikel.
+  async function fetchHtml(target, signal) {
     const res = await fetch(READER + target, {
-      headers: { Accept: "application/json", "X-Return-Format": "markdown", "X-With-Images-Summary": "false" },
+      signal,
+      headers: { Accept: "application/json", "X-Return-Format": "html", "X-Timeout": "20" },
     });
     if (!res.ok) throw new Error("HTTP " + res.status);
     const json = await res.json();
     const d = json.data || {};
-    const content = (d.content || "").trim();
-    if (content.length < 400) throw new Error("zu wenig Text");
-    return { title: d.title || "", content };
+    const html = d.html || d.content || "";
+    if (html.length < 500) throw new Error("leer");
+    return html;
   }
 
-  // Wirkt der Text wie eine Paywall statt wie ein Artikel?
-  const looksPaywalled = (t) =>
-    t.length < 2500 && /(abonn|subscribe|subscription|weiterlesen mit|jetzt testen|plus-artikel|login to continue|sign in to read)/i.test(t);
+  const PAYWALL_RE = /(abonn|abo abschließen|subscribe|subscription|weiterlesen mit|jetzt testen|jetzt lesen|plus-artikel|\+-artikel|exklusiv für|registrieren sie sich|sign in to read|login to continue|already a subscriber|bereits abonnent|zugang sichern|monat gratis|nur \d+[,.]\d+ ?€)/i;
 
+  function extractArticle(html, baseUrl) {
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    // Relative Bild-/Link-Adressen auf die Originalseite beziehen
+    const base = doc.createElement("base");
+    base.href = baseUrl;
+    doc.head.prepend(base);
+    // Lazy-Load-Bilder reparieren
+    doc.querySelectorAll("img").forEach((img) => {
+      const lazy = img.getAttribute("data-src") || img.getAttribute("data-lazy-src") || img.getAttribute("data-original");
+      if (lazy && (!img.getAttribute("src") || img.getAttribute("src").startsWith("data:"))) img.setAttribute("src", lazy);
+    });
+    // Offensichtlichen Ballast vorab entfernen
+    doc.querySelectorAll("nav, footer, aside, form, iframe, script, style, noscript, [role=navigation], [aria-hidden=true], [class*=newsletter], [class*=paywall], [class*=Paywall], [id*=paywall], [class*=related], [class*=teaser-list], [class*=social], [class*=share], [class*=comment], [class*=advert], [class*=ad-], [id*=ad-], .ad, .ads").forEach((n) => n.remove());
+
+    const art = new Readability(doc, { charThreshold: 400, keepClasses: false }).parse();
+    if (!art || !art.content) throw new Error("kein Artikel gefunden");
+
+    // Nachbearbeitung: Linklisten und Paywall-Hinweise entfernen
+    const box = document.createElement("div");
+    box.innerHTML = DOMPurify.sanitize(art.content, { FORBID_TAGS: ["style", "form", "iframe", "button", "input", "svg"] });
+    box.querySelectorAll("ul, ol, p, div, section").forEach((el) => {
+      const text = el.textContent.trim();
+      const linkText = [...el.querySelectorAll("a")].reduce((s, a) => s + a.textContent.trim().length, 0);
+      if (text.length && linkText / text.length > 0.6 && el.tagName !== "P") el.remove();
+      else if (text.length < 300 && PAYWALL_RE.test(text)) el.remove();
+    });
+    box.querySelectorAll("p, div").forEach((el) => { if (!el.textContent.trim() && !el.querySelector("img, picture, video")) el.remove(); });
+
+    const text = box.textContent.replace(/\s+/g, " ").trim();
+    if (text.length < 500) throw new Error("zu wenig Text");
+    return { title: art.title || "", byline: art.byline || "", html: box.innerHTML, text, length: text.length };
+  }
+
+  let loadToken = 0;
   async function openReader(url) {
-    current = { url, title: "", text: "" };
+    const token = ++loadToken;
+    current = { url, title: "", text: "", results: {} };
     setTab("reader"); showReader();
     $("#article").innerHTML = "";
     setStatus('<span class="spinner"></span>Artikel wird geladen…');
 
     const attempts = [
-      { label: "Direkt", target: url },
-      { label: "Wayback-Archiv", target: sources.wayback(url) },
-      { label: "archive.today", target: sources.archive(url) },
+      { key: "direct", label: "Originalseite", target: url },
+      { key: "wayback", label: "Wayback-Archiv", target: "https://web.archive.org/web/2id_/" + url },
+      { key: "archive", label: "archive.today", target: sources.archive(url) },
     ];
-    let lastErr = null;
-    for (let i = 0; i < attempts.length; i++) {
-      const a = attempts[i];
-      if (i > 0) setStatus(`<span class="spinner"></span>Versuche ${a.label}…`);
-      try {
-        const r = await fetchReader(a.target);
-        if (i < attempts.length - 1 && looksPaywalled(r.content)) { lastErr = new Error("Paywall erkannt"); continue; }
-        renderArticle(r, a.label);
-        return;
-      } catch (e) { lastErr = e; }
+    const ctrl = new AbortController();
+    setTimeout(() => ctrl.abort(), 45000);
+
+    let shown = null;
+    await Promise.allSettled(attempts.map(async (a) => {
+      const html = await fetchHtml(a.target, ctrl.signal);
+      const r = extractArticle(html, url);
+      r.label = a.label;
+      if (token !== loadToken) return;
+      current.results[a.key] = r;
+      // Erste brauchbare Version sofort zeigen, später nur gegen eine deutlich längere tauschen
+      if (!shown || r.length > shown.length * 1.15) {
+        shown = r;
+        renderArticle(r);
+      }
+      renderVersions(shown);
+    }));
+    if (token !== loadToken) return;
+    if (!shown) {
+      setStatus("Der Artikel konnte nicht geladen werden. Probiere oben <b>archive.today</b> oder <b>Wayback</b>.", true);
     }
-    setStatus(
-      `Der Artikel konnte nicht automatisch geladen werden (${escapeHtml(lastErr?.message || "Fehler")}).<br>` +
-      `Probiere oben <b>archive.today</b> oder <b>Wayback</b>.`, true);
   }
 
-  function renderArticle({ title, content }, via) {
+  function renderArticle(r) {
     const host = new URL(current.url).hostname.replace(/^www\./, "");
-    current.title = title || host;
-    current.text = content;
-    const html = DOMPurify.sanitize(marked.parse(content), { FORBID_TAGS: ["style", "form", "iframe"] });
+    current.title = (r.title || host).replace(/\s[|–—]\s[^|–—]{2,40}$/, "");
+    current.text = r.text;
     $("#article").innerHTML =
-      `<p class="meta">${escapeHtml(host)} · via ${escapeHtml(via)} · ${readingTime(content)} Min. Lesezeit</p>` +
-      (title ? `<h1>${escapeHtml(title)}</h1>` : "") + html;
+      `<p class="meta">${escapeHtml(host)}${r.byline ? " · " + escapeHtml(r.byline) : ""} · ${readingTime(r.text)} Min. Lesezeit</p>` +
+      `<h1>${escapeHtml(current.title)}</h1>` + r.html;
     $("#article").querySelectorAll("a").forEach((a) => { a.target = "_blank"; a.rel = "noopener noreferrer"; });
+    $("#article").querySelectorAll("img").forEach((img) => { img.loading = "lazy"; img.onerror = () => img.remove(); });
     setStatus("");
     document.title = current.title + " – Freilesen";
     addHistory(current.url, current.title);
   }
 
+  // Zeigt, welche Quellen geladen wurden, und erlaubt das Umschalten
+  function renderVersions(active) {
+    const list = Object.values(current.results).sort((a, b) => b.length - a.length);
+    let el = $("#versions");
+    if (!el) { el = document.createElement("div"); el.id = "versions"; el.className = "versions"; $("#article").before(el); }
+    if (list.length < 2) { el.innerHTML = ""; return; }
+    el.innerHTML = "Versionen: ";
+    list.forEach((r) => {
+      const b = document.createElement("button");
+      b.className = "chip" + (r === active ? " on" : "");
+      b.textContent = `${r.label} (${readingTime(r.text)} Min.)`;
+      b.onclick = () => { renderArticle(r); renderVersions(r); };
+      el.appendChild(b);
+    });
+  }
   function openExternal(src) {
     setTab(src);
     const link = sources[src](current.url);

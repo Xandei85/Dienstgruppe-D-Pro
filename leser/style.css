@@ -103,3 +103,10 @@ h1 { font-size: clamp(32px, 8vw, 46px); line-height: 1.05; letter-spacing: -0.03
 .frameWrap iframe { width: 100%; height: 100%; border: 0; }
 
 .readerFoot { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); }
+
+.versions { font-family: -apple-system, sans-serif; font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 8px 0; }
+.versions:empty { display: none; }
+.chip { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 4px 10px; font-size: 13px; }
+.chip.on { background: var(--primary); color: var(--primaryText); border-color: var(--primary); }
+.article figure { margin: 1.2em 0; }
+.article figcaption { font-family: -apple-system, sans-serif; font-size: 14px; color: var(--muted); }

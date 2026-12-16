@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:03:52.094Z",
+ "generated": "2026-12-16T19:08:46.503Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -397,16 +397,15 @@
    },
    {
     "id": "1edaca7a180d",
-    "headline": "Geologe Thomas Hornung eröffnet Winter-Vortragsreihe im Nationalpark Berchtesgaden",
-    "teaser": "Laut Nationalpark Berchtesgaden startet die Winter-Vortragsreihe mit einem Abend über die Erdgeschichte der Berchtesgadener Berge. Der Geologe und Buchautor Dr. Thomas Hornung soll am 11. Dezember im Nationalparkzentrum Haus der Berge in Berchtesgaden sprechen, Beginn ist abends um sieben. Der Vortrag mit dem Titel „Berge lesen“ behandelt laut Mitteilung rund 250 Millionen Jahre Erdgeschichte, die sich in Tälern, Wäldern und auf den Gipfeln abzeichnet. Die Veranstaltung ist Teil des alpenweiten Festivals „Berge lesen“ der Alpenkonvention und ist kostenlos.",
+    "headline": "Geologe Thomas Hornung spricht über Erdgeschichte der Berchtesgadener Berge",
+    "teaser": "Im Nationalparkzentrum Haus der Berge in Berchtesgaden startet die Winter-Vortragsreihe des Nationalparks mit einem Abend zur Geologie der Region. Der Geologe und Buchautor Thomas Hornung wird dabei die Erdgeschichte der Berge erläutern.",
     "paragraphs": [
-     "Der Geologe und Buchautor Dr. Thomas Hornung soll am 11. Dezember im Nationalparkzentrum Haus der Berge in Berchtesgaden sprechen, Beginn ist abends um sieben.",
-     "Der Vortrag mit dem Titel „Berge lesen“ behandelt laut Mitteilung rund 250 Millionen Jahre Erdgeschichte, die sich in Tälern, Wäldern und auf den Gipfeln abzeichnet.",
-     "Die Veranstaltung ist Teil des alpenweiten Festivals „Berge lesen“ der Alpenkonvention und ist kostenlos."
+     "Laut Nationalpark Berchtesgaden erzählen die Berge der Region von rund 250 Millionen Jahren Erdgeschichte, die teils zwischen Tälern, Wäldern und Almweiden verborgen liegt und teils an den Gipfeln sichtbar ist. Der Referent will in Schlaglichtern und Höhepunkten zeigen, wie sich diese Spuren in den Gesteinen lesen lassen.",
+     "Die Veranstaltung ist Teil des alpenweiten Festivals „Berge lesen“ der Alpenkonvention, das das alpine Kulturerbe und die Bergwelt in den Mittelpunkt stellt. Der Eintritt ist laut Veranstalter frei."
     ],
-    "category": "",
+    "category": "Wissenschaft",
     "ai": true,
-    "aiAt": "2026-12-16T18:43:30.380Z",
+    "aiAt": "2026-12-16T19:08:46.503Z",
     "time": "2026-12-07T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -504,12 +503,16 @@
    },
    {
     "id": "c1ba1b622111",
-    "headline": "Kinder stärken - Zukunft gestalten / Lehrkräftefortbildung aller \"Nationalpark- und Biosphärenschulen\"",
-    "teaser": "",
-    "paragraphs": [],
-    "category": "",
-    "ai": false,
-    "aiAt": null,
+    "headline": "Lehrkräfte aus 15 Nationalpark- und Biosphärenschulen bilden sich in Bad Reichenhall fort",
+    "teaser": "Bei der jährlichen Fortbildung der 15 Nationalpark- und Biosphärenschulen in Bad Reichenhall stand das Thema „Kinder stärken – Zukunft gestalten“ im Mittelpunkt. Die Veranstaltung fand laut Pressemitteilung des Nationalparks Berchtesgaden vom 26.11.2026 statt.",
+    "paragraphs": [
+     "Den Vortrag über Naturerfahrung als Raum für Entwicklung und Sinnfindung hielt der Erziehungswissenschaftler Ulrich Gebhard von der Universität Bielefeld. Nach seinen Worten ist selbstbestimmtes Spiel in der Natur schon ab früher Kindheit wichtig, da es die seelische Entwicklung, die Gesundheit und das Umweltbewusstsein fördert.",
+     "Im zweiten Teil probierten die Lehrkräfte altersgerechte Methoden zur Projektplanung aus. Ziel ist, Schülerinnen und Schüler an Entscheidungen an ihrer Schule zu beteiligen und ausgewählte Ideen umzusetzen.",
+     "Nach Angaben des Nationalparks stärkt diese Mitgestaltung, etwa in einer Zukunftswerkstatt, das Selbstwirksamkeitsgefühl junger Menschen und gilt als Demokratiebildung."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-16T19:08:46.503Z",
     "time": "2026-11-26T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -574,7 +577,7 @@
    "tab": "welt",
    "ok": true,
    "count": 27,
-   "ms": 550,
+   "ms": 436,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -583,7 +586,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 196,
+   "ms": 548,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -592,7 +595,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18486,
+   "ms": 18478,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -601,7 +604,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 762,
+   "ms": 666,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -610,7 +613,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 2116,
+   "ms": 2708,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -619,7 +622,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4291,
+   "ms": 4321,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -628,7 +631,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 4519,
+   "ms": 5355,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -637,7 +640,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 1982,
+   "ms": 2907,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -646,7 +649,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2370,
+   "ms": 3012,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -655,7 +658,7 @@
    "tab": "polizei",
    "ok": false,
    "error": "keine Meldungen in der Übersicht gefunden",
-   "ms": 2045,
+   "ms": 3414,
    "license": "Pressemitteilungen der Polizei, Auswertung mit Quellenangabe; robots.txt sperrt nur /mam/ (PDF-Ablage) und Fahndungen"
   },
   {
@@ -663,8 +666,8 @@
    "name": "Bundespolizeidirektion München (presseportal)",
    "tab": "polizei",
    "ok": false,
-   "error": "robots.txt verbietet /rss/dienststelle_64017.rss2",
-   "ms": 1754,
+   "error": "robots.txt verbietet /blaulicht/nr/64017",
+   "ms": 2357,
    "license": "Pressemitteilungen über news aktuell / presseportal.de, zur Veröffentlichung freigegeben, Quelle: Bundespolizei"
   }
  ],
@@ -695,9 +698,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 50,
-  "input": 98541,
-  "output": 26400,
-  "usd": 0.023
+  "calls": 56,
+  "input": 115310,
+  "output": 29781,
+  "usd": 0.026
  }
 }

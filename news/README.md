@@ -2,7 +2,7 @@
 
 Persönliche Nachrichten-App im Zeitungsstil, ohne Werbung und ohne Tracking.
 
-**Reiter:** Berchtesgaden (Aufmacher + Polizeiticker + Wetter + Service) · Polizei · Berge · Sport · Welt · Technik · Gemerkt
+**Reiter:** Berchtesgaden (Aufmacher mit Foto, Polizeiticker, Wetter, Webcams) · Polizei · Berge · Welt · Technik · Gemerkt
 **☕ Briefing:** Das Wichtigste der letzten 24 Stunden auf einer Seite.
 
 ## Funktionen
@@ -11,14 +11,17 @@ Persönliche Nachrichten-App im Zeitungsstil, ohne Werbung und ohne Tracking.
 - **Mein Radar:** eigene Orte/Begriffe werden markiert und nach oben sortiert
 - Wetter Berchtesgaden (3 Tage, Schneefall) und amtliche DWD-Warnungen als Banner
 - „Das Wichtigste in Kürze“ (Top 5 der tagesschau) im Reiter Welt
-- Lesemodus: frei zugängliche Artikel ohne Werbung, Cookie-Banner und Ballast
+- Jeder Artikel öffnet sich direkt in der App (Lesemodus ohne Werbung, Cookie-Banner und Ballast)
+- Vorlesen, Lesefortschritt, Schriftgröße, „Weiterlesen“-Vorschläge
+- Gemerkte Artikel werden komplett gespeichert und sind offline lesbar
+- Fotos zu den Meldungen; Google-News-Links werden beim Abruf in die echte Artikeladresse aufgelöst
+- Webcams aus der Region werden automatisch gesucht (foto-webcam.eu) und direkt als Bild gezeigt
 - Bezahlartikel werden als **ABO** markiert (und lassen sich ausblenden)
 - Merken, Gelesen-Markierung, „Neu seit letztem Besuch“, Suche, Dunkelmodus, Quellen an/aus
 - Offline: letzte Ausgabe bleibt verfügbar
 - **Berge:** Bergwetter für Berchtesgaden, Königssee, Jenner, Kehlstein, Watzmannhaus, Predigtstuhl
   (Temperatur, gefühlt, Wind/Böen, Schneehöhe, Neuschnee, Nullgradgrenze, Sonnenauf-/-untergang),
-  eigene Webcams (Bildadressen in den Einstellungen) und Links zur Sicherheit am Berg
-- **Sport:** Vereine aus dem Landkreis, Wintersport am Königssee und in der Region
+  Webcams als Bild mit Vollbildansicht, eigene Webcams in den Einstellungen
 - **Push-Nachrichten:** Morgen-Briefing (ca. 6:20 Uhr) und sofortiger Polizei-Alarm für die Radar-Orte
 
 ## So kommen die Nachrichten in die App

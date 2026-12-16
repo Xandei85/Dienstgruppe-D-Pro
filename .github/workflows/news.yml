@@ -4,6 +4,10 @@ on:
   schedule:
     - cron: "*/20 * * * *"
   workflow_dispatch:
+  # Sofort laufen, wenn Quellen oder das Abrufskript geändert werden
+  push:
+    branches: [main]
+    paths: ["news/feeds.json", "scripts/build-news.mjs", ".github/workflows/news.yml"]
 
 permissions:
   contents: write
@@ -15,7 +19,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     env:
       VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
       VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}

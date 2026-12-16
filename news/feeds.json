@@ -5,69 +5,49 @@
       "name": "bgl24",
       "cat": "lokal",
       "url": "https://www.bgl24.de/rssfeed.rdf",
-      "paywallCheck": true
+      "enrich": true
     },
     {
       "id": "bgl24-bgd",
       "name": "bgl24",
       "cat": "lokal",
       "url": "https://www.bgl24.de/berchtesgadener-land/rssfeed.rdf",
-      "paywallCheck": true
+      "enrich": true
     },
     {
       "id": "gn-bgl24",
       "name": "bgl24",
       "cat": "lokal",
-      "url": "https://news.google.com/rss/search?q=bgl24+Berchtesgaden&hl=de&gl=DE&ceid=DE:de"
+      "url": "https://news.google.com/rss/search?q=bgl24+Berchtesgaden&hl=de&gl=DE&ceid=DE:de",
+      "enrich": true
     },
     {
       "id": "gn-bgd",
       "name": "Google News",
       "cat": "lokal",
-      "url": "https://news.google.com/rss/search?q=Berchtesgaden&hl=de&gl=DE&ceid=DE:de"
+      "url": "https://news.google.com/rss/search?q=Berchtesgaden&hl=de&gl=DE&ceid=DE:de",
+      "enrich": true
     },
     {
       "id": "gn-bgl",
       "name": "Google News",
       "cat": "lokal",
-      "url": "https://news.google.com/rss/search?q=%22Berchtesgadener+Land%22&hl=de&gl=DE&ceid=DE:de"
+      "url": "https://news.google.com/rss/search?q=%22Berchtesgadener+Land%22&hl=de&gl=DE&ceid=DE:de",
+      "enrich": true
     },
     {
       "id": "gn-polizei",
       "name": "Google News",
       "cat": "polizei",
-      "url": "https://news.google.com/rss/search?q=Polizei+%22Berchtesgadener+Land%22+OR+Polizei+Berchtesgaden&hl=de&gl=DE&ceid=DE:de"
+      "url": "https://news.google.com/rss/search?q=Polizei+%22Berchtesgadener+Land%22+OR+Polizei+Berchtesgaden&hl=de&gl=DE&ceid=DE:de",
+      "enrich": true
     },
     {
       "id": "gn-bgl24-polizei",
       "name": "bgl24",
       "cat": "polizei",
-      "url": "https://news.google.com/rss/search?q=bgl24+Polizei&hl=de&gl=DE&ceid=DE:de"
-    },
-    {
-      "id": "bgl24-sport",
-      "name": "bgl24",
-      "cat": "sport",
-      "url": "https://www.bgl24.de/sport/rssfeed.rdf",
-      "paywallCheck": true
-    },
-    {
-      "id": "gn-sport-bgd",
-      "name": "Google News",
-      "cat": "sport",
-      "url": "https://news.google.com/rss/search?q=Berchtesgaden+Sport+OR+%22SC+Berchtesgaden%22+OR+%22TSV+Berchtesgaden%22&hl=de&gl=DE&ceid=DE:de"
-    },
-    {
-      "id": "gn-sport-wintersport",
-      "name": "Google News",
-      "cat": "sport",
-      "url": "https://news.google.com/rss/search?q=K%C3%B6nigssee+Rodeln+OR+Bob+OR+Skeleton+OR+Biathlon+Ruhpolding&hl=de&gl=DE&ceid=DE:de"
-    },
-    {
-      "id": "gn-sport-bgl",
-      "name": "Google News",
-      "cat": "sport",
-      "url": "https://news.google.com/rss/search?q=%22Bad+Reichenhall%22+OR+Freilassing+Fu%C3%9Fball+OR+Eishockey+OR+Ski&hl=de&gl=DE&ceid=DE:de"
+      "url": "https://news.google.com/rss/search?q=bgl24+Polizei&hl=de&gl=DE&ceid=DE:de",
+      "enrich": true
     },
     {
       "id": "tagesschau",
@@ -182,22 +162,6 @@
       "elev": 1613
     }
   ],
-  "webcamLinks": [
-    {
-      "name": "Webcams Berchtesgadener Land",
-      "url": "https://www.berchtesgaden.de/webcams"
-    },
-    {
-      "name": "foto-webcam.eu (Alpen-Webcams)",
-      "url": "https://www.foto-webcam.eu/"
-    },
-    {
-      "name": "Jennerbahn",
-      "url": "https://www.jennerbahn.de/"
-    },
-    {
-      "name": "Predigtstuhlbahn",
-      "url": "https://www.predigtstuhlbahn.de/"
-    }
-  ]
+  "webcamSearch": "berchtesgaden|jenner|k(ö|oe)nigs+ee|watzmann|untersberg|kehlstein|obersalzberg|predigtstuhl|ramsau|hintersee|rossfeld|ro(ß|ss)feld|funtensee|hochkalter|reichenhall|bischofswiesen|sch(ö|oe)nau|marktschellenberg|lattengebirge|torrener",
+  "webcams": []
 }

@@ -243,7 +243,12 @@ async function fetchPolizei(src) {
     } catch (e) { log(`  ${src.id}: ${f.url} → ${e.message}`); }
     if (!cache.pages[f.url] || cache.pages[f.url].fetched === NOW) await sleep(300);
   }
-  if (!uniq.length) throw new Error("keine Meldungen in der Übersicht gefunden");
+  if (!uniq.length) {
+    // Hinweise für die Fehlersuche: wie lädt die Seite ihre Meldungen nach?
+    const hints = [...new Set([...html.matchAll(/(?:src|href|data-[a-z-]+)=["']([^"']*(?:\.js|json|api|presse|suche)[^"']*)["']/gi)].map((m) => m[1]))].slice(0, 30);
+    log(`  ${src.id}: Übersicht ohne Links (${html.length} Zeichen). Verweise: ${hints.join(" ")}`);
+    throw new Error("keine Meldungen in der Übersicht gefunden");
+  }
   return out;
 }
 
@@ -263,7 +268,26 @@ async function findWebcams() {
   }));
 }
 
+// presseportal.de: Übersichtsseite einer Dienststelle (der RSS-Feed ist per robots.txt gesperrt)
+async function fetchPresseportal(src) {
+  const html = await get(src.url);
+  const found = [...html.matchAll(/<a[^>]+href=["']([^"']*\/blaulicht\/pm\/\d+\/\d+)["'][^>]*>([\s\S]{0,400}?)<\/a>/gi)]
+    .map((m) => ({ url: new URL(decode(m[1]), src.url).href, label: strip(m[2]) }));
+  const uniq = [...new Map(found.map((f) => [f.url, f])).values()];
+  if (!uniq.length) throw new Error("keine Meldungen in der Übersicht gefunden");
+  const out = [];
+  for (const f of uniq.filter((f) => PLACES.test(f.label)).slice(0, 15)) {
+    try {
+      const p = await readPage(f.url);
+      if (p.title && PLACES.test(p.title + " " + p.text.slice(0, 1500))) out.push(item(src, { title: p.title, text: p.text, url: f.url, date: p.date, dateOnly: p.dateOnly, police: true }));
+    } catch (e) { log(`  ${src.id}: ${f.url} → ${e.message}`); }
+    await sleep(300);
+  }
+  return out;
+}
+
 const fetchers = {
+  presseportal: fetchPresseportal,
   rss: async (s) => {
     const list = parseRss(await get(s.url), s);
     return s.placesOnly ? list.filter((i) => PLACES.test(i.title + " " + i.text)) : list;
@@ -443,7 +467,7 @@ async function topicInfo(topic) {
   topic = String(topic || "").trim().slice(0, 100);
   if (!topic) return null;
   const c = cache.images[topic];
-  if (c && NOW - c.at < 14 * 24 * HOUR) { c.used = NOW; return c.info; }
+  if (c && NOW - c.at < (c.info?.image ? 14 * 24 : 6) * HOUR) { c.used = NOW; return c.info; }
   let info = null;
   try {
     const pageUrl = "https://de.wikipedia.org/wiki/" + encodeURIComponent(topic.replace(/ /g, "_"));
@@ -452,14 +476,27 @@ async function topicInfo(topic) {
     const { document } = parseHTML(html);
     const title = strip(document.querySelector("#firstHeading")?.textContent || topic);
     let text = "";
-    for (const p of document.querySelectorAll(".mw-parser-output > p")) {
+    for (const p of document.querySelectorAll(".mw-parser-output p")) {
+      if (p.closest("table, .infobox, .navbox, .metadata, .hatnote, figure")) continue;
       const t = strip(p.innerHTML.replace(/<sup[\s\S]*?<\/sup>/gi, "").replace(/<span class="mw-empty-elt"><\/span>/g, ""));
       if (t.length > 80) { text = t; break; }
     }
     if (text.length > 700) text = text.slice(0, 700).replace(/\s+\S*$/, "") + " …";
     const finalUrl = "https://de.wikipedia.org/wiki/" + encodeURIComponent(title.replace(/ /g, "_"));
     info = { title, url: finalUrl, text, image: null };
-    const og = document.querySelector('meta[property="og:image"]')?.getAttribute("content") || "";
+    // Titelbild: og:image, sonst das erste größere Commons-Bild im Artikel (z. B. in der Infobox)
+    let og = document.querySelector('meta[property="og:image"]')?.getAttribute("content") || "";
+    if (!og) {
+      for (const img of document.querySelectorAll(".mw-parser-output img")) {
+        const w = +img.getAttribute("width") || 0;
+        const srcAttr = img.getAttribute("src") || "";
+        if (w < 200 || !/\/wikipedia\/commons\//.test(srcAttr) || /\.svg/i.test(srcAttr) || img.closest(".navbox, .metadata, .noprint")) continue;
+        const set = (img.getAttribute("srcset") || "").split(",").map((x) => x.trim().split(" ")[0]).filter(Boolean);
+        og = (set.pop() || srcAttr).replace(/^\/\//, "https://");
+        break;
+      }
+    }
+    if (!og) log(`  Thema „${topic}“: kein Titelbild gefunden (${html.length} Zeichen, ${document.querySelectorAll("img").length} Bilder)`);
     const m = og.match(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/]+)/);
     if (m && !/\.svg/i.test(m[1])) {
       const file = decodeURIComponent(m[1]);
@@ -470,6 +507,7 @@ async function topicInfo(topic) {
       const licenseUrl = fd.querySelector(".licensetpl_link")?.textContent?.trim() || "";
       const authorCell = fd.querySelector("#fileinfotpl_aut")?.nextElementSibling;
       const author = strip(authorCell?.textContent || "").replace(/\s*\(talk\)|\s*\(Diskussion\)/gi, "").slice(0, 80);
+      if (!license) log(`  Foto ${file}: keine Lizenzangabe lesbar`);
       if (license && /public domain|gemeinfrei|^cc|pd|gfdl/i.test(license)) {
         info.image = { src: og, page: filePage, license, licenseUrl: /^https?:\/\//.test(licenseUrl) ? licenseUrl : "", author: author || "unbekannt" };
       }

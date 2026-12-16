@@ -116,11 +116,10 @@
     {
       "id": "bundespolizei",
       "tab": "polizei",
-      "type": "rss",
+      "type": "presseportal",
       "name": "Bundespolizeidirektion München (presseportal)",
-      "url": "https://www.presseportal.de/rss/dienststelle_64017.rss2",
+      "url": "https://www.presseportal.de/blaulicht/nr/64017",
       "lang": "de",
-      "placesOnly": true,
       "license": "Pressemitteilungen über news aktuell / presseportal.de, zur Veröffentlichung freigegeben, Quelle: Bundespolizei"
     }
   ],

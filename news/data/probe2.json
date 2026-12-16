@@ -1,0 +1,1376 @@
+{
+ "checked": "2026-12-16T11:11:24.893Z",
+ "sources": {
+  "gdelt": [
+   {
+    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=sourcelang:german&mode=ArtList&format=json&maxrecords=5&timespan=2h&sort=hybridrel",
+    "kind": "data",
+    "status": 200,
+    "type": "application/json; charset=utf-8",
+    "bytes": 2,
+    "ms": 15834,
+    "json": "{}",
+    "robots": {
+     "status": 0,
+     "rules": []
+    }
+   },
+   {
+    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28ukraine%29&mode=ArtList&format=json&maxrecords=5&timespan=3h",
+    "kind": "data",
+    "status": 0,
+    "error": "UND_ERR_CONNECT_TIMEOUT",
+    "ms": 10083,
+    "robots": {
+     "status": 0,
+     "rules": []
+    }
+   },
+   {
+    "url": "https://www.gdeltproject.org/about.html",
+    "kind": "terms",
+    "status": 200,
+    "finalUrl": "https://gdeltproject.org/about.html",
+    "type": "text/html",
+    "bytes": 24355,
+    "ms": 160,
+    "termsExcerpts": [
+     "Visualization credit GDELT Project.",
+     "Image credit Georgetown University.",
+     "Visualization credit Global Twitter Heartbeat (Kalev Leetaru).",
+     "Visualization credit GDELT Project.",
+     "The GDELT Project is an open platform for research and analysis of global society and thus all datasets released by the GDELT Project are available for unlimited and unrestricted use for any academic, commercial, or governmental use of any kind without fee.",
+     "You may redistribute, rehost, republish, and mirror any of the GDELT datasets in any form. However, any use or redistribution of the data must include a citation to the GDELT Project and a link to this website (https://www.gdeltproject.org/)."
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /data/"
+     ]
+    }
+   }
+  ],
+  "tonline": [
+   {
+    "url": "https://www.t-online.de/finanzen/aktuelles/id_42025970/nutzungsbedingungen.html",
+    "kind": "terms",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "bytes": 532735,
+    "ms": 361,
+    "termsExcerpts": [
+     "RECHTLICHER HINWEIS | Nutzungsbedingungen",
+     "RECHTLICHER HINWEIS | Nutzungsbedingungen",
+     "Tipps & Möglichkeiten zur privaten Vorsorge",
+     "Rententipps und Möglichkeiten zur privaten Vorsorge",
+     "Die nachfolgenden Regelungen sind allgemeine Bedingungen und betreffen die unentgeltliche Nutzung der auf unseren Webseiten hinterlegten Informationen und Dienste. Soweit entgeltliche Nutzungsverträge geschlossen werden, gelten die dafür vorgesehenen gesonderten Vereinbarungen. Die auf dieser Webseite bereitgestellten Inhalte sind ausschließlich zur privaten Nutzung durch natürliche Personen mit Wohnsitz in Deutschland bestimmt.",
+     "Digital Publishing GmbH weist darauf hin, dass Wertpapierinvestitionen grundsätzlich mit Risiken verbunden sind und selbst ein Totalverlust des eingesetzten Kapitals nicht ausgeschlossen werden kann. Sämtliche veröffentlichten Artikel, Daten und Prognosen auf unseren Webseiten stellen keine Aufforderung zum Kauf oder Verkauf von Wertpapieren oder Rechten dar. Sie ersetzen erst recht keine fachliche Beratung. Durch Nutzung dieser Internetseiten wird kein Beratungs- und/oder Auskunftsvertrag geschlossen."
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /native/",
+      "Disallow: /auth/",
+      "Disallow: /?artid",
+      "Disallow: /preisvergleich/",
+      "Disallow: /spiele/weihnachtsspiele/",
+      "Disallow: /studiopreview_",
+      "Disallow: /vid_1/",
+      "Disallow: /,ei=",
+      "Disallow: /,linkId=",
+      "Disallow: /,pt=pictureEnlarge",
+      "Disallow: /,pt=print",
+      "Disallow: /,pt=self",
+      "Disallow: /,tid=print",
+      "Disallow: /,vv=P5",
+      "Disallow: /,vv=enlarge",
+      "Disallow: */tid_external_content_proxy/",
+      "Disallow: /-/id_62530634/tid_tsr_iframe_loginbox/index",
+      "Disallow: /-/id_62530634/tid_tsr_iframe_loginbox_buzz/index",
+      "Disallow: /gtm.js",
+      "Disallow: /metatag/",
+      "Disallow: /ki-ratgeber/",
+      "Disallow: /api/greenplayer/",
+      "Disallow: /api/search/zero-input",
+      "User-agent: GPTBot",
+      "Disallow: /",
+      "Allow: /finanzen/versichern-und-vorsorgen/",
+      "User-agent: PerplexityBot",
+      "Disallow: /",
+      "Allow: /finanzen/versichern-und-vorsorgen/",
+      "User-agent: ClaudeBot",
+      "Disallow: /",
+      "Allow: /finanzen/versichern-und-vorsorgen/",
+      "User-agent: Applebot-Extended",
+      "User-agent: Bytespider",
+      "User-agent: CCBot",
+      "User-agent: Meta-ExternalAgent",
+      "User-agent: meta-externalagent",
+      "Disallow: /",
+      "Allow: /finanzen/versichern-und-vorsorgen/"
+     ]
+    }
+   },
+   {
+    "url": "https://www.t-online.de/impressum",
+    "kind": "terms",
+    "status": 200,
+    "finalUrl": "https://www.t-online.de/id_12511434/impressum-von-t-online.html",
+    "type": "text/html; charset=utf-8",
+    "bytes": 493655,
+    "ms": 540,
+    "termsExcerpts": [
+     "Die Inhalte sind urheberrechtlich, als wesentliche Teile von Datenbanken oder als sonstige gewerbliche Schutzrechte geschützt. Alle Rechte vorbehalten.",
+     "Insbesondere dürfen Nachdrucke, öffentliches Zugänglichmachen, insbesondere durch Aufnahme in fremde Internetangebote und Online-Dienste, Links auf die Seite der Ströer Digital Publishing GmbH sowie Vervielfältigungen auf Datenträger aller Art, z.B. CD-ROM, DVD-ROM usw., auch auszugsweise, nur nach vorheriger schriftlicher Zustimmung durch die Ströer Digital Publishing GmbH erfolgen. Die Ströer Digital Publishing GmbH haftet nicht für unverlangt übermittelte Inhalte, Manuskripte, Fotos etc. Für Inhalte von Webseiten, auf die durch einen Link verwiesen wird und Inhalte, die ausdrücklich oder konkludent, z.B. mittels Urhebervermerk oder entsprechendes Branding als fremde Inhalte gekennzeichnet sind, übernimmt die Ströer Digital Publishing GmbH keine Haftung."
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /native/",
+      "Disallow: /auth/",
+      "Disallow: /?artid",
+      "Disallow: /preisvergleich/",
+      "Disallow: /spiele/weihnachtsspiele/",
+      "Disallow: /studiopreview_",
+      "Disallow: /vid_1/",
+      "Disallow: /,ei=",
+      "Disallow: /,linkId=",
+      "Disallow: /,pt=pictureEnlarge",
+      "Disallow: /,pt=print",
+      "Disallow: /,pt=self",
+      "Disallow: /,tid=print",
+      "Disallow: /,vv=P5",
+      "Disallow: /,vv=enlarge",
+      "Disallow: */tid_external_content_proxy/",
+      "Disallow: /-/id_62530634/tid_tsr_iframe_loginbox/index",
+      "Disallow: /-/id_62530634/tid_tsr_iframe_loginbox_buzz/index",
+      "Disallow: /gtm.js",
+      "Disallow: /metatag/",
+      "Disallow: /ki-ratgeber/",
+      "Disallow: /api/greenplayer/",
+      "Disallow: /api/search/zero-input",
+      "User-agent: GPTBot",
+      "Disallow: /",
+      "Allow: /finanzen/versichern-und-vorsorgen/",
+      "User-agent: PerplexityBot",
+      "Disallow: /",
+      "Allow: /finanzen/versichern-und-vorsorgen/",
+      "User-agent: ClaudeBot",
+      "Disallow: /",
+      "Allow: /finanzen/versichern-und-vorsorgen/",
+      "User-agent: Applebot-Extended",
+      "User-agent: Bytespider",
+      "User-agent: CCBot",
+      "User-agent: Meta-ExternalAgent",
+      "User-agent: meta-externalagent",
+      "Disallow: /",
+      "Allow: /finanzen/versichern-und-vorsorgen/"
+     ]
+    }
+   }
+  ],
+  "bundesregierung": [
+   {
+    "url": "https://www.bundesregierung.de/breg-de/service/rss-feeds",
+    "kind": "page",
+    "status": 404,
+    "type": "text/html;charset=UTF-8",
+    "bytes": 119261,
+    "ms": 1257,
+    "links": [
+     "https://www.bundesregierung.de/breg-de/bundesregierung/bundespresseamt  ←  ",
+     "https://www.bundesregierung.de/breg-de/aktuelles  ←  ",
+     "https://www.bundesregierung.de/breg-de/aktuelles/pressemitteilungen  ←  ",
+     "https://www.bundesregierung.de/breg-de/aktuelles/pressekonferenzen-und-reden  ←  ",
+     "https://www.bundesregierung.de/breg-de/aktuelles/artikel  ←  ",
+     "https://www.bundesregierung.de/breg-de/mediathek/pressefotos  ←  ",
+     "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos  ←  ",
+     "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin  ←  ",
+     "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos?view=  ←  ",
+     "https://www.bundesregierung.de/breg-de/barrierefreiheit/barrierefreiheit-feedback?view=  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: AhrefsBot",
+      "Disallow: /",
+      "User-agent: AlphaBot",
+      "Disallow: /",
+      "User-agent: Baiduspider",
+      "Disallow: /",
+      "User-agent: Baiduspider-render",
+      "Disallow: /",
+      "User-agent: Buck",
+      "Disallow: /",
+      "User-agent: changedetection",
+      "Disallow: /",
+      "User-agent: Cliqzbot",
+      "Disallow: /",
+      "User-agent: Exabot",
+      "Disallow: /",
+      "User-agent: Flamingo_SearchEngine",
+      "Disallow: /",
+      "User-agent: Grobbot",
+      "Disallow: /",
+      "User-agent: JobboerseBot",
+      "Disallow: /",
+      "User-agent: jobs.de-Robot",
+      "Disallow: /",
+      "User-agent: linkdexbot",
+      "Disallow: /",
+      "User-agent: Mail.RU_Bot",
+      "Disallow: /",
+      "User-agent: Mediatoolkitbot",
+      "Disallow: /",
+      "User-agent: MegaIndex.ru/2.0",
+      "Disallow: /",
+      "User-agent: Mega-Index",
+      "Disallow: /",
+      "User-agent: MegaIndex.ru",
+      "Disallow: /",
+      "User-agent: MJ12bot",
+      "Disallow: /",
+      "User-agent: MojeekBot",
+      "Disallow: /"
+     ]
+    }
+   },
+   {
+    "url": "https://www.bundesregierung.de/breg-de/impressum",
+    "kind": "terms",
+    "status": 200,
+    "type": "text/html;charset=UTF-8",
+    "bytes": 125617,
+    "ms": 549,
+    "termsExcerpts": [
+     "Wir verwenden Cookies, um Ihnen die optimale Nutzung unserer Webseite zu ermöglichen. Es werden für den Betrieb der Seite notwendige Cookies gesetzt. Darüber hinaus können Sie Cookies für Statistikzwecke zulassen.",
+     "Das Tool verwendet Cookies. Mit diesen Cookies können wir Besuche zählen. Diese Textdateien werden auf Ihrem Computer gespeichert und machen es dem Bundespresseamt möglich, die Nutzung seiner Webseite zu analysieren. Ihre IP-Adresse ist für uns eine anonyme Kennung; wir haben keine technische Möglichkeit, Sie damit als angemeldeten Nutzer zu identifizieren. Sie bleiben als Nutzer anonym.",
+     "Der Zugang und die Benutzung dieses Informationsangebotes geschehen auf eigene Gefahr des Benutzers. Das Presse- und Informationsamt der Bundesregierung ist nicht verantwortlich und übernimmt keinerlei Haftung für Schäden, unter anderem für direkte, indirekte, zufällige, vorab konkret zu bestimmende oder Folgeschäden, die angeblich durch den oder in Verbindung mit dem Zugang und/oder der Benutzung dieses Internetangebotes aufgetreten sind."
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: AhrefsBot",
+      "Disallow: /",
+      "User-agent: AlphaBot",
+      "Disallow: /",
+      "User-agent: Baiduspider",
+      "Disallow: /",
+      "User-agent: Baiduspider-render",
+      "Disallow: /",
+      "User-agent: Buck",
+      "Disallow: /",
+      "User-agent: changedetection",
+      "Disallow: /",
+      "User-agent: Cliqzbot",
+      "Disallow: /",
+      "User-agent: Exabot",
+      "Disallow: /",
+      "User-agent: Flamingo_SearchEngine",
+      "Disallow: /",
+      "User-agent: Grobbot",
+      "Disallow: /",
+      "User-agent: JobboerseBot",
+      "Disallow: /",
+      "User-agent: jobs.de-Robot",
+      "Disallow: /",
+      "User-agent: linkdexbot",
+      "Disallow: /",
+      "User-agent: Mail.RU_Bot",
+      "Disallow: /",
+      "User-agent: Mediatoolkitbot",
+      "Disallow: /",
+      "User-agent: MegaIndex.ru/2.0",
+      "Disallow: /",
+      "User-agent: Mega-Index",
+      "Disallow: /",
+      "User-agent: MegaIndex.ru",
+      "Disallow: /",
+      "User-agent: MJ12bot",
+      "Disallow: /",
+      "User-agent: MojeekBot",
+      "Disallow: /"
+     ]
+    }
+   },
+   {
+    "url": "https://www.bundesregierung.de/breg-de/service/datenschutzerklaerung/nutzungsbedingungen",
+    "kind": "terms",
+    "status": 404,
+    "type": "text/html;charset=UTF-8",
+    "bytes": 119255,
+    "ms": 500,
+    "termsExcerpts": [
+     "Wir verwenden Cookies, um Ihnen die optimale Nutzung unserer Webseite zu ermöglichen. Es werden für den Betrieb der Seite notwendige Cookies gesetzt. Darüber hinaus können Sie Cookies für Statistikzwecke zulassen.",
+     "Das Tool verwendet Cookies. Mit diesen Cookies können wir Besuche zählen. Diese Textdateien werden auf Ihrem Computer gespeichert und machen es dem Bundespresseamt möglich, die Nutzung seiner Webseite zu analysieren. Ihre IP-Adresse ist für uns eine anonyme Kennung; wir haben keine technische Möglichkeit, Sie damit als angemeldeten Nutzer zu identifizieren. Sie bleiben als Nutzer anonym."
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: AhrefsBot",
+      "Disallow: /",
+      "User-agent: AlphaBot",
+      "Disallow: /",
+      "User-agent: Baiduspider",
+      "Disallow: /",
+      "User-agent: Baiduspider-render",
+      "Disallow: /",
+      "User-agent: Buck",
+      "Disallow: /",
+      "User-agent: changedetection",
+      "Disallow: /",
+      "User-agent: Cliqzbot",
+      "Disallow: /",
+      "User-agent: Exabot",
+      "Disallow: /",
+      "User-agent: Flamingo_SearchEngine",
+      "Disallow: /",
+      "User-agent: Grobbot",
+      "Disallow: /",
+      "User-agent: JobboerseBot",
+      "Disallow: /",
+      "User-agent: jobs.de-Robot",
+      "Disallow: /",
+      "User-agent: linkdexbot",
+      "Disallow: /",
+      "User-agent: Mail.RU_Bot",
+      "Disallow: /",
+      "User-agent: Mediatoolkitbot",
+      "Disallow: /",
+      "User-agent: MegaIndex.ru/2.0",
+      "Disallow: /",
+      "User-agent: Mega-Index",
+      "Disallow: /",
+      "User-agent: MegaIndex.ru",
+      "Disallow: /",
+      "User-agent: MJ12bot",
+      "Disallow: /",
+      "User-agent: MojeekBot",
+      "Disallow: /"
+     ]
+    }
+   }
+  ],
+  "un": [
+   {
+    "url": "https://news.un.org/feed/subscribe/de/news/all/rss.xml",
+    "kind": "data",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 0,
+    "ms": 167,
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Allow: /core/*.css$",
+      "Allow: /core/*.css?",
+      "Allow: /core/*.js$",
+      "Allow: /core/*.js?",
+      "Allow: /core/*.avif",
+      "Allow: /core/*.gif",
+      "Allow: /core/*.jpg",
+      "Allow: /core/*.jpeg",
+      "Allow: /core/*.png",
+      "Allow: /core/*.svg",
+      "Allow: /core/*.webp",
+      "Allow: /profiles/*.css$",
+      "Allow: /profiles/*.css?",
+      "Allow: /profiles/*.js$",
+      "Allow: /profiles/*.js?",
+      "Allow: /profiles/*.avif",
+      "Allow: /profiles/*.gif",
+      "Allow: /profiles/*.jpg",
+      "Allow: /profiles/*.jpeg",
+      "Allow: /profiles/*.png",
+      "Allow: /profiles/*.svg",
+      "Allow: /profiles/*.webp",
+      "Disallow: /core/",
+      "Disallow: /profiles/",
+      "Disallow: /README.md",
+      "Disallow: /composer/Metapackage/README.txt",
+      "Disallow: /composer/Plugin/ProjectMessage/README.md",
+      "Disallow: /composer/Plugin/Scaffold/README.md",
+      "Disallow: /composer/Plugin/VendorHardening/README.txt",
+      "Disallow: /composer/Template/README.txt",
+      "Disallow: /modules/README.txt",
+      "Disallow: /sites/README.txt",
+      "Disallow: /themes/README.txt",
+      "Disallow: /admin/",
+      "Disallow: /comment/reply/",
+      "Disallow: /filter/tips",
+      "Disallow: /node/add/",
+      "Disallow: /search/",
+      "Disallow: /search?"
+     ]
+    }
+   }
+  ],
+  "lra": [
+   {
+    "url": "https://www.lra-bgl.de/t/presse/pressemitteilungen/",
+    "kind": "page",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "bytes": 485699,
+    "ms": 1078,
+    "links": [
+     "https://www.lra-bgl.de/build/manifest.json  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/#skip-mainNav-mobile  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/#skip-search-mobile  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/#skip-meta  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/#skip-top  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/#skip-mainnav  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/#skip-search  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/#skip-breadcrumb  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/#skip-main  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/#skip-footer  ←  ",
+     "https://www.lra-bgl.de/kommunale-jugendarbeit/presseberichte/  ←  ",
+     "https://www.lra-bgl.de/praeventiver-kinder-jugendschutz/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/jugend-familie-soziales/familienfoerderung/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/pflegekinderdienst-1/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/umwelt-natur/energie-klimaschutz/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/bildung-arbeit-wirtschaft/bildungsregion/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/sicherheit-verkehr/mobilitaet/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/sicherheit-verkehr/strassenverkehr/verkehrssicherheit/  ←  ",
+     "https://www.lra-bgl.de/gesundheitsamt/aktuelles-und-praevention/  ←  ",
+     "https://www.lra-bgl.de/gesundheitsregion-plus/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/sicherheit-verkehr/ukraine-hilfe/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/integrationslotsin/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/  ←  ",
+     "https://www.lra-bgl.de/t/presse/  ←  ",
+     "https://www.lra-bgl.de/t/presse/alle-meldungen-zum-coronavirus-im-bgl/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/detail/news/heizkoerper-richtig-einstellen-1/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/detail/news/jugendbeteiligung-ueber-laendergrenzen-hinweg-1/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/detail/news/fortbildung-fuer-ehrenamtliche-lesepaten-3-1/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/detail/news/woche-der-abfallvermeidung-1/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/detail/news/ausstellung-ueber-gebaeudebrueter-1/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/detail/news/abfallkalender-2027-kommt-2/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/detail/news/was-eltern-tun-koennen-um-kinder-zu-staerken-1/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/detail/news/sitzungen-erfolgreich-moderieren-1/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/detail/news/beim-reparieren-voneinander-lernen-2/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/detail/news/gemeinsam-gut-vorbereitet-ins-familienleben-1/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/?tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5BcurrentPage%5D=1&amp;cHash=925ee1ff83d7ad0e6c7ad55992183ece4bc7604c07733a571a1f61212896c3ee  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/?tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5BcurrentPage%5D=2&amp;cHash=b50bddf859d915b34c79e9ead5c55e875b0767db7bd5002a7d4d0ff725bfaad1  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/?tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5BcurrentPage%5D=3&amp;cHash=f88cc0dd1d094ec00b33982ca9398cfaf6417639fa7313ef07828f85f9938029  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/?tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5BcurrentPage%5D=4&amp;cHash=87c53754b3481233d9e00e8180b4947f1f51ed8d1b5b178e3d2356e39ad8c73f  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /typo3/",
+      "Disallow: /typo3_src/",
+      "Allow: /typo3/sysext/frontend/Resources/Public/*"
+     ]
+    }
+   },
+   {
+    "url": "https://www.lra-bgl.de/aktuelles1/",
+    "kind": "page",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "bytes": 478547,
+    "ms": 1472,
+    "links": [
+     "https://www.lra-bgl.de/build/manifest.json  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/#skip-mainNav-mobile  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/#skip-search-mobile  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/#skip-meta  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/#skip-top  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/#skip-mainnav  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/#skip-search  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/#skip-breadcrumb  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/#skip-main  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/#skip-footer  ←  ",
+     "https://www.lra-bgl.de/kommunale-jugendarbeit/presseberichte/  ←  ",
+     "https://www.lra-bgl.de/praeventiver-kinder-jugendschutz/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/jugend-familie-soziales/familienfoerderung/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/pflegekinderdienst-1/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/umwelt-natur/energie-klimaschutz/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/bildung-arbeit-wirtschaft/bildungsregion/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/sicherheit-verkehr/mobilitaet/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/sicherheit-verkehr/strassenverkehr/verkehrssicherheit/  ←  ",
+     "https://www.lra-bgl.de/gesundheitsamt/aktuelles-und-praevention/  ←  ",
+     "https://www.lra-bgl.de/gesundheitsregion-plus/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/lw/sicherheit-verkehr/ukraine-hilfe/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/integrationslotsin/aktuelles/  ←  ",
+     "https://www.lra-bgl.de/t/presse/  ←  ",
+     "https://www.lra-bgl.de/t/presse/pressemitteilungen/  ←  ",
+     "https://www.lra-bgl.de/t/presse/alle-meldungen-zum-coronavirus-im-bgl/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/details/news/heizkoerper-richtig-einstellen/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/details/news/jugendbeteiligung-ueber-laendergrenzen-hinweg/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/details/news/fortbildung-fuer-ehrenamtliche-lesepaten-3/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/details/news/woche-der-abfallvermeidung/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/details/news/ausstellung-ueber-gebaeudebrueter/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/details/news/abfallkalender-2027-kommt/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/details/news/was-eltern-tun-koennen-um-kinder-zu-staerken/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/details/news/bayerische-hiv-testwochen/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/details/news/kunsteisbahn-am-koenigssee-wiedereroeffnet/  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/?tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5BcurrentPage%5D=1&amp;cHash=7a47c59ba262512c564ecdbf33fa629681a33cb29b079bca70531d0abc040666  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/?tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5BcurrentPage%5D=2&amp;cHash=e557e3f946bbc5813f69775239c935e347223bb9ae732882ca161d8db7353d9b  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/?tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5BcurrentPage%5D=3&amp;cHash=44086180011833a85f19e16cccbedc42a0ee984c6df62d1c87f7127167efc80a  ←  ",
+     "https://www.lra-bgl.de/aktuelles1/?tx_news_pi1%5Bcontroller%5D=News&amp;tx_news_pi1%5BcurrentPage%5D=4&amp;cHash=dbc10965477d58bd0f1d1c26d97e4eeb0703e0d35a93be308cd0727f6472f22e  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /typo3/",
+      "Disallow: /typo3_src/",
+      "Allow: /typo3/sysext/frontend/Resources/Public/*"
+     ]
+    }
+   },
+   {
+    "url": "https://www.lra-bgl.de/aktuelles1/?type=9818",
+    "kind": "data",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "bytes": 478547,
+    "ms": 402,
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /typo3/",
+      "Disallow: /typo3_src/",
+      "Allow: /typo3/sysext/frontend/Resources/Public/*"
+     ]
+    }
+   },
+   {
+    "url": "https://www.lra-bgl.de/rss.xml",
+    "kind": "data",
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "bytes": 464350,
+    "ms": 734,
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /typo3/",
+      "Disallow: /typo3_src/",
+      "Allow: /typo3/sysext/frontend/Resources/Public/*"
+     ]
+    }
+   },
+   {
+    "url": "https://www.lra-bgl.de/t/impressum/",
+    "kind": "terms",
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "bytes": 464350,
+    "ms": 400,
+    "termsExcerpts": [
+     "Besondere Regeln zur Freizeitnutzung in der Natur",
+     "Alle Pressemitteilungen zum Coronavirus im BGL",
+     "Alle Pressemitteilungen zum Coronavirus im BGL",
+     "Besondere Regeln zur Freizeitnutzung in der Natur"
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /typo3/",
+      "Disallow: /typo3_src/",
+      "Allow: /typo3/sysext/frontend/Resources/Public/*"
+     ]
+    }
+   }
+  ],
+  "ramsau": [
+   {
+    "url": "https://www.ramsau.de/?format=feed&type=rss",
+    "kind": "data",
+    "status": 200,
+    "type": "application/rss+xml; charset=utf-8",
+    "bytes": 5467,
+    "ms": 1138,
+    "feedItems": 2,
+    "first": [
+     {
+      "title": "ALPINE DÖRFER ALS VORBILDER FÜR NACHHALTIGKEIT",
+      "description": "WILLKOMMEN IN RAMSAU, DEM 1. BERGSTEIGERDORF DEUTSCHLANDS \r\n   \r\n   \r\n   \r\n ALPINE DÖRFER MIT BESONDEREM CHARME \r\n Die Bergsteigerdörfer beziehen sich auf die Protokolle der  Alpenkonvention , dem internationalen Übereinkommen  zum Schutz und zur nachhaltigen Entwicklung der Alpen. Bergsteigerdörfer",
+      "date": "Mon, 14 Jan 2019 10:25:26 +0100"
+     },
+     {
+      "title": "ADVENTSKALENDER GEWINNSPIEL",
+      "description": "[pb_row ][pb_column span=\"span12\"][pb_text el_title=\"Bergsteigerdorf Header\" div_margin_top=\"35\" div_margin_bottom=\"40\" width_unit=\"%\" enable_dropcap=\"no\" appearing_animation=\"0\" ] \r\n WILLKOMMEN IN RAMSAU, DEM 1. BERGSTEIGERDORF DEUTSCHLANDS \r\n [/pb_text][pb_image el_title=\"Bild Adventskalender\" ima",
+      "date": "Mon, 24 Nov 2025 17:17:15 +0100"
+     }
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Allow: /*.js*",
+      "Allow: /*.css*",
+      "Allow: /*.png*",
+      "Allow: /*.jpg*",
+      "Allow: /*.gif*",
+      "Disallow: /administrator/",
+      "Disallow: /cache/",
+      "Disallow: /cli/",
+      "Disallow: /includes/",
+      "Disallow: /installation/",
+      "Disallow: /language/",
+      "Disallow: /libraries/",
+      "Disallow: /logs/",
+      "Disallow: /tmp/"
+     ]
+    }
+   },
+   {
+    "url": "https://www.ramsau.de/impressum.html",
+    "kind": "terms",
+    "status": 404,
+    "type": "text/html; charset=utf-8",
+    "bytes": 1989,
+    "ms": 329,
+    "termsExcerpts": [],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Allow: /*.js*",
+      "Allow: /*.css*",
+      "Allow: /*.png*",
+      "Allow: /*.jpg*",
+      "Allow: /*.gif*",
+      "Disallow: /administrator/",
+      "Disallow: /cache/",
+      "Disallow: /cli/",
+      "Disallow: /includes/",
+      "Disallow: /installation/",
+      "Disallow: /language/",
+      "Disallow: /libraries/",
+      "Disallow: /logs/",
+      "Disallow: /tmp/"
+     ]
+    }
+   }
+  ],
+  "freilassing": [
+   {
+    "url": "https://www.freilassing.de/feed/",
+    "kind": "data",
+    "status": 410,
+    "type": "text/xml; charset=UTF-8",
+    "bytes": 308,
+    "ms": 721,
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /wp-admin/",
+      "Allow: /wp-admin/admin-ajax.php"
+     ]
+    }
+   },
+   {
+    "url": "https://www.freilassing.de/pressemitteilungen/",
+    "kind": "page",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 367524,
+    "ms": 529,
+    "links": [
+     "https://www.freilassing.de/pressemitteilungen/  ←  ",
+     "https://www.freilassing.de/wp-json/  ←  ",
+     "https://www.freilassing.de/wp-json/wp/v2/pages/1006210  ←  ",
+     "https://api.service-digitale-verwaltung.de/embed/themes/bb-red.css  ←  ",
+     "https://www.freilassing.de/wp-content/uploads/2026-03-03_Fruehjahrssingen.pdf  ←  ",
+     "https://www.freilassing.de/wp-content/uploads/2026-01-16_AnmeldungenKitaOGTS.pdf  ←  ",
+     "https://www.freilassing.de/pressemitteilungen-archiv/  ←  ",
+     "mailto:pressestelle@freilassing.de  ←  ",
+     "mailto:?subject=Pressemitteilungen&amp;body=https://www.freilassing.de/pressemitteilungen/  ←  ",
+     "https://www.facebook.com/sharer/sharer.php?u=https://www.freilassing.de/pressemitteilungen/  ←  ",
+     "https://x.com/intent/tweet?text=Pressemitteilungen&amp;url=https://www.freilassing.de/pressemitteilungen/  ←  ",
+     "https://www.linkedin.com/shareArticle?mini=true&amp;url=https://www.freilassing.de/pressemitteilungen/  ←  ",
+     "https://www.pinterest.com/pin/create/button/?url=https://www.freilassing.de/pressemitteilungen/&amp;media={{image}}&amp;description=Pressemitteilungen  ←  ",
+     "https://web.whatsapp.com/send?text=Pressemitteilungen%20https://www.freilassing.de/pressemitteilungen/  ←  ",
+     "https://www.xing.com/spi/shares/new?url=https://www.freilassing.de/pressemitteilungen/  ←  ",
+     "https://www.reddit.com/submit?url=https://www.freilassing.de/pressemitteilungen/&amp;title=Pressemitteilungen  ←  ",
+     "https://t.me/share/url?url=https://www.freilassing.de/pressemitteilungen/&amp;text=Pressemitteilungen  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /wp-admin/",
+      "Allow: /wp-admin/admin-ajax.php"
+     ]
+    }
+   },
+   {
+    "url": "https://www.freilassing.de/impressum/",
+    "kind": "terms",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 297787,
+    "ms": 820,
+    "termsExcerpts": [
+     "Bebauungspläne – Flächennutzungsplan",
+     "Bebauungspläne / Flächennutzungsplan",
+     "Bebauungspläne / Flächennutzungsplan"
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /wp-admin/",
+      "Allow: /wp-admin/admin-ajax.php"
+     ]
+    }
+   }
+  ],
+  "badreichenhall": [
+   {
+    "url": "https://www.bad-reichenhall.de/presse",
+    "kind": "page",
+    "status": 200,
+    "finalUrl": "https://www.bad-reichenhall.de/presse-medien",
+    "type": "text/html; charset=UTF-8",
+    "bytes": 144383,
+    "ms": 2099,
+    "links": [
+     "https://www.bad-reichenhall.de/newsletter-link-footer  ←  ",
+     "https://www.bad-reichenhall.de/presse-medien  ←  ",
+     "https://www.ahm-agentur.de/kunden/destinationen/bad-reichenhall.html#pressemitteilungen  ←  ",
+     "https://www.bad-reichenhall.de/presse-medien/pressefoto  ←  ",
+     "https://www.facebook.com/sharer/sharer.php?u=https://www.bad-reichenhall.de/presse-medien  ←  ",
+     "https://www.bad-reichenhall.de/presse  ←  ",
+     "https://www.bad-reichenhall.de/presse-bilderarchiv  ←  ",
+     "https://www.bad-reichenhall.de/newsletter  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *"
+     ]
+    }
+   },
+   {
+    "url": "https://www.bad-reichenhall.de/impressum",
+    "kind": "terms",
+    "status": 404,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 138289,
+    "ms": 527,
+    "termsExcerpts": [],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *"
+     ]
+    }
+   }
+  ],
+  "bischofswiesen": [
+   {
+    "url": "https://www.gemeinde-bischofswiesen.de/",
+    "kind": "page",
+    "status": 0,
+    "error": "ENOTFOUND",
+    "ms": 29,
+    "robots": {
+     "status": 0,
+     "rules": []
+    }
+   }
+  ],
+  "berchtesgaden": [
+   {
+    "url": "https://www.markt-berchtesgaden.de/",
+    "kind": "page",
+    "status": 0,
+    "error": "ENOTFOUND",
+    "ms": 28,
+    "robots": {
+     "status": 0,
+     "rules": []
+    }
+   },
+   {
+    "url": "https://www.berchtesgaden.de/",
+    "kind": "page",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "bytes": 230174,
+    "ms": 992,
+    "links": [
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/PageHeader/Components/Atoms/Logo.95504a3ab6fad956a5d9.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/PageHeader/Components/Atoms/Cart.4ec33bded8e32c6f67b8.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/BaseIcon.cf06334508d6448640b4.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/PageHeader/Components/Atoms/Item.7786d8009beb187b8b5a.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/Autocomplete.176bb4b69d00c4c6b0d6.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/MainNav/Components/Atoms/Lvl1Item.910392e684585878fd09.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/MainNav/Components/Atoms/Lvl2Item.0dd8908bae99d02c4a03.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/MainNav/Components/Atoms/Lvl3Item.a08caeaaa82d120e205d.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/PageHeader/Components/Atoms/Silhouette.981e31f533481c4ae713.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/PageHeader/Components/Atoms/Link.a350b3afa928409882ed.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/InputDate.74e20a9b303abefb23dd.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/ButtonGhost.2523d5587980f6eca65a.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/InputFake.178442d3e8639b34e7a8.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/NumSelect.ae5d77465280a7f7ae14.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/ButtonCTA.840176f21159901f987a.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/Story/Components/Atoms/Tag.acbe065525642ad23ad9.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/Figcaption.5a2de9e5747f155d1dc5.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/OpeningHours.8ef4bba0ce407a59e7a2.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/Tags.2acee1687043e8bf3729.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/IconText.433430288bfdecb9d4e7.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/PageFooter/Components/Atoms/Logo.e53e9a53d19d15cfe84f.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/PageFooter/Components/Atoms/Separator.78ad7b5a292f6d8b199f.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/PageFooter/Components/Nucleus/Newsletter.449334b80c4522eff9e2.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Structures/PageFooter/Components/Atoms/Copyright.d388cd8d887fa3544a9e.css  ←  ",
+     "https://www.berchtesgaden.de/_assets/1798f66a72c0609b2ee5b404d10475ff/Distribution/Atoms/CartLoader.0eb7972277b24e2808d1.css  ←  ",
+     "https://easy-feedback.de/bergerlebnis-berchtesgaden/1343952/351O4c  ←  ",
+     "https://www.berchtesgaden.de/newsletter  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /*?id=*",
+      "Disallow: /*&id=*",
+      "Disallow: /*?L=0*",
+      "Disallow: /*&L=0*",
+      "Disallow: /*/Private/*",
+      "Disallow: /*/Configuration/*",
+      "Disallow: /typo3temp/var/*",
+      "Disallow: /typo3/",
+      "Disallow: *.sql",
+      "Disallow: *.sql.gz",
+      "Disallow: /*?query=*",
+      "Disallow: /*&query=*"
+     ]
+    }
+   }
+  ],
+  "schoenau": [
+   {
+    "url": "https://www.gemeinde-schoenau.de/",
+    "kind": "page",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 75368,
+    "ms": 2155,
+    "links": [
+     "https://www.gemeinde-schoenau.de/feed/  ←  ",
+     "https://www.gemeinde-schoenau.de/comments/feed/  ←  ",
+     "https://www.gemeinde-schoenau.de/126-2/feed/  ←  ",
+     "https://www.gemeinde-schoenau.de/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.gemeinde-schoenau.de%2F  ←  ",
+     "https://www.gemeinde-schoenau.de/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.gemeinde-schoenau.de%2F&#038;format=xml  ←  ",
+     "https://www.gemeinde-schoenau.de/wp-json/  ←  ",
+     "https://www.gemeinde-schoenau.de/wp-json/wp/v2/pages/126  ←  ",
+     "https://www.gemeinde-schoenau.de/category/aktuelles/  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow:"
+     ]
+    }
+   },
+   {
+    "url": "https://www.schoenau-koenigssee.de/",
+    "kind": "page",
+    "status": 200,
+    "finalUrl": "https://www.schoenau-koenigssee.com/",
+    "type": "text/html; charset=utf-8",
+    "bytes": 345922,
+    "ms": 2095,
+    "links": [
+     "https://www.schoenau-koenigssee.com/manifest.json  ←  ",
+     "https://cdn.static.citiesapps.com/wb/assets/OpeningHoursStatus-BCxOUFgh.js  ←  ",
+     "https://www.schoenau-koenigssee.com/aktuelles/aktuelles  ←  ",
+     "https://www.schoenau-koenigssee.com/aktuelles/bauleitplanung  ←  ",
+     "https://www.schoenau-koenigssee.com/aktuelles/bekanntmachungen  ←  ",
+     "https://www.schoenau-koenigssee.com/aktuelles/infobladl  ←  ",
+     "https://www.schoenau-koenigssee.com/aktuelles/klimaschutzmassnahmen  ←  ",
+     "https://www.schoenau-koenigssee.com/aktuelles/stellenausschreibungen  ←  ",
+     "https://www.schoenau-koenigssee.com/aktuelles/termine-und-veranstaltungen  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow:"
+     ]
+    }
+   }
+  ],
+  "marktschellenberg": [
+   {
+    "url": "https://www.marktschellenberg.de/startseite",
+    "kind": "page",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 91754,
+    "ms": 1159,
+    "links": [],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *"
+     ]
+    }
+   }
+  ],
+  "nationalpark": [
+   {
+    "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/index.htm",
+    "kind": "page",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 95283,
+    "ms": 873,
+    "links": [
+     "https://www.nationalpark-berchtesgaden.bayern.de/manifest.json  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/bildung/partnerschulen/newsletter/index.htm  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/index.htm  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/drehgenehmigungen/index.htm  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/index.htm  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressebilder.htm  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=49/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=48/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=47/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=46/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=45/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=44/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=43/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=42/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=41/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=40/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=39/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=38/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=37/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=36/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=35/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=34/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=33/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=32/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=31/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=30/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=29/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=28/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=27/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=26/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=25/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=24/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=23/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=22/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=21/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=20/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=19/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=18/26  ←  ",
+     "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=17/26  ←  "
+    ],
+    "robots": {
+     "status": 404,
+     "rules": []
+    }
+   },
+   {
+    "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/impressum/index.htm",
+    "kind": "terms",
+    "status": 404,
+    "type": "text/html; charset=iso-8859-1",
+    "bytes": 196,
+    "ms": 530,
+    "termsExcerpts": [],
+    "robots": {
+     "status": 404,
+     "rules": []
+    }
+   },
+   {
+    "url": "https://www.bayern.de/impressum/",
+    "kind": "terms",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 81989,
+    "ms": 1951,
+    "termsExcerpts": [
+     "Sofern Sie uns Ihre Einwilligung erteilen, verwenden wir Cookies zur Nutzung unseres Webanalyse-Tools Matomo Analytics. Durch einen Klick auf den Button „Zustimmen“ erteilen Sie uns Ihre Einwilligung dahingehend, dass wir zu Analysezwecken Cookies (kleine Textdateien mit einer Gültigkeitsdauer von maximal zwei Jahren) setzen und die sich ergebenden Daten verarbeiten dürfen. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft in unserer",
+     "Verantwortlich für Pressemitteilungen",
+     "Pressemeldungen der Staatsministerien werden von diesen eigenständig herausgegeben und auf der Internetseite der Staatsregierung veröffentlicht. Für den Inhalt der Pressemitteilungen ist das jeweilige Staatsministerium entsprechend Art. 51 Abs. 1 Bayerische Verfassung (Ressortprinzip) verantwortlich.",
+     "Texte, Bilder, Grafiken sowie die Gestaltung dieser Internetseiten unterliegen dem Urheberrecht. Sie dürfen von Ihnen nur zum privaten und sonstigen eigenen Gebrauch im Rahmen des § 53 Urheberrechtsgesetz (UrhG) verwendet werden. Eine Vervielfältigung oder Verwendung dieser Seiten oder Teilen davon in anderen elektronischen oder gedruckten Publikationen und deren Veröffentlichung ist nur mit unserer Einwilligung gestattet. Diese erteilt auf Anfrage die",
+     ". Weiterhin können Texte, Bilder, Grafiken und sonstige Dateien ganz oder teilweise dem Urheberrecht Dritter unterliegen. Auch über das Bestehen möglicher Rechte Dritter gibt Ihnen die",
+     "Der Nachdruck und die Auswertung von Pressemitteilungen und Reden sind mit Quellenangabe allgemein gestattet.",
+     "Die Bildrechte für die auf dieser Webseite verwendeten Bilder sind geklärt. Quellenangaben erfolgen in der Bildunterschrift oder im Alternativtext zum Bild. Bilder ohne explizite Quellenangaben sind grundsätzlich mit Quelle „Bayerische Staatskanzlei” zu führen. Ihre Nutzung bedarf der Zustimmung der Bayerischen Staatskanzlei. Sollten Sie sich, trotz aller Sorgfalt unserer Arbeit, in einem Bildrecht verletzt fühlen, wenden Sie sich bitte an die",
+     "Wir haften nicht für Schäden, die durch die Nutzung dieses Internetangebots entstehen. Dieser Haftungsausschluss gilt nicht, soweit die Vorschriften des § 839 BGB (Haftung bei Amtspflichtverletzung) einschlägig sind. Für etwaige Schäden, die beim Aufrufen oder Herunterladen von Daten durch Schadsoftware oder der Installation oder Nutzung von Software verursacht werden, wird nicht gehaftet.",
+     "Von unseren eigenen Inhalten sind Querverweise (Links) auf die Webseiten anderer Anbieter zu unterscheiden. Durch diese Links ermöglichen wir lediglich den Zugang zur Nutzung fremder Inhalte nach § 8 Telemediengesetz. Bei der erstmaligen Verknüpfung mit diesen Internetangeboten haben wir diese fremden Inhalte daraufhin überprüft, ob durch sie eine mögliche zivilrechtliche oder strafrechtliche Verantwortlichkeit ausgelöst wird. Wir können diese fremden Inhalte aber nicht ständig auf Veränderungen überprüfen und daher auch keine Verantwortung dafür übernehmen. Für illegale, fehlerhafte oder unvollständige Inhalte und insbesondere für Schäden, die aus der Nutzung oder Nichtnutzung von Informationen Dritter entstehen, haftet allein der jeweilige Anbieter der Seite.",
+     "https://www.ebca.de/nutzung-der-ebca/zertifikate-finden/",
+     "Headerbild &#8211; © Creative Commons Attribution-Share Alike 3.0 Unported license / Fotograf: Rjruiziii (2008)",
+     "Headerbild &#8211; © Wikimedia, © Schatzkammer_Residenz_Muenchen_Krone_des_Koenigreichs_Bayern.jpg: MatthiasKabelderivative work: CSvBibra (talk) &#8211; Schatzkammer_Residenz_Muenchen_Krone_des_Koenigreichs_Bayern.jpg, CC BY 2.5, https://commons.wikimedia.org/w/index.php?curid=10819020"
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow:"
+     ]
+    }
+   }
+  ],
+  "polizei": [
+   {
+    "url": "https://www.polizei.bayern.de/suche/presse/index.html",
+    "kind": "page",
+    "status": 200,
+    "type": "text/html",
+    "bytes": 36301,
+    "ms": 882,
+    "links": [],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /mam/fahndung",
+      "Disallow: /fahndung",
+      "Disallow: /mam/aktuelles/pressemitteilungen",
+      "User-agent: ia_archiver",
+      "User-agent: archive.org_bot",
+      "User-agent: ia_archiver-web.archive.org",
+      "Disallow: /",
+      "User-agent: ahrefsbot",
+      "User-agent: AITCSRobot/1.1",
+      "User-agent: Alexibot",
+      "User-agent: Aqua_Products",
+      "User-agent: Arachnophilia",
+      "User-agent: ASpider/0.09",
+      "User-agent: asterias",
+      "User-agent: AURESYS/1.0",
+      "User-agent: b2w/0.1",
+      "User-agent: BackDoorBot",
+      "User-agent: BackDoorBot/1.0",
+      "User-agent: BackRub/.",
+      "User-agent: Baiduspider-video",
+      "User-agent: Big Brother",
+      "User-agent: Bizbot003",
+      "User-agent: BizBot04 kirk.overleaf.com",
+      "User-agent: Black Hole",
+      "User-agent: Black.Hole",
+      "User-agent: BlackWidow",
+      "User-agent: BLEXBot",
+      "User-agent: BlowFish",
+      "User-agent: BlowFish/1.0",
+      "User-agent: Bookmark search tool",
+      "User-agent: Bot mailto:craftbot@yahoo.com",
+      "User-agent: BotALot",
+      "User-agent: BotRightHere",
+      "User-agent: BSpider/1.0 libwww-perl/0.40",
+      "User-agent: BuiltBotTough",
+      "User-agent: Bullseye",
+      "User-agent: Bullseye/1.0",
+      "User-agent: BunnySlippers",
+      "User-agent: CACTVS Chemistry Spider"
+     ]
+    }
+   },
+   {
+    "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/index.html",
+    "kind": "page",
+    "status": 200,
+    "type": "text/html",
+    "bytes": 195917,
+    "ms": 716,
+    "links": [
+     "https://www.polizei.bayern.de/suche/presse/index.html  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /mam/fahndung",
+      "Disallow: /fahndung",
+      "Disallow: /mam/aktuelles/pressemitteilungen",
+      "User-agent: ia_archiver",
+      "User-agent: archive.org_bot",
+      "User-agent: ia_archiver-web.archive.org",
+      "Disallow: /",
+      "User-agent: ahrefsbot",
+      "User-agent: AITCSRobot/1.1",
+      "User-agent: Alexibot",
+      "User-agent: Aqua_Products",
+      "User-agent: Arachnophilia",
+      "User-agent: ASpider/0.09",
+      "User-agent: asterias",
+      "User-agent: AURESYS/1.0",
+      "User-agent: b2w/0.1",
+      "User-agent: BackDoorBot",
+      "User-agent: BackDoorBot/1.0",
+      "User-agent: BackRub/.",
+      "User-agent: Baiduspider-video",
+      "User-agent: Big Brother",
+      "User-agent: Bizbot003",
+      "User-agent: BizBot04 kirk.overleaf.com",
+      "User-agent: Black Hole",
+      "User-agent: Black.Hole",
+      "User-agent: BlackWidow",
+      "User-agent: BLEXBot",
+      "User-agent: BlowFish",
+      "User-agent: BlowFish/1.0",
+      "User-agent: Bookmark search tool",
+      "User-agent: Bot mailto:craftbot@yahoo.com",
+      "User-agent: BotALot",
+      "User-agent: BotRightHere",
+      "User-agent: BSpider/1.0 libwww-perl/0.40",
+      "User-agent: BuiltBotTough",
+      "User-agent: Bullseye",
+      "User-agent: Bullseye/1.0",
+      "User-agent: BunnySlippers",
+      "User-agent: CACTVS Chemistry Spider"
+     ]
+    }
+   },
+   {
+    "url": "https://www.polizei.bayern.de/rss/pressemitteilungen.xml",
+    "kind": "data",
+    "status": 404,
+    "type": "text/html",
+    "bytes": 30352,
+    "ms": 711,
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /mam/fahndung",
+      "Disallow: /fahndung",
+      "Disallow: /mam/aktuelles/pressemitteilungen",
+      "User-agent: ia_archiver",
+      "User-agent: archive.org_bot",
+      "User-agent: ia_archiver-web.archive.org",
+      "Disallow: /",
+      "User-agent: ahrefsbot",
+      "User-agent: AITCSRobot/1.1",
+      "User-agent: Alexibot",
+      "User-agent: Aqua_Products",
+      "User-agent: Arachnophilia",
+      "User-agent: ASpider/0.09",
+      "User-agent: asterias",
+      "User-agent: AURESYS/1.0",
+      "User-agent: b2w/0.1",
+      "User-agent: BackDoorBot",
+      "User-agent: BackDoorBot/1.0",
+      "User-agent: BackRub/.",
+      "User-agent: Baiduspider-video",
+      "User-agent: Big Brother",
+      "User-agent: Bizbot003",
+      "User-agent: BizBot04 kirk.overleaf.com",
+      "User-agent: Black Hole",
+      "User-agent: Black.Hole",
+      "User-agent: BlackWidow",
+      "User-agent: BLEXBot",
+      "User-agent: BlowFish",
+      "User-agent: BlowFish/1.0",
+      "User-agent: Bookmark search tool",
+      "User-agent: Bot mailto:craftbot@yahoo.com",
+      "User-agent: BotALot",
+      "User-agent: BotRightHere",
+      "User-agent: BSpider/1.0 libwww-perl/0.40",
+      "User-agent: BuiltBotTough",
+      "User-agent: Bullseye",
+      "User-agent: Bullseye/1.0",
+      "User-agent: BunnySlippers",
+      "User-agent: CACTVS Chemistry Spider"
+     ]
+    }
+   },
+   {
+    "url": "https://www.polizei.bayern.de/impressum.html",
+    "kind": "terms",
+    "status": 404,
+    "type": "text/html",
+    "bytes": 30352,
+    "ms": 702,
+    "termsExcerpts": [],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /mam/fahndung",
+      "Disallow: /fahndung",
+      "Disallow: /mam/aktuelles/pressemitteilungen",
+      "User-agent: ia_archiver",
+      "User-agent: archive.org_bot",
+      "User-agent: ia_archiver-web.archive.org",
+      "Disallow: /",
+      "User-agent: ahrefsbot",
+      "User-agent: AITCSRobot/1.1",
+      "User-agent: Alexibot",
+      "User-agent: Aqua_Products",
+      "User-agent: Arachnophilia",
+      "User-agent: ASpider/0.09",
+      "User-agent: asterias",
+      "User-agent: AURESYS/1.0",
+      "User-agent: b2w/0.1",
+      "User-agent: BackDoorBot",
+      "User-agent: BackDoorBot/1.0",
+      "User-agent: BackRub/.",
+      "User-agent: Baiduspider-video",
+      "User-agent: Big Brother",
+      "User-agent: Bizbot003",
+      "User-agent: BizBot04 kirk.overleaf.com",
+      "User-agent: Black Hole",
+      "User-agent: Black.Hole",
+      "User-agent: BlackWidow",
+      "User-agent: BLEXBot",
+      "User-agent: BlowFish",
+      "User-agent: BlowFish/1.0",
+      "User-agent: Bookmark search tool",
+      "User-agent: Bot mailto:craftbot@yahoo.com",
+      "User-agent: BotALot",
+      "User-agent: BotRightHere",
+      "User-agent: BSpider/1.0 libwww-perl/0.40",
+      "User-agent: BuiltBotTough",
+      "User-agent: Bullseye",
+      "User-agent: Bullseye/1.0",
+      "User-agent: BunnySlippers",
+      "User-agent: CACTVS Chemistry Spider"
+     ]
+    }
+   },
+   {
+    "url": "https://www.polizei.bayern.de/service/impressum/index.html",
+    "kind": "terms",
+    "status": 404,
+    "type": "text/html",
+    "bytes": 30352,
+    "ms": 708,
+    "termsExcerpts": [],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /mam/fahndung",
+      "Disallow: /fahndung",
+      "Disallow: /mam/aktuelles/pressemitteilungen",
+      "User-agent: ia_archiver",
+      "User-agent: archive.org_bot",
+      "User-agent: ia_archiver-web.archive.org",
+      "Disallow: /",
+      "User-agent: ahrefsbot",
+      "User-agent: AITCSRobot/1.1",
+      "User-agent: Alexibot",
+      "User-agent: Aqua_Products",
+      "User-agent: Arachnophilia",
+      "User-agent: ASpider/0.09",
+      "User-agent: asterias",
+      "User-agent: AURESYS/1.0",
+      "User-agent: b2w/0.1",
+      "User-agent: BackDoorBot",
+      "User-agent: BackDoorBot/1.0",
+      "User-agent: BackRub/.",
+      "User-agent: Baiduspider-video",
+      "User-agent: Big Brother",
+      "User-agent: Bizbot003",
+      "User-agent: BizBot04 kirk.overleaf.com",
+      "User-agent: Black Hole",
+      "User-agent: Black.Hole",
+      "User-agent: BlackWidow",
+      "User-agent: BLEXBot",
+      "User-agent: BlowFish",
+      "User-agent: BlowFish/1.0",
+      "User-agent: Bookmark search tool",
+      "User-agent: Bot mailto:craftbot@yahoo.com",
+      "User-agent: BotALot",
+      "User-agent: BotRightHere",
+      "User-agent: BSpider/1.0 libwww-perl/0.40",
+      "User-agent: BuiltBotTough",
+      "User-agent: Bullseye",
+      "User-agent: Bullseye/1.0",
+      "User-agent: BunnySlippers",
+      "User-agent: CACTVS Chemistry Spider"
+     ]
+    }
+   }
+  ],
+  "lawinen": [
+   {
+    "url": "https://lawinenwarndienst.bayern.de/feed/",
+    "kind": "data",
+    "status": 200,
+    "type": "application/rss+xml; charset=UTF-8",
+    "bytes": 190991,
+    "ms": 1287,
+    "feedItems": 10,
+    "first": [
+     {
+      "title": "Eine neue Dimension der Lawinenwarnung",
+      "description": "Das Aussehen des Lawinenlageberichts hat sich geändert. Highlight ist die höhenstufen- und expositionsabhängige Darstellung der Gefahrenstufen anhand eines 3D-Berges. \n Der Beitrag  Eine neue Dimension der Lawinenwarnung  erschien zuerst auf  Lawinenwarndienst Bayern .",
+      "date": "Wed, 02 Dec 2026 13:48:19 +0000"
+     },
+     {
+      "title": "Messstationen: Modernisierung einer Schneemessstation &#8211; Beitrag BR Abendschau",
+      "description": "Im Fernsehbeitrag für die BR Abendschau wird der Techniker der Lawinenwarnzentrale bei dem Umbau einer Messstation begleitet. \n Der Beitrag  Messstationen: Modernisierung einer Schneemessstation &#8211; Beitrag BR Abendschau  erschien zuerst auf  Lawinenwarndienst Bayern .",
+      "date": "Tue, 17 Nov 2026 15:36:02 +0000"
+     }
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow:"
+     ]
+    }
+   },
+   {
+    "url": "https://lawinen-warnung.eu/bulletin/DE-BY/latest",
+    "kind": "page",
+    "status": 200,
+    "finalUrl": "https://lawinen-warnung.eu/bulletin/latest?headless=1&province=DE-BY&",
+    "type": "text/html; charset=utf-8",
+    "bytes": 6740,
+    "ms": 885,
+    "links": [
+     "https://lawinen-warnung.eu/images/fav/en//manifest.json  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": []
+    }
+   },
+   {
+    "url": "https://static.lawinen-warnung.eu/bulletins/latest/DE-BY.json",
+    "kind": "data",
+    "status": 404,
+    "finalUrl": "https://static.at-08.lawinen-warnung.eu/bulletins/latest/DE-BY.json",
+    "type": "text/plain; charset=utf-8",
+    "bytes": 13,
+    "ms": 1034,
+    "robots": {
+     "status": 404,
+     "rules": []
+    }
+   },
+   {
+    "url": "https://lawinen-warnung.eu/",
+    "kind": "page",
+    "status": 200,
+    "finalUrl": "https://lawinen.at/",
+    "type": "text/html",
+    "bytes": 7005,
+    "ms": 725,
+    "links": [
+     "https://lawinen.report/bulletin/latest  ←  "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": []
+    }
+   }
+  ]
+ }
+}

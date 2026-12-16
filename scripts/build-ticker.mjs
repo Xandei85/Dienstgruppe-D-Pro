@@ -1,0 +1,436 @@
+// Watzmann-Ticker: holt die Quellen aus news/ticker-sources.json, fasst gleiche Ereignisse
+// zusammen, sortiert sie und lässt die Kurzberichte per Claude-API formulieren.
+// Läuft serverseitig in GitHub Actions (alle 15 Minuten). Der API-Schlüssel kommt nur aus
+// dem Actions-Secret ANTHROPIC_API_KEY und landet nie im Browser.
+//
+// Ergebnis:  news/data/ticker.json        (das liest die App)
+//            news/data/ticker-cache.json  (Zwischenspeicher: Texte, Ereignisse, Kosten)
+import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import Anthropic from "@anthropic-ai/sdk";
+import { parseHTML } from "linkedom";
+import { Readability } from "@mozilla/readability";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const cfg = JSON.parse(await readFile(join(root, "news/ticker-sources.json"), "utf8"));
+const OUT = join(root, "news/data/ticker.json");
+const CACHE = join(root, "news/data/ticker-cache.json");
+const UA = "WatzmannTicker/1.0 (privater Nachrichtenticker; +https://github.com/Xandei85/Dienstgruppe-D-Pro)";
+const NOW = Date.now();
+const HOUR = 3600e3;
+const MODEL = cfg.model || "claude-haiku-5-5";
+const MAX_GENERATIONS = 16; // Obergrenze je Lauf (Kostenbremse)
+const REGEN_MIN_AGE = 60 * 60e3; // Text frühestens nach 60 Min. neu erzeugen, außer es kommt eine neue Quelle dazu
+const CLUSTER_EVERY = 30 * 60e3; // KI-Zusammenfassung gleicher Ereignisse höchstens alle 30 Min.
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const hash = (s) => createHash("sha1").update(s).digest("hex").slice(0, 12);
+const log = (...a) => console.log(...a);
+
+let cache = {};
+try { cache = JSON.parse(await readFile(CACHE, "utf8")); } catch {}
+cache.pages ||= {}; // Detailseiten (Landratsamt, Nationalpark)
+cache.stories ||= {}; // erzeugte Texte je Ereignis
+cache.cluster ||= { at: 0, events: [] };
+cache.firstSeen ||= {};
+cache.usage ||= {};
+
+const client = process.env.ANTHROPIC_API_KEY ? new Anthropic({ maxRetries: 3, timeout: 90e3 }) : null;
+log(client ? `KI aktiv (${MODEL})` : "Kein ANTHROPIC_API_KEY gesetzt – Ticker läuft ohne KI-Texte.");
+
+// ---------------------------------------------------------------- Abrufen
+const robotsCache = new Map();
+async function allowedByRobots(url) {
+  const u = new URL(url);
+  if (!robotsCache.has(u.origin)) {
+    let rules = [];
+    try {
+      const r = await fetch(u.origin + "/robots.txt", { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(8000) });
+      if (r.ok) {
+        let applies = false;
+        for (const raw of (await r.text()).split("\n")) {
+          const line = raw.replace(/#.*/, "").trim();
+          const [k, ...rest] = line.split(":");
+          const v = rest.join(":").trim();
+          if (/^user-agent$/i.test(k)) applies = v === "*" || /watzmann/i.test(v);
+          else if (applies && /^disallow$/i.test(k) && v) rules.push(v);
+        }
+      }
+    } catch {}
+    robotsCache.set(u.origin, rules);
+  }
+  const path = u.pathname + u.search;
+  return !robotsCache.get(u.origin).some((p) => path.startsWith(p.replace(/\*.*$/, "")));
+}
+
+async function get(url, ms = 15000) {
+  if (!(await allowedByRobots(url))) throw new Error("robots.txt verbietet " + new URL(url).pathname);
+  const r = await fetch(url, { redirect: "follow", signal: AbortSignal.timeout(ms), headers: { "User-Agent": UA, "Accept-Language": "de-DE,de;q=0.9,en;q=0.8" } });
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  return await r.text();
+}
+
+const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
+const decode = (s = "") => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replace(/&(#x?[0-9a-f]+|\w+);/gi, (m, e) => {
+  if (e[0] === "#") { const n = e[1].toLowerCase() === "x" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10); return Number.isFinite(n) ? String.fromCodePoint(n) : m; }
+  return ENT[e.toLowerCase()] ?? m;
+});
+const strip = (s) => decode(decode(s || "")).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+const tag = (xml, name) => (xml.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i")) || [])[1] || "";
+const iso = (d) => { const t = Date.parse(d); return Number.isFinite(t) ? new Date(t).toISOString() : null; };
+const domainOf = (url) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
+const item = (src, o) => ({ id: hash(o.url + "|" + o.title), src: src.id, tab: src.tab, publisher: src.name, domain: domainOf(o.url), lang: src.lang, text: "", cites: [], ...o });
+
+function parseRss(xml, src) {
+  return (xml.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) || []).slice(0, 40).map((b) => {
+    const url = strip(tag(b, "link")) || (b.match(/<link[^>]+href=["']([^"']+)/i) || [])[1] || "";
+    const body = strip(tag(b, "content:encoded")) || strip(tag(b, "description") || tag(b, "summary"));
+    return item(src, {
+      title: strip(tag(b, "title")), url,
+      text: body.replace(/Der Beitrag .* erschien zuerst auf .*$/, "").slice(0, 2500),
+      date: iso(strip(tag(b, "pubDate") || tag(b, "dc:date") || tag(b, "published") || tag(b, "updated"))),
+    });
+  }).filter((i) => i.title && i.url);
+}
+
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+async function fetchWikipedia(src) {
+  const out = [];
+  for (const back of [0, 1]) {
+    const d = new Date(NOW - back * 24 * HOUR);
+    const page = `Portal:Current_events/${d.getUTCFullYear()}_${MONTHS[d.getUTCMonth()]}_${d.getUTCDate()}`;
+    // normale Artikelseite (/wiki/ ist laut robots.txt erlaubt, /w/api.php nicht)
+    const pageUrl = "https://en.wikipedia.org/wiki/" + page;
+    let html;
+    try { html = await get(pageUrl); } catch (e) { if (back === 0 && /404/.test(e.message)) continue; throw e; }
+    const { document } = parseHTML(html);
+    const body = document.querySelector(".current-events-content") || document.querySelector(".mw-parser-output");
+    if (!body) continue;
+    const date = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12)).toISOString();
+    for (const li of body.querySelectorAll("li")) {
+      if (li.querySelector("ul")) continue; // nur unterste Einträge = einzelne Meldungen
+      const cites = [...li.querySelectorAll("a.external")].map((a) => ({ name: a.textContent.trim(), url: a.getAttribute("href"), domain: domainOf(a.getAttribute("href")) })).filter((c) => c.domain);
+      if (!cites.length) continue;
+      let text = li.textContent;
+      for (const c of cites) text = text.replace(c.name, "");
+      text = text.replace(/\(\s*[,;\s]*\)/g, "").replace(/\s+/g, " ").trim();
+      if (text.length < 40) continue;
+      const topic = li.parentElement?.closest("li")?.querySelector("a")?.textContent?.trim() || "";
+      out.push(item(src, { title: (topic ? topic + ": " : "") + text.slice(0, 160), text, url: pageUrl, date, cites, domain: "wikipedia.org", id: hash(text) }));
+    }
+  }
+  return out;
+}
+
+let gdeltLock = Promise.resolve();
+function fetchGdelt(src) {
+  // GDELT erlaubt eine Anfrage alle 5 Sekunden – deshalb nacheinander.
+  const run = gdeltLock.then(async () => {
+    const url = "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=75&timespan=12h&sort=hybridrel&query=" + encodeURIComponent(src.query);
+    const body = await get(url, 15000);
+    const j = JSON.parse(body || "{}");
+    return (j.articles || []).map((a) => item(src, {
+      title: strip(a.title), url: a.url, domain: (a.domain || domainOf(a.url)).replace(/^www\./, ""), publisher: a.domain || domainOf(a.url),
+      date: a.seendate ? iso(a.seendate.replace(/^(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z$/, "$1-$2-$3T$4:$5:$6Z")) : null, viaGdelt: true,
+    })).filter((i) => i.title);
+  });
+  gdeltLock = run.catch(() => {}).then(() => sleep(5500));
+  return run;
+}
+
+// Detailseiten von Amtsseiten: Text mit Readability herausziehen, im Zwischenspeicher behalten
+const DATE_RE = /\b(\d{1,2})\.\s?(\d{1,2})\.\s?(20\d\d)\b/;
+async function readPage(url) {
+  const c = cache.pages[url];
+  if (c && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
+  const html = await get(url);
+  const { document } = parseHTML(html);
+  const meta = (n) => document.querySelector(`meta[name="${n}"], meta[property="${n}"]`)?.getAttribute("content") || "";
+  const art = new Readability(document, { charThreshold: 200 }).parse() || {};
+  const text = (art.textContent || "").replace(/\s+/g, " ").trim();
+  let date = iso(art.publishedTime) || iso(meta("article:published_time")) || iso((html.match(/datetime=["']([^"']+)["']/) || [])[1]) || iso(meta("DC.DATE.CREATED"));
+  const m = text.match(DATE_RE) || strip(html).match(DATE_RE);
+  if (!date && m) date = new Date(Date.UTC(+m[3], +m[2] - 1, +m[1], 9)).toISOString();
+  const page = { title: strip(art.title || meta("og:title")).replace(/\s*[-|–]\s*(Landratsamt BGL|Nationalpark Berchtesgaden).*$/i, ""), text: text.slice(0, 4000), date, fetched: NOW, used: NOW };
+  cache.pages[url] = page;
+  return page;
+}
+async function fetchListAndDetails(src, linkRe, max) {
+  const html = await get(src.url);
+  const links = [...new Set([...html.matchAll(linkRe)].map((m) => new URL(decode(m[1]), src.url).href))].slice(0, max);
+  const out = [];
+  for (const url of links) {
+    try {
+      const p = await readPage(url);
+      if (p.title) out.push(item(src, { title: p.title, text: p.text, url, date: p.date }));
+    } catch (e) { log(`  ${src.id}: ${url} → ${e.message}`); }
+    await sleep(300);
+  }
+  return out;
+}
+
+async function fetchDwd(src) {
+  const body = await get(src.url);
+  const j = JSON.parse(body.replace(/^[^(]*\(/, "").replace(/\);?\s*$/, ""));
+  const out = [];
+  for (const list of [j.warnings || {}, j.vorabInformation || {}].flatMap((o) => Object.values(o))) {
+    for (const w of list) {
+      if (!String(w.regionName || "").includes(src.region)) continue;
+      if (w.end && w.end < NOW) continue;
+      const when = `${new Date(w.start).toLocaleString("de-DE", { timeZone: "Europe/Berlin", dateStyle: "short", timeStyle: "short" })} bis ${w.end ? new Date(w.end).toLocaleString("de-DE", { timeZone: "Europe/Berlin", dateStyle: "short", timeStyle: "short" }) : "auf Weiteres"}`;
+      out.push(item(src, {
+        id: hash("dwd|" + w.event + "|" + w.start + "|" + w.regionName), title: `${w.headline || w.event} (${w.regionName})`, url: src.link,
+        text: [w.description, w.instruction, "Gültig: " + when, w.altitudeStart ? `Ab ${w.altitudeStart} m Höhe.` : ""].filter(Boolean).join(" "),
+        date: new Date(w.start).toISOString(), importance: 5 + Math.min(4, Number(w.level) || 1), warning: true,
+      }));
+    }
+  }
+  // mehrere Teilgebiete mit derselben Warnung zu einer zusammenfassen
+  const byEvent = new Map();
+  for (const i of out) { const k = i.title.replace(/\s*\(.*\)$/, ""); if (!byEvent.has(k)) byEvent.set(k, i); }
+  return [...byEvent.values()];
+}
+
+const fetchers = {
+  rss: async (s) => parseRss(await get(s.url), s),
+  wikipedia: fetchWikipedia,
+  gdelt: fetchGdelt,
+  lra: (s) => fetchListAndDetails(s, /href=["']([^"']*\/aktuelles1\/details\/news\/[^"'#?]+)["']/gi, 10),
+  nationalpark: (s) => fetchListAndDetails(s, /href=["']([^"']*pressemitteilung\.htm\?PMNr=[^"']+)["']/gi, 8),
+  dwd: fetchDwd,
+};
+
+const status = [];
+const all = [];
+await Promise.all(cfg.sources.map(async (s) => {
+  const t = Date.now();
+  try {
+    const items = await fetchers[s.type](s);
+    all.push(...items);
+    status.push({ id: s.id, name: s.name, tab: s.tab, ok: true, count: items.length, ms: Date.now() - t });
+  } catch (e) {
+    // Fällt eine Quelle aus, läuft der Rest einfach weiter
+    status.push({ id: s.id, name: s.name, tab: s.tab, ok: false, error: String(e.cause?.code || e.message).slice(0, 120), ms: Date.now() - t });
+  }
+}));
+status.sort((a, b) => cfg.sources.findIndex((s) => s.id === a.id) - cfg.sources.findIndex((s) => s.id === b.id));
+for (const s of status) log(`${s.ok ? "✓" : "✗"} ${s.id.padEnd(13)} ${s.ok ? s.count + " Einträge" : s.error} (${s.ms} ms)`);
+
+// gleiche Adresse nur einmal, erstes Auftauchen merken
+const items = [];
+const seenIds = new Set();
+for (const i of all) {
+  if (seenIds.has(i.id)) continue;
+  seenIds.add(i.id);
+  cache.firstSeen[i.id] ||= NOW;
+  i.date ||= new Date(cache.firstSeen[i.id]).toISOString();
+  items.push(i);
+}
+const ageH = (i) => (NOW - Date.parse(i.date)) / HOUR;
+const welt = items.filter((i) => i.tab === "welt" && ageH(i) < 36 && ageH(i) > -2);
+const bgl = items.filter((i) => i.tab === "bgl" && (i.warning || (ageH(i) < 24 * 21 && ageH(i) > -2)));
+
+// ---------------------------------------------------------------- Gleiche Ereignisse finden
+const STOP = new Set("the and for with from that this was were has have had will are after over into about amid says said than their they its his her not but more new who what when where how why der die das und mit von für auf den dem des ein eine einer eines ist sind wird werden wurde nach bei aus zum zur über unter auch sich nicht noch wie vor als bis gegen seit beim im in am an zu um es sie er".split(" "));
+const tokens = (s) => new Set(s.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ß ]+/g, " ").split(" ").filter((w) => w.length > 2 && !STOP.has(w)).map((w) => w.slice(0, 6)));
+const jaccard = (a, b) => { let n = 0; for (const x of a) if (b.has(x)) n++; return n / (a.size + b.size - n || 1); };
+
+function pregroup(list) {
+  const groups = [];
+  for (const i of list.sort((a, b) => Date.parse(b.date) - Date.parse(a.date))) {
+    i.tok = tokens(i.title);
+    const g = groups.find((g) => g.items.some((j) => jaccard(i.tok, j.tok) >= 0.4));
+    if (g) g.items.push(i); else groups.push({ items: [i] });
+  }
+  return groups;
+}
+
+// Unabhängige Quellen = verschiedene Herausgeber (Domains). Wikipedia zählt über die dort zitierten Medien.
+function independent(list) {
+  const d = new Set();
+  for (const i of list) {
+    if (i.src === "wikipedia") i.cites.forEach((c) => d.add(c.domain.replace(/^(www|edition|amp|m)\./, "")));
+    else d.add(i.domain.replace(/^(edition|amp|m)\./, "").replace(/^bbc\.com$/, "bbc.co.uk"));
+  }
+  return d.size;
+}
+
+const schema = (props, required = Object.keys(props)) => ({ type: "object", properties: props, required, additionalProperties: false });
+function addUsage(u) {
+  const m = new Date(NOW).toISOString().slice(0, 7);
+  const e = (cache.usage[m] ||= { calls: 0, input: 0, output: 0 });
+  e.calls++; e.input += u?.input_tokens || 0; e.output += u?.output_tokens || 0;
+}
+async function ask(system, user, outSchema, maxTokens = 3000) {
+  const res = await client.messages.create({
+    model: MODEL, max_tokens: maxTokens, system,
+    output_config: { effort: "low", format: { type: "json_schema", schema: outSchema } },
+    messages: [{ role: "user", content: user }],
+  });
+  addUsage(res.usage);
+  if (res.stop_reason === "refusal") throw new Error("Anfrage von der KI abgelehnt");
+  if (res.stop_reason === "max_tokens") throw new Error("Antwort zu lang abgebrochen");
+  const txt = res.content.filter((b) => b.type === "text").map((b) => b.text).join("");
+  return JSON.parse(txt);
+}
+
+async function clusterWorld(groups) {
+  const state = cache.cluster;
+  const byId = new Map(welt.map((i) => [i.id, i]));
+  const known = new Set(state.events.flatMap((e) => e.ids));
+  const fresh = welt.filter((i) => !known.has(i.id)).length;
+  const due = client && groups.length > 1 && (NOW - state.at >= CLUSTER_EVERY || !state.events.length) && fresh > 0;
+  if (due) {
+    const cand = groups.map((g, k) => ({ g, k, score: independent(g.items) * 2 - ageH(g.items[0]) / 6 })).sort((a, b) => b.score - a.score).slice(0, 140);
+    const lines = cand.map(({ g, k }) => `g${k} | ${[...new Set(g.items.map((i) => i.publisher))].slice(0, 3).join(", ")} | ${g.items[0].title.slice(0, 150)}`).join("\n");
+    try {
+      const r = await ask(
+        "Du ordnest Nachrichtenmeldungen. Jede Zeile ist eine Gruppe: Kennung | Quellen | Überschrift (Deutsch oder Englisch). " +
+        "Fasse Gruppen zusammen, die dasselbe konkrete Ereignis betreffen (auch über Sprachen hinweg). " +
+        "Wähle dann die bis zu 20 weltweit bedeutendsten Ereignisse aus und bewerte ihre Tragweite mit importance von 1 (gering) bis 10 (sehr groß): " +
+        "Menschenleben, Zahl der Betroffenen, internationale Politik, Sicherheit und Wirtschaft zählen viel; Sport, Unterhaltung, Prominente und Regionales wenig. Nutze nur die Zeilen, erfinde nichts.",
+        lines,
+        schema({ events: { type: "array", items: schema({ groups: { type: "array", items: { type: "string" } }, importance: { type: "integer" } }) } }),
+        4000,
+      );
+      const events = [];
+      for (const e of r.events || []) {
+        const ids = e.groups.map((x) => groups[Number(String(x).replace(/\D/g, ""))]).filter(Boolean).flatMap((g) => g.items.map((i) => i.id));
+        if (ids.length) events.push({ ids: [...new Set(ids)], importance: Math.max(1, Math.min(10, e.importance | 0)) });
+      }
+      if (events.length) { cache.cluster = { at: NOW, events }; log(`KI-Zusammenfassung: ${events.length} Ereignisse aus ${cand.length} Gruppen`); }
+    } catch (e) { log("Ereignis-Zusammenfassung fehlgeschlagen, nutze letzten Stand:", e.message); }
+  }
+  // Ereignisse aus gespeichertem Stand + neue Meldungen anhängen
+  const used = new Set();
+  const events = [];
+  for (const e of cache.cluster.events) {
+    const its = e.ids.map((id) => byId.get(id)).filter(Boolean).filter((i) => !used.has(i.id));
+    if (!its.length) continue;
+    its.forEach((i) => used.add(i.id));
+    events.push({ items: its, importance: e.importance });
+  }
+  for (const g of groups) {
+    const rest = g.items.filter((i) => !used.has(i.id));
+    if (!rest.length) continue;
+    const host = events.find((e) => e.items.some((j) => g.items.includes(j)) || rest.some((i) => e.items.some((j) => jaccard(i.tok, j.tok) >= 0.35)));
+    rest.forEach((i) => used.add(i.id));
+    if (host) host.items.push(...rest); else events.push({ items: rest, importance: client && cache.cluster.events.length ? 2 : 3 });
+  }
+  return events;
+}
+
+const score = (e, perHour) => {
+  const newest = Math.min(...e.items.map(ageH));
+  return e.importance + 2.5 * Math.log2(1 + independent(e.items)) - newest * perHour;
+};
+
+const weltEvents = (await clusterWorld(pregroup(welt))).filter((e) => !e.items.every((i) => i.viaGdelt) || independent(e.items) >= 3);
+const bglEvents = pregroup(bgl).map((g) => ({ items: g.items, importance: Math.max(...g.items.map((i) => i.importance || 4)) }));
+const topWelt = weltEvents.map((e) => ({ ...e, score: score(e, 0.15) })).sort((a, b) => b.score - a.score).slice(0, 10);
+const topBgl = bglEvents.map((e) => ({ ...e, score: score(e, 0.8 / 24) })).sort((a, b) => b.score - a.score).slice(0, 10);
+
+// ---------------------------------------------------------------- Texte schreiben
+const SYSTEM = `Du schreibst Kurzberichte für einen deutschsprachigen Nachrichtenticker, der auf dem Handy gelesen wird.
+Regeln:
+1. Verwende ausschließlich Fakten, die in den gelieferten Quellen stehen. Ergänze nichts aus eigenem Wissen: keine Vorgeschichte, keine Einordnung, keine Vermutungen, keine Wertungen.
+2. Formuliere komplett eigenständig auf Deutsch. Übernimm keine Sätze und keine längeren Wortfolgen aus den Quellen. Gib nicht einfach einen einzelnen Artikel in anderen Worten wieder, sondern führe die Fakten aller Quellen zusammen.
+3. headline: sachliche deutsche Überschrift, höchstens 80 Zeichen, ohne Doppelpunkt-Floskeln.
+4. sentences: 3 bis 5 kurze, klare Sätze. Wichtigstes zuerst. Nenne bei wichtigen Angaben, wer sie macht (z. B. „laut Landratsamt“).
+5. Steht in den Quellen nur eine Überschrift und kein weiterer Text, dann gib genau einen Satz zurück, der nur diese Information knapp wiedergibt – nichts ergänzen.
+6. Widersprechen sich Quellen (Zahlen, Ursachen, Zeitpunkte, Verantwortliche), benenne den Widerspruch offen mit den Quellennamen und setze contradiction auf true. Sonst false.
+7. Keine wörtlichen Zitate, keine Aufzählungszeichen, keine Hinweise auf diese Regeln.`;
+
+const words = (s) => s.toLowerCase().replace(/[^\p{L}\p{N} ]+/gu, " ").split(/\s+/).filter(Boolean);
+function copiedPassage(sentences, sources) {
+  const N = 8;
+  const grams = new Set();
+  for (const s of sources) { const w = words(s); for (let k = 0; k + N <= w.length; k++) grams.add(w.slice(k, k + N).join(" ")); }
+  for (const s of sentences) { const w = words(s); for (let k = 0; k + N <= w.length; k++) if (grams.has(w.slice(k, k + N).join(" "))) return w.slice(k, k + N).join(" "); }
+  return null;
+}
+
+const fmt = (d) => new Date(d).toLocaleString("de-DE", { timeZone: "Europe/Berlin", dateStyle: "medium", timeStyle: "short" });
+let generations = 0;
+const usedKeys = new Set();
+async function writeStory(e, tab) {
+  const its = [...e.items].sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 8);
+  const indep = independent(e.items);
+  const headlineOnly = its.every((i) => !i.text || i.text.length < 30);
+  // Ereignis-Schlüssel: bleibt gleich, solange sich die Meldungen überschneiden
+  let key = Object.keys(cache.stories).find((k) => !usedKeys.has(k) && cache.stories[k].tab === tab && cache.stories[k].ids.some((id) => e.items.some((i) => i.id === id)));
+  key ||= hash(tab + its.map((i) => i.id).join());
+  usedKeys.add(key);
+  const old = cache.stories[key];
+  const factsKey = hash(e.items.map((i) => i.id).sort().join());
+  const sourceTexts = its.flatMap((i) => [i.title, i.text]);
+  const story = {
+    id: key, tab, factsKey, ids: e.items.map((i) => i.id), indep, headlineOnly, used: NOW,
+    headline: old?.headline || its.find((i) => i.lang === "de")?.title || its[0].title,
+    sentences: old?.sentences || [], contradiction: old?.contradiction || false, ai: old?.ai || false, aiAt: old?.aiAt || 0,
+  };
+  const needs = !old?.ai || (old.factsKey !== factsKey && (indep > (old.indep || 0) || NOW - old.aiAt >= REGEN_MIN_AGE));
+  if (client && needs && generations < MAX_GENERATIONS) {
+    generations++;
+    const src = its.map((i, k) => {
+      const cites = i.cites.length ? `\nZitierte Medien: ${i.cites.map((c) => c.name).join(", ")}` : "";
+      return `[${k + 1}] ${i.publisher} – ${fmt(i.date)}\nÜberschrift: ${i.title}${i.text && i.text !== i.title ? `\nText: ${i.text.slice(0, tab === "bgl" ? 2500 : 900)}` : ""}${cites}`;
+    }).join("\n\n");
+    const user = `Jetzt: ${fmt(NOW)} (deutsche Zeit).\n${headlineOnly ? "Achtung: Es liegen nur Überschriften vor.\n" : ""}Zahl unabhängiger Quellen: ${indep}\n\nQuellen:\n${src}`;
+    const out = schema({ headline: { type: "string" }, sentences: { type: "array", items: { type: "string" } }, contradiction: { type: "boolean" } });
+    try {
+      let r = await ask(SYSTEM, user, out);
+      let copied = copiedPassage(r.sentences || [], sourceTexts);
+      if (copied) { r = await ask(SYSTEM, user + `\n\nDein letzter Entwurf enthielt die wörtlich übernommene Passage „${copied}“. Formuliere alles neu und eigenständig.`, out); copied = copiedPassage(r.sentences || [], sourceTexts); }
+      const sentences = (r.sentences || []).map((s) => s.trim()).filter(Boolean).slice(0, headlineOnly ? 1 : 5);
+      if (copied || !sentences.length || !r.headline) throw new Error(copied ? "Text zu nah an der Quelle" : "leere Antwort");
+      Object.assign(story, { headline: r.headline.trim(), sentences, contradiction: !!r.contradiction, ai: true, aiAt: NOW });
+    } catch (err) {
+      log(`  Text für „${story.headline.slice(0, 50)}“ nicht erzeugt: ${err.message}`);
+    }
+  }
+  // gespeicherte Quellenzahl = Stand des letzten KI-Texts (damit eine neue Quelle sofort einen neuen Text auslöst)
+  story.indep = story.ai && story.aiAt !== NOW ? old.indep : indep;
+  cache.stories[key] = story;
+
+  const links = [];
+  const addLink = (name, url) => { if (url && !links.some((l) => l.url === url)) links.push({ name, url }); };
+  for (const i of its) {
+    addLink(i.publisher, i.url);
+    for (const c of i.cites) addLink(c.name || c.domain, c.url);
+  }
+  return {
+    id: key, headline: story.headline, sentences: story.sentences, ai: story.ai, aiAt: story.ai ? new Date(story.aiAt).toISOString() : null,
+    time: its[0].date, sourceCount: indep, singleSource: indep <= 1, contradiction: story.contradiction, headlineOnly,
+    warning: its.some((i) => i.warning), sources: links.slice(0, 8),
+  };
+}
+
+const stories = { welt: [], bgl: [] };
+for (const e of topWelt) stories.welt.push(await writeStory(e, "welt"));
+for (const e of topBgl) stories.bgl.push(await writeStory(e, "bgl"));
+log(`Welt: ${stories.welt.length}, Berchtesgaden: ${stories.bgl.length}, neue KI-Texte: ${generations}`);
+
+// ---------------------------------------------------------------- Speichern
+// Zwischenspeicher aufräumen (alles, was 3 Tage nicht mehr gebraucht wurde)
+for (const [k, v] of Object.entries(cache.stories)) if (NOW - (v.used || 0) > 3 * 24 * HOUR) delete cache.stories[k];
+for (const [k, v] of Object.entries(cache.pages)) if (NOW - (v.used || 0) > 14 * 24 * HOUR) delete cache.pages[k];
+for (const [k, v] of Object.entries(cache.firstSeen)) if (NOW - v > 3 * 24 * HOUR) delete cache.firstSeen[k];
+const month = new Date(NOW).toISOString().slice(0, 7);
+const u = cache.usage[month] || { calls: 0, input: 0, output: 0 };
+const costUsd = +(u.input / 1e6 * 0.10 + u.output / 1e6 * 0.50).toFixed(3);
+
+const result = {
+  generated: new Date(NOW).toISOString(),
+  intervalMinutes: 15,
+  ai: { enabled: !!client, model: MODEL },
+  tabs: stories,
+  sources: status.map((s) => ({ ...s, license: cfg.sources.find((c) => c.id === s.id)?.license })),
+  excluded: cfg.excluded,
+  costThisMonth: { ...u, usd: costUsd },
+};
+await mkdir(dirname(OUT), { recursive: true });
+await writeFile(OUT, JSON.stringify(result, null, 1));
+await writeFile(CACHE, JSON.stringify(cache));
+log(`KI-Kosten diesen Monat: ${u.calls} Aufrufe, ca. ${costUsd} US-Dollar`);

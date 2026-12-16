@@ -1,0 +1,46 @@
+name: Ticker aktualisieren
+
+on:
+  # alle 15 Minuten (GitHub startet geplante Läufe manchmal ein paar Minuten später)
+  schedule:
+    - cron: "*/15 * * * *"
+  # Knopf "Run workflow" auf der Actions-Seite
+  workflow_dispatch:
+  # sofort laufen, wenn Quellen oder Skript geändert werden
+  push:
+    branches: [main, "claude/**"]
+    paths: ["news/ticker-sources.json", "scripts/build-ticker.mjs", "scripts/package*.json", ".github/workflows/ticker.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ticker-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: scripts/package-lock.json
+      - run: npm ci --prefix scripts --no-audit --no-fund
+      - name: Quellen abrufen und Kurzberichte schreiben
+        # Der Schlüssel liegt nur hier auf dem Server (Settings → Secrets → Actions)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node scripts/build-ticker.mjs
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "ticker-bot"
+          git config user.email "ticker-bot@users.noreply.github.com"
+          git add news/data/
+          git diff --cached --quiet && exit 0
+          git commit -m "Ticker aktualisiert"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
+          exit 1

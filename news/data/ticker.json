@@ -1,0 +1,554 @@
+{
+ "generated": "2026-12-16T11:23:19.848Z",
+ "intervalMinutes": 15,
+ "ai": {
+  "enabled": false,
+  "model": "claude-haiku-5-5"
+ },
+ "tabs": {
+  "welt": [
+   {
+    "id": "ff6dda013bf9",
+    "headline": "Rescuers recover ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T12:00:00.000Z",
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "(The Hindu)",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+     },
+     {
+      "name": "(Reuters)",
+      "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/"
+     }
+    ]
+   },
+   {
+    "id": "703d463f3e9c",
+    "headline": "Daily News 16 / 12 / 2026",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T11:05:11.000Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2853"
+     }
+    ]
+   },
+   {
+    "id": "31dadea9fd82",
+    "headline": "Europäische Kommission begrüßt die Entscheidung der Schweiz, 2027 wieder am Programm Erasmus+ teilzunehmen",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T10:25:46.000Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2851"
+     }
+    ]
+   },
+   {
+    "id": "87d3e82e90cd",
+    "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T10:02:36.000Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "f964c50fd4df",
+    "headline": "Opening remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the European Council meeting of 17-18 December 2026\" in Strasbourg",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T09:15:41.000Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850"
+     }
+    ]
+   },
+   {
+    "id": "3b1dc1c9f6c1",
+    "headline": "Bayerischer Filmpreis 2026: „Vaterland“, „Die Jahre mit Dir“ und „Jackpot – Bei Geld hört die Familie auf“ als „Bester Film“ nominiert / Filmminister Dr. Florian Herrmann: Drei Filme, die die ganze Kraft des Kinos zeigen",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T09:04:43.000Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Bayerische Staatsregierung",
+      "url": "http://www.bayern.de/bayerischer-filmpreis-2026-vaterland-die-jahre-mit-dir-und-jackpot-bei-geld-hoert-die-familie-auf-als-bester-film-no/"
+     }
+    ]
+   },
+   {
+    "id": "2b4b2c647f97",
+    "headline": "Kommission veröffentlicht Leitlinien für vertrauenswürdige Hinweisgeber im Rahmen des Gesetzes über digitale Dienste",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T08:59:54.000Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2849"
+     }
+    ]
+   },
+   {
+    "id": "342b4b9a78a8",
+    "headline": "Kommission verabschiedet erste Liste von Nicht-OECD-Ländern, die im Rahmen der Abfallverbringungsverordnung bestimmte nicht gefährliche Abfälle aus der EU aufnehmen können",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T07:55:34.000Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2848"
+     }
+    ]
+   },
+   {
+    "id": "bfd2e1a6809b",
+    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-15T21:32:38.000Z",
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+     },
+     {
+      "name": "(AP)",
+      "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
+     }
+    ]
+   },
+   {
+    "id": "22a0179fe551",
+    "headline": "Michaela Kaniber: Beim Pflanzenschutz zählt nicht allein die Menge – Risiken deutlich reduziert",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T06:41:39.000Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Bayerische Staatsregierung",
+      "url": "http://www.bayern.de/michaela-kaniber-beim-pflanzenschutz-zaehlt-nicht-allein-die-menge-risiken-deutlich-reduziert/"
+     }
+    ]
+   }
+  ],
+  "bgl": [
+   {
+    "id": "c7cceb4e96a1",
+    "headline": "So bleibt die Biotonne im Winter leerungsbereit",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T11:23:19.848Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/"
+     }
+    ]
+   },
+   {
+    "id": "21e13f334143",
+    "headline": "Jugendbeteiligung über Ländergrenzen hinweg",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T11:23:19.848Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/jugendbeteiligung-ueber-laendergrenzen-hinweg/"
+     }
+    ]
+   },
+   {
+    "id": "45fd9055a5bf",
+    "headline": "Fortbildung für ehrenamtliche Lesepaten",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T11:23:19.848Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/fortbildung-fuer-ehrenamtliche-lesepaten-3/"
+     }
+    ]
+   },
+   {
+    "id": "e600a6e10991",
+    "headline": "Woche der Abfallvermeidung",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T11:23:19.848Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/woche-der-abfallvermeidung/"
+     }
+    ]
+   },
+   {
+    "id": "ea724342da92",
+    "headline": "Ausstellung über Gebäudebrüter",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T11:23:19.848Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/ausstellung-ueber-gebaeudebrueter/"
+     }
+    ]
+   },
+   {
+    "id": "574559992e14",
+    "headline": "Abfallkalender 2027 kommt",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T11:23:19.848Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/abfallkalender-2027-kommt/"
+     }
+    ]
+   },
+   {
+    "id": "279f03f66bf3",
+    "headline": "Was Eltern tun können, um Kinder zu stärken",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T11:23:19.848Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/was-eltern-tun-koennen-um-kinder-zu-staerken/"
+     }
+    ]
+   },
+   {
+    "id": "85b80fcfebc7",
+    "headline": "Bayerische HIV-Testwochen",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T11:23:19.848Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/bayerische-hiv-testwochen/"
+     }
+    ]
+   },
+   {
+    "id": "1f1bcd7706de",
+    "headline": "Kunsteisbahn am Königssee wiedereröffnet",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T11:23:19.848Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/kunsteisbahn-am-koenigssee-wiedereroeffnet/"
+     }
+    ]
+   },
+   {
+    "id": "681d95094385",
+    "headline": "Pressemitteilungen aus dem Nationalpark Berchtesgaden",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-07T09:00:00.000Z",
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Nationalpark Berchtesgaden",
+      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26"
+     },
+     {
+      "name": "Nationalpark Berchtesgaden",
+      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=43/26"
+     },
+     {
+      "name": "Nationalpark Berchtesgaden",
+      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=49/26"
+     },
+     {
+      "name": "Nationalpark Berchtesgaden",
+      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=48/26"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "bbc",
+   "name": "BBC News",
+   "tab": "welt",
+   "ok": true,
+   "count": 30,
+   "ms": 271,
+   "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
+  },
+  {
+   "id": "wikipedia",
+   "name": "Wikipedia (Current events)",
+   "tab": "welt",
+   "ok": true,
+   "count": 11,
+   "ms": 235,
+   "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
+  },
+  {
+   "id": "gdelt-de",
+   "name": "GDELT Project",
+   "tab": "welt",
+   "ok": false,
+   "error": "The operation was aborted due to timeout",
+   "ms": 23006,
+   "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
+  },
+  {
+   "id": "gdelt-en",
+   "name": "GDELT Project",
+   "tab": "welt",
+   "ok": false,
+   "error": "HTTP 429",
+   "ms": 40988,
+   "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
+  },
+  {
+   "id": "eu",
+   "name": "Europäische Kommission",
+   "tab": "welt",
+   "ok": true,
+   "count": 10,
+   "ms": 613,
+   "license": "CC BY 4.0, © Europäische Union"
+  },
+  {
+   "id": "bayern",
+   "name": "Bayerische Staatsregierung",
+   "tab": "welt",
+   "ok": true,
+   "count": 10,
+   "ms": 1589,
+   "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
+  },
+  {
+   "id": "lra",
+   "name": "Landratsamt Berchtesgadener Land",
+   "tab": "bgl",
+   "ok": true,
+   "count": 10,
+   "ms": 15807,
+   "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
+  },
+  {
+   "id": "nationalpark",
+   "name": "Nationalpark Berchtesgaden",
+   "tab": "bgl",
+   "ok": true,
+   "count": 8,
+   "ms": 9911,
+   "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
+  },
+  {
+   "id": "dwd",
+   "name": "Deutscher Wetterdienst",
+   "tab": "bgl",
+   "ok": false,
+   "error": "robots.txt verbietet /DWD/warnungen/warnapp/json/warnings.json",
+   "ms": 1435,
+   "license": "Geodatennutzungsverordnung (GeoNutzV), Quelle: Deutscher Wetterdienst"
+  },
+  {
+   "id": "lawinen",
+   "name": "Lawinenwarndienst Bayern",
+   "tab": "bgl",
+   "ok": true,
+   "count": 10,
+   "ms": 2493,
+   "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "t-online",
+   "reason": "Laut Impressum ist die Übernahme in fremde Internetangebote – ausdrücklich auch Links – nur mit vorheriger schriftlicher Zustimmung erlaubt."
+  },
+  {
+   "name": "tagesschau.de",
+   "reason": "Laut Nutzungsbedingungen nur privater Gebrauch, keine Veröffentlichung."
+  },
+  {
+   "name": "UN News",
+   "reason": "Nutzung nur, wenn die Vereinten Nationen vorher informiert werden; der deutsche Feed ist außerdem leer."
+  },
+  {
+   "name": "Bundesregierung",
+   "reason": "Der Feed funktioniert, es sind aber keine Nutzungsbedingungen für die Weiterverwendung zu finden."
+  },
+  {
+   "name": "Polizei Bayern",
+   "reason": "Die robots.txt verbietet das automatische Abrufen der Pressemitteilungen."
+  },
+  {
+   "name": "Gemeinden (Berchtesgaden, Bischofswiesen, Schönau a. Königssee, Ramsau, Marktschellenberg, Bad Reichenhall, Freilassing)",
+   "reason": "Keine maschinenlesbaren Meldungen (nur Tourismusseiten, JavaScript-Seiten oder PDFs) bzw. Weiterverwendung nur mit Zustimmung."
+  },
+  {
+   "name": "Lawinenlagebericht (Gefahrenstufen)",
+   "reason": "Keine offene Datenadresse für Bayern gefunden; die Meldungen des Lawinenwarndienstes sind enthalten."
+  }
+ ],
+ "costThisMonth": {
+  "calls": 0,
+  "input": 0,
+  "output": 0,
+  "usd": 0
+ }
+}

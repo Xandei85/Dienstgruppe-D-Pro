@@ -86,7 +86,18 @@ async function checkPaid(items) {
   await Promise.all(Array.from({ length: 6 }, worker));
 }
 
-const results = await Promise.allSettled(cfg.feeds.map(async (f) => parseFeed(await get(f.url), f)));
+// Google News nacheinander mit Pause abrufen (sonst Fehler 429 wegen zu vieler Anfragen), alle anderen parallel
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const isGoogle = (f) => f.url.includes("news.google.com");
+const results = new Array(cfg.feeds.length);
+const runOne = async (f, k) => {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try { results[k] = { status: "fulfilled", value: parseFeed(await get(f.url), f) }; return; }
+    catch (e) { results[k] = { status: "rejected", reason: e }; if (!/429/.test(e.message)) return; await sleep(8000); }
+  }
+};
+const googleChain = (async () => { for (const [k, f] of cfg.feeds.entries()) if (isGoogle(f)) { await runOne(f, k); await sleep(3000); } })();
+await Promise.all([googleChain, ...cfg.feeds.map((f, k) => (isGoogle(f) ? null : runOne(f, k)))]);
 let items = [];
 const status = {};
 results.forEach((r, i) => {

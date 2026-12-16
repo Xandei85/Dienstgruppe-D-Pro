@@ -1,0 +1,566 @@
+{
+ "generated": "2026-12-16T18:38:09.199Z",
+ "intervalMinutes": 15,
+ "ai": {
+  "enabled": false,
+  "model": "claude-haiku-5-5"
+ },
+ "tabs": {
+  "welt": [
+   {
+    "id": "ff6dda013bf9",
+    "headline": "Indien: Im Kohlebergwerk Chinakuri in Asansol steigt die Zahl der Toten auf 18",
+    "sentences": [
+     "Rettungskräfte haben laut Wikipedia unter Berufung auf Al Jazeera im Kohlebergwerk Chinakuri in Asansol im Bundesstaat West Bengal zehn weitere Leichen gefunden.",
+     "Damit steigt die Zahl der Todesopfer der Explosion vom Sonntag auf 18.",
+     "Am Vortag hatte Reuters, über Wikipedia wiedergegeben, von sieben geborgenen Leichen und acht Toten berichtet.",
+     "Laut diesem Bericht waren damals noch mehr als 50 Bergleute eingeschlossen und die Rettungsarbeiten liefen weiter.",
+     "Zu möglichen Überlebenden unter den Verschütteten machen die vorliegenden Quellen keine Angaben."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/"
+     }
+    ]
+   },
+   {
+    "id": "1c327242f147",
+    "headline": "Zwei UN-Friedenssoldaten in Südsyrien getötet",
+    "sentences": [
+     "Laut BBC News sind in Südsyrien zwei UN-Friedenssoldaten aus Nepal ums Leben gekommen.",
+     "Nach Angaben des israelischen Militärs traf Artilleriefeuer versehentlich eine UN-Einrichtung.",
+     "UN-Generalsekretär Guterres macht die israelische Seite für den Tod der beiden Soldaten verantwortlich."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T18:08:21.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "1a43b21d7f49",
+    "headline": "Paar in Florida nach Tod eines Babys durch Haustier-Waschbär angeklagt",
+    "sentences": [
+     "Laut Polizei sind in Florida ein Paar angeklagt worden, nachdem ein Waschbär, der als Haustier gehalten wurde, ein Baby in einer von zu Hause betriebenen Kinderbetreuung getötet hat.",
+     "Den Angaben der Ermittler zufolge konnte das Tier in der Einrichtung frei herumlaufen.",
+     "Der Waschbär soll eingeschläfert werden."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T17:46:06.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "ab945b737b94",
+    "headline": "Kuba kündigt Freilassung von über 700 Gefangenen vor Weihnachten an",
+    "sentences": [
+     "Kuba hat nach eigenen Angaben die Freilassung von mehr als 700 Gefangenen vor Weihnachten angekündigt.",
+     "Laut Oppositionsmedien sind bisher nur wenige davon tatsächlich freigekommen, darunter einige politische Gefangene."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T17:45:34.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "d0ffb9bb42c7",
+    "headline": "US-Supreme-Court nimmt Berufung Trumps im Fall E. Jean Carroll an",
+    "sentences": [
+     "Der US-Supreme-Court hat laut BBC News entschieden, sich mit der Berufung von Donald Trump im Fall E. Jean Carroll zu befassen."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T16:54:50.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "3afb34144063",
+    "headline": "Eisenkot verurteilt rassistische Angriffe auf Araber bei Protest in Jerusalem",
+    "sentences": [
+     "Laut BBC News hat Gadi Eisenkot die Angriffe auf Araber bei einer Demonstration gegen die Regierung in Jerusalem scharf verurteilt.",
+     "Demonstrierende hätten eine rote Linie überschritten, indem sie Passanten und Autofahrer angegriffen haben, so Eisenkot.",
+     "Die Angriffe werden in dem Bericht als rassistisch bezeichnet."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T16:02:12.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "27adf39030ad",
+    "headline": "Ex-Goldman-Sachs-Banker in den USA zu zehn Jahren Haft verurteilt",
+    "sentences": [
+     "Ein früherer Banker von Goldman Sachs ist in den USA zu zehn Jahren Haft verurteilt worden, weil er ghanaische Amtsträger bestochen haben soll.",
+     "Das US-Gericht hat die beteiligten Beamten nicht namentlich genannt.",
+     "In Ghana wurde im Zusammenhang mit der Sache bislang niemand angeklagt."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T15:46:04.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "a6cf48780506",
+    "headline": "US-Gesandte Kushner und Witkoff bei größtem Gefangenenaustausch zwischen Ukraine und Russland",
+    "sentences": [
+     "Laut BBC News wurden in Belarus zwischen Dienstag und Mittwoch mehr als 2.000 Kriegsgefangene zwischen der Ukraine und Russland ausgetauscht.",
+     "Es handelt sich laut BBC News um den größten Austausch dieser Art seit Beginn des russischen Krieges.",
+     "Die US-Gesandten Kushner und Witkoff waren bei dem Austausch anwesend."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T14:22:58.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "9ab9029a196b",
+    "headline": "Kritik an Plänen des Rassemblement National für Gedenken an Auschwitz-Überlebende",
+    "sentences": [
+     "Die französische Partei Rassemblement National steht in der Kritik, weil sie an einer Trauerfeier für eine Auschwitz-Überlebende teilnehmen will.",
+     "Laut BBC News erklärte Marine Le Pen, eine nationale Gedenkfeier gehöre dem ganzen Land.",
+     "Die Familie von Ginette Kolinka hatte die Partei zuvor aufgefordert, sich nicht daran zu beteiligen."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T14:21:56.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "9e0a8d008f7a",
+    "headline": "Minister Knoll startet in Günzburg Kino-Tour mit Schulklassen",
+    "sentences": [
+     "Laut Bayerischer Staatsregierung hat Jugend- und Demokratieminister Manuel Knoll in Günzburg den Science-Fiction-Film „Dune: Part Three“ zusammen mit drei neunten Klassen gesehen.",
+     "Der Besuch bildete den Auftakt einer Kino-Tour durch Bayern.",
+     "Den Angaben zufolge soll der Film ab dem 17. Dezember auch regulär in den Kinos laufen.",
+     "Die Staatsregierung kündigte zudem ein Video an, in dem erklärt wird, welcher Zusammenhang zwischen dem Film und Demokratiebildung besteht."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T14:14:46.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Bayerische Staatsregierung",
+      "url": "http://www.bayern.de/kino-tour-bayern/"
+     }
+    ]
+   }
+  ],
+  "bgl": [
+   {
+    "id": "c9baf63b41c8",
+    "headline": "Frostwarnung für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau",
+    "sentences": [
+     "Der Deutsche Wetterdienst warnt amtlich vor leichtem Frost bis -3 °C in Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T19:00:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": true,
+    "sources": [
+     {
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+     }
+    ]
+   },
+   {
+    "id": "8d75fb0387b8",
+    "headline": "Neue Doppelspitze beim Trägerverein der Biosphärenregion Berchtesgadener Land",
+    "sentences": [
+     "Laut Landratsamt Berchtesgadener Land führen nun Landrat Michael Koller und Dr. Anja Friedrich-Hussong den Trägerverein der Biosphärenregion an.",
+     "Koller hatte den Vorsitz bereits zum 1. Mai von Bernhard Kern übernommen, weil die Vereinssatzung den amtierenden Landrat zum Vorsitzenden bestimmt.",
+     "Anton Kern, der seit 2010 stellvertretender Vorsitzender war, trat nach 16 Jahren nicht erneut an.",
+     "Friedrich-Hussong, Geschäftsführerin der Berchtesgadener Land Wirtschaftsservice GmbH, war als einzige Bewerberin in der Mitgliederversammlung ohne Gegenstimme gewählt worden."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/neues-fuehrungsduo-fuer-den-traegerverein-biosphaerenregion/"
+     }
+    ]
+   },
+   {
+    "id": "c7cceb4e96a1",
+    "headline": "Biotonne im Winter: Tipps gegen festgefrorene Abfälle",
+    "sentences": [
+     "Laut Landratsamt Berchtesgadener Land sorgen nächtliche Minusgrade bereits jetzt für Probleme bei der Müllabfuhr mit Biotonnen.",
+     "Vereiste Deckel und festgefrorene feuchte Abfälle wie nasses Laub oder wasserreiches Obst und Gemüse können verhindern, dass sich die Tonne vollständig leeren lässt.",
+     "Die Kommunale Abfallwirtschaft rät, feuchte Küchenabfälle abtropfen zu lassen oder in Zeitungspapier zu wickeln und den Tonnenboden mit etwas Zeitungspapier oder kleinen Zweigen auszulegen.",
+     "Plastiktüten und sogenannte kompostierbare Beutel sollen laut Behörde nicht verwendet werden, da sie den Kompost verunreinigen.",
+     "Eine extra Nachleerung gibt es laut Landratsamt bei nicht geleerter Tonne nicht; die nächste Leerung erfolgt im regulären Turnus."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-15T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/"
+     }
+    ]
+   },
+   {
+    "id": "1edaca7a180d",
+    "headline": "\"Berge lesen\": Auftakt der Winter-Vortragsreihe am 11. Dezember",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-07T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Nationalpark Berchtesgaden",
+      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26"
+     }
+    ]
+   },
+   {
+    "id": "b2b851be35e0",
+    "headline": "Siegerbilder des Naturfotowettbewerbs im Berchtesgadener „Haus der Berge“ zu sehen",
+    "sentences": [
+     "Laut Nationalpark Berchtesgaden sind im Nationalparkzentrum „Haus der Berge“ noch bis 28. Februar 2027 die Gewinnerfotos des Wettbewerbs „Europäischer Naturfotograf des Jahres 2025“ ausgestellt.",
+     "Die Schau umfasst 66 großformatige Aufnahmen aus Tierfotografie, Pflanzen- und Pilzmotiven, Landschafts- und Unterwasserfotografie sowie der Kategorie „Atelier Natur“.",
+     "Die Bilder entstanden ohne digitale Bildmanipulation; die Gesellschaft für Naturfotografie will damit das Verständnis für die Natur fördern und den Naturschutz unterstützen.",
+     "Der Eintritt zur Ausstellung ist frei, die Ausstellungsräume befinden sich im Untergeschoss des Zentrums in der Hanielstraße 7 in Berchtesgaden.",
+     "Das Haus hat täglich von frühmorgens bis in den späten Nachmittag geöffnet; weitere Informationen gibt es laut Mitteilung auf der Website des Nationalparks."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-04T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Nationalpark Berchtesgaden",
+      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=49/26"
+     }
+    ]
+   },
+   {
+    "id": "7ba3d4e2546f",
+    "headline": "Lawinenlagebericht Bayern: Gefahrenstufen künftig höhen- und expositionsgenau",
+    "sentences": [
+     "Laut Lawinenwarndienst Bayern wird der Lawinenlagebericht für den Bayerischen Alpenraum in dieser Saison umgestellt.",
+     "Auf der Karte wird nur noch die höchste prognostizierte Gefahrenstufe einer Vorhersageregion in einer Farbe gezeigt.",
+     "Die Gefahrenstufen werden zusätzlich nach Exposition ausgegeben und in einem dreidimensionalen Berg dargestellt.",
+     "Über das Bergsymbol und den Button Details lässt sich diese Darstellung aufrufen.",
+     "Der Dienst weist darauf hin, dass die Umstellung trotz weniger Farben mehr Detail liefert."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-02T13:48:19.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Lawinenwarndienst Bayern",
+      "url": "https://lawinenwarndienst.bayern.de/neue-dimension-lawinenwarnung/"
+     }
+    ]
+   },
+   {
+    "id": "e600a6e10991",
+    "headline": "Woche der Abfallvermeidung",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-11-29T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/woche-der-abfallvermeidung/"
+     }
+    ]
+   },
+   {
+    "id": "c1ba1b622111",
+    "headline": "Kinder stärken - Zukunft gestalten / Lehrkräftefortbildung aller \"Nationalpark- und Biosphärenschulen\"",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-11-26T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Nationalpark Berchtesgaden",
+      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=48/26"
+     }
+    ]
+   }
+  ]
+ },
+ "sources": [
+  {
+   "id": "bbc",
+   "name": "BBC News",
+   "tab": "welt",
+   "ok": true,
+   "count": 28,
+   "ms": 184,
+   "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
+  },
+  {
+   "id": "wikipedia",
+   "name": "Wikipedia (Current events)",
+   "tab": "welt",
+   "ok": true,
+   "count": 22,
+   "ms": 213,
+   "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
+  },
+  {
+   "id": "gdelt",
+   "name": "GDELT Project",
+   "tab": "welt",
+   "ok": false,
+   "error": "The operation was aborted due to timeout",
+   "ms": 23007,
+   "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
+  },
+  {
+   "id": "eu",
+   "name": "Europäische Kommission",
+   "tab": "welt",
+   "ok": true,
+   "count": 9,
+   "ms": 552,
+   "license": "CC BY 4.0, © Europäische Union"
+  },
+  {
+   "id": "bayern",
+   "name": "Bayerische Staatsregierung",
+   "tab": "welt",
+   "ok": true,
+   "count": 5,
+   "ms": 791,
+   "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
+  },
+  {
+   "id": "lra",
+   "name": "Landratsamt Berchtesgadener Land",
+   "tab": "bgl",
+   "ok": true,
+   "count": 10,
+   "ms": 3917,
+   "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
+  },
+  {
+   "id": "nationalpark",
+   "name": "Nationalpark Berchtesgaden",
+   "tab": "bgl",
+   "ok": true,
+   "count": 8,
+   "ms": 3761,
+   "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
+  },
+  {
+   "id": "dwd",
+   "name": "Deutscher Wetterdienst",
+   "tab": "bgl",
+   "ok": true,
+   "count": 1,
+   "ms": 1351,
+   "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
+  },
+  {
+   "id": "lawinen",
+   "name": "Lawinenwarndienst Bayern",
+   "tab": "bgl",
+   "ok": true,
+   "count": 10,
+   "ms": 1577,
+   "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "t-online",
+   "reason": "Laut Impressum ist die Übernahme in fremde Internetangebote – ausdrücklich auch Links – nur mit vorheriger schriftlicher Zustimmung erlaubt."
+  },
+  {
+   "name": "tagesschau.de",
+   "reason": "Laut Nutzungsbedingungen nur privater Gebrauch, keine Veröffentlichung."
+  },
+  {
+   "name": "UN News",
+   "reason": "Nutzung nur, wenn die Vereinten Nationen vorher informiert werden; der deutsche Feed ist außerdem leer."
+  },
+  {
+   "name": "Bundesregierung",
+   "reason": "Der Feed funktioniert, es sind aber keine Nutzungsbedingungen für die Weiterverwendung zu finden."
+  },
+  {
+   "name": "Polizei Bayern",
+   "reason": "Die robots.txt verbietet das automatische Abrufen der Pressemitteilungen."
+  },
+  {
+   "name": "Gemeinden (Berchtesgaden, Bischofswiesen, Schönau a. Königssee, Ramsau, Marktschellenberg, Bad Reichenhall, Freilassing)",
+   "reason": "Keine maschinenlesbaren Meldungen (nur Tourismusseiten, JavaScript-Seiten oder PDFs) bzw. Weiterverwendung nur mit Zustimmung."
+  },
+  {
+   "name": "Lawinenlagebericht (Gefahrenstufen)",
+   "reason": "Keine offene Datenadresse für Bayern gefunden; die Meldungen des Lawinenwarndienstes sind enthalten."
+  }
+ ],
+ "costThisMonth": {
+  "calls": 21,
+  "input": 32442,
+  "output": 9724,
+  "usd": 0.008
+ }
+}

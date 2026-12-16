@@ -1,7 +1,7 @@
 {
-  "name": "Watzmann-Post",
-  "short_name": "Watzmann-Post",
-  "description": "Berchtesgaden, Polizeimeldungen, Welt und Technik – ohne Werbung.",
+  "name": "Watzmann-Ticker",
+  "short_name": "Ticker",
+  "description": "Die wichtigsten Ereignisse der Welt und Meldungen aus dem Berchtesgadener Land – ohne Werbung.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -9,8 +9,20 @@
   "theme_color": "#faf8f3",
   "lang": "de",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
-    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
   ]
 }

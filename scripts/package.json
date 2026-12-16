@@ -1,0 +1,11 @@
+{
+  "name": "watzmann-ticker-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Serverseitige Skripte für den Watzmann-Ticker (laufen in GitHub Actions)",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@mozilla/readability": "^0.6.0",
+    "linkedom": "^0.18.15"
+  }
+}

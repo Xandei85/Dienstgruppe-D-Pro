@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:13:02.769Z",
+ "generated": "2026-12-16T18:38:09.199Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": false,
@@ -8,39 +8,17 @@
  "tabs": {
   "welt": [
    {
-    "id": "9d89be99717b",
-    "headline": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
-    "time": "2026-12-16T16:46:13.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     {
-      "name": "Ynet News",
-      "url": "https://www.ynetnews.com/article/hyej11xez7g"
-     }
-    ]
-   },
-   {
     "id": "ff6dda013bf9",
-    "headline": "Rescuers recover ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Indien: Im Kohlebergwerk Chinakuri in Asansol steigt die Zahl der Toten auf 18",
+    "sentences": [
+     "Rettungskräfte haben laut Wikipedia unter Berufung auf Al Jazeera im Kohlebergwerk Chinakuri in Asansol im Bundesstaat West Bengal zehn weitere Leichen gefunden.",
+     "Damit steigt die Zahl der Todesopfer der Explosion vom Sonntag auf 18.",
+     "Am Vortag hatte Reuters, über Wikipedia wiedergegeben, von sieben geborgenen Leichen und acht Toten berichtet.",
+     "Laut diesem Bericht waren damals noch mehr als 50 Bergleute eingeschlossen und die Rettungsarbeiten liefen weiter.",
+     "Zu möglichen Überlebenden unter den Verschütteten machen die vorliegenden Quellen keine Angaben."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-16T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 2,
@@ -64,11 +42,84 @@
     ]
    },
    {
+    "id": "1c327242f147",
+    "headline": "Zwei UN-Friedenssoldaten in Südsyrien getötet",
+    "sentences": [
+     "Laut BBC News sind in Südsyrien zwei UN-Friedenssoldaten aus Nepal ums Leben gekommen.",
+     "Nach Angaben des israelischen Militärs traf Artilleriefeuer versehentlich eine UN-Einrichtung.",
+     "UN-Generalsekretär Guterres macht die israelische Seite für den Tod der beiden Soldaten verantwortlich."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T18:08:21.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "1a43b21d7f49",
+    "headline": "Paar in Florida nach Tod eines Babys durch Haustier-Waschbär angeklagt",
+    "sentences": [
+     "Laut Polizei sind in Florida ein Paar angeklagt worden, nachdem ein Waschbär, der als Haustier gehalten wurde, ein Baby in einer von zu Hause betriebenen Kinderbetreuung getötet hat.",
+     "Den Angaben der Ermittler zufolge konnte das Tier in der Einrichtung frei herumlaufen.",
+     "Der Waschbär soll eingeschläfert werden."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T17:46:06.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "ab945b737b94",
+    "headline": "Kuba kündigt Freilassung von über 700 Gefangenen vor Weihnachten an",
+    "sentences": [
+     "Kuba hat nach eigenen Angaben die Freilassung von mehr als 700 Gefangenen vor Weihnachten angekündigt.",
+     "Laut Oppositionsmedien sind bisher nur wenige davon tatsächlich freigekommen, darunter einige politische Gefangene."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
+    "time": "2026-12-16T17:45:34.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "id": "d0ffb9bb42c7",
-    "headline": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "US-Supreme-Court nimmt Berufung Trumps im Fall E. Jean Carroll an",
+    "sentences": [
+     "Der US-Supreme-Court hat laut BBC News entschieden, sich mit der Berufung von Donald Trump im Fall E. Jean Carroll zu befassen."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-16T16:54:50.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -85,10 +136,14 @@
    },
    {
     "id": "3afb34144063",
-    "headline": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Eisenkot verurteilt rassistische Angriffe auf Araber bei Protest in Jerusalem",
+    "sentences": [
+     "Laut BBC News hat Gadi Eisenkot die Angriffe auf Araber bei einer Demonstration gegen die Regierung in Jerusalem scharf verurteilt.",
+     "Demonstrierende hätten eine rote Linie überschritten, indem sie Passanten und Autofahrer angegriffen haben, so Eisenkot.",
+     "Die Angriffe werden in dem Bericht als rassistisch bezeichnet."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-16T16:02:12.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -105,10 +160,14 @@
    },
    {
     "id": "27adf39030ad",
-    "headline": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Ex-Goldman-Sachs-Banker in den USA zu zehn Jahren Haft verurteilt",
+    "sentences": [
+     "Ein früherer Banker von Goldman Sachs ist in den USA zu zehn Jahren Haft verurteilt worden, weil er ghanaische Amtsträger bestochen haben soll.",
+     "Das US-Gericht hat die beteiligten Beamten nicht namentlich genannt.",
+     "In Ghana wurde im Zusammenhang mit der Sache bislang niemand angeklagt."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-16T15:46:04.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -125,10 +184,14 @@
    },
    {
     "id": "a6cf48780506",
-    "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "US-Gesandte Kushner und Witkoff bei größtem Gefangenenaustausch zwischen Ukraine und Russland",
+    "sentences": [
+     "Laut BBC News wurden in Belarus zwischen Dienstag und Mittwoch mehr als 2.000 Kriegsgefangene zwischen der Ukraine und Russland ausgetauscht.",
+     "Es handelt sich laut BBC News um den größten Austausch dieser Art seit Beginn des russischen Krieges.",
+     "Die US-Gesandten Kushner und Witkoff waren bei dem Austausch anwesend."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-16T14:22:58.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -144,11 +207,15 @@
     ]
    },
    {
-    "id": "db6a8263e895",
-    "headline": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "id": "9ab9029a196b",
+    "headline": "Kritik an Plänen des Rassemblement National für Gedenken an Auschwitz-Überlebende",
+    "sentences": [
+     "Die französische Partei Rassemblement National steht in der Kritik, weil sie an einer Trauerfeier für eine Auschwitz-Überlebende teilnehmen will.",
+     "Laut BBC News erklärte Marine Le Pen, eine nationale Gedenkfeier gehöre dem ganzen Land.",
+     "Die Familie von Ginette Kolinka hatte die Partei zuvor aufgefordert, sich nicht daran zu beteiligen."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-16T14:21:56.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -165,10 +232,15 @@
    },
    {
     "id": "9e0a8d008f7a",
-    "headline": "Kino-Tour – Bayern",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Minister Knoll startet in Günzburg Kino-Tour mit Schulklassen",
+    "sentences": [
+     "Laut Bayerischer Staatsregierung hat Jugend- und Demokratieminister Manuel Knoll in Günzburg den Science-Fiction-Film „Dune: Part Three“ zusammen mit drei neunten Klassen gesehen.",
+     "Der Besuch bildete den Auftakt einer Kino-Tour durch Bayern.",
+     "Den Angaben zufolge soll der Film ab dem 17. Dezember auch regulär in den Kinos laufen.",
+     "Die Staatsregierung kündigte zudem ein Video an, in dem erklärt wird, welcher Zusammenhang zwischen dem Film und Demokratiebildung besteht."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-16T14:14:46.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -182,55 +254,17 @@
       "url": "http://www.bayern.de/kino-tour-bayern/"
      }
     ]
-   },
-   {
-    "id": "1a43b21d7f49",
-    "headline": "Florida couple charged after pet raccoon kills baby at nursery",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
-    "time": "2026-12-16T14:08:06.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "7f1bfa7415d9",
-    "headline": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
-    "time": "2026-12-16T13:51:12.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861"
-     }
-    ]
    }
   ],
   "bgl": [
    {
     "id": "c9baf63b41c8",
-    "headline": "Amtliche WARNUNG vor FROST – Berchtesgaden, Bad Reichenhall, Freilassing, Ramsau",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Frostwarnung für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau",
+    "sentences": [
+     "Der Deutsche Wetterdienst warnt amtlich vor leichtem Frost bis -3 °C in Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-16T19:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -247,10 +281,15 @@
    },
    {
     "id": "8d75fb0387b8",
-    "headline": "Neues Führungsduo für den Trägerverein Biosphärenregion",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Neue Doppelspitze beim Trägerverein der Biosphärenregion Berchtesgadener Land",
+    "sentences": [
+     "Laut Landratsamt Berchtesgadener Land führen nun Landrat Michael Koller und Dr. Anja Friedrich-Hussong den Trägerverein der Biosphärenregion an.",
+     "Koller hatte den Vorsitz bereits zum 1. Mai von Bernhard Kern übernommen, weil die Vereinssatzung den amtierenden Landrat zum Vorsitzenden bestimmt.",
+     "Anton Kern, der seit 2010 stellvertretender Vorsitzender war, trat nach 16 Jahren nicht erneut an.",
+     "Friedrich-Hussong, Geschäftsführerin der Berchtesgadener Land Wirtschaftsservice GmbH, war als einzige Bewerberin in der Mitgliederversammlung ohne Gegenstimme gewählt worden."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-16T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -267,10 +306,16 @@
    },
    {
     "id": "c7cceb4e96a1",
-    "headline": "So bleibt die Biotonne im Winter leerungsbereit",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Biotonne im Winter: Tipps gegen festgefrorene Abfälle",
+    "sentences": [
+     "Laut Landratsamt Berchtesgadener Land sorgen nächtliche Minusgrade bereits jetzt für Probleme bei der Müllabfuhr mit Biotonnen.",
+     "Vereiste Deckel und festgefrorene feuchte Abfälle wie nasses Laub oder wasserreiches Obst und Gemüse können verhindern, dass sich die Tonne vollständig leeren lässt.",
+     "Die Kommunale Abfallwirtschaft rät, feuchte Küchenabfälle abtropfen zu lassen oder in Zeitungspapier zu wickeln und den Tonnenboden mit etwas Zeitungspapier oder kleinen Zweigen auszulegen.",
+     "Plastiktüten und sogenannte kompostierbare Beutel sollen laut Behörde nicht verwendet werden, da sie den Kompost verunreinigen.",
+     "Eine extra Nachleerung gibt es laut Landratsamt bei nicht geleerter Tonne nicht; die nächste Leerung erfolgt im regulären Turnus."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-15T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -307,10 +352,16 @@
    },
    {
     "id": "b2b851be35e0",
-    "headline": "Europäischer Naturfotograf des Jahres 2025",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Siegerbilder des Naturfotowettbewerbs im Berchtesgadener „Haus der Berge“ zu sehen",
+    "sentences": [
+     "Laut Nationalpark Berchtesgaden sind im Nationalparkzentrum „Haus der Berge“ noch bis 28. Februar 2027 die Gewinnerfotos des Wettbewerbs „Europäischer Naturfotograf des Jahres 2025“ ausgestellt.",
+     "Die Schau umfasst 66 großformatige Aufnahmen aus Tierfotografie, Pflanzen- und Pilzmotiven, Landschafts- und Unterwasserfotografie sowie der Kategorie „Atelier Natur“.",
+     "Die Bilder entstanden ohne digitale Bildmanipulation; die Gesellschaft für Naturfotografie will damit das Verständnis für die Natur fördern und den Naturschutz unterstützen.",
+     "Der Eintritt zur Ausstellung ist frei, die Ausstellungsräume befinden sich im Untergeschoss des Zentrums in der Hanielstraße 7 in Berchtesgaden.",
+     "Das Haus hat täglich von frühmorgens bis in den späten Nachmittag geöffnet; weitere Informationen gibt es laut Mitteilung auf der Website des Nationalparks."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-04T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -327,10 +378,16 @@
    },
    {
     "id": "7ba3d4e2546f",
-    "headline": "Eine neue Dimension der Lawinenwarnung",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Lawinenlagebericht Bayern: Gefahrenstufen künftig höhen- und expositionsgenau",
+    "sentences": [
+     "Laut Lawinenwarndienst Bayern wird der Lawinenlagebericht für den Bayerischen Alpenraum in dieser Saison umgestellt.",
+     "Auf der Karte wird nur noch die höchste prognostizierte Gefahrenstufe einer Vorhersageregion in einer Farbe gezeigt.",
+     "Die Gefahrenstufen werden zusätzlich nach Exposition ausgegeben und in einem dreidimensionalen Berg dargestellt.",
+     "Über das Bergsymbol und den Button Details lässt sich diese Darstellung aufrufen.",
+     "Der Dienst weist darauf hin, dass die Umstellung trotz weniger Farben mehr Detail liefert."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:38:09.199Z",
     "time": "2026-12-02T13:48:19.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -393,8 +450,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 27,
-   "ms": 545,
+   "count": 28,
+   "ms": 184,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -402,8 +459,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 18,
-   "ms": 529,
+   "count": 22,
+   "ms": 213,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -412,7 +469,7 @@
    "tab": "welt",
    "ok": false,
    "error": "The operation was aborted due to timeout",
-   "ms": 23008,
+   "ms": 23007,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -421,7 +478,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 613,
+   "ms": 552,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -429,8 +486,8 @@
    "name": "Bayerische Staatsregierung",
    "tab": "welt",
    "ok": true,
-   "count": 7,
-   "ms": 1387,
+   "count": 5,
+   "ms": 791,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -439,7 +496,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4161,
+   "ms": 3917,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -448,7 +505,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 4507,
+   "ms": 3761,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -457,7 +514,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 1818,
+   "ms": 1351,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -466,7 +523,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2227,
+   "ms": 1577,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   }
  ],
@@ -501,9 +558,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 0,
-  "input": 0,
-  "output": 0,
-  "usd": 0
+  "calls": 21,
+  "input": 32442,
+  "output": 9724,
+  "usd": 0.008
  }
 }

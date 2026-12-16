@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:35:02.523Z",
+ "generated": "2026-12-16T19:37:35.095Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -66,8 +66,8 @@
     "aiAt": "2026-12-16T19:35:02.523Z",
     "time": "2026-12-16T19:24:43.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": true,
     "headlineOnly": false,
     "warning": false,
@@ -75,14 +75,6 @@
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     {
-      "name": "Ynet News",
-      "url": "https://www.ynetnews.com/article/hyej11xez7g"
      }
     ],
     "importance": 8,
@@ -593,42 +585,6 @@
   ],
   "welt": [
    {
-    "id": "1c327242f147",
-    "headline": "Zwei UN-Blauhelmsoldaten in Südsyrien getötet",
-    "teaser": "Im Süden Syriens sind nach Angaben der Vereinten Nationen zwei nepalesische UN-Friedenssoldaten ums Leben gekommen. Laut Wikipedia wurden zudem 15 weitere verletzt.",
-    "paragraphs": [
-     "Nach Darstellung des israelischen Militärs wurden die Soldaten aus Nepal durch Artilleriefeuer getötet, das versehentlich eine Einrichtung der Vereinten Nationen traf. Der Vorfall ereignete sich laut Berichten nahe dem Hermon-Gebirge. Auch UN-Generalsekretär Guterres äußerte sich zu dem Vorfall."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-16T19:03:52.094Z",
-    "time": "2026-12-16T19:24:43.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     {
-      "name": "Ynet News",
-      "url": "https://www.ynetnews.com/article/hyej11xez7g"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
     "id": "ff6dda013bf9",
     "headline": "Im Kohlebergwerk Chinakuri in Indien steigt die Zahl der Toten auf 18",
     "teaser": "Nach einer Explosion in einer Kohlemine im indischen Asansol im Bundesstaat West Bengal sind laut Berichten inzwischen 18 Todesopfer zu beklagen. Rettungskräfte suchen weiter nach Verschütteten.",
@@ -678,6 +634,34 @@
      "url": "https://de.wikipedia.org/wiki/Asansol",
      "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
     }
+   },
+   {
+    "id": "1c327242f147",
+    "headline": "Zwei UN-Blauhelmsoldaten in Südsyrien getötet",
+    "teaser": "Im Süden Syriens sind nach Angaben der Vereinten Nationen zwei nepalesische UN-Friedenssoldaten ums Leben gekommen. Laut Wikipedia wurden zudem 15 weitere verletzt.",
+    "paragraphs": [
+     "Nach Darstellung des israelischen Militärs wurden die Soldaten aus Nepal durch Artilleriefeuer getötet, das versehentlich eine Einrichtung der Vereinten Nationen traf. Der Vorfall ereignete sich laut Berichten nahe dem Hermon-Gebirge. Auch UN-Generalsekretär Guterres äußerte sich zu dem Vorfall."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T19:24:43.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": null
    },
    {
     "id": "ab8bc0065454",
@@ -1365,7 +1349,7 @@
    "tab": "welt",
    "ok": true,
    "count": 27,
-   "ms": 651,
+   "ms": 404,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1374,7 +1358,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 296,
+   "ms": 544,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1383,7 +1367,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18515,
+   "ms": 18055,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1392,7 +1376,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 618,
+   "ms": 1070,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1401,7 +1385,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 2241,
+   "ms": 1679,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1410,7 +1394,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18099,
+   "ms": 7674,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1419,7 +1403,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 10197,
+   "ms": 10620,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1428,7 +1412,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 2,
-   "ms": 2672,
+   "ms": 2235,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1437,7 +1421,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3094,
+   "ms": 2589,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1446,7 +1430,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2611,
+   "ms": 2267,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1455,17 +1439,8 @@
    "tab": "top",
    "ok": true,
    "count": 34,
-   "ms": 1457,
+   "ms": 1229,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
-  },
-  {
-   "id": "guardian",
-   "name": "The Guardian",
-   "tab": "top",
-   "ok": false,
-   "error": "robots.txt verbietet /world/rss",
-   "ms": 1263,
-   "license": "Guardian-RSS für nicht-kommerzielle Nutzung mit Quellenangabe und Link; keine Bezahlschranke"
   },
   {
    "id": "dw",
@@ -1473,17 +1448,8 @@
    "tab": "top",
    "ok": true,
    "count": 13,
-   "ms": 3559,
+   "ms": 1558,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
-  },
-  {
-   "id": "aljazeera",
-   "name": "Al Jazeera",
-   "tab": "top",
-   "ok": false,
-   "error": "robots.txt verbietet /xml/rss/all.xml",
-   "ms": 1894,
-   "license": "Öffentlicher RSS-Feed, nur Überschrift/Anreißer mit Link; frei zugänglich"
   },
   {
    "id": "npr",
@@ -1491,7 +1457,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2323,
+   "ms": 1740,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1527,6 +1493,10 @@
   {
    "name": "BILD, SPIEGEL, FAZ, Welt, SZ, Zeit",
    "reason": "Teile hinter Bezahlschranke (BILDplus, SPIEGEL+ usw.) und Nutzungsbedingungen erlauben keine Weiterverwendung. Stattdessen frei zugängliche Quellen; Bezahl-Artikel werden zusätzlich herausgefiltert."
+  },
+  {
+   "name": "The Guardian, Al Jazeera",
+   "reason": "Die robots.txt sperrt den RSS-Feed für automatische Abrufe."
   }
  ],
  "costThisMonth": {

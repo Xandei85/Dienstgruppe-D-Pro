@@ -23,5 +23,5 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add news/data/probe.json
+          git add news/data/probe*.json
           git diff --cached --quiet || (git commit -m "Quellenprüfung" && git pull --rebase && git push)

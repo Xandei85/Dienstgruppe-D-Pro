@@ -1,0 +1,197 @@
+{
+  "feeds": [
+    {
+      "id": "bgl24",
+      "name": "bgl24",
+      "cat": "lokal",
+      "url": "https://www.bgl24.de/rssfeed.rdf",
+      "paywallCheck": true
+    },
+    {
+      "id": "bgl24-bgd",
+      "name": "bgl24",
+      "cat": "lokal",
+      "url": "https://www.bgl24.de/berchtesgadener-land/rssfeed.rdf",
+      "paywallCheck": true
+    },
+    {
+      "id": "gn-bgd",
+      "name": "Google News",
+      "cat": "lokal",
+      "url": "https://news.google.com/rss/search?q=Berchtesgaden&hl=de&gl=DE&ceid=DE:de"
+    },
+    {
+      "id": "gn-bgl",
+      "name": "Google News",
+      "cat": "lokal",
+      "url": "https://news.google.com/rss/search?q=%22Berchtesgadener+Land%22&hl=de&gl=DE&ceid=DE:de"
+    },
+    {
+      "id": "gn-polizei",
+      "name": "Google News",
+      "cat": "polizei",
+      "url": "https://news.google.com/rss/search?q=Polizei+%22Berchtesgadener+Land%22+OR+Polizei+Berchtesgaden&hl=de&gl=DE&ceid=DE:de"
+    },
+    {
+      "id": "gn-bgl24-polizei",
+      "name": "bgl24",
+      "cat": "polizei",
+      "url": "https://news.google.com/rss/search?q=site:bgl24.de+Polizei&hl=de&gl=DE&ceid=DE:de"
+    },
+    {
+      "id": "bgl24-sport",
+      "name": "bgl24",
+      "cat": "sport",
+      "url": "https://www.bgl24.de/sport/rssfeed.rdf",
+      "paywallCheck": true
+    },
+    {
+      "id": "gn-sport-bgd",
+      "name": "Google News",
+      "cat": "sport",
+      "url": "https://news.google.com/rss/search?q=Berchtesgaden+Sport+OR+%22SC+Berchtesgaden%22+OR+%22TSV+Berchtesgaden%22&hl=de&gl=DE&ceid=DE:de"
+    },
+    {
+      "id": "gn-sport-wintersport",
+      "name": "Google News",
+      "cat": "sport",
+      "url": "https://news.google.com/rss/search?q=K%C3%B6nigssee+Rodeln+OR+Bob+OR+Skeleton+OR+Biathlon+Ruhpolding&hl=de&gl=DE&ceid=DE:de"
+    },
+    {
+      "id": "gn-sport-bgl",
+      "name": "Google News",
+      "cat": "sport",
+      "url": "https://news.google.com/rss/search?q=%22Bad+Reichenhall%22+OR+Freilassing+Fu%C3%9Fball+OR+Eishockey+OR+Ski&hl=de&gl=DE&ceid=DE:de"
+    },
+    {
+      "id": "tagesschau",
+      "name": "tagesschau",
+      "cat": "welt",
+      "url": "https://www.tagesschau.de/index~rss2.xml"
+    },
+    {
+      "id": "spiegel",
+      "name": "SPIEGEL",
+      "cat": "welt",
+      "url": "https://www.spiegel.de/schlagzeilen/index.rss"
+    },
+    {
+      "id": "zeit",
+      "name": "ZEIT",
+      "cat": "welt",
+      "url": "https://newsfeed.zeit.de/index"
+    },
+    {
+      "id": "sz",
+      "name": "Süddeutsche",
+      "cat": "welt",
+      "url": "https://rss.sueddeutsche.de/rss/Topthemen"
+    },
+    {
+      "id": "dw",
+      "name": "Deutsche Welle",
+      "cat": "welt",
+      "url": "https://rss.dw.com/xml/rss-de-all"
+    },
+    {
+      "id": "bbc",
+      "name": "BBC World",
+      "cat": "welt",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "id": "heise",
+      "name": "heise",
+      "cat": "technik",
+      "url": "https://www.heise.de/rss/heise-top-atom.xml"
+    },
+    {
+      "id": "golem",
+      "name": "Golem",
+      "cat": "technik",
+      "url": "https://rss.golem.de/rss.php?feed=RSS2.0"
+    },
+    {
+      "id": "t3n",
+      "name": "t3n",
+      "cat": "technik",
+      "url": "https://t3n.de/rss.xml"
+    },
+    {
+      "id": "netzpolitik",
+      "name": "netzpolitik.org",
+      "cat": "technik",
+      "url": "https://netzpolitik.org/feed/"
+    },
+    {
+      "id": "verge",
+      "name": "The Verge",
+      "cat": "technik",
+      "url": "https://www.theverge.com/rss/index.xml"
+    },
+    {
+      "id": "ars",
+      "name": "Ars Technica",
+      "cat": "technik",
+      "url": "https://feeds.arstechnica.com/arstechnica/index"
+    }
+  ],
+  "policeKeywords": "polizei|unfall|einbruch|festnahme|festgenommen|diebstahl|gestohlen|brand|feuerwehr|bergwacht|vermisst|verletzt|kontrolle|betrug|betrüger|drogen|schlägerei|körperverletzung|fahrerflucht|unfallflucht|grenzpolizei|bundespolizei|rettungseinsatz|einsatz|staatsanwalt|ermittl|zeugen gesucht|alkohol am steuer|trunkenheit",
+  "paidPattern": "\\b(heise\\+|S\\+|SPIEGEL\\+|Z\\+|F\\+|SZ Plus|Plus-Artikel)\\b",
+  "peaks": [
+    {
+      "name": "Berchtesgaden (Markt)",
+      "lat": 47.6303,
+      "lon": 13.0013,
+      "elev": 572
+    },
+    {
+      "name": "Königssee",
+      "lat": 47.5937,
+      "lon": 12.9866,
+      "elev": 603
+    },
+    {
+      "name": "Jenner",
+      "lat": 47.5772,
+      "lon": 13.0225,
+      "elev": 1874
+    },
+    {
+      "name": "Kehlstein",
+      "lat": 47.6114,
+      "lon": 13.0416,
+      "elev": 1834
+    },
+    {
+      "name": "Watzmannhaus",
+      "lat": 47.5741,
+      "lon": 12.9358,
+      "elev": 1930
+    },
+    {
+      "name": "Predigtstuhl",
+      "lat": 47.6964,
+      "lon": 12.8856,
+      "elev": 1613
+    }
+  ],
+  "webcamLinks": [
+    {
+      "name": "Webcams Berchtesgadener Land",
+      "url": "https://www.berchtesgaden.de/webcams"
+    },
+    {
+      "name": "foto-webcam.eu (Alpen-Webcams)",
+      "url": "https://www.foto-webcam.eu/"
+    },
+    {
+      "name": "Jennerbahn",
+      "url": "https://www.jennerbahn.de/"
+    },
+    {
+      "name": "Predigtstuhlbahn",
+      "url": "https://www.predigtstuhlbahn.de/"
+    }
+  ]
+}

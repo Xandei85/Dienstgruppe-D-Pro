@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Watzmann-Post</title>
+  <meta name="description" content="Persönliche Nachrichten: Berchtesgaden, Polizeimeldungen, Welt und Technik – ohne Werbung." />
+  <meta name="theme-color" content="#faf8f3" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Watzmann-Post" />
+  <meta name="referrer" content="no-referrer" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="mastTop">
+      <span id="today" class="date"></span>
+      <div class="mastActions">
+        <button class="icon" id="briefingBtn" title="Morgen-Briefing" aria-label="Morgen-Briefing">☕</button>
+        <button class="icon" id="refreshBtn" title="Aktualisieren" aria-label="Aktualisieren">↻</button>
+        <button class="icon" id="themeBtn" title="Hell/Dunkel" aria-label="Hell/Dunkel">◐</button>
+        <button class="icon" id="settingsBtn" title="Einstellungen" aria-label="Einstellungen">⚙</button>
+      </div>
+    </div>
+    <h1 class="title"><button id="logo">Watzmann-Post</button></h1>
+    <div class="mastBottom">
+      <span>Berchtesgaden · Welt · Technik</span>
+      <span id="weatherMini"></span>
+      <span id="updated"></span>
+    </div>
+    <nav class="sections" role="tablist">
+      <button data-tab="lokal" class="on">Berchtesgaden</button>
+      <button data-tab="polizei">Polizei</button>
+      <button data-tab="berge">Berge</button>
+      <button data-tab="sport">Sport</button>
+      <button data-tab="welt">Welt</button>
+      <button data-tab="technik">Technik</button>
+      <button data-tab="gemerkt">Gemerkt</button>
+    </nav>
+  </header>
+
+  <div id="alerts"></div>
+
+  <main id="main">
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="In allen Nachrichten suchen…" autocomplete="off" />
+      <label class="toggle"><input type="checkbox" id="hidePaid" /> Bezahlartikel ausblenden</label>
+    </div>
+    <div id="content"></div>
+  </main>
+
+  <!-- Lesemodus -->
+  <div id="reader" class="reader" hidden>
+    <div class="readerBar">
+      <button class="ghost" id="readerClose">← Zurück</button>
+      <div class="readerTools">
+        <button class="ghost" id="fontMinus">A−</button>
+        <button class="ghost" id="fontPlus">A+</button>
+        <button class="ghost" id="readerSave">☆ Merken</button>
+        <button class="ghost" id="readerShare">Teilen</button>
+        <a class="ghost" id="readerOrig" target="_blank" rel="noopener noreferrer">Original ↗</a>
+      </div>
+    </div>
+    <div id="readerStatus" class="status" hidden></div>
+    <article id="readerArticle" class="readerArticle"></article>
+  </div>
+
+  <!-- Einstellungen -->
+  <dialog id="settings">
+    <form method="dialog" class="settingsBox">
+      <h2>Einstellungen</h2>
+
+      <h3>Mein Radar</h3>
+      <p class="hint">Artikel mit diesen Begriffen werden markiert und nach oben sortiert (durch Komma trennen).</p>
+      <textarea id="radarInput" rows="3"></textarea>
+
+      <h3>Quellen</h3>
+      <div id="sourceList" class="sourceList"></div>
+
+      <h3>Darstellung</h3>
+      <label class="toggle"><input type="checkbox" id="showImages" /> Bilder anzeigen</label>
+      <label class="toggle"><input type="checkbox" id="openInReader" /> Artikel im Lesemodus öffnen (ohne Werbung)</label>
+
+      <h3>Eigene Webcams</h3>
+      <p class="hint">Bild-Adressen von Webcams (eine pro Zeile, Format: <code>Name | https://…/bild.jpg</code>). Sie erscheinen im Reiter „Berge“ und werden alle 10 Minuten neu geladen.</p>
+      <textarea id="camInput" rows="3" placeholder="Watzmann | https://…/current.jpg"></textarea>
+
+      <h3>Push-Nachrichten</h3>
+      <p class="hint">Morgens um ca. 6:20 Uhr ein Briefing aufs Handy/den Mac – und sofort eine Meldung, wenn die Polizei etwas aus deinen Radar-Orten meldet.</p>
+      <div id="pushBox"></div>
+
+      <h3>Als App installieren</h3>
+      <p class="hint"><b>Mac (Safari):</b> Ablage → „Zum Dock hinzufügen…“. <b>iPhone/iPad:</b> Teilen → „Zum Home-Bildschirm“.</p>
+
+      <div class="settingsFoot">
+        <button class="ghost" id="clearRead" type="button">Gelesen-Markierungen löschen</button>
+        <button class="primary" value="ok">Fertig</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer class="foot">
+    Watzmann-Post · Eine private Nachrichtenübersicht ohne Werbung und ohne Tracking.<br />
+    Alle Artikel gehören den jeweiligen Verlagen, Überschriften verlinken auf das Original.
+  </footer>
+
+  <script src="../leser/purify.min.js"></script>
+  <script src="../leser/readability.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

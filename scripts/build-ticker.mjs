@@ -154,7 +154,7 @@ function findDate(text) {
 }
 async function readPage(url) {
   const c = cache.pages[url];
-  if (c && c.v === 2 && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
+  if (c && c.v === 3 && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
   const html = await get(url);
   const { document } = parseHTML(html);
   const meta = (n) => document.querySelector(`meta[name="${n}"], meta[property="${n}"]`)?.getAttribute("content") || "";
@@ -170,7 +170,7 @@ async function readPage(url) {
   }
   const textDate = findDate(text);
   const date = textDate || iso(art.publishedTime) || iso(meta("article:published_time")) || iso((html.match(/datetime=["']([^"']+)["']/) || [])[1]);
-  const page = { v: 2, title, text, date, dateOnly: !!textDate, fetched: NOW, used: NOW };
+  const page = { v: 3, title, text, date, dateOnly: !!textDate, fetched: NOW, used: NOW };
   cache.pages[url] = page;
   return page;
 }

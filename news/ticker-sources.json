@@ -107,11 +107,13 @@
     {
       "id": "polizei-bayern",
       "tab": "polizei",
-      "type": "polizei",
-      "name": "Polizei Bayern (Präsidium Oberbayern Süd)",
-      "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/index.html",
+      "type": "rss",
+      "name": "Polizeipräsidium Oberbayern Süd",
+      "url": "https://www.polizei.bayern.de/rss/polizeiprasidium-oberbayern-sud.xml",
       "lang": "de",
-      "license": "Pressemitteilungen der Polizei, Auswertung mit Quellenangabe; robots.txt sperrt nur /mam/ (PDF-Ablage) und Fahndungen"
+      "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe",
+      "placesOnly": true,
+      "readDetails": true
     }
   ],
   "excluded": [

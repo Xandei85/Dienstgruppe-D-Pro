@@ -292,7 +292,12 @@ const fetchers = {
   presseportal: fetchPresseportal,
   rss: async (s) => {
     const list = parseRss(await get(s.url), s);
-    return s.placesOnly ? list.filter((i) => PLACES.test(i.title + " " + i.text)) : list;
+    const keep = s.placesOnly ? list.filter((i) => PLACES.test(i.title + " " + i.text)) : list;
+    if (s.readDetails) for (const i of keep) {
+      try { const p = await readPage(i.url); if (p.text.length > (i.text || "").length) i.text = p.text; } catch (e) { log(`  ${s.id}: ${i.url} → ${e.message}`); }
+    }
+    if (s.tab === "polizei") log(`  ${s.id}: ${list.length} Meldungen im Feed, ${keep.length} aus dem Raum Berchtesgaden`);
+    return keep;
   },
   polizei: fetchPolizei,
   wikipedia: fetchWikipedia,
@@ -500,10 +505,12 @@ async function topicInfo(topic) {
     }
     if (!og) log(`  Thema „${topic}“: kein Titelbild gefunden (${html.length} Zeichen, ${document.querySelectorAll("img").length} Bilder)`);
     const m = og.match(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/]+)/);
+    log(`  Thema „${topic}“: Bild ${og ? og.slice(0, 160) : "keins"}`);
     if (m && !/\.svg/i.test(m[1])) {
       const file = decodeURIComponent(m[1]);
       const filePage = "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replace(/ /g, "_"));
-      const fh = await get(filePage);
+      let fh;
+      try { fh = await get(filePage); } catch (err) { throw new Error(`Commons-Seite ${filePage}: ${err.message}`); }
       const { document: fd } = parseHTML(fh);
       const license = strip(fd.querySelector(".licensetpl_short")?.textContent || "");
       const licenseUrl = fd.querySelector(".licensetpl_link")?.textContent?.trim() || "";

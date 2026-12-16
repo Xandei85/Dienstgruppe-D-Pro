@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:25:54.778Z",
+ "generated": "2026-12-16T11:27:12.992Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": false,
@@ -195,12 +195,12 @@
     ]
    },
    {
-    "id": "0a5f4bc43b86",
-    "headline": "bayern.de",
+    "id": "bbc6503e87c9",
+    "headline": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
     "sentences": [],
     "ai": false,
     "aiAt": null,
-    "time": "2026-12-16T06:00:06.000Z",
+    "time": "2026-12-16T04:54:22.000Z",
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -208,8 +208,8 @@
     "warning": false,
     "sources": [
      {
-      "name": "Bayerische Staatsregierung",
-      "url": "http://www.bayern.de/bayern-de-9570/"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss"
      }
     ]
    }
@@ -338,7 +338,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 406,
+   "ms": 334,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -347,7 +347,7 @@
    "tab": "welt",
    "ok": true,
    "count": 12,
-   "ms": 299,
+   "ms": 231,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -356,7 +356,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 18436,
+   "ms": 19335,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -364,8 +364,8 @@
    "name": "Europäische Kommission",
    "tab": "welt",
    "ok": true,
-   "count": 10,
-   "ms": 788,
+   "count": 9,
+   "ms": 432,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -373,8 +373,8 @@
    "name": "Bayerische Staatsregierung",
    "tab": "welt",
    "ok": true,
-   "count": 10,
-   "ms": 1486,
+   "count": 6,
+   "ms": 1075,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -383,7 +383,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 6877,
+   "ms": 3937,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -392,7 +392,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 9325,
+   "ms": 3992,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -401,7 +401,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 0,
-   "ms": 1815,
+   "ms": 1588,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -410,7 +410,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2252,
+   "ms": 2002,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   }
  ],

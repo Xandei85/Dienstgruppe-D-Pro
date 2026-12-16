@@ -80,6 +80,7 @@ const strip = (s) => decode(decode(s || "")).replace(/<[^>]*>/g, " ").replace(/\
 const tag = (xml, name) => (xml.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i")) || [])[1] || "";
 const iso = (d) => { const t = Date.parse(d); return Number.isFinite(t) ? new Date(t).toISOString() : null; };
 const domainOf = (url) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
+const fmt = (d) => new Date(d).toLocaleString("de-DE", { timeZone: "Europe/Berlin", dateStyle: "medium", timeStyle: "short" });
 const item = (src, o) => ({ id: hash(o.url + "|" + o.title), src: src.id, tab: src.tab, publisher: src.name, domain: domainOf(o.url), lang: src.lang, text: "", cites: [], ...o });
 
 function parseRss(xml, src) {
@@ -91,7 +92,7 @@ function parseRss(xml, src) {
       text: body.replace(/Der Beitrag .* erschien zuerst auf .*$/, "").slice(0, 2500),
       date: iso(strip(tag(b, "pubDate") || tag(b, "dc:date") || tag(b, "published") || tag(b, "updated"))),
     });
-  }).filter((i) => i.title && i.url);
+  }).filter((i) => i.title && i.url && !(src.skip && new RegExp(src.skip, "i").test(i.title)));
 }
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -110,10 +111,10 @@ async function fetchWikipedia(src) {
     const date = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12)).toISOString();
     for (const li of body.querySelectorAll("li")) {
       if (li.querySelector("ul")) continue; // nur unterste Einträge = einzelne Meldungen
-      const cites = [...li.querySelectorAll("a.external")].map((a) => ({ name: a.textContent.trim(), url: a.getAttribute("href"), domain: domainOf(a.getAttribute("href")) })).filter((c) => c.domain);
+      const cites = [...li.querySelectorAll("a.external")].map((a) => ({ name: a.textContent.replace(/[()]/g, "").trim(), url: a.getAttribute("href"), domain: domainOf(a.getAttribute("href")) })).filter((c) => c.domain);
       if (!cites.length) continue;
       let text = li.textContent;
-      for (const c of cites) text = text.replace(c.name, "");
+      for (const a of li.querySelectorAll("a.external")) text = text.replace(a.textContent, "");
       text = text.replace(/\(\s*[,;\s]*\)/g, "").replace(/\s+/g, " ").trim();
       if (text.length < 40) continue;
       const topic = li.parentElement?.closest("li")?.querySelector("a")?.textContent?.trim() || "";
@@ -140,19 +141,33 @@ function fetchGdelt(src) {
 }
 
 // Detailseiten von Amtsseiten: Text mit Readability herausziehen, im Zwischenspeicher behalten
-const DATE_RE = /\b(\d{1,2})\.\s?(\d{1,2})\.\s?(20\d\d)\b/;
+const MONTH_DE = { januar: 1, februar: 2, märz: 3, april: 4, mai: 5, juni: 6, juli: 7, august: 8, september: 9, oktober: 10, november: 11, dezember: 12 };
+function findDate(text) {
+  const head = text.slice(0, 300);
+  let m = head.match(/\b(\d{1,2})\.\s?(\d{1,2})\.\s?(20\d\d)/);
+  if (m) return new Date(Date.UTC(+m[3], +m[2] - 1, +m[1], 9)).toISOString();
+  m = head.match(/\b(\d{1,2})\.\s*(Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\s+(20\d\d)/i);
+  if (m) return new Date(Date.UTC(+m[3], MONTH_DE[m[2].toLowerCase()] - 1, +m[1], 9)).toISOString();
+  return null;
+}
 async function readPage(url) {
   const c = cache.pages[url];
-  if (c && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
+  if (c && c.v === 2 && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
   const html = await get(url);
   const { document } = parseHTML(html);
   const meta = (n) => document.querySelector(`meta[name="${n}"], meta[property="${n}"]`)?.getAttribute("content") || "";
   const art = new Readability(document, { charThreshold: 200 }).parse() || {};
-  const text = (art.textContent || "").replace(/\s+/g, " ").trim();
-  let date = iso(art.publishedTime) || iso(meta("article:published_time")) || iso((html.match(/datetime=["']([^"']+)["']/) || [])[1]) || iso(meta("DC.DATE.CREATED"));
-  const m = text.match(DATE_RE) || strip(html).match(DATE_RE);
-  if (!date && m) date = new Date(Date.UTC(+m[3], +m[2] - 1, +m[1], 9)).toISOString();
-  const page = { title: strip(art.title || meta("og:title")).replace(/\s*[-|–]\s*(Landratsamt BGL|Nationalpark Berchtesgaden).*$/i, ""), text: text.slice(0, 4000), date, fetched: NOW, used: NOW };
+  const content = art.content || "";
+  const text = strip(content.replace(/<\/?(p|h\d|li|div|br|tr|td)\b[^>]*>/gi, " $& ")).slice(0, 4000);
+  // Überschrift: erste echte Zwischenüberschrift (manche Seiten haben nur einen allgemeinen Seitentitel)
+  const generic = /^(Pressemitteilung(en)?\b|Aktuelles$)/i;
+  let title = strip(art.title || meta("og:title")).replace(/\s*[-|–]\s*(Landratsamt BGL|Nationalpark Berchtesgaden).*$/i, "");
+  if (!title || generic.test(title)) {
+    const h = [...content.matchAll(/<h[1-4][^>]*>([\s\S]*?)<\/h[1-4]>/gi)].map((m) => strip(m[1])).find((t) => t.length > 8 && !generic.test(t));
+    if (h) title = h;
+  }
+  const date = findDate(text) || iso(art.publishedTime) || iso(meta("article:published_time")) || iso((html.match(/datetime=["']([^"']+)["']/) || [])[1]);
+  const page = { v: 2, title, text, date, fetched: NOW, used: NOW };
   cache.pages[url] = page;
   return page;
 }
@@ -170,26 +185,36 @@ async function fetchListAndDetails(src, linkRe, max) {
   return out;
 }
 
+// Unwetterwarnungen des DWD über Bright Sky (stellt die offenen DWD-Daten von opendata.dwd.de bereit).
+// Die DWD-Webseite selbst verbietet das Abrufen ihrer warnings.json per robots.txt.
 async function fetchDwd(src) {
-  const body = await get(src.url);
-  const j = JSON.parse(body.replace(/^[^(]*\(/, "").replace(/\);?\s*$/, ""));
-  const out = [];
-  for (const list of [j.warnings || {}, j.vorabInformation || {}].flatMap((o) => Object.values(o))) {
-    for (const w of list) {
-      if (!String(w.regionName || "").includes(src.region)) continue;
-      if (w.end && w.end < NOW) continue;
-      const when = `${new Date(w.start).toLocaleString("de-DE", { timeZone: "Europe/Berlin", dateStyle: "short", timeStyle: "short" })} bis ${w.end ? new Date(w.end).toLocaleString("de-DE", { timeZone: "Europe/Berlin", dateStyle: "short", timeStyle: "short" }) : "auf Weiteres"}`;
-      out.push(item(src, {
-        id: hash("dwd|" + w.event + "|" + w.start + "|" + w.regionName), title: `${w.headline || w.event} (${w.regionName})`, url: src.link,
-        text: [w.description, w.instruction, "Gültig: " + when, w.altitudeStart ? `Ab ${w.altitudeStart} m Höhe.` : ""].filter(Boolean).join(" "),
-        date: new Date(w.start).toISOString(), importance: 5 + Math.min(4, Number(w.level) || 1), warning: true,
-      }));
+  const seen = new Map();
+  for (const [lat, lon] of src.points) {
+    const j = JSON.parse(await get(`https://api.brightsky.dev/alerts?lat=${lat}&lon=${lon}`));
+    const place = j.location?.name_short || j.location?.name || "";
+    for (const a of j.alerts || []) {
+      if (a.expires && Date.parse(a.expires) < NOW) continue;
+      const prev = seen.get(a.id);
+      if (prev) { if (place && !prev.places.includes(place)) prev.places.push(place); continue; }
+      seen.set(a.id, { a, places: place ? [place] : [] });
     }
   }
-  // mehrere Teilgebiete mit derselben Warnung zu einer zusammenfassen
+  const level = { minor: 1, moderate: 2, severe: 3, extreme: 4 };
   const byEvent = new Map();
-  for (const i of out) { const k = i.title.replace(/\s*\(.*\)$/, ""); if (!byEvent.has(k)) byEvent.set(k, i); }
-  return [...byEvent.values()];
+  for (const { a, places } of seen.values()) {
+    const k = a.event_de || a.headline_de;
+    if (byEvent.has(k)) { byEvent.get(k).places.push(...places.filter((p) => !byEvent.get(k).places.includes(p))); continue; }
+    byEvent.set(k, { a, places: [...places] });
+  }
+  return [...byEvent.values()].map(({ a, places }) => {
+    const when = `Gültig ${fmt(a.onset || a.effective)} bis ${a.expires ? fmt(a.expires) : "auf Weiteres"}.`;
+    return item(src, {
+      id: hash("dwd|" + (a.event_de || a.headline_de) + "|" + (a.onset || a.effective)),
+      title: `${a.headline_de || a.event_de}${places.length ? " – " + places.join(", ") : ""}`, url: src.link,
+      text: [a.description_de, a.instruction_de, when, places.length ? "Betroffene Orte: " + places.join(", ") + "." : ""].filter(Boolean).join(" "),
+      date: iso(a.onset || a.effective), importance: 5 + (level[a.severity] || 1), warning: true,
+    });
+  });
 }
 
 const fetchers = {
@@ -351,7 +376,6 @@ function copiedPassage(sentences, sources) {
   return null;
 }
 
-const fmt = (d) => new Date(d).toLocaleString("de-DE", { timeZone: "Europe/Berlin", dateStyle: "medium", timeStyle: "short" });
 let generations = 0;
 const usedKeys = new Set();
 async function writeStory(e, tab) {
@@ -395,7 +419,7 @@ async function writeStory(e, tab) {
   cache.stories[key] = story;
 
   const links = [];
-  const addLink = (name, url) => { if (url && !links.some((l) => l.url === url)) links.push({ name, url }); };
+  const addLink = (name, url) => { if (url && !links.some((l) => l.url === url || l.name === name)) links.push({ name, url }); };
   for (const i of its) {
     addLink(i.publisher, i.url);
     for (const c of i.cites) addLink(c.name || c.domain, c.url);

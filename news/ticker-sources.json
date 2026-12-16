@@ -1,38 +1,136 @@
 {
   "model": "claude-haiku-5-5",
   "sources": [
-    { "id": "bbc", "tab": "welt", "type": "rss", "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "lang": "en",
-      "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden" },
-    { "id": "wikipedia", "tab": "welt", "type": "wikipedia", "name": "Wikipedia (Current events)", "lang": "en",
-      "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0" },
-    { "id": "gdelt-de", "tab": "welt", "type": "gdelt", "name": "GDELT Project", "lang": "de",
-      "query": "sourcelang:german (regierung OR krieg OR wahl OR anschlag OR erdbeben OR präsident OR gipfel)",
-      "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org" },
-    { "id": "gdelt-en", "tab": "welt", "type": "gdelt", "name": "GDELT Project", "lang": "en",
-      "query": "sourcelang:english (government OR war OR election OR attack OR earthquake OR president OR summit)",
-      "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org" },
-    { "id": "eu", "tab": "welt", "type": "rss", "name": "Europäische Kommission", "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=de", "lang": "de",
-      "license": "CC BY 4.0, © Europäische Union" },
-    { "id": "bayern", "tab": "welt", "type": "rss", "name": "Bayerische Staatsregierung", "url": "https://www.bayern.de/feed/", "lang": "de",
-      "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet" },
-
-    { "id": "lra", "tab": "bgl", "type": "lra", "name": "Landratsamt Berchtesgadener Land", "url": "https://www.lra-bgl.de/aktuelles1/", "lang": "de",
-      "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet" },
-    { "id": "nationalpark", "tab": "bgl", "type": "nationalpark", "name": "Nationalpark Berchtesgaden", "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/index.htm", "lang": "de",
-      "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe" },
-    { "id": "dwd", "tab": "bgl", "type": "dwd", "name": "Deutscher Wetterdienst", "url": "https://www.dwd.de/DWD/warnungen/warnapp/json/warnings.json", "lang": "de",
-      "region": "Berchtesgadener Land", "link": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden",
-      "license": "Geodatennutzungsverordnung (GeoNutzV), Quelle: Deutscher Wetterdienst" },
-    { "id": "lawinen", "tab": "bgl", "type": "rss", "name": "Lawinenwarndienst Bayern", "url": "https://lawinenwarndienst.bayern.de/feed/", "lang": "de",
-      "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern" }
+    {
+      "id": "bbc",
+      "tab": "welt",
+      "type": "rss",
+      "name": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "lang": "en",
+      "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
+    },
+    {
+      "id": "wikipedia",
+      "tab": "welt",
+      "type": "wikipedia",
+      "name": "Wikipedia (Current events)",
+      "lang": "en",
+      "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
+    },
+    {
+      "id": "gdelt",
+      "tab": "welt",
+      "type": "gdelt",
+      "name": "GDELT Project",
+      "lang": "en",
+      "query": "(sourcelang:english OR sourcelang:german) (government OR war OR election OR attack OR earthquake OR president OR summit OR regierung OR krieg OR wahl OR anschlag)",
+      "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
+    },
+    {
+      "id": "eu",
+      "tab": "welt",
+      "type": "rss",
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=de",
+      "lang": "de",
+      "license": "CC BY 4.0, © Europäische Union",
+      "skip": "^(Daily News|Tägliche Nachrichten)\\b"
+    },
+    {
+      "id": "bayern",
+      "tab": "welt",
+      "type": "rss",
+      "name": "Bayerische Staatsregierung",
+      "url": "https://www.bayern.de/feed/",
+      "lang": "de",
+      "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
+    },
+    {
+      "id": "lra",
+      "tab": "bgl",
+      "type": "lra",
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/",
+      "lang": "de",
+      "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
+    },
+    {
+      "id": "nationalpark",
+      "tab": "bgl",
+      "type": "nationalpark",
+      "name": "Nationalpark Berchtesgaden",
+      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/index.htm",
+      "lang": "de",
+      "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
+    },
+    {
+      "id": "dwd",
+      "tab": "bgl",
+      "type": "dwd",
+      "name": "Deutscher Wetterdienst",
+      "url": "https://api.brightsky.dev/alerts",
+      "lang": "de",
+      "region": "Berchtesgadener Land",
+      "link": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden",
+      "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst",
+      "points": [
+        [
+          47.63,
+          13.003
+        ],
+        [
+          47.725,
+          12.877
+        ],
+        [
+          47.84,
+          12.977
+        ],
+        [
+          47.607,
+          12.895
+        ]
+      ]
+    },
+    {
+      "id": "lawinen",
+      "tab": "bgl",
+      "type": "rss",
+      "name": "Lawinenwarndienst Bayern",
+      "url": "https://lawinenwarndienst.bayern.de/feed/",
+      "lang": "de",
+      "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
+    }
   ],
   "excluded": [
-    { "name": "t-online", "reason": "Laut Impressum ist die Übernahme in fremde Internetangebote – ausdrücklich auch Links – nur mit vorheriger schriftlicher Zustimmung erlaubt." },
-    { "name": "tagesschau.de", "reason": "Laut Nutzungsbedingungen nur privater Gebrauch, keine Veröffentlichung." },
-    { "name": "UN News", "reason": "Nutzung nur, wenn die Vereinten Nationen vorher informiert werden; der deutsche Feed ist außerdem leer." },
-    { "name": "Bundesregierung", "reason": "Der Feed funktioniert, es sind aber keine Nutzungsbedingungen für die Weiterverwendung zu finden." },
-    { "name": "Polizei Bayern", "reason": "Die robots.txt verbietet das automatische Abrufen der Pressemitteilungen." },
-    { "name": "Gemeinden (Berchtesgaden, Bischofswiesen, Schönau a. Königssee, Ramsau, Marktschellenberg, Bad Reichenhall, Freilassing)", "reason": "Keine maschinenlesbaren Meldungen (nur Tourismusseiten, JavaScript-Seiten oder PDFs) bzw. Weiterverwendung nur mit Zustimmung." },
-    { "name": "Lawinenlagebericht (Gefahrenstufen)", "reason": "Keine offene Datenadresse für Bayern gefunden; die Meldungen des Lawinenwarndienstes sind enthalten." }
+    {
+      "name": "t-online",
+      "reason": "Laut Impressum ist die Übernahme in fremde Internetangebote – ausdrücklich auch Links – nur mit vorheriger schriftlicher Zustimmung erlaubt."
+    },
+    {
+      "name": "tagesschau.de",
+      "reason": "Laut Nutzungsbedingungen nur privater Gebrauch, keine Veröffentlichung."
+    },
+    {
+      "name": "UN News",
+      "reason": "Nutzung nur, wenn die Vereinten Nationen vorher informiert werden; der deutsche Feed ist außerdem leer."
+    },
+    {
+      "name": "Bundesregierung",
+      "reason": "Der Feed funktioniert, es sind aber keine Nutzungsbedingungen für die Weiterverwendung zu finden."
+    },
+    {
+      "name": "Polizei Bayern",
+      "reason": "Die robots.txt verbietet das automatische Abrufen der Pressemitteilungen."
+    },
+    {
+      "name": "Gemeinden (Berchtesgaden, Bischofswiesen, Schönau a. Königssee, Ramsau, Marktschellenberg, Bad Reichenhall, Freilassing)",
+      "reason": "Keine maschinenlesbaren Meldungen (nur Tourismusseiten, JavaScript-Seiten oder PDFs) bzw. Weiterverwendung nur mit Zustimmung."
+    },
+    {
+      "name": "Lawinenlagebericht (Gefahrenstufen)",
+      "reason": "Keine offene Datenadresse für Bayern gefunden; die Meldungen des Lawinenwarndienstes sind enthalten."
+    }
   ]
 }

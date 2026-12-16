@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Watzmann-Post</title>
-  <meta name="description" content="Persönliche Nachrichten: Berchtesgaden, Polizeimeldungen, Berge, Welt und Technik – ohne Werbung." />
+  <title>Watzmann-Ticker</title>
+  <meta name="description" content="Nachrichten-Ticker: die wichtigsten Ereignisse der Welt und Meldungen aus dem Berchtesgadener Land – ohne Werbung." />
   <meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="Watzmann-Post" />
+  <meta name="apple-mobile-web-app-title" content="Ticker" />
   <meta name="referrer" content="no-referrer" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="icon" href="icon.svg" type="image/svg+xml" />
@@ -19,120 +19,27 @@
 <body>
   <header class="top">
     <div class="topInner">
-      <button class="brand" id="logo" aria-label="Startseite">
+      <div class="brand">
         <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 26 L11 11 L15 16 L21 5 L30 26 Z" fill="currentColor"/><path d="M21 5 L23.5 9.5 L21.5 9 L20 10.5 L18.6 8.8 Z" fill="var(--bg)"/></svg>
-        <span>Watzmann<b>Post</b></span>
-      </button>
-      <span class="wxChip" id="weatherMini"></span>
-      <div class="topActions">
-        <button class="iconBtn" id="searchBtn" aria-label="Suchen" title="Suchen">
-          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
-        <button class="iconBtn" id="briefingBtn" aria-label="Briefing" title="Kurz-Briefing">
-          <svg viewBox="0 0 24 24"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3v3M12 3v3"/></svg></button>
-        <button class="iconBtn" id="refreshBtn" aria-label="Aktualisieren" title="Aktualisieren">
-          <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg></button>
-        <button class="iconBtn" id="settingsBtn" aria-label="Einstellungen" title="Einstellungen">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></button>
+        <span>Watzmann<b>Ticker</b></span>
       </div>
+      <button class="reload" id="reload" aria-label="Neu laden">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>
+        <span>Neu laden</span>
+      </button>
     </div>
-    <nav class="tabs" id="tabs" role="tablist">
-      <button data-tab="lokal">Berchtesgaden</button>
-      <button data-tab="polizei">Polizei</button>
-      <button data-tab="berge">Berge</button>
-      <button data-tab="welt">Welt</button>
-      <button data-tab="technik">Technik</button>
-      <button data-tab="gemerkt">Gemerkt</button>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="welt" id="tab-welt" aria-controls="list">Welt</button>
+      <button role="tab" data-tab="bgl" id="tab-bgl" aria-controls="list">Berchtesgaden</button>
     </nav>
-    <div class="searchBar" id="searchBar" hidden>
-      <input id="search" type="search" placeholder="Alle Nachrichten durchsuchen…" autocomplete="off" />
-    </div>
+    <div class="status" id="status" aria-live="polite"></div>
   </header>
 
-  <div id="alerts" class="wrap"></div>
-  <main id="content" class="wrap"></main>
+  <main class="wrap">
+    <ol class="list" id="list" role="tabpanel"></ol>
+    <footer class="foot" id="foot"></footer>
+  </main>
 
-  <!-- Untere Navigation (Handy) -->
-  <nav class="bottomNav" id="bottomNav">
-    <button data-tab="lokal"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Region</button>
-    <button data-tab="polizei"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg>Polizei</button>
-    <button data-tab="berge"><svg viewBox="0 0 24 24"><path d="M2 20 9 8l4 6 3-4 6 10z"/></svg>Berge</button>
-    <button data-tab="welt"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Welt</button>
-    <button data-tab="technik"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>Technik</button>
-  </nav>
-
-  <!-- Lesemodus -->
-  <div id="reader" class="reader" hidden>
-    <div class="progress"><span id="progressBar"></span></div>
-    <div class="readerBar">
-      <button class="pill" id="readerClose">
-        <svg viewBox="0 0 24 24"><path d="M15 18 9 12l6-6"/></svg>Zurück</button>
-      <div class="readerTools">
-        <button class="pill icon" id="speakBtn" title="Vorlesen" aria-label="Vorlesen"><svg viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg></button>
-        <button class="pill icon" id="fontMinus" title="Schrift kleiner">A−</button>
-        <button class="pill icon" id="fontPlus" title="Schrift größer">A+</button>
-        <button class="pill icon" id="readerSave" title="Merken" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-        <button class="pill icon" id="readerShare" title="Teilen" aria-label="Teilen"><svg viewBox="0 0 24 24"><path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
-      </div>
-    </div>
-    <div id="readerStatus" class="status" hidden></div>
-    <article id="readerArticle" class="readerArticle"></article>
-    <div id="readerMore" class="readerMore"></div>
-  </div>
-
-  <!-- Webcam-Vollbild -->
-  <div id="lightbox" class="lightbox" hidden>
-    <img id="lightboxImg" alt="" referrerpolicy="no-referrer" />
-    <div class="lbCap" id="lightboxCap"></div>
-  </div>
-
-  <!-- Einstellungen -->
-  <dialog id="settings">
-    <form method="dialog" class="settingsBox">
-      <div class="sHead"><h2>Einstellungen</h2><button class="pill" value="ok">Fertig</button></div>
-
-      <section>
-        <h3>Mein Radar</h3>
-        <p class="hint">Meldungen mit diesen Orten oder Begriffen werden hervorgehoben und nach oben sortiert. Mit Komma trennen.</p>
-        <textarea id="radarInput" rows="3"></textarea>
-      </section>
-
-      <section>
-        <h3>Anzeige</h3>
-        <label class="switch"><input type="checkbox" id="showImages" /><span>Fotos anzeigen</span></label>
-        <label class="switch"><input type="checkbox" id="hidePaid" /><span>Bezahlartikel ausblenden</span></label>
-      </section>
-
-      <section>
-        <h3>Quellen</h3>
-        <div id="sourceList" class="sourceList"></div>
-      </section>
-
-      <section>
-        <h3>Eigene Webcams</h3>
-        <p class="hint">Zusätzlich zu den automatisch gefundenen. Eine pro Zeile: <code>Name | Bildadresse</code></p>
-        <textarea id="camInput" rows="3" placeholder="Hintersee | https://…/bild.jpg"></textarea>
-      </section>
-
-      <section>
-        <h3>Push-Nachrichten</h3>
-        <p class="hint">Morgens ein Briefing und sofort eine Meldung, wenn die Polizei etwas aus deinen Radar-Orten meldet.</p>
-        <div id="pushBox"></div>
-      </section>
-
-      <section>
-        <h3>Als App installieren</h3>
-        <p class="hint"><b>Mac (Safari):</b> Ablage → „Zum Dock hinzufügen…“ · <b>iPhone/iPad:</b> Teilen → „Zum Home-Bildschirm“</p>
-        <button class="pill" id="clearRead" type="button">Gelesen-Markierungen zurücksetzen</button>
-      </section>
-    </form>
-  </dialog>
-
-  <footer class="foot wrap">
-    Watzmann-Post · privat, ohne Werbung und ohne Tracking · Alle Artikel stammen von den genannten Verlagen.
-  </footer>
-
-  <script src="../leser/purify.min.js"></script>
-  <script src="../leser/readability.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

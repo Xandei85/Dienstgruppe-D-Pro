@@ -1,5 +1,9 @@
 // Holt alle Feeds aus news/feeds.json und schreibt news/data/news.json.
 // Läuft per GitHub Action alle ~20 Minuten (keine Abhängigkeiten, Node >= 18).
+//  1. Feeds abrufen (Google News nacheinander, alle anderen parallel)
+//  2. Google-News-Weiterleitungen in die echte Artikeladresse auflösen
+//  3. Vorschaubild und Anreißer der Artikel ergänzen (og:image / og:description)
+//  4. Webcams aus der Region suchen und prüfen
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -9,16 +13,22 @@ const cfg = JSON.parse(await readFile(join(root, "news/feeds.json"), "utf8"));
 const OUT = join(root, "news/data/news.json");
 const UA = "Mozilla/5.0 (compatible; WatzmannPost/1.0; RSS reader)";
 const PAID_RE = new RegExp(cfg.paidPattern, "i");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-let previous = { items: [] };
+let previous = { items: [], webcams: [] };
 try { previous = JSON.parse(await readFile(OUT, "utf8")); } catch {}
-const prevPaid = new Map(previous.items.filter((i) => i.paidChecked).map((i) => [i.link, i.paid]));
+// Bereits bekannte Infos wiederverwenden, damit nicht jedes Mal alles neu abgefragt wird
+const known = new Map();
+for (const i of previous.items || []) {
+  known.set(i.link, i);
+  if (i.gnLink) known.set(i.gnLink, i);
+}
 
-async function get(url, ms = 15000) {
+async function get(url, ms = 15000, opts = {}) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), ms);
   try {
-    const r = await fetch(url, { signal: ctrl.signal, headers: { "User-Agent": UA, Accept: "*/*" }, redirect: "follow" });
+    const r = await fetch(url, { signal: ctrl.signal, redirect: "follow", ...opts, headers: { "User-Agent": UA, Accept: "*/*", "Accept-Language": "de-DE,de;q=0.9", ...(opts.headers || {}) } });
     if (!r.ok) throw new Error("HTTP " + r.status);
     return await r.text();
   } finally { clearTimeout(t); }
@@ -42,6 +52,11 @@ const attr = (xml, name, a) => {
   const m = xml.match(new RegExp(`<${name}\\b[^>]*\\b${a}=["']([^"']+)["']`, "i"));
   return m ? decode(m[1]) : "";
 };
+const meta = (html, prop) => {
+  const m = html.match(new RegExp(`<meta[^>]+(?:property|name)=["']${prop}["'][^>]*content=["']([^"']+)["']`, "i")) ||
+            html.match(new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["']${prop}["']`, "i"));
+  return m ? decode(m[1]).trim() : "";
+};
 
 function parseFeed(xml, feed) {
   const blocks = xml.match(/<(item|entry)\b[\s\S]*?<\/\1>/gi) || [];
@@ -56,39 +71,20 @@ function parseFeed(xml, feed) {
     let source = feed.name;
     const src = stripTags(tag(b, "source"));
     if (src) { source = src; title = title.replace(new RegExp("\\s[-–]\\s" + src.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "$"), ""); }
-    let summary = stripTags(rawDesc);
-    if (feed.url.includes("news.google.com")) summary = ""; // Google liefert nur Linklisten
+    const isGoogle = feed.url.includes("news.google.com");
     const ts = Date.parse(date);
     return {
       feed: feed.id, cat: feed.cat, source, title, link,
       date: Number.isFinite(ts) ? new Date(ts).toISOString() : null,
-      summary: summary.slice(0, 400), image: image || "",
+      summary: isGoogle ? "" : stripTags(rawDesc).slice(0, 400), // Google liefert nur Linklisten
+      image: image || "",
       paid: PAID_RE.test(title) || /\/plus\//i.test(link),
     };
   }).filter((i) => i.title && /^https?:\/\//.test(i.link));
 }
 
-// Erkennt Bezahlartikel über die strukturierte Kennzeichnung der Verlage (schema.org isAccessibleForFree).
-async function checkPaid(items) {
-  const todo = items.filter((i) => cfg.feeds.find((f) => f.id === i.feed)?.paywallCheck);
-  let idx = 0;
-  async function worker() {
-    while (idx < todo.length) {
-      const it = todo[idx++];
-      if (prevPaid.has(it.link)) { it.paid = it.paid || prevPaid.get(it.link); it.paidChecked = true; continue; }
-      try {
-        const html = await get(it.link, 10000);
-        if (/"isAccessibleForFree"\s*:\s*"?false/i.test(html)) it.paid = true;
-        it.paidChecked = true;
-      } catch {}
-    }
-  }
-  await Promise.all(Array.from({ length: 6 }, worker));
-}
-
-// Google News nacheinander mit Pause abrufen (sonst Fehler 429 wegen zu vieler Anfragen), alle anderen parallel
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const isGoogle = (f) => f.url.includes("news.google.com");
+// ---------- 1. Feeds abrufen ----------
+const isGoogleFeed = (f) => f.url.includes("news.google.com");
 const results = new Array(cfg.feeds.length);
 const runOne = async (f, k) => {
   for (let attempt = 0; attempt < 2; attempt++) {
@@ -96,27 +92,119 @@ const runOne = async (f, k) => {
     catch (e) { results[k] = { status: "rejected", reason: e }; if (!/429/.test(e.message)) return; await sleep(8000); }
   }
 };
-const googleChain = (async () => { for (const [k, f] of cfg.feeds.entries()) if (isGoogle(f)) { await runOne(f, k); await sleep(3000); } })();
-await Promise.all([googleChain, ...cfg.feeds.map((f, k) => (isGoogle(f) ? null : runOne(f, k)))]);
+const googleChain = (async () => { for (const [k, f] of cfg.feeds.entries()) if (isGoogleFeed(f)) { await runOne(f, k); await sleep(3000); } })();
+await Promise.all([googleChain, ...cfg.feeds.map((f, k) => (isGoogleFeed(f) ? null : runOne(f, k)))]);
+
 let items = [];
 const status = {};
 results.forEach((r, i) => {
   const f = cfg.feeds[i];
-  if (r.status === "fulfilled") { items.push(...r.value); status[f.id] = r.value.length; }
-  else { status[f.id] = "Fehler: " + r.reason?.message; }
+  if (r?.status === "fulfilled") { items.push(...r.value); status[f.id] = r.value.length; }
+  else { status[f.id] = "Fehler: " + (r?.reason?.message || "unbekannt"); }
 });
+items.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 
-// Dubletten (gleicher Link oder gleicher Titel) entfernen
+// ---------- 2. Google-News-Links auflösen ----------
+// Google News liefert nur Weiterleitungslinks. Die echte Artikeladresse wird über die
+// gleiche Abfrage ermittelt, die news.google.com im Browser selbst ausführt.
+async function decodeGoogle(link) {
+  const id = new URL(link).pathname.split("/").pop();
+  const page = await get(`https://news.google.com/articles/${id}?hl=de&gl=DE&ceid=DE:de`, 12000);
+  const sg = page.match(/data-n-a-sg="([^"]+)"/)?.[1];
+  const ts = page.match(/data-n-a-ts="([^"]+)"/)?.[1];
+  if (!sg || !ts) throw new Error("keine Signatur");
+  const req = ["Fbv4je", `["garturlreq",[["X","X",["X","X"],null,null,1,1,"DE:de",null,1,null,null,null,null,null,0,1],"X","X",1,[1,1,1],1,1,null,0,0,null,0],"${id}",${ts},"${sg}"]`];
+  const body = "f.req=" + encodeURIComponent(JSON.stringify([[req]]));
+  const txt = await get("https://news.google.com/_/DotsSplashUi/data/batchexecute", 12000, {
+    method: "POST", body, headers: { "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8" },
+  });
+  const parsed = JSON.parse(txt.split("\n\n")[1]);
+  const url = JSON.parse(parsed[0][2])[1];
+  if (!/^https?:\/\//.test(url)) throw new Error("ungültig");
+  return url;
+}
+let decoded = 0, decodeFail = 0;
+for (const it of items) {
+  if (!it.link.includes("news.google.com/rss/articles/")) continue;
+  const prev = known.get(it.link);
+  if (prev?.gnLink === it.link && !prev.link.includes("news.google.com")) { it.gnLink = it.link; it.link = prev.link; continue; }
+  if (decoded + decodeFail >= 80) continue; // Rest beim nächsten Lauf
+  try { const real = await decodeGoogle(it.link); it.gnLink = it.link; it.link = real; decoded++; }
+  catch { decodeFail++; }
+  await sleep(700);
+}
+
+// Dubletten (gleicher Link oder gleicher Titel) entfernen – nach dem Auflösen der Links
 const seen = new Set();
 items = items.filter((i) => {
   const k1 = i.link.split("?")[0], k2 = i.title.toLowerCase().replace(/[^a-zäöüß0-9]/g, "");
   if (seen.has(k1) || seen.has(k2)) return false;
   seen.add(k1); seen.add(k2); return true;
 });
-items.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-await checkPaid(items);
 
-// Morgen-Briefing: Wetter + wichtigste Meldungen je Bereich (für App und Push)
+// ---------- 3. Bild, Anreißer und Bezahl-Kennzeichnung ergänzen ----------
+const needsEnrich = (i) => cfg.feeds.find((f) => f.id === i.feed)?.enrich;
+let enriched = 0;
+{
+  const todo = [];
+  for (const it of items) {
+    const prev = known.get(it.link);
+    if (prev?.enriched) {
+      it.image ||= prev.image; it.summary ||= prev.summary; it.paid = it.paid || prev.paid; it.enriched = true;
+    } else if (needsEnrich(it) && !it.link.includes("news.google.com")) todo.push(it);
+  }
+  let idx = 0;
+  const worker = async () => {
+    while (idx < todo.length && idx < 70) {
+      const it = todo[idx++];
+      try {
+        const html = await get(it.link, 10000);
+        const img = meta(html, "og:image") || meta(html, "twitter:image");
+        if (img && /^https?:\/\//.test(img)) it.image ||= img;
+        it.summary ||= (meta(html, "og:description") || meta(html, "description")).slice(0, 300);
+        if (/"isAccessibleForFree"\s*:\s*"?false/i.test(html)) it.paid = true;
+        it.enriched = true; enriched++;
+      } catch { it.enriched = false; }
+    }
+  };
+  await Promise.all(Array.from({ length: 6 }, worker));
+}
+items.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+
+// ---------- 4. Webcams aus der Region ----------
+async function findWebcams() {
+  const re = new RegExp(cfg.webcamSearch, "i");
+  const found = new Map();
+  for (const c of cfg.webcams || []) found.set(c.img, c);
+  // foto-webcam.eu listet alle Kameras auf der Startseite – passende anhand des Namens wählen
+  try {
+    const html = await get("https://www.foto-webcam.eu/", 15000);
+    const links = [...html.matchAll(/href=["'](?:https?:\/\/www\.foto-webcam\.eu)?\/webcam\/([a-z0-9-]+)\/["'][^>]*>([\s\S]{0,300}?)<\/a>/gi)];
+    for (const [, id, label] of links) {
+      const name = stripTags(label) || id;
+      if (re.test(id) || re.test(name)) {
+        const img = `https://www.foto-webcam.eu/webcam/${id}/current/1200.jpg`;
+        if (!found.has(img)) found.set(img, { name: name.slice(0, 60) || id, img, page: `https://www.foto-webcam.eu/webcam/${id}/` });
+      }
+    }
+  } catch (e) { console.log("foto-webcam.eu nicht erreichbar:", e.message); }
+  // Nur Kameras behalten, deren Bild wirklich abrufbar ist
+  const ok = [];
+  for (const c of [...found.values()].slice(0, 30)) {
+    try {
+      const ctrl = new AbortController(); const t = setTimeout(() => ctrl.abort(), 8000);
+      const r = await fetch(c.img, { method: "GET", signal: ctrl.signal, headers: { "User-Agent": UA, Range: "bytes=0-1024" } });
+      clearTimeout(t);
+      if ((r.ok || r.status === 206) && /image/.test(r.headers.get("content-type") || "")) ok.push(c);
+      try { await r.body?.cancel(); } catch {}
+    } catch {}
+  }
+  return ok;
+}
+let webcams = await findWebcams();
+if (!webcams.length) webcams = previous.webcams || [];
+
+// ---------- Morgen-Briefing ----------
 const POLICE_RE = new RegExp(cfg.policeKeywords, "i");
 const isPolice = (i) => i.cat === "polizei" || (i.cat === "lokal" && POLICE_RE.test(i.title + " " + i.summary));
 const since = Date.now() - 24 * 3600e3;
@@ -133,12 +221,12 @@ const briefing = {
   polizei: pick(isPolice, 4),
   welt: pick((i) => i.feed === "tagesschau", 5),
   technik: pick((i) => i.cat === "technik", 3),
-  sport: pick((i) => i.cat === "sport", 3),
 };
 
 await mkdir(dirname(OUT), { recursive: true });
-const out = { generated: new Date().toISOString(), status, briefing, items };
+const out = { generated: new Date().toISOString(), status, briefing, webcams, items };
 if (process.env.VAPID_PUBLIC_KEY) out.vapidPublicKey = process.env.VAPID_PUBLIC_KEY;
 await writeFile(OUT, JSON.stringify(out, null, 0));
 console.log("Feeds:", status);
-console.log("Artikel gesamt:", items.length, "– davon Bezahlartikel:", items.filter((i) => i.paid).length);
+console.log(`Artikel: ${items.length} · Google-Links aufgelöst: ${decoded} (fehlgeschlagen: ${decodeFail}) · Bilder ergänzt: ${enriched} · mit Bild: ${items.filter((i) => i.image).length} · Bezahlartikel: ${items.filter((i) => i.paid).length}`);
+console.log("Webcams:", webcams.map((w) => w.name).join(", ") || "keine");

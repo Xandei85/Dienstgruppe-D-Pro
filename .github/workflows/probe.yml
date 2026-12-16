@@ -1,0 +1,27 @@
+name: Quellen prüfen
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["scripts/probe-sources.mjs", ".github/workflows/probe.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/probe-sources.mjs
+      - name: Ergebnis speichern
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add news/data/probe.json
+          git diff --cached --quiet || (git commit -m "Quellenprüfung" && git pull --rebase && git push)

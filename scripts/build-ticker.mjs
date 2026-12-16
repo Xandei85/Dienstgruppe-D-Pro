@@ -246,7 +246,9 @@ async function fetchPolizei(src) {
   if (!uniq.length) {
     // Hinweise für die Fehlersuche: wie lädt die Seite ihre Meldungen nach?
     const hints = [...new Set([...html.matchAll(/(?:src|href|data-[a-z-]+)=["']([^"']*(?:\.js|json|api|presse|suche)[^"']*)["']/gi)].map((m) => m[1]))].slice(0, 30);
-    log(`  ${src.id}: Übersicht ohne Links (${html.length} Zeichen). Verweise: ${hints.join(" ")}`);
+    const pm = [...new Set([...html.matchAll(/href=["']([^"']*pressemitteil[^"']*)["']/gi)].map((m) => m[1]))].slice(0, 15);
+    const around = (html.match(/.{0,300}(Berchtesgaden|Pressemitteilung vom|Oberbayern S(ü|&uuml;)d).{0,300}/s) || [""])[0].replace(/\s+/g, " ");
+    log(`  ${src.id}: Übersicht ohne Links (${html.length} Zeichen). Verweise: ${hints.join(" ")} | Presse-Links: ${pm.join(" ")} | Ausschnitt: ${around}`);
     throw new Error("keine Meldungen in der Übersicht gefunden");
   }
   return out;
@@ -467,7 +469,7 @@ async function topicInfo(topic) {
   topic = String(topic || "").trim().slice(0, 100);
   if (!topic) return null;
   const c = cache.images[topic];
-  if (c && NOW - c.at < (c.info?.image ? 14 * 24 : 6) * HOUR) { c.used = NOW; return c.info; }
+  if (c && c.v === 2 && NOW - c.at < (c.info?.image ? 14 * 24 : 6) * HOUR) { c.used = NOW; return c.info; }
   let info = null;
   try {
     const pageUrl = "https://de.wikipedia.org/wiki/" + encodeURIComponent(topic.replace(/ /g, "_"));
@@ -513,7 +515,7 @@ async function topicInfo(topic) {
       }
     }
   } catch (e) { log(`  Thema „${topic}“: ${e.message}`); }
-  cache.images[topic] = { at: NOW, used: NOW, info };
+  cache.images[topic] = { v: 2, at: NOW, used: NOW, info };
   return info;
 }
 

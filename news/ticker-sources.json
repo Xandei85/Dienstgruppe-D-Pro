@@ -112,15 +112,6 @@
       "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/index.html",
       "lang": "de",
       "license": "Pressemitteilungen der Polizei, Auswertung mit Quellenangabe; robots.txt sperrt nur /mam/ (PDF-Ablage) und Fahndungen"
-    },
-    {
-      "id": "bundespolizei",
-      "tab": "polizei",
-      "type": "presseportal",
-      "name": "Bundespolizeidirektion München (presseportal)",
-      "url": "https://www.presseportal.de/blaulicht/nr/64017",
-      "lang": "de",
-      "license": "Pressemitteilungen über news aktuell / presseportal.de, zur Veröffentlichung freigegeben, Quelle: Bundespolizei"
     }
   ],
   "excluded": [
@@ -147,6 +138,10 @@
     {
       "name": "Lawinenlagebericht (Gefahrenstufen)",
       "reason": "Keine offene Datenadresse für Bayern gefunden; die Meldungen des Lawinenwarndienstes sind enthalten."
+    },
+    {
+      "name": "presseportal.de (Bundespolizei)",
+      "reason": "Die robots.txt sperrt Übersichtsseiten und RSS-Feeds für automatische Abrufe."
     }
   ],
   "places": "(Berchtesgaden(?!er)|Sch(ö|oe)nau|K(ö|oe)nigs+ee|Ramsau|Marktschellenberg|Bischofswiesen|Jenner|Watzmann|Ro(ß|ss)feld|Obersalzberg|Kehlstein|Hintersee|Untersberg|Stangga(ß|ss)|Loipl|Wimbachklamm|Hochkalter|Scharitzkehl|Ettenberg)",

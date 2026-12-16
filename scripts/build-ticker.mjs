@@ -161,7 +161,7 @@ function findDate(text) {
 }
 async function readPage(url) {
   const c = cache.pages[url];
-  if (c && c.v === 3 && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
+  if (c && c.v === 4 && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
   const html = await get(url);
   const { document } = parseHTML(html);
   const meta = (n) => document.querySelector(`meta[name="${n}"], meta[property="${n}"]`)?.getAttribute("content") || "";
@@ -477,7 +477,7 @@ async function topicInfo(topic) {
   topic = String(topic || "").trim().slice(0, 100);
   if (!topic) return null;
   const c = cache.images[topic];
-  if (c && c.v === 3 && NOW - c.at < (c.info?.image ? 14 * 24 : 6) * HOUR) { c.used = NOW; return c.info; }
+  if (c && c.v === 4 && NOW - c.at < (c.info?.image ? 14 * 24 : 6) * HOUR) { c.used = NOW; return c.info; }
   let info = null;
   try {
     const pageUrl = "https://de.wikipedia.org/wiki/" + encodeURIComponent(topic.replace(/ /g, "_"));
@@ -494,22 +494,22 @@ async function topicInfo(topic) {
     if (text.length > 700) text = text.slice(0, 700).replace(/\s+\S*$/, "") + " …";
     const finalUrl = "https://de.wikipedia.org/wiki/" + encodeURIComponent(title.replace(/ /g, "_"));
     info = { title, url: finalUrl, text, image: null };
-    // Titelbild: og:image, sonst das erste größere Commons-Bild im Artikel (z. B. in der Infobox)
-    let og = document.querySelector('meta[property="og:image"]')?.getAttribute("content") || "";
-    if (!og) {
-      for (const img of document.querySelectorAll(".mw-parser-output img")) {
-        const w = +img.getAttribute("width") || 0;
-        const srcAttr = img.getAttribute("src") || "";
-        if (w < 200 || !/\/wikipedia\/commons\//.test(srcAttr) || /\.svg/i.test(srcAttr) || img.closest(".navbox, .metadata, .noprint")) continue;
-        const set = (img.getAttribute("srcset") || "").split(",").map((x) => x.trim().split(" ")[0]).filter(Boolean);
-        og = (set.pop() || srcAttr).replace(/^\/\//, "https://");
-        break;
-      }
+    // Titelbild: nur echte Fotos (JPEG) von Wikimedia Commons – Flaggen, Wappen und Karten (SVG/PNG) überspringen.
+    // Erst das og:image der Seite, sonst das erste größere Foto im Artikel (z. B. in der Infobox).
+    const COMMONS = /^https:\/\/(?:upload|thumb)\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/?#]+\.jpe?g)(?:[/?#]|$)/i;
+    const cands = [];
+    const ogTag = document.querySelector('meta[property="og:image"]')?.getAttribute("content") || "";
+    if (ogTag) cands.push(ogTag.replace(/\?.*$/, ""));
+    for (const img of document.querySelectorAll(".mw-parser-output img")) {
+      if ((+img.getAttribute("width") || 0) < 200 || img.closest(".navbox, .metadata, .noprint")) continue;
+      const set = (img.getAttribute("srcset") || "").split(",").map((x) => x.trim().split(" ")[0]).filter(Boolean);
+      cands.push((set.pop() || img.getAttribute("src") || "").replace(/^\/\//, "https://").replace(/\?.*$/, ""));
+      if (cands.length > 8) break;
     }
-    if (!og) log(`  Thema „${topic}“: kein Titelbild gefunden (${html.length} Zeichen, ${document.querySelectorAll("img").length} Bilder)`);
-    const m = og.match(/^https:\/\/upload\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/]+)/);
-    log(`  Thema „${topic}“: Bild ${og ? og.slice(0, 160) : "keins"}`);
-    if (m && !/\.svg/i.test(m[1])) {
+    const og = cands.find((u) => COMMONS.test(u)) || "";
+    const m = og.match(COMMONS);
+    log(`  Thema „${topic}“: ${og ? "Foto " + decodeURIComponent(m[1]).slice(0, 80) : "kein passendes Foto"}`);
+    if (m) {
       const file = decodeURIComponent(m[1]);
       const filePage = "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replace(/ /g, "_"));
       let fh;
@@ -525,7 +525,7 @@ async function topicInfo(topic) {
       }
     }
   } catch (e) { log(`  Thema „${topic}“: ${e.message}`); }
-  cache.images[topic] = { v: 3, at: NOW, used: NOW, info };
+  cache.images[topic] = { v: 4, at: NOW, used: NOW, info };
   return info;
 }
 

@@ -1,19 +1,47 @@
 {
- "generated": "2026-12-16T11:29:19.650Z",
+ "generated": "2026-12-16T17:11:09.902Z",
  "intervalMinutes": 15,
  "ai": {
-  "enabled": false,
+  "enabled": true,
   "model": "claude-haiku-5-5"
  },
  "tabs": {
   "welt": [
+   {
+    "id": "9d89be99717b",
+    "headline": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T16:46:13.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/hyej11xez7g"
+     }
+    ]
+   },
    {
     "id": "ff6dda013bf9",
     "headline": "Rescuers recover ten bodies inside the Chinakuri coal mine in Asansol, West Bengal, India, bringing the death toll from the Sunday explosion to 18.",
     "sentences": [],
     "ai": false,
     "aiAt": null,
-    "time": "2026-12-16T11:29:19.650Z",
+    "time": "2026-12-16T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 2,
     "singleSource": false,
@@ -26,8 +54,8 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
      },
      {
-      "name": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
      },
      {
       "name": "Reuters",
@@ -36,32 +64,12 @@
     ]
    },
    {
-    "id": "31dadea9fd82",
-    "headline": "Europäische Kommission begrüßt die Entscheidung der Schweiz, 2027 wieder am Programm Erasmus+ teilzunehmen",
+    "id": "d0ffb9bb42c7",
+    "headline": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
     "sentences": [],
     "ai": false,
     "aiAt": null,
-    "time": "2026-12-16T10:25:46.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2851"
-     }
-    ]
-   },
-   {
-    "id": "87d3e82e90cd",
-    "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
-    "time": "2026-12-16T10:02:36.000Z",
+    "time": "2026-12-16T16:54:50.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -71,17 +79,17 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "id": "f964c50fd4df",
-    "headline": "Opening remarks by Commissioner Serafin during the European Parliament debate \"Preparation of the European Council meeting of 17-18 December 2026\" in Strasbourg",
+    "id": "3afb34144063",
+    "headline": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
     "sentences": [],
     "ai": false,
     "aiAt": null,
-    "time": "2026-12-16T09:15:41.000Z",
+    "time": "2026-12-16T16:02:12.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -90,18 +98,78 @@
     "warning": false,
     "sources": [
      {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2850"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "id": "3b1dc1c9f6c1",
-    "headline": "Bayerischer Filmpreis 2026: „Vaterland“, „Die Jahre mit Dir“ und „Jackpot – Bei Geld hört die Familie auf“ als „Bester Film“ nominiert / Filmminister Dr. Florian Herrmann: Drei Filme, die die ganze Kraft des Kinos zeigen",
+    "id": "27adf39030ad",
+    "headline": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials",
     "sentences": [],
     "ai": false,
     "aiAt": null,
-    "time": "2026-12-16T09:04:43.000Z",
+    "time": "2026-12-16T15:46:04.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "a6cf48780506",
+    "headline": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T14:22:58.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "db6a8263e895",
+    "headline": "France's National Rally rejects call not to attend Auschwitz survivor tribute",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T14:21:56.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "9e0a8d008f7a",
+    "headline": "Kino-Tour – Bayern",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T14:14:46.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -111,105 +179,17 @@
     "sources": [
      {
       "name": "Bayerische Staatsregierung",
-      "url": "http://www.bayern.de/bayerischer-filmpreis-2026-vaterland-die-jahre-mit-dir-und-jackpot-bei-geld-hoert-die-familie-auf-als-bester-film-no/"
+      "url": "http://www.bayern.de/kino-tour-bayern/"
      }
     ]
    },
    {
-    "id": "2b4b2c647f97",
-    "headline": "Kommission veröffentlicht Leitlinien für vertrauenswürdige Hinweisgeber im Rahmen des Gesetzes über digitale Dienste",
+    "id": "1a43b21d7f49",
+    "headline": "Florida couple charged after pet raccoon kills baby at nursery",
     "sentences": [],
     "ai": false,
     "aiAt": null,
-    "time": "2026-12-16T08:59:54.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2849"
-     }
-    ]
-   },
-   {
-    "id": "342b4b9a78a8",
-    "headline": "Kommission verabschiedet erste Liste von Nicht-OECD-Ländern, die im Rahmen der Abfallverbringungsverordnung bestimmte nicht gefährliche Abfälle aus der EU aufnehmen können",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
-    "time": "2026-12-16T07:55:34.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2848"
-     }
-    ]
-   },
-   {
-    "id": "bfd2e1a6809b",
-    "headline": "Russia and Ukraine begin largest prisoner exchange of the war",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
-    "time": "2026-12-15T21:32:38.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
-     }
-    ]
-   },
-   {
-    "id": "22a0179fe551",
-    "headline": "Michaela Kaniber: Beim Pflanzenschutz zählt nicht allein die Menge – Risiken deutlich reduziert",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
-    "time": "2026-12-16T06:41:39.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Bayerische Staatsregierung",
-      "url": "http://www.bayern.de/michaela-kaniber-beim-pflanzenschutz-zaehlt-nicht-allein-die-menge-risiken-deutlich-reduziert/"
-     }
-    ]
-   },
-   {
-    "id": "bbc6503e87c9",
-    "headline": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
-    "time": "2026-12-16T04:54:22.000Z",
+    "time": "2026-12-16T14:08:06.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -219,12 +199,72 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "id": "7f1bfa7415d9",
+    "headline": "Statement by President von der Leyen with President Costa and Indian Prime Minister Modi",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T13:51:12.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861"
      }
     ]
    }
   ],
   "bgl": [
+   {
+    "id": "c9baf63b41c8",
+    "headline": "Amtliche WARNUNG vor FROST – Berchtesgaden, Bad Reichenhall, Freilassing, Ramsau",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T19:00:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": true,
+    "sources": [
+     {
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+     }
+    ]
+   },
+   {
+    "id": "8d75fb0387b8",
+    "headline": "Neues Führungsduo für den Trägerverein Biosphärenregion",
+    "sentences": [],
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-16T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/neues-fuehrungsduo-fuer-den-traegerverein-biosphaerenregion/"
+     }
+    ]
+   },
    {
     "id": "c7cceb4e96a1",
     "headline": "So bleibt die Biotonne im Winter leerungsbereit",
@@ -353,8 +393,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 30,
-   "ms": 208,
+   "count": 27,
+   "ms": 255,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -362,8 +402,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 12,
-   "ms": 266,
+   "count": 18,
+   "ms": 190,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -371,8 +411,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "The operation was aborted due to timeout",
-   "ms": 23006,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18019,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -381,7 +421,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 647,
+   "ms": 655,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -389,8 +429,8 @@
    "name": "Bayerische Staatsregierung",
    "tab": "welt",
    "ok": true,
-   "count": 6,
-   "ms": 1468,
+   "count": 7,
+   "ms": 1782,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -399,7 +439,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 7198,
+   "ms": 4530,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -408,7 +448,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 9683,
+   "ms": 4574,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -416,8 +456,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 0,
-   "ms": 1738,
+   "count": 1,
+   "ms": 1969,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -426,7 +466,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2341,
+   "ms": 2530,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   }
  ],

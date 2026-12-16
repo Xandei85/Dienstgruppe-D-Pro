@@ -18,10 +18,15 @@ const EMPTY = {
   bgl: "Aktuell keine Meldungen aus dem Berchtesgadener Land. Es wird nichts erfunden – sobald eine Quelle etwas meldet, steht es hier.",
 };
 
-function timeLabel(iso) {
+function timeLabel(iso, dateOnly = false) {
   if (!iso) return "";
   const d = new Date(iso);
   const now = new Date();
+  if (dateOnly) { // Quelle nennt nur den Tag – keine Uhrzeit erfinden
+    if (d.toDateString() === now.toDateString()) return "heute";
+    if (new Date(now - 864e5).toDateString() === d.toDateString()) return "gestern";
+    return d.toLocaleDateString("de-DE", { day: "numeric", month: "long" });
+  }
   const min = Math.round((now - d) / 60000);
   const hhmm = d.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" });
   if (min < 1) return "gerade eben";
@@ -55,7 +60,7 @@ function card(s, n) {
     : `<p class="text muted">Noch kein Kurzbericht – vorerst nur die Überschrift der Quelle.</p>`;
   const sources = s.sources.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.name)}</a>`).join("");
   return `<li class="card${s.warning ? " isWarn" : ""}">
-    <div class="meta"><span class="num">${n + 1}</span><time datetime="${esc(s.time)}">${esc(timeLabel(s.time))}</time></div>
+    <div class="meta"><span class="num">${n + 1}</span><time datetime="${esc(s.time)}">${esc(timeLabel(s.time, s.dateOnly))}</time></div>
     <h2>${esc(s.headline)}</h2>
     ${body}
     <div class="tags">${tags.join("")}</div>

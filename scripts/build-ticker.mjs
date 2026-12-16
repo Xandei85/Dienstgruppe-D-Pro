@@ -109,6 +109,7 @@ async function fetchWikipedia(src) {
     const body = document.querySelector(".current-events-content") || document.querySelector(".mw-parser-output");
     if (!body) continue;
     // Wikipedia nennt nur den Tag: Mittag des Tages, aber nie später als jetzt
+    const dateOnly = true;
     const date = new Date(Math.min(NOW, Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12))).toISOString();
     for (const li of body.querySelectorAll("li")) {
       if (li.querySelector("ul")) continue; // nur unterste Einträge = einzelne Meldungen
@@ -119,7 +120,7 @@ async function fetchWikipedia(src) {
       text = text.replace(/\(\s*[,;\s]*\)/g, "").replace(/\s+/g, " ").trim();
       if (text.length < 40) continue;
       const topic = li.parentElement?.closest("li")?.querySelector("a")?.textContent?.trim() || "";
-      out.push(item(src, { title: (topic ? topic + ": " : "") + text.slice(0, 160), text, url: pageUrl, date, cites, domain: "wikipedia.org", id: hash(text) }));
+      out.push(item(src, { title: (topic ? topic + ": " : "") + text.slice(0, 160), text, url: pageUrl, date, dateOnly, cites, domain: "wikipedia.org", id: hash(text) }));
     }
   }
   return out;
@@ -167,8 +168,9 @@ async function readPage(url) {
     const h = [...content.matchAll(/<h[1-4][^>]*>([\s\S]*?)<\/h[1-4]>/gi)].map((m) => strip(m[1])).find((t) => t.length > 8 && !generic.test(t));
     if (h) title = h;
   }
-  const date = findDate(text) || iso(art.publishedTime) || iso(meta("article:published_time")) || iso((html.match(/datetime=["']([^"']+)["']/) || [])[1]);
-  const page = { v: 2, title, text, date, fetched: NOW, used: NOW };
+  const textDate = findDate(text);
+  const date = textDate || iso(art.publishedTime) || iso(meta("article:published_time")) || iso((html.match(/datetime=["']([^"']+)["']/) || [])[1]);
+  const page = { v: 2, title, text, date, dateOnly: !!textDate, fetched: NOW, used: NOW };
   cache.pages[url] = page;
   return page;
 }
@@ -179,7 +181,7 @@ async function fetchListAndDetails(src, linkRe, max) {
   for (const url of links) {
     try {
       const p = await readPage(url);
-      if (p.title) out.push(item(src, { title: p.title, text: p.text, url, date: p.date }));
+      if (p.title) out.push(item(src, { title: p.title, text: p.text, url, date: p.date, dateOnly: p.dateOnly }));
     } catch (e) { log(`  ${src.id}: ${url} → ${e.message}`); }
     await sleep(300);
   }
@@ -427,7 +429,7 @@ async function writeStory(e, tab) {
   }
   return {
     id: key, headline: story.headline, sentences: story.sentences, ai: story.ai, aiAt: story.ai ? new Date(story.aiAt).toISOString() : null,
-    time: its[0].date, sourceCount: indep, singleSource: indep <= 1, contradiction: story.contradiction, headlineOnly,
+    time: its[0].date, dateOnly: !!its[0].dateOnly, sourceCount: indep, singleSource: indep <= 1, contradiction: story.contradiction, headlineOnly,
     warning: its.some((i) => i.warning), sources: links.slice(0, 8),
   };
 }

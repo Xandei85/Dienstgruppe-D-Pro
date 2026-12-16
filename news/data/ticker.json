@@ -1,11 +1,596 @@
 {
- "generated": "2026-12-16T19:15:53.319Z",
+ "generated": "2026-12-16T19:35:02.523Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
   "model": "claude-haiku-5-5"
  },
  "tabs": {
+  "top": [
+   {
+    "id": "f8cadb350992",
+    "headline": "ICE-Beamter wegen Mordes an Alex Pretti angeklagt",
+    "teaser": "In Minnesota ist ein Beamter der US-Einwanderungsbehörde ICE wegen Mordes an dem US-Bürger Alex Pretti angeklagt. Laut BBC wurde ein landesweiter Haftbefehl gegen ihn erlassen.",
+    "paragraphs": [
+     "Dem Mitarbeiter wird vorgeworfen, den 37-Jährigen erschossen zu haben. Nach Angaben der BBC hat Minnesota seine Festnahme beantragt. Laut NPR ist es das erste Mal, dass ein Bundesbeamter wegen der Tötung von Pretti strafrechtlich belangt wird.",
+     "Der Deutschen Welle zufolge droht dem Angeklagten im Fall einer Verurteilung jahrzehntelange Haft. Ob es überhaupt zu einem Prozess kommt, ist laut DW jedoch völlig offen."
+    ],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T19:26:16.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/ice-beamter-wegen-tötung-von-alex-pretti-angeklagt/a-80241200?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
+     }
+    ],
+    "importance": 7,
+    "breaking": true,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/30/Minnesota_ref_2001.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Minnesota_ref_2001.jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": "US Gov"
+    },
+    "background": {
+     "title": "Minnesota",
+     "url": "https://de.wikipedia.org/wiki/Minnesota",
+     "text": "Minnesota (Aussprache .mw-parser-output .IPA a{text-decoration:none} [ ˌmɪnɪˈsoʊ̯tə ] ; von Mnísota „klares, ruhiges Wasser“ aus der Sioux-Sprache Dakota; Abkürzung: MN oder Minn.) ist der 32. Bundesstaat der Vereinigten Staaten von Amerika . Der flächenmäßig zwölftgrößte US-Bundesstaat liegt im Norden des Landes an der Grenze zu Kanada . Er entstand 1858 aus dem östlichen Teil des Minnesota-Territoriums und einem kleinen Teil des Wisconsin-Territoriums ."
+    }
+   },
+   {
+    "id": "ae4350792e8e",
+    "headline": "Israelischer Artilleriebeschuss trifft UN-Posten in Syrien",
+    "teaser": "Im südlichen Syrien sind nach Angaben von BBC News und Wikipedia nepalesische UN-Friedenssoldaten bei israelischem Artilleriebeschuss ums Leben gekommen. Die Zahl der Toten wird in den Quellen unterschiedlich angegeben.",
+    "paragraphs": [
+     "Laut BBC News teilte Nepal mit, drei Friedenssoldaten seien getötet worden. Die israelische Armee erklärte demnach, Artilleriefeuer habe den UN-Posten auf den Golanhöhen unbeabsichtigt getroffen. Wikipedia nennt dagegen zwei Tote und 15 Verletzte, der Einschlag sei in der Nähe des Hermon erfolgt. Die Angaben zur Zahl der Opfer und zum genauen Ort widersprechen sich daher."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T19:24:43.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/hyej11xez7g"
+     }
+    ],
+    "importance": 8,
+    "breaking": true,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg/500px-%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "erez ashkenazi"
+    },
+    "background": {
+     "title": "Golanhöhen",
+     "url": "https://de.wikipedia.org/wiki/Golanh%C3%B6hen",
+     "text": "Die Golanhöhen ( arabisch هضبة الجولان Hadbat al-Dschaulān , DMG Haḍbat al-Ǧawlān , hebräisch .mw-parser-output .Hebr{font-size:115%} רָמַת הַגּוֹלָן .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ramat haGolan , deutsch kurz Golan ; gräzisiert Γαυλανίτις, Gaulanitis) sind im geographischen Sinne ein hügeliger Landstrich im Nahen Osten ."
+    }
+   },
+   {
+    "id": "bf326768106a",
+    "headline": "Großbritannien: Neue Rundfunkgebühr für alle Haushalte",
+    "teaser": "Die britische Regierung will die BBC-Rundfunkgebühr umbauen: Künftig sollen alle Haushalte zahlen, unabhängig davon, ob sie einen Fernseher besitzen. Die Änderung soll 2028 starten.",
+    "paragraphs": [
+     "Laut BBC sinkt der Betrag von bisher 180 Pfund auf 150 Pfund pro Jahr, und die Abgabe gilt dann pauschal für jeden Haushalt. Kulturministerin Lisa Nandy hat den Plan nach Angaben der Quellen vorgestellt, die Abgabe soll künftig als National Media Licence bezeichnet werden.",
+     "BBC-Generaldirektor Matt Brittin begrüßte laut BBC die Ankündigung und sprach von mehr Klarheit. Die Neuregelung tritt nach den Angaben mit dem Beginn der neuen Royal Charter Anfang 2028 in Kraft. Wie sich das auf die Einnahmen der BBC auswirkt, wird von BBC Verify untersucht, die Journalistin Katie Razzall hält den Plan für schwer vermittelbar."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T18:20:26.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham?googsrc=ai-uk"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/BBCBroadcastingHouse.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:BBCBroadcastingHouse.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Zizzu02"
+    },
+    "background": {
+     "title": "British Broadcasting Corporation",
+     "url": "https://de.wikipedia.org/wiki/British_Broadcasting_Corporation",
+     "text": "Die British Broadcasting Corporation , kurz BBC [ .mw-parser-output .IPA a{text-decoration:none} biːbiːˈsiː ], ist eine öffentlich-rechtliche Rundfunkanstalt des Vereinigten Königreichs , die mehrere Hörfunk - und Fernsehprogramme sowie einen Internet-Nachrichtendienst betreibt. Sie hat ihren Sitz im Broadcasting House in Westminster , London, und ist die älteste nationale Rundfunkanstalt der Welt."
+    }
+   },
+   {
+    "id": "f99868d32df2",
+    "headline": "Vier Tanker explodieren in der Straße von Hormus",
+    "teaser": "Laut den Revolutionsgarden der iranischen Marine sind in der Straße von Hormus vier Tanker nach dem Kontakt mit Seeminen explodiert.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/5xvref?update=5252207"
+     }
+    ],
+    "importance": 9,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+    },
+    "background": {
+     "title": "Straße von Hormus",
+     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
+     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
+    }
+   },
+   {
+    "id": "034043e86898",
+    "headline": "Kuba kündigt Freilassung von über 700 Gefangenen an",
+    "teaser": "Die kubanische Regierung hat laut einer Quelle angekündigt, mehr als 700 Gefangene vor Weihnachten freizulassen. Oppositionsmedien berichten bislang nur von wenigen Freilassungen, darunter einige politische Gefangene.",
+    "paragraphs": [
+     "Nach Angaben der BBC hat Kuba die Freilassung von mehr als 700 Häftlingen angekündigt. Bislang seien laut oppositionellen Medien aber nur wenige Gefangene tatsächlich entlassen worden. Unter ihnen befinden sich einige politische Gefangene."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T17:45:34.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "72dcb1546a22",
+    "headline": "Trump setzt Selenskyj unter Druck – Zoff nach G20",
+    "teaser": "Nach dem G20-Gipfel hat US-Präsident Trump den Streit mit dem ukrainischen Präsidenten Selenskyj verschärft. Laut Deutsche Welle erhöhte er den Druck auf Kyjiw, laut BBC erklärte er zum Abschluss, Putin wolle einen Deal, Selenskyj nicht.",
+    "paragraphs": [
+     "Der Ukraine-Krieg bestimmte die Beratungen der führenden Industriestaaten, auch wenn die Abschlusserklärung das Thema nicht erwähnt. Nach Angaben der BBC gab es bei der KI-Regulierung kaum Fortschritte. Die Deutsche Welle berichtet, Trump habe die Gelegenheit genutzt, den Druck auf die Ukraine weiter zu erhöhen."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T12:23:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Government of Brazil - Planalto Palace"
+    },
+    "background": {
+     "title": "G20",
+     "url": "https://de.wikipedia.org/wiki/G20",
+     "text": "Die G20 (Abkürzung für Gruppe der Zwanzig ) ist ein seit 1999 bestehender informeller Zusammenschluss aus 19 Staaten, der Europäischen Union und der Afrikanischen Union . Die G20 repräsentiert die wichtigsten Industrie- und Schwellenländer und dient vor allem als Forum für Probleme des internationalen Wirtschafts- und Finanzsystems , aber auch zur Koordination bei weiteren globalen Themen wie Klimapolitik , Frauenrechte , Bildungschancen , Migration und Terrorismus ."
+    }
+   },
+   {
+    "id": "9e678d524367",
+    "headline": "Grubenunglück in Indien: Zahl der Toten steigt auf 18",
+    "teaser": "Im Kohlebergwerk Chinakuri in Asansol im indischen Bundesstaat West Bengal haben Rettungskräfte zehn weitere Leichen gefunden, nach einer Explosion am Sonntag steigt die Zahl der Toten damit auf 18.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Swarnadip"
+    },
+    "background": {
+     "title": "Asansol",
+     "url": "https://de.wikipedia.org/wiki/Asansol",
+     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
+    }
+   },
+   {
+    "id": "60cd44acb26c",
+    "headline": "Riesiger Gefangenentausch: Über 2.000 Kriegsgefangene frei",
+    "teaser": "Zwischen Ukraine und Russland sind in Belarus laut BBC News über 2.000 Kriegsgefangene getauscht worden. Der Austausch lief über Dienstag und Mittwoch und ist der größte seiner Art seit Kriegsbeginn.",
+    "paragraphs": [
+     "Nach Angaben des Senders waren bei dem Austausch die US-Gesandten Kushner und Witkoff anwesend. Weitere Details zum genauen Ablauf nennt die Quelle nicht."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T14:22:58.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Swamp_lake_Balarus.jpg/500px-Swamp_lake_Balarus.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Swamp_lake_Balarus.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "User:Hades"
+    },
+    "background": {
+     "title": "Belarus",
+     "url": "https://de.wikipedia.org/wiki/Belarus",
+     "text": "Belarus ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeːlaʀʊs ]/[ ˈbɛlaʀʊs ]/[ belaˈʀʊs ]; belarussisch Беларусь \"}}\"> \\u0411\\u0435\\u043b\\u0430\\u0440\\u0443\\u0441\\u044c \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9091 (bel)-Ssvb-\\u0411\\u0435\\u043b\\u0430\\u0440\\u0443\\u0441\\u044c.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Беларусь .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Belarus bzw. russisch Беларусь \"}}\"> …"
+    }
+   },
+   {
+    "id": "85d483e50cb5",
+    "headline": "Tanker vor Dschibuti: Mehrere Seeleute getötet",
+    "teaser": "Vor Dschibuti, nahe der Meerenge Bab al-Mandab, sind bei einem Angriff auf einen Tanker laut Wikipedia mehrere Seeleute ums Leben gekommen, die Geschosse blieben unbekannt.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/5xvref?update=5252276"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ethiopia_hornafrica.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ethiopia_hornafrica.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Sansculotte at German Wikipedia"
+    },
+    "background": {
+     "title": "Bab al-Mandab",
+     "url": "https://de.wikipedia.org/wiki/Bab_al-Mandab",
+     "text": "Der Bab al-Mandab ( arabisch باب المندب , DMG Bāb al-mandab ‚Tor der Tränen‘ , andere Übersetzungen: Tor der Trauer oder Tor der Wehklagen ), in Deutschland ebenfalls gebräuchlich ist die Schreibung Bab el-Mandeb , ist eine rund 27 Kilometer breite Meeresstraße . Sie verbindet das Rote Meer mit dem Golf von Aden , der ein Teil des Arabischen Meeres und damit des Indischen Ozeans ist. Die Anrainerstaaten sind Jemen , Eritrea und Dschibuti ."
+    }
+   },
+   {
+    "id": "b5c61ed99e15",
+    "headline": "Angriff in Belutschistan: Zehn Zivilisten und ein Soldat tot",
+    "teaser": "Im pakistanischen Belutschistan sind laut Wikipedia-Eintrag zum Tagesgeschehen mindestens zehn Zivilisten und ein Soldat getötet worden. Bewaffnete der Belutschistan-Befreiungsfront sollen dafür verantwortlich sein.",
+    "paragraphs": [
+     "Den Angaben zufolge wurden bei dem Vorfall entlang des Makran-Küstenhighways nahe Pasni im Distrikt Gwadar außerdem drei weitere Menschen verletzt. Zudem fielen Schüsse auf Fahrzeuge, während Sicherheitskräfte angegriffen wurden.",
+     "In den anschließenden Gefechten sollen sechs Angreifer ums Leben gekommen sein. Die Angaben stammen aus einer einzigen Quelle, die sich auf Al Jazeera als zitiertes Medium beruft."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Belutschistan",
+     "url": "https://de.wikipedia.org/wiki/Belutschistan",
+     "text": "Belutschistan ( belutschisch .mw-parser-output .Arab a,.mw-parser-output a bdi.Arab{text-decoration:none!important}.mw-parser-output .Arab{font-size:120%} بلۏچستان ; englisch transkribiert auch Baluchistān und Beluchistan ) ist eine geographische Region im Iranischen Hochland , die sich über den Osten Irans , den Süden Afghanistans und den Südwesten Pakistans erstreckt. Die Fläche beträgt etwa 690.000 km²."
+    }
+   },
+   {
+    "id": "9afc7db5ccad",
+    "headline": "Supreme Court prüft Trumps Berufung im Fall Carroll",
+    "teaser": "Der Oberste Gerichtshof der USA will die Berufung des US-Präsidenten im Verfahren der Autorin E. Jean Carroll verhandeln.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T16:54:50.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Joe Ravi"
+    },
+    "background": {
+     "title": "Oberster Gerichtshof der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Oberster_Gerichtshof_der_Vereinigten_Staaten",
+     "text": "Der Oberste Gerichtshof der Vereinigten Staaten ( englisch Supreme Court of the United States [ .mw-parser-output .IPA a{text-decoration:none} sʊˈpɹiːm kɔɹt ], abgekürzt SCOTUS ) ist das oberste rechtsprechende Staatsorgan der Vereinigten Staaten . Neben diesem obersten Bundesgericht existieren auf Ebene der Bundesstaaten Oberste Gerichtshöfe der Bundesstaaten ( englisch State Supreme Courts ), die teils auch abweichende Bezeichnungen tragen können."
+    }
+   },
+   {
+    "id": "415f60111c27",
+    "headline": "Israel: Premier verurteilt rassistische Angriffe auf Araber",
+    "teaser": "Bei einer Protestkundgebung gegen die Regierung in Jerusalem sollen Demonstranten Passanten und Autofahrer angegriffen haben. Laut BBC News hat Ministerpräsident Gadi Eisenkot dies scharf verurteilt.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T16:02:12.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jerusalem_infobox_image.JPG/500px-Jerusalem_infobox_image.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_infobox_image.JPG",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "see above: Compilation: Chesdovi"
+    },
+    "background": {
+     "title": "Jerusalem",
+     "url": "https://de.wikipedia.org/wiki/Jerusalem",
+     "text": "Jerusalem ( hebräisch {{#parsoid\\u0000fragment:13}} יְרוּשָׁלַיִם \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u05d9\\u05b0\\u05e8\\u05d5\\u05bc\\u05e9\\u05b8\\u05c1\\u05dc\\u05b7\\u05d9\\u05b4\\u05dd \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"He-Jerusalem.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> יְרוּשָׁלַיִם .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Jeruschalajim [ .mw-parser-output .IPA a{text-decoration:none} jɛʁuʃaˈla(j)im ] ; arabisch أورشليم القدس , DMG …"
+    }
+   },
+   {
+    "id": "906b58fe414c",
+    "headline": "Terror-Pläne: Mann muss für 20 Jahre ins Gefängnis",
+    "teaser": "Ein Mann, der Terroranschläge geplant haben soll, ist zu 20 Jahren Haft verurteilt worden, berichtet BBC News.",
+    "paragraphs": [
+     "Laut Gericht waren die Vorbereitungen des Angeklagten bereits weit fortgeschritten und kurz vor dem Abschluss."
+    ],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T18:44:57.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "3ec11b9aea50",
+    "headline": "Walisische Teams in der Premier League? Liga-Chef winkt ab",
+    "teaser": "Der Chef der englischen Premier League, Simon Massie-Taylor, hält einen Beitritt walisischer Mannschaften zur Liga für nicht realistisch.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T18:28:51.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Caernarfon_Castle_1994.jpg/500px-Caernarfon_Castle_1994.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Caernarfon_Castle_1994.jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "Herbert Ortner"
+    },
+    "background": {
+     "title": "Wales",
+     "url": "https://de.wikipedia.org/wiki/Wales",
+     "text": "Wales [ .mw-parser-output .IPA a{text-decoration:none} ˈweɪlz ] ( walisisch Cymru [ ˈkəmrɨ ] , deutsch veraltet Walisien oder Wallis , lateinisch Cambria ) ist ein Landesteil des Vereinigten Königreichs Großbritannien und Nordirland . Es liegt im Westen der Insel Großbritannien und grenzt an England sowie die Keltische und Irische See . Die Hauptstadt von Wales ist Cardiff ( walisisch Caerdydd ). Das Land wird zu den sechs keltischen Nationen gezählt."
+    }
+   },
+   {
+    "id": "1ea180e08365",
+    "headline": "Neue Anklage gegen Schauspieler Timothy Busfield",
+    "teaser": "US-Staatsanwälte haben laut BBC News erneut Anklage wegen sexuellen Kindesmissbrauchs gegen den Schauspieler Timothy Busfield erhoben.",
+    "paragraphs": [
+     "Den Vorwürfen zufolge stammen die Anschuldigungen von jungen Darstellern, mit denen Busfield bei der Fernsehserie The Cleaning Lady zusammengearbeitet hat. Nach Angaben der BBC bestreitet der Schauspieler jegliches Fehlverhalten."
+    ],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T18:10:29.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   }
+  ],
   "welt": [
    {
     "id": "1c327242f147",
@@ -17,7 +602,7 @@
     "category": "Konflikte",
     "ai": true,
     "aiAt": "2026-12-16T19:03:52.094Z",
-    "time": "2026-12-16T18:08:21.000Z",
+    "time": "2026-12-16T19:24:43.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -38,6 +623,8 @@
       "url": "https://www.ynetnews.com/article/hyej11xez7g"
      }
     ],
+    "importance": 7,
+    "breaking": false,
     "image": null,
     "background": null
    },
@@ -77,6 +664,8 @@
       "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/"
      }
     ],
+    "importance": 7,
+    "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
@@ -115,6 +704,8 @@
       "url": "https://aje.news/5xvref?update=5252207"
      }
     ],
+    "importance": 8,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
@@ -160,6 +751,8 @@
       "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
      }
     ],
+    "importance": 6,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C._%D0%A1%D1%82%D0%B0%D0%B4%D1%8B%D1%91%D0%BD_%D0%A6%D1%8D%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B.JPG/500px-%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C._%D0%A1%D1%82%D0%B0%D0%B4%D1%8B%D1%91%D0%BD_%D0%A6%D1%8D%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B.JPG",
      "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C._%D0%A1%D1%82%D0%B0%D0%B4%D1%8B%D1%91%D0%BD_%D0%A6%D1%8D%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B.JPG",
@@ -174,44 +767,79 @@
     }
    },
    {
-    "id": "87d3e82e90cd",
-    "headline": "G20-Gipfel in Miami: Trump sieht Putin für Deal offen, Selenskyj nicht",
-    "teaser": "Beim G20-Gipfel in Miami hat US-Präsident Trump zum Abschluss erklärt, Putin wolle eine Vereinbarung, Selenskyj nicht. Die Ukraine dominierte die Gespräche, Fortschritte bei der KI-Regulierung gab es laut BBC kaum.",
+    "id": "93b6d584509b",
+    "headline": "EU und Indien besiegeln Freihandelsabkommen in Brüssel",
+    "teaser": "In Brüssel haben die EU und Indien am Dienstag ein Freihandelsabkommen unterzeichnet, wie die Europäische Kommission mitteilt. Beim Treffen der Staats- und Regierungschefs beider Seiten wurde zudem der indische Premierminister Modi empfangen.",
     "paragraphs": [
-     "Nach Angaben der BBC stand beim zweitägigen Treffen die Ukraine im Mittelpunkt, während sich in der Frage der Regulierung künstlicher Intelligenz kaum etwas bewegte. Bei seiner Pressekonferenz zum Ende des letzten Tages in Florida äußerte sich Trump zu beiden Präsidenten im Ukraine-Konflikt.",
-     "Laut BBC traten bei dem Gipfel Differenzen zwischen den USA und ihren engsten Partnern im Umgang mit Russland deutlich zutage. Die Europäische Kommission teilte mit, Kommissionspräsidentin Ursula von der Leyen habe zwischen dem 13. und 15. Dezember an dem Treffen teilgenommen, das die USA ausgerichtet hatten."
+     "Laut Angaben der Europäischen Kommission wird das Abkommen als bedeutender Schritt für eine der zentralen Partnerschaften der Union bewertet. Die Vereinbarung wurde im Rahmen des Gipfeltreffens unterzeichnet.",
+     "Präsidentin von der Leyen und Ratspräsident Costa hatten Modi in Brüssel willkommen geheißen, wie aus einer Erklärung der Kommission hervorgeht. Weitere Details zu Inhalten des Abkommens nennt die Quelle nicht."
     ],
-    "category": "Politik",
+    "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-16T19:03:52.094Z",
-    "time": "2026-12-16T13:15:44.000Z",
+    "aiAt": "2026-12-16T19:35:02.523Z",
+    "time": "2026-12-16T13:51:12.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2856"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+      "url": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2861"
      }
     ],
+    "importance": 6,
+    "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Government of Brazil - Planalto Palace"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
     },
     "background": {
-     "title": "G20",
-     "url": "https://de.wikipedia.org/wiki/G20",
-     "text": "Die G20 (Abkürzung für Gruppe der Zwanzig ) ist ein seit 1999 bestehender informeller Zusammenschluss aus 19 Staaten, der Europäischen Union und der Afrikanischen Union . Die G20 repräsentiert die wichtigsten Industrie- und Schwellenländer und dient vor allem als Forum für Probleme des internationalen Wirtschafts- und Finanzsystems , aber auch zur Koordination bei weiteren globalen Themen wie Klimapolitik , Frauenrechte , Bildungschancen , Migration und Terrorismus ."
+     "title": "Europäische Union",
+     "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
+     "text": "Die Europäische Union , kurz EU , ist ein Staatenverbund aus 27 Staaten , davon 26 in Europa und mit Zypern einem geographisch in Asien liegenden Land. Zur EU gehören geographisch zudem einige Überseegebiete außerhalb des Kontinents. Sie hat insgesamt etwa 450 Millionen Einwohner . Die verbreitetsten Sprachen in der EU sind Deutsch und Französisch unter den Muttersprachen und Englisch als Zweit- oder Fremdsprache."
+    }
+   },
+   {
+    "id": "f31ea5ea9da7",
+    "headline": "Angriffe im Südwesten Pakistans fordern zahlreiche Todesopfer",
+    "teaser": "Im pakistanischen Belutschistan sind nach Angaben aus einer Quelle mindestens zehn Zivilisten und ein Soldat getötet worden. Die Angriffe ereigneten sich an der Küstenstraße bei Pasni im Distrikt Gwadar.",
+    "paragraphs": [
+     "Laut der Meldung wurden außerdem drei weitere Menschen verletzt. Bewaffnete der Belutschistan-Befreiungsfront sollen Sicherheitskräfte attackiert und auf Fahrzeuge entlang des Makran-Küstenhighways geschossen haben.",
+     "In den anschließenden Gefechten seien sechs Angreifer getötet worden. Die Angaben stammen aus einer Zusammenstellung, die sich auf den Sender Al Jazeera beruft; weitere unabhängige Bestätigungen liegen nicht vor."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Belutschistan",
+     "url": "https://de.wikipedia.org/wiki/Belutschistan",
+     "text": "Belutschistan ( belutschisch .mw-parser-output .Arab a,.mw-parser-output a bdi.Arab{text-decoration:none!important}.mw-parser-output .Arab{font-size:120%} بلۏچستان ; englisch transkribiert auch Baluchistān und Beluchistan ) ist eine geographische Region im Iranischen Hochland , die sich über den Osten Irans , den Süden Afghanistans und den Südwesten Pakistans erstreckt. Die Fläche beträgt etwa 690.000 km²."
     }
    },
    {
@@ -239,6 +867,8 @@
       "url": "https://aje.news/5xvref?update=5252276"
      }
     ],
+    "importance": 6,
+    "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ethiopia_hornafrica.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Ethiopia_hornafrica.jpg",
@@ -273,6 +903,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
      }
     ],
+    "importance": 5,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
@@ -284,41 +916,6 @@
      "title": "Kuba",
      "url": "https://de.wikipedia.org/wiki/Kuba",
      "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "f31ea5ea9da7",
-    "headline": "Angriffe im Südwesten Pakistans fordern zahlreiche Todesopfer",
-    "teaser": "Im pakistanischen Belutschistan sind nach Angaben aus einer Quelle mindestens zehn Zivilisten und ein Soldat getötet worden. Die Angriffe ereigneten sich an der Küstenstraße bei Pasni im Distrikt Gwadar.",
-    "paragraphs": [
-     "Laut der Meldung wurden außerdem drei weitere Menschen verletzt. Bewaffnete der Belutschistan-Befreiungsfront sollen Sicherheitskräfte attackiert und auf Fahrzeuge entlang des Makran-Küstenhighways geschossen haben.",
-     "In den anschließenden Gefechten seien sechs Angreifer getötet worden. Die Angaben stammen aus einer Zusammenstellung, die sich auf den Sender Al Jazeera beruft; weitere unabhängige Bestätigungen liegen nicht vor."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-16T19:03:52.094Z",
-    "time": "2026-12-16T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
-     }
-    ],
-    "image": null,
-    "background": {
-     "title": "Belutschistan",
-     "url": "https://de.wikipedia.org/wiki/Belutschistan",
-     "text": "Belutschistan ( belutschisch .mw-parser-output .Arab a,.mw-parser-output a bdi.Arab{text-decoration:none!important}.mw-parser-output .Arab{font-size:120%} بلۏچستان ; englisch transkribiert auch Baluchistān und Beluchistan ) ist eine geographische Region im Iranischen Hochland , die sich über den Osten Irans , den Süden Afghanistans und den Südwesten Pakistans erstreckt. Die Fläche beträgt etwa 690.000 km²."
     }
    },
    {
@@ -350,6 +947,8 @@
       "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
      }
     ],
+    "importance": 8,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Xixia.jpg/500px-Xixia.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Xixia.jpg",
@@ -364,14 +963,17 @@
     }
    },
    {
-    "id": "5520b81e2439",
-    "headline": "Unruhen stellen Libanons Entwaffnungsversprechen für Hisbollah auf die Probe",
-    "teaser": "Im Libanon geraten die Pläne der Regierung zur Entwaffnung der Hisbollah laut BBC News unter Druck, nachdem es zu Unruhen gekommen ist.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "id": "87d3e82e90cd",
+    "headline": "G20-Gipfel in Miami: Trump sieht Putin für Deal offen, Selenskyj nicht",
+    "teaser": "Beim G20-Gipfel in Miami hat US-Präsident Trump zum Abschluss erklärt, Putin wolle eine Vereinbarung, Selenskyj nicht. Die Ukraine dominierte die Gespräche, Fortschritte bei der KI-Regulierung gab es laut BBC kaum.",
+    "paragraphs": [
+     "Nach Angaben der BBC stand beim zweitägigen Treffen die Ukraine im Mittelpunkt, während sich in der Frage der Regulierung künstlicher Intelligenz kaum etwas bewegte. Bei seiner Pressekonferenz zum Ende des letzten Tages in Florida äußerte sich Trump zu beiden Präsidenten im Ukraine-Konflikt.",
+     "Laut BBC traten bei dem Gipfel Differenzen zwischen den USA und ihren engsten Partnern im Umgang mit Russland deutlich zutage. Die Europäische Kommission teilte mit, Kommissionspräsidentin Ursula von der Leyen habe zwischen dem 13. und 15. Dezember an dem Treffen teilgenommen, das die USA ausgerichtet hatten."
+    ],
+    "category": "Politik",
     "ai": true,
     "aiAt": "2026-12-16T19:03:52.094Z",
-    "time": "2026-12-16T06:09:13.000Z",
+    "time": "2026-12-16T10:02:36.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -381,20 +983,22 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
      }
     ],
+    "importance": 6,
+    "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beirut%2C_Central_District%2C_Nejmeh_Square.jpg/500px-Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Heinz Hövel"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Government of Brazil - Planalto Palace"
     },
     "background": {
-     "title": "Libanon",
-     "url": "https://de.wikipedia.org/wiki/Libanon",
-     "text": "Libanon ([ .mw-parser-output .IPA a{text-decoration:none} ˈliːbanɔn ] oder der Libanon , amtlich: Libanesische Republik ; arabisch الجمهورية اللبنانية ) ist ein Staat in Vorderasien am Mittelmeer . Er grenzt im Norden und Osten an Syrien und im Süden entlang der Blauen Linie an Israel . Im Westen wird er vom Mittelmeer begrenzt. Der Libanon wird zum Maschrek und zur Levante gerechnet. In ihm lebten 2022 etwa 5,5 Millionen Menschen, knapp die Hälfte davon in der Hauptstadtregion Beirut . Die beiden nächstgrößten Städte sind Tripoli im Norden und Sidon im Süden."
+     "title": "G20",
+     "url": "https://de.wikipedia.org/wiki/G20",
+     "text": "Die G20 (Abkürzung für Gruppe der Zwanzig ) ist ein seit 1999 bestehender informeller Zusammenschluss aus 19 Staaten, der Europäischen Union und der Afrikanischen Union . Die G20 repräsentiert die wichtigsten Industrie- und Schwellenländer und dient vor allem als Forum für Probleme des internationalen Wirtschafts- und Finanzsystems , aber auch zur Koordination bei weiteren globalen Themen wie Klimapolitik , Frauenrechte , Bildungschancen , Migration und Terrorismus ."
     }
    }
   ],
@@ -407,7 +1011,7 @@
     "category": "Wetter",
     "ai": true,
     "aiAt": "2026-12-16T19:03:52.094Z",
-    "time": "2026-12-16T19:00:00.000Z",
+    "time": "2026-12-16T20:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -420,6 +1024,8 @@
       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
     ],
+    "importance": 6,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
@@ -458,6 +1064,8 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/"
      }
     ],
+    "importance": 4,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Biotonne_lub_2023-04-11.jpg/960px-Berlin_Biotonne_lub_2023-04-11.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Biotonne_lub_2023-04-11.jpg",
@@ -496,6 +1104,8 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/neues-fuehrungsduo-fuer-den-traegerverein-biosphaerenregion/"
      }
     ],
+    "importance": 4,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Herbst_in_den_Berchtesgadener_Alpen.jpg/500px-Herbst_in_den_Berchtesgadener_Alpen.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Herbst_in_den_Berchtesgadener_Alpen.jpg",
@@ -533,6 +1143,8 @@
       "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26"
      }
     ],
+    "importance": 4,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
@@ -570,6 +1182,8 @@
       "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=49/26"
      }
     ],
+    "importance": 4,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Watzmann3.jpg/1280px-Watzmann3.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Watzmann3.jpg",
@@ -608,6 +1222,8 @@
       "url": "https://lawinenwarndienst.bayern.de/neue-dimension-lawinenwarnung/"
      }
     ],
+    "importance": 4,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
@@ -646,6 +1262,8 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/woche-der-abfallvermeidung/"
      }
     ],
+    "importance": 4,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
@@ -684,6 +1302,8 @@
       "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=48/26"
      }
     ],
+    "importance": 4,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Watzmann3.jpg/1280px-Watzmann3.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Watzmann3.jpg",
@@ -745,7 +1365,7 @@
    "tab": "welt",
    "ok": true,
    "count": 27,
-   "ms": 203,
+   "ms": 651,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -754,7 +1374,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 161,
+   "ms": 296,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -763,7 +1383,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18018,
+   "ms": 18515,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -772,7 +1392,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 523,
+   "ms": 618,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -781,7 +1401,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 1484,
+   "ms": 2241,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -790,7 +1410,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 6819,
+   "ms": 18099,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -799,7 +1419,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 9048,
+   "ms": 10197,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -807,8 +1427,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 1,
-   "ms": 1694,
+   "count": 2,
+   "ms": 2672,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -817,7 +1437,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2090,
+   "ms": 3094,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -826,8 +1446,53 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1797,
+   "ms": 2611,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
+  },
+  {
+   "id": "bbc-top",
+   "name": "BBC News",
+   "tab": "top",
+   "ok": true,
+   "count": 34,
+   "ms": 1457,
+   "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
+  },
+  {
+   "id": "guardian",
+   "name": "The Guardian",
+   "tab": "top",
+   "ok": false,
+   "error": "robots.txt verbietet /world/rss",
+   "ms": 1263,
+   "license": "Guardian-RSS für nicht-kommerzielle Nutzung mit Quellenangabe und Link; keine Bezahlschranke"
+  },
+  {
+   "id": "dw",
+   "name": "Deutsche Welle",
+   "tab": "top",
+   "ok": true,
+   "count": 13,
+   "ms": 3559,
+   "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
+  },
+  {
+   "id": "aljazeera",
+   "name": "Al Jazeera",
+   "tab": "top",
+   "ok": false,
+   "error": "robots.txt verbietet /xml/rss/all.xml",
+   "ms": 1894,
+   "license": "Öffentlicher RSS-Feed, nur Überschrift/Anreißer mit Link; frei zugänglich"
+  },
+  {
+   "id": "npr",
+   "name": "NPR",
+   "tab": "top",
+   "ok": true,
+   "count": 10,
+   "ms": 2323,
+   "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
  "excluded": [
@@ -858,12 +1523,16 @@
   {
    "name": "presseportal.de (Bundespolizei)",
    "reason": "Die robots.txt sperrt Übersichtsseiten und RSS-Feeds für automatische Abrufe."
+  },
+  {
+   "name": "BILD, SPIEGEL, FAZ, Welt, SZ, Zeit",
+   "reason": "Teile hinter Bezahlschranke (BILDplus, SPIEGEL+ usw.) und Nutzungsbedingungen erlauben keine Weiterverwendung. Stattdessen frei zugängliche Quellen; Bezahl-Artikel werden zusätzlich herausgefiltert."
   }
  ],
  "costThisMonth": {
-  "calls": 57,
-  "input": 118645,
-  "output": 30368,
-  "usd": 0.027
+  "calls": 76,
+  "input": 159594,
+  "output": 44529,
+  "usd": 0.038
  }
 }

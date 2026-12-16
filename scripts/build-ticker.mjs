@@ -37,7 +37,7 @@ cache.firstSeen ||= {};
 cache.usage ||= {};
 
 // Leerzeichen/Zeilenumbrüche entfernen, die beim Einfügen am Handy oft mitkommen
-const API_KEY = (process.env.ANTHROPIC_API_KEY || "").replace(/\s+/g, "");
+const API_KEY = (process.env.ANTHROPIC_API_KEY || "").replace(/[^\x21-\x7E]/g, ""); // auch unsichtbare Zeichen
 let client = API_KEY ? new Anthropic({ apiKey: API_KEY, maxRetries: 3, timeout: 90e3 }) : null;
 log(client ? `KI aktiv (${MODEL})` : "Kein ANTHROPIC_API_KEY gesetzt – Ticker läuft ohne KI-Texte.");
 

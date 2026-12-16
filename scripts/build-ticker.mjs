@@ -92,7 +92,7 @@ function parseRss(xml, src) {
       text: body.replace(/Der Beitrag .* erschien zuerst auf .*$/, "").slice(0, 2500),
       date: iso(strip(tag(b, "pubDate") || tag(b, "dc:date") || tag(b, "published") || tag(b, "updated"))),
     });
-  }).filter((i) => i.title && i.url && !(src.skip && new RegExp(src.skip, "i").test(i.title)));
+  }).filter((i) => i.title.length >= 15 && i.title !== i.domain && i.url && !(src.skip && new RegExp(src.skip, "i").test(i.title)));
 }
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];

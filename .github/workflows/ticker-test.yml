@@ -1,0 +1,16 @@
+name: Ticker-Test (simulierte KI)
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["scripts/test-mock-ai.mjs", ".github/workflows/ticker-test.yml"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --prefix scripts --no-audit --no-fund
+      - run: node scripts/test-mock-ai.mjs
+      - run: node -e "const d=require('./news/data/ticker.json');for(const t of ['welt','bgl'])for(const s of d.tabs[t])console.log(t,s.ai,s.sourceCount,s.headline,'|',s.sentences.join(' '))"

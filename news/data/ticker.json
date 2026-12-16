@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:09:58.492Z",
+ "generated": "2026-12-16T19:11:23.361Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -649,7 +649,7 @@
    "tab": "welt",
    "ok": true,
    "count": 27,
-   "ms": 299,
+   "ms": 378,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -658,7 +658,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 219,
+   "ms": 199,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -666,8 +666,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18482,
+   "error": "HTTP 429",
+   "ms": 19532,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -676,7 +676,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 762,
+   "ms": 540,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -685,7 +685,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 2422,
+   "ms": 2007,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -694,7 +694,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4321,
+   "ms": 4160,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -703,7 +703,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 5479,
+   "ms": 4548,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -712,7 +712,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 2799,
+   "ms": 1756,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -721,17 +721,17 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2854,
+   "ms": 2526,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
    "id": "polizei-bayern",
-   "name": "Polizei Bayern (Präsidium Oberbayern Süd)",
+   "name": "Polizeipräsidium Oberbayern Süd",
    "tab": "polizei",
-   "ok": false,
-   "error": "keine Meldungen in der Übersicht gefunden",
-   "ms": 3008,
-   "license": "Pressemitteilungen der Polizei, Auswertung mit Quellenangabe; robots.txt sperrt nur /mam/ (PDF-Ablage) und Fahndungen"
+   "ok": true,
+   "count": 0,
+   "ms": 2032,
+   "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   }
  ],
  "excluded": [

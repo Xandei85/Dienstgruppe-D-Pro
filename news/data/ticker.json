@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:27:12.992Z",
+ "generated": "2026-12-16T11:28:41.300Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": false,
@@ -13,7 +13,7 @@
     "sentences": [],
     "ai": false,
     "aiAt": null,
-    "time": "2026-12-16T12:00:00.000Z",
+    "time": "2026-12-16T11:28:41.300Z",
     "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
@@ -338,7 +338,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 334,
+   "ms": 274,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -347,7 +347,7 @@
    "tab": "welt",
    "ok": true,
    "count": 12,
-   "ms": 231,
+   "ms": 260,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -356,7 +356,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 19335,
+   "ms": 20368,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -365,7 +365,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 432,
+   "ms": 788,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -374,7 +374,7 @@
    "tab": "welt",
    "ok": true,
    "count": 6,
-   "ms": 1075,
+   "ms": 1639,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -383,7 +383,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3937,
+   "ms": 4069,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -392,7 +392,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 3992,
+   "ms": 4579,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -401,7 +401,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 0,
-   "ms": 1588,
+   "ms": 1945,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -410,7 +410,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2002,
+   "ms": 2727,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   }
  ],

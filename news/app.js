@@ -3,7 +3,11 @@
   const $ = (s, r = document) => r.querySelector(s);
   const LAT = 47.6303, LON = 13.0013; // Berchtesgaden
   const READER = "https://r.jina.ai/";
-  const PROXIES = [(u) => "https://api.allorigins.win/raw?url=" + encodeURIComponent(u), (u) => "https://corsproxy.io/?url=" + encodeURIComponent(u)];
+  const PROXIES = [
+    (u) => "https://api.allorigins.win/raw?url=" + encodeURIComponent(u),
+    (u) => "https://api.codetabs.com/v1/proxy?quest=" + encodeURIComponent(u),
+    (u) => "https://corsproxy.io/?url=" + encodeURIComponent(u),
+  ];
   const DEFAULT_RADAR = "Berchtesgaden, Schönau, Königssee, Ramsau, Bischofswiesen, Marktschellenberg, Watzmann, Bad Reichenhall, Freilassing, Piding, Bayerisch Gmain, Obersalzberg, Jenner";
 
   const store = {
@@ -127,6 +131,7 @@
       store.set("cache", { generated: state.generated, items: state.items.slice(0, 600) });
     }
     btn.classList.remove("spin"); btn.disabled = false;
+    state.liveTried = true;
     render();
   }
   function dedupe(list) {
@@ -181,7 +186,10 @@
     const list = itemsFor(state.tab);
 
     if (!state.items.length && state.tab !== "gemerkt") {
-      el.innerHTML = `<div class="status"><span class="spinner"></span>Nachrichten werden geladen…</div>`; return;
+      el.innerHTML = state.liveTried
+        ? `<div class="status err">Gerade konnten keine Nachrichten geladen werden.<br><br>Die automatische Abholung läuft alle 20 Minuten – bitte gleich nochmal versuchen.<br><br><button class="primary" id="retryBtn">Nochmal versuchen</button></div>`
+        : `<div class="status"><span class="spinner"></span>Nachrichten werden geladen…</div>`;
+      return;
     }
     if (state.query) {
       el.innerHTML = `<h2 class="sectionTitle">Suche: „${esc(state.query)}“ <small>${list.length} Treffer</small></h2>` +
@@ -497,6 +505,7 @@
       return;
     }
     if (e.target.id === "moreBtn") { state.limit += 30; render(); }
+    if (e.target.id === "retryBtn") { state.liveTried = false; render(); loadSnapshot().then((ok) => (ok ? render() : liveRefresh())); }
   });
 
   function setTab(t) {

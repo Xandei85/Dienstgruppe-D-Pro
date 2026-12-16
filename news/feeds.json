@@ -15,6 +15,12 @@
       "paywallCheck": true
     },
     {
+      "id": "gn-bgl24",
+      "name": "bgl24",
+      "cat": "lokal",
+      "url": "https://news.google.com/rss/search?q=bgl24+Berchtesgaden&hl=de&gl=DE&ceid=DE:de"
+    },
+    {
       "id": "gn-bgd",
       "name": "Google News",
       "cat": "lokal",
@@ -36,7 +42,7 @@
       "id": "gn-bgl24-polizei",
       "name": "bgl24",
       "cat": "polizei",
-      "url": "https://news.google.com/rss/search?q=site:bgl24.de+Polizei&hl=de&gl=DE&ceid=DE:de"
+      "url": "https://news.google.com/rss/search?q=bgl24+Polizei&hl=de&gl=DE&ceid=DE:de"
     },
     {
       "id": "bgl24-sport",

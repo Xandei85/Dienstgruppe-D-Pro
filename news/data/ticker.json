@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:08:46.503Z",
+ "generated": "2026-12-16T19:09:58.492Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -78,7 +78,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Asansol",
+     "url": "https://de.wikipedia.org/wiki/Asansol",
+     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
+    }
    },
    {
     "id": "ab8bc0065454",
@@ -106,7 +110,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Straße von Hormus",
+     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
+     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
+    }
    },
    {
     "id": "bfd2e1a6809b",
@@ -141,7 +149,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Homel",
+     "url": "https://de.wikipedia.org/wiki/Homel",
+     "text": "Homel bzw. Gomel ( belarussisch Гомель .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Homel , russisch Гомель Gomel ) ist mit über 530.000 Einwohnern die zweitgrößte Stadt in Belarus . Sie ist der administrative Sitz der Homelskaja Woblasz und des Rajons Homel ."
+    }
    },
    {
     "id": "87d3e82e90cd",
@@ -172,7 +184,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "G20",
+     "url": "https://de.wikipedia.org/wiki/G20",
+     "text": "Die G20 (Abkürzung für Gruppe der Zwanzig ) ist ein seit 1999 bestehender informeller Zusammenschluss aus 19 Staaten, der Europäischen Union und der Afrikanischen Union . Die G20 repräsentiert die wichtigsten Industrie- und Schwellenländer und dient vor allem als Forum für Probleme des internationalen Wirtschafts- und Finanzsystems , aber auch zur Koordination bei weiteren globalen Themen wie Klimapolitik , Frauenrechte , Bildungschancen , Migration und Terrorismus ."
+    }
    },
    {
     "id": "13db855f255d",
@@ -200,7 +216,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Bab al-Mandab",
+     "url": "https://de.wikipedia.org/wiki/Bab_al-Mandab",
+     "text": "Der Bab al-Mandab ( arabisch باب المندب , DMG Bāb al-mandab ‚Tor der Tränen‘ , andere Übersetzungen: Tor der Trauer oder Tor der Wehklagen ), in Deutschland ebenfalls gebräuchlich ist die Schreibung Bab el-Mandeb , ist eine rund 27 Kilometer breite Meeresstraße . Sie verbindet das Rote Meer mit dem Golf von Aden , der ein Teil des Arabischen Meeres und damit des Indischen Ozeans ist. Die Anrainerstaaten sind Jemen , Eritrea und Dschibuti ."
+    }
    },
    {
     "id": "ab945b737b94",
@@ -224,7 +244,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
    },
    {
     "id": "f31ea5ea9da7",
@@ -255,7 +279,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Belutschistan",
+     "url": "https://de.wikipedia.org/wiki/Belutschistan",
+     "text": "Belutschistan ( belutschisch .mw-parser-output .Arab a,.mw-parser-output a bdi.Arab{text-decoration:none!important}.mw-parser-output .Arab{font-size:120%} بلۏچستان ; englisch transkribiert auch Baluchistān und Beluchistan ) ist eine geographische Region im Iranischen Hochland , die sich über den Osten Irans , den Süden Afghanistans und den Südwesten Pakistans erstreckt. Die Fläche beträgt etwa 690.000 km²."
+    }
    },
    {
     "id": "6a6bbe456421",
@@ -287,7 +315,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Ningxia",
+     "url": "https://de.wikipedia.org/wiki/Ningxia",
+     "text": "Ningxia oder alternativ Ningsia ( chinesisch .mw-parser-output .Hant{font-size:110%} 寧夏 / 宁夏 , Pinyin Níngxià ) ist ein Autonomes Gebiet im Nordwesten der Volksrepublik China . Der vollständige chinesische Name ist Níngxià Huízú Zìzhìqū 宁夏回族自治区, Autonomes Gebiet Ningxia der Hui-Nationalität ."
+    }
    },
    {
     "id": "5520b81e2439",
@@ -311,7 +343,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Libanon",
+     "url": "https://de.wikipedia.org/wiki/Libanon",
+     "text": "Libanon ([ .mw-parser-output .IPA a{text-decoration:none} ˈliːbanɔn ] oder der Libanon , amtlich: Libanesische Republik ; arabisch الجمهورية اللبنانية ) ist ein Staat in Vorderasien am Mittelmeer . Er grenzt im Norden und Osten an Syrien und im Süden entlang der Blauen Linie an Israel . Im Westen wird er vom Mittelmeer begrenzt. Der Libanon wird zum Maschrek und zur Levante gerechnet. In ihm lebten 2022 etwa 5,5 Millionen Menschen, knapp die Hälfte davon in der Hauptstadtregion Beirut . Die beiden nächstgrößten Städte sind Tripoli im Norden und Sidon im Süden."
+    }
    }
   ],
   "bgl": [
@@ -337,7 +373,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
+     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+    }
    },
    {
     "id": "8d75fb0387b8",
@@ -365,7 +405,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Biosphärenreservat Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Berchtesgadener_Land",
+     "text": "Das Biosphärenreservat Berchtesgadener Land mit der Selbstbezeichnung Biosphärenregion Berchtesgadener Land umschließt mit seinen 840 km² das gesamte Gebiet des Landkreises Berchtesgadener Land in Bayern ( Deutschland ). Es stellt eine Erweiterung des Biosphärenreservats Berchtesgaden (auch: Alpenpark Berchtesgaden ) mit seinerzeit 467 km² Gebietsfläche dar, dem am 20. November 1990 von der UNESCO das Prädikat „UNESCO Biosphärenreservat “ verliehen wurde."
+    }
    },
    {
     "id": "c7cceb4e96a1",
@@ -393,7 +437,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Biotonne",
+     "url": "https://de.wikipedia.org/wiki/Biotonne",
+     "text": "Die Biotonne ist ein Behälter aus Kunststoff mit Deckel, in dem die im Haushalt anfallenden biologisch verwertbaren Abfallstoffe entsorgt werden können. In Deutschland und Österreich ist die Biotonne braun oder grün gefärbt, in der Schweiz stehen grüne Behälter im Einsatz. Im Gegensatz zur übrigen Abfallentsorgung ist die dort Grünabfuhr genannte Entsorgung je nach Gemeinde extrem unterschiedlich oder sogar gar nicht organisiert. Zürich z. B. bot seine Grünabfuhr erst im Jahr 2013 an."
+    }
    },
    {
     "id": "1edaca7a180d",
@@ -420,7 +468,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
+     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+    }
    },
    {
     "id": "b2b851be35e0",
@@ -447,7 +499,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Nationalpark Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Nationalpark_Berchtesgaden",
+     "text": "Der Nationalpark Berchtesgaden in den Gemeinden Ramsau bei Berchtesgaden , Schönau am Königssee und Berchtesgaden in den Berchtesgadener Alpen im bayerischen Landkreis Berchtesgadener Land ist der einzige deutsche Nationalpark in den Alpen ."
+    }
    },
    {
     "id": "7ba3d4e2546f",
@@ -475,16 +531,24 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
+     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
+    }
    },
    {
     "id": "e600a6e10991",
-    "headline": "Woche der Abfallvermeidung",
-    "teaser": "",
-    "paragraphs": [],
-    "category": "",
-    "ai": false,
-    "aiAt": null,
+    "headline": "Landkreis beteiligt sich an Woche der Abfallvermeidung",
+    "teaser": "Das Landratsamt Berchtesgadener Land macht vom 21. bis 29. November 2026 bei der Europäischen Woche der Abfallvermeidung mit. Im Fokus stehen das Weitergeben statt Wegwerfen und Aktionen an den Wertstoffhöfen.",
+    "paragraphs": [
+     "Die Kommunale Abfallwirtschaft setzt dabei auf direkten Dialog an den Wertstoffhöfen. Abfallberater Andreas Wurm informiert die Bürgerinnen und Bürger vor Ort über Alternativen zur Entsorgung und wirbt für den landkreiseigenen Online-Verschenkmarkt, der kostenlos und ohne Account genutzt werden kann.",
+     "Laut Landratsamt sollen zudem regionale Flohmarkttermine auf der Plattform iverschwendnix.de bekannt gemacht werden. Landrat Michael Koller betont nach Angaben des Landratsamts die Bedeutung von Information und Aufklärung in der Abfallwirtschaft.",
+     "Die Europäische Woche der Abfallvermeidung gilt als europaweit größte Aufklärungskampagne zu diesem Thema und steht 2026 unter dem Motto „Ressourcen wertschätzen. Bewusst entscheiden!“. Flohmärkte und Second-Hand-Angebote sollen laut Quelle Rohstoffe, Energie und CO₂-Emissionen einsparen."
+    ],
+    "category": "Umwelt",
+    "ai": true,
+    "aiAt": "2026-12-16T19:09:58.492Z",
     "time": "2026-11-29T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -499,7 +563,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
+     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
+    }
    },
    {
     "id": "c1ba1b622111",
@@ -527,7 +595,11 @@
      }
     ],
     "image": null,
-    "background": null
+    "background": {
+     "title": "Nationalpark Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Nationalpark_Berchtesgaden",
+     "text": "Der Nationalpark Berchtesgaden in den Gemeinden Ramsau bei Berchtesgaden , Schönau am Königssee und Berchtesgaden in den Berchtesgadener Alpen im bayerischen Landkreis Berchtesgadener Land ist der einzige deutsche Nationalpark in den Alpen ."
+    }
    }
   ],
   "polizei": []
@@ -577,7 +649,7 @@
    "tab": "welt",
    "ok": true,
    "count": 27,
-   "ms": 436,
+   "ms": 299,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -586,7 +658,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 548,
+   "ms": 219,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -595,7 +667,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18478,
+   "ms": 18482,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -604,7 +676,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 666,
+   "ms": 762,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -613,7 +685,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 2708,
+   "ms": 2422,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -631,7 +703,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 5355,
+   "ms": 5479,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -640,7 +712,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 2907,
+   "ms": 2799,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -649,7 +721,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3012,
+   "ms": 2854,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -658,17 +730,8 @@
    "tab": "polizei",
    "ok": false,
    "error": "keine Meldungen in der Übersicht gefunden",
-   "ms": 3414,
+   "ms": 3008,
    "license": "Pressemitteilungen der Polizei, Auswertung mit Quellenangabe; robots.txt sperrt nur /mam/ (PDF-Ablage) und Fahndungen"
-  },
-  {
-   "id": "bundespolizei",
-   "name": "Bundespolizeidirektion München (presseportal)",
-   "tab": "polizei",
-   "ok": false,
-   "error": "robots.txt verbietet /blaulicht/nr/64017",
-   "ms": 2357,
-   "license": "Pressemitteilungen über news aktuell / presseportal.de, zur Veröffentlichung freigegeben, Quelle: Bundespolizei"
   }
  ],
  "excluded": [
@@ -695,12 +758,16 @@
   {
    "name": "Lawinenlagebericht (Gefahrenstufen)",
    "reason": "Keine offene Datenadresse für Bayern gefunden; die Meldungen des Lawinenwarndienstes sind enthalten."
+  },
+  {
+   "name": "presseportal.de (Bundespolizei)",
+   "reason": "Die robots.txt sperrt Übersichtsseiten und RSS-Feeds für automatische Abrufe."
   }
  ],
  "costThisMonth": {
-  "calls": 56,
-  "input": 115310,
-  "output": 29781,
-  "usd": 0.026
+  "calls": 57,
+  "input": 118645,
+  "output": 30368,
+  "usd": 0.027
  }
 }

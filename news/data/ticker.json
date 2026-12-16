@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T17:11:09.902Z",
+ "generated": "2026-12-16T17:13:02.769Z",
  "intervalMinutes": 15,
  "ai": {
-  "enabled": true,
+  "enabled": false,
   "model": "claude-haiku-5-5"
  },
  "tabs": {
@@ -394,7 +394,7 @@
    "tab": "welt",
    "ok": true,
    "count": 27,
-   "ms": 255,
+   "ms": 545,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -403,7 +403,7 @@
    "tab": "welt",
    "ok": true,
    "count": 18,
-   "ms": 190,
+   "ms": 529,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -411,8 +411,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18019,
+   "error": "The operation was aborted due to timeout",
+   "ms": 23008,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -421,7 +421,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 655,
+   "ms": 613,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -430,7 +430,7 @@
    "tab": "welt",
    "ok": true,
    "count": 7,
-   "ms": 1782,
+   "ms": 1387,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -439,7 +439,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4530,
+   "ms": 4161,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -448,7 +448,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 4574,
+   "ms": 4507,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -457,7 +457,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 1969,
+   "ms": 1818,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -466,7 +466,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2530,
+   "ms": 2227,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   }
  ],

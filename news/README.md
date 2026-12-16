@@ -1,7 +1,10 @@
 # Watzmann-Ticker
 
 Nachrichten-Ticker mit eigenen Kurzberichten, ohne Werbung und ohne Tracking.
-Zwei Tabs: **Welt** (10 wichtigste Ereignisse) und **Berchtesgaden** (bis zu 10 Meldungen aus Ort und Landkreis).
+Vier Reiter: **Welt** (10 wichtigste Ereignisse), **Berchtesgaden** (bis zu 10 Meldungen aus Ort und Landkreis),
+**Polizei** (Meldungen aus Berchtesgaden, Schönau a. Königssee, Ramsau, Marktschellenberg, Bischofswiesen) und
+**Webcams** (foto-webcam.eu + Bergwetter von Open-Meteo). Jede Meldung öffnet eine Artikelseite mit Vorspann, Absätzen,
+Foto und Hintergrund.
 
 ## So funktioniert es
 
@@ -24,6 +27,14 @@ scripts/build-ticker.mjs  ──►  news/data/ticker.json  ──►  news/app.
 - **Ohne Schlüssel** (oder wenn die KI ablehnt/ausfällt) bleibt der letzte Text stehen bzw. es wird nur die Überschrift gezeigt.
 - **robots.txt** jeder Quelle wird vor dem Abruf geprüft.
 
+## Fotos und Hintergrund
+
+Die KI nennt zu jeder Meldung ein passendes Thema (meist den Ort). Dazu holt der Server den Artikel der deutschen
+Wikipedia (Hintergrund-Kasten, CC BY-SA 4.0) und dessen Titelbild – aber nur, wenn das Bild auf Wikimedia Commons
+liegt und Urheber und freie Lizenz dort lesbar sind. Urheber und Lizenz stehen unter jedem Foto. Es sind Symbolbilder,
+keine Fotos vom Ereignis. Fremde Pressefotos werden nicht übernommen. Ohne passendes Foto zeigt die App eine farbige
+Rubrik-Kachel.
+
 ## Quellen
 
 Die Liste steht in `news/ticker-sources.json` (Name, Adresse, Lizenz). Geprüft am 16.12.2026:
@@ -39,9 +50,11 @@ Die Liste steht in `news/ticker-sources.json` (Name, Adresse, Lizenz). Geprüft 
 | BGL | Nationalpark Berchtesgaden | amtliche Mitteilungen, mit Quellenangabe |
 | BGL | Deutscher Wetterdienst (über Bright Sky) | offene DWD-Daten (GeoNutzV) |
 | BGL | Lawinenwarndienst Bayern (RSS) | Pressemitteilungen frei |
+| Polizei | Polizei Bayern, Pressemitteilungen | robots.txt sperrt nur die PDF-Ablage (/mam/) und Fahndungen; nur Meldungen mit den 5 Orten |
+| Polizei | Bundespolizeidirektion München (presseportal RSS) | zur Veröffentlichung freigegeben; nur Meldungen mit den 5 Orten |
 
 Nicht eingebaut (Gründe auch in `ticker-sources.json` → `excluded`): t-online, tagesschau.de, UN News,
-Bundesregierung, Polizei Bayern, die Gemeinde-Webseiten und der Lawinenlagebericht.
+Bundesregierung, die Gemeinde-Webseiten und der Lawinenlagebericht.
 
 ## Lokal testen
 

@@ -35,7 +35,8 @@
       "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=de",
       "lang": "de",
       "license": "CC BY 4.0, © Europäische Union",
-      "skip": "^(Daily News|Tägliche Nachrichten)\\b"
+      "skip": "^(Daily News|Tägliche Nachrichten)\\b",
+      "fullText": true
     },
     {
       "id": "bayern",
@@ -44,7 +45,8 @@
       "name": "Bayerische Staatsregierung",
       "url": "https://www.bayern.de/feed/",
       "lang": "de",
-      "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
+      "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet",
+      "fullText": true
     },
     {
       "id": "lra",
@@ -101,6 +103,25 @@
       "url": "https://lawinenwarndienst.bayern.de/feed/",
       "lang": "de",
       "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
+    },
+    {
+      "id": "polizei-bayern",
+      "tab": "polizei",
+      "type": "polizei",
+      "name": "Polizei Bayern (Präsidium Oberbayern Süd)",
+      "url": "https://www.polizei.bayern.de/aktuelles/pressemitteilungen/index.html",
+      "lang": "de",
+      "license": "Pressemitteilungen der Polizei, Auswertung mit Quellenangabe; robots.txt sperrt nur /mam/ (PDF-Ablage) und Fahndungen"
+    },
+    {
+      "id": "bundespolizei",
+      "tab": "polizei",
+      "type": "rss",
+      "name": "Bundespolizeidirektion München (presseportal)",
+      "url": "https://www.presseportal.de/rss/dienststelle_64017.rss2",
+      "lang": "de",
+      "placesOnly": true,
+      "license": "Pressemitteilungen über news aktuell / presseportal.de, zur Veröffentlichung freigegeben, Quelle: Bundespolizei"
     }
   ],
   "excluded": [
@@ -121,10 +142,6 @@
       "reason": "Der Feed funktioniert, es sind aber keine Nutzungsbedingungen für die Weiterverwendung zu finden."
     },
     {
-      "name": "Polizei Bayern",
-      "reason": "Die robots.txt verbietet das automatische Abrufen der Pressemitteilungen."
-    },
-    {
       "name": "Gemeinden (Berchtesgaden, Bischofswiesen, Schönau a. Königssee, Ramsau, Marktschellenberg, Bad Reichenhall, Freilassing)",
       "reason": "Keine maschinenlesbaren Meldungen (nur Tourismusseiten, JavaScript-Seiten oder PDFs) bzw. Weiterverwendung nur mit Zustimmung."
     },
@@ -132,5 +149,34 @@
       "name": "Lawinenlagebericht (Gefahrenstufen)",
       "reason": "Keine offene Datenadresse für Bayern gefunden; die Meldungen des Lawinenwarndienstes sind enthalten."
     }
-  ]
+  ],
+  "places": "(Berchtesgaden(?!er)|Sch(ö|oe)nau|K(ö|oe)nigs+ee|Ramsau|Marktschellenberg|Bischofswiesen|Jenner|Watzmann|Ro(ß|ss)feld|Obersalzberg|Kehlstein|Hintersee|Untersberg|Stangga(ß|ss)|Loipl|Wimbachklamm|Hochkalter|Scharitzkehl|Ettenberg)",
+  "webcamSearch": "berchtesgaden|jenner|k(ö|oe)nigs+ee|watzmann|untersberg|kehlstein|obersalzberg|predigtstuhl|ramsau|hintersee|rossfeld|ro(ß|ss)feld|funtensee|hochkalter|reichenhall|bischofswiesen|sch(ö|oe)nau|marktschellenberg|lattengebirge|hochstaufen|lindenhof",
+  "webcams": [
+    {
+      "name": "Jenner Süd",
+      "id": "jenner-sued"
+    },
+    {
+      "name": "Jenner Ost",
+      "id": "jenner-ost"
+    },
+    {
+      "name": "Funtensee",
+      "id": "funtensee"
+    },
+    {
+      "name": "Funtenseetauern",
+      "id": "funtenseetauern"
+    },
+    {
+      "name": "Ramsau",
+      "id": "hotel-lindenhof"
+    },
+    {
+      "name": "Hochstaufen / Bad Reichenhall",
+      "id": "hochstaufen"
+    }
+  ],
+  "webcamLicense": "Bilder von foto-webcam.eu, direkt von dort geladen; Rechte bei den jeweiligen Kamerabetreibern"
 }

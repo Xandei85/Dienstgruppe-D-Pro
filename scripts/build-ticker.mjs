@@ -108,7 +108,8 @@ async function fetchWikipedia(src) {
     const { document } = parseHTML(html);
     const body = document.querySelector(".current-events-content") || document.querySelector(".mw-parser-output");
     if (!body) continue;
-    const date = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12)).toISOString();
+    // Wikipedia nennt nur den Tag: Mittag des Tages, aber nie später als jetzt
+    const date = new Date(Math.min(NOW, Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 12))).toISOString();
     for (const li of body.querySelectorAll("li")) {
       if (li.querySelector("ul")) continue; // nur unterste Einträge = einzelne Meldungen
       const cites = [...li.querySelectorAll("a.external")].map((a) => ({ name: a.textContent.replace(/[()]/g, "").trim(), url: a.getAttribute("href"), domain: domainOf(a.getAttribute("href")) })).filter((c) => c.domain);

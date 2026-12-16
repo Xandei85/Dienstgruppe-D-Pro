@@ -120,7 +120,7 @@ function openReader(t, i) {
   if (!s) return closeReader(false);
   const paras = paragraphsOf(s);
   const img = s.image && safeUrl(s.image.src);
-  const credit = img ? `Foto: ${esc(s.image.author)} · <a href="${esc(safeUrl(s.image.licenseUrl) || safeUrl(s.image.page))}" target="_blank" rel="noopener">${esc(s.image.license)}</a> · <a href="${esc(safeUrl(s.image.page))}" target="_blank" rel="noopener">Wikimedia Commons</a>${s.background ? ` · Symbolbild: ${esc(s.background.title)}` : ""}` : "";
+  const credit = img ? `Foto: ${s.image.author && s.image.author !== "unbekannt" ? esc(s.image.author) + " · " : ""}<a href="${esc(safeUrl(s.image.licenseUrl) || safeUrl(s.image.page))}" target="_blank" rel="noopener">${esc(s.image.license)}</a> · <a href="${esc(safeUrl(s.image.page))}" target="_blank" rel="noopener">Wikimedia Commons</a>${s.background ? ` · Symbolbild: ${esc(s.background.title)}` : ""}` : "";
   const others = (data.tabs[t] || []).map((o, k) => ({ o, k })).filter(({ k }) => k !== i).slice(0, 5);
   $("#reader").innerHTML = `
     <div class="rBar">

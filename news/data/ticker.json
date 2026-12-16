@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16T18:38:09.199Z",
+ "generated": "2026-12-16T18:43:30.380Z",
  "intervalMinutes": 15,
  "ai": {
-  "enabled": false,
+  "enabled": true,
   "model": "claude-haiku-5-5"
  },
  "tabs": {
@@ -38,6 +38,30 @@
      {
       "name": "Reuters",
       "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/"
+     }
+    ]
+   },
+   {
+    "id": "edc5d721309e",
+    "headline": "US-Staatsanwaltschaft erhebt erneut Anklage gegen Schauspieler Timothy Busfield",
+    "sentences": [
+     "Die US-Staatsanwaltschaft hat laut BBC News die Anklage wegen sexuellen Kindesmissbrauchs gegen den Schauspieler Timothy Busfield erneut eingereicht.",
+     "Die Vorwürfe stammen von jungen Darstellern, mit denen Busfield an der Serie The Cleaning Lady gearbeitet hat.",
+     "Busfield weist die Vorwürfe zurück und bestreitet jegliches Fehlverhalten."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:43:30.380Z",
+    "time": "2026-12-16T18:10:29.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -229,31 +253,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
      }
     ]
-   },
-   {
-    "id": "9e0a8d008f7a",
-    "headline": "Minister Knoll startet in Günzburg Kino-Tour mit Schulklassen",
-    "sentences": [
-     "Laut Bayerischer Staatsregierung hat Jugend- und Demokratieminister Manuel Knoll in Günzburg den Science-Fiction-Film „Dune: Part Three“ zusammen mit drei neunten Klassen gesehen.",
-     "Der Besuch bildete den Auftakt einer Kino-Tour durch Bayern.",
-     "Den Angaben zufolge soll der Film ab dem 17. Dezember auch regulär in den Kinos laufen.",
-     "Die Staatsregierung kündigte zudem ein Video an, in dem erklärt wird, welcher Zusammenhang zwischen dem Film und Demokratiebildung besteht."
-    ],
-    "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
-    "time": "2026-12-16T14:14:46.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Bayerische Staatsregierung",
-      "url": "http://www.bayern.de/kino-tour-bayern/"
-     }
-    ]
    }
   ],
   "bgl": [
@@ -332,10 +331,15 @@
    },
    {
     "id": "1edaca7a180d",
-    "headline": "\"Berge lesen\": Auftakt der Winter-Vortragsreihe am 11. Dezember",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Geologe Thomas Hornung eröffnet Winter-Vortragsreihe im Nationalpark Berchtesgaden",
+    "sentences": [
+     "Laut Nationalpark Berchtesgaden startet die Winter-Vortragsreihe mit einem Abend über die Erdgeschichte der Berchtesgadener Berge.",
+     "Der Geologe und Buchautor Dr. Thomas Hornung soll am 11. Dezember im Nationalparkzentrum Haus der Berge in Berchtesgaden sprechen, Beginn ist abends um sieben.",
+     "Der Vortrag mit dem Titel „Berge lesen“ behandelt laut Mitteilung rund 250 Millionen Jahre Erdgeschichte, die sich in Tälern, Wäldern und auf den Gipfeln abzeichnet.",
+     "Die Veranstaltung ist Teil des alpenweiten Festivals „Berge lesen“ der Alpenkonvention und ist kostenlos."
+    ],
+    "ai": true,
+    "aiAt": "2026-12-16T18:43:30.380Z",
     "time": "2026-12-07T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -450,8 +454,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 28,
-   "ms": 184,
+   "count": 26,
+   "ms": 4485,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -460,7 +464,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 213,
+   "ms": 856,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -468,8 +472,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "The operation was aborted due to timeout",
-   "ms": 23007,
+   "error": "HTTP 429",
+   "ms": 19754,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -478,7 +482,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 552,
+   "ms": 735,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -487,7 +491,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 791,
+   "ms": 2347,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -496,7 +500,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3917,
+   "ms": 4548,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -505,7 +509,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 3761,
+   "ms": 4651,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -514,7 +518,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 1351,
+   "ms": 1935,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -523,7 +527,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 1577,
+   "ms": 2387,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   }
  ],
@@ -558,9 +562,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 21,
-  "input": 32442,
-  "output": 9724,
-  "usd": 0.008
+  "calls": 29,
+  "input": 48959,
+  "output": 13491,
+  "usd": 0.012
  }
 }

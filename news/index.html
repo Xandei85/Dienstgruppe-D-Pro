@@ -20,6 +20,7 @@
     <div class="mastTop">
       <span id="today" class="date"></span>
       <div class="mastActions">
+        <button class="icon" id="briefingBtn" title="Morgen-Briefing" aria-label="Morgen-Briefing">☕</button>
         <button class="icon" id="refreshBtn" title="Aktualisieren" aria-label="Aktualisieren">↻</button>
         <button class="icon" id="themeBtn" title="Hell/Dunkel" aria-label="Hell/Dunkel">◐</button>
         <button class="icon" id="settingsBtn" title="Einstellungen" aria-label="Einstellungen">⚙</button>
@@ -34,6 +35,8 @@
     <nav class="sections" role="tablist">
       <button data-tab="lokal" class="on">Berchtesgaden</button>
       <button data-tab="polizei">Polizei</button>
+      <button data-tab="berge">Berge</button>
+      <button data-tab="sport">Sport</button>
       <button data-tab="welt">Welt</button>
       <button data-tab="technik">Technik</button>
       <button data-tab="gemerkt">Gemerkt</button>
@@ -81,6 +84,14 @@
       <h3>Darstellung</h3>
       <label class="toggle"><input type="checkbox" id="showImages" /> Bilder anzeigen</label>
       <label class="toggle"><input type="checkbox" id="openInReader" /> Artikel im Lesemodus öffnen (ohne Werbung)</label>
+
+      <h3>Eigene Webcams</h3>
+      <p class="hint">Bild-Adressen von Webcams (eine pro Zeile, Format: <code>Name | https://…/bild.jpg</code>). Sie erscheinen im Reiter „Berge“ und werden alle 10 Minuten neu geladen.</p>
+      <textarea id="camInput" rows="3" placeholder="Watzmann | https://…/current.jpg"></textarea>
+
+      <h3>Push-Nachrichten</h3>
+      <p class="hint">Morgens um ca. 6:20 Uhr ein Briefing aufs Handy/den Mac – und sofort eine Meldung, wenn die Polizei etwas aus deinen Radar-Orten meldet.</p>
+      <div id="pushBox"></div>
 
       <h3>Als App installieren</h3>
       <p class="hint"><b>Mac (Safari):</b> Ablage → „Zum Dock hinzufügen…“. <b>iPhone/iPad:</b> Teilen → „Zum Home-Bildschirm“.</p>

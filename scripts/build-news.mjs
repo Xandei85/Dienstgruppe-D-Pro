@@ -105,7 +105,29 @@ items = items.filter((i) => {
 items.sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 await checkPaid(items);
 
+// Morgen-Briefing: Wetter + wichtigste Meldungen je Bereich (für App und Push)
+const POLICE_RE = new RegExp(cfg.policeKeywords, "i");
+const isPolice = (i) => i.cat === "polizei" || (i.cat === "lokal" && POLICE_RE.test(i.title + " " + i.summary));
+const since = Date.now() - 24 * 3600e3;
+const recent = items.filter((i) => !i.date || Date.parse(i.date) > since);
+const pick = (fn, n) => recent.filter(fn).slice(0, n).map(({ title, link, source, paid }) => ({ title, link, source, paid }));
+let weather = null;
+try {
+  const w = JSON.parse(await get("https://api.open-meteo.com/v1/forecast?latitude=47.6303&longitude=13.0013&daily=weather_code,temperature_2m_max,temperature_2m_min,snowfall_sum,precipitation_probability_max&timezone=Europe%2FBerlin&forecast_days=1"));
+  weather = { code: w.daily.weather_code[0], max: w.daily.temperature_2m_max[0], min: w.daily.temperature_2m_min[0], snow: w.daily.snowfall_sum[0], rain: w.daily.precipitation_probability_max[0] };
+} catch {}
+const briefing = {
+  weather,
+  lokal: pick((i) => i.cat === "lokal" && !isPolice(i), 4),
+  polizei: pick(isPolice, 4),
+  welt: pick((i) => i.feed === "tagesschau", 5),
+  technik: pick((i) => i.cat === "technik", 3),
+  sport: pick((i) => i.cat === "sport", 3),
+};
+
 await mkdir(dirname(OUT), { recursive: true });
-await writeFile(OUT, JSON.stringify({ generated: new Date().toISOString(), status, items }, null, 0));
+const out = { generated: new Date().toISOString(), status, briefing, items };
+if (process.env.VAPID_PUBLIC_KEY) out.vapidPublicKey = process.env.VAPID_PUBLIC_KEY;
+await writeFile(OUT, JSON.stringify(out, null, 0));
 console.log("Feeds:", status);
 console.log("Artikel gesamt:", items.length, "– davon Bezahlartikel:", items.filter((i) => i.paid).length);

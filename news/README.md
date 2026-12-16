@@ -2,7 +2,8 @@
 
 Persönliche Nachrichten-App im Zeitungsstil, ohne Werbung und ohne Tracking.
 
-**Reiter:** Berchtesgaden (Aufmacher + Polizeiticker + Wetter + Service) · Polizei · Welt · Technik · Gemerkt
+**Reiter:** Berchtesgaden (Aufmacher + Polizeiticker + Wetter + Service) · Polizei · Berge · Sport · Welt · Technik · Gemerkt
+**☕ Briefing:** Das Wichtigste der letzten 24 Stunden auf einer Seite.
 
 ## Funktionen
 - Lokale Nachrichten aus dem Berchtesgadener Land zuerst (bgl24 + Google-News-Suche)
@@ -14,6 +15,11 @@ Persönliche Nachrichten-App im Zeitungsstil, ohne Werbung und ohne Tracking.
 - Bezahlartikel werden als **ABO** markiert (und lassen sich ausblenden)
 - Merken, Gelesen-Markierung, „Neu seit letztem Besuch“, Suche, Dunkelmodus, Quellen an/aus
 - Offline: letzte Ausgabe bleibt verfügbar
+- **Berge:** Bergwetter für Berchtesgaden, Königssee, Jenner, Kehlstein, Watzmannhaus, Predigtstuhl
+  (Temperatur, gefühlt, Wind/Böen, Schneehöhe, Neuschnee, Nullgradgrenze, Sonnenauf-/-untergang),
+  eigene Webcams (Bildadressen in den Einstellungen) und Links zur Sicherheit am Berg
+- **Sport:** Vereine aus dem Landkreis, Wintersport am Königssee und in der Region
+- **Push-Nachrichten:** Morgen-Briefing (ca. 6:20 Uhr) und sofortiger Polizei-Alarm für die Radar-Orte
 
 ## So kommen die Nachrichten in die App
 Eine GitHub Action (`.github/workflows/news.yml`) holt alle 20 Minuten die Feeds aus
@@ -31,3 +37,16 @@ Quellen ändern: einfach `news/feeds.json` bearbeiten.
 ## Als App installieren
 - **Mac (Safari 17+):** Seite öffnen → Menü *Ablage* → *Zum Dock hinzufügen…*
 - **iPhone/iPad:** Safari → Teilen → *Zum Home-Bildschirm*
+
+## Push-Nachrichten einrichten (einmalig, ca. 3 Minuten)
+1. App öffnen (iPhone: vorher „Zum Home-Bildschirm“ und von dort starten) → ⚙ → **Push einrichten**.
+2. Die App erzeugt dein eigenes Schlüsselpaar und zeigt drei Werte an. Auf GitHub unter
+   *Settings → Secrets and variables → Actions → New repository secret* anlegen:
+   `VAPID_PUBLIC_KEY`, `VAPID_PRIVATE_KEY`, `PUSH_SUBSCRIPTIONS`.
+3. Actions → „Nachrichten aktualisieren“ einmal starten. Danach können weitere Geräte im
+   gleichen Menü „Push einrichten“ – sie nutzen automatisch denselben Schlüssel.
+   Ihren Geräte-Code einfach als neue Zeile zu `PUSH_SUBSCRIPTIONS` hinzufügen.
+4. Testen: Actions → „Morgen-Briefing senden“ → *Run workflow*.
+
+Optional: unter *Variables* eine Variable `PUSH_RADAR` (z. B. `Schönau, Ramsau, Bischofswiesen`)
+anlegen – nur Polizeimeldungen aus diesen Orten lösen einen Alarm aus.

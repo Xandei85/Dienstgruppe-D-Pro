@@ -122,3 +122,35 @@ textarea { width: 100%; font: inherit; padding: 8px; border: 1px solid var(--lin
 .sourceList .toggle small { color: var(--muted); }
 .settingsFoot { display: flex; justify-content: space-between; margin-top: 22px; gap: 10px; }
 #refreshBtn.spin { animation: spin 1s linear infinite; }
+
+/* ---------- Briefing ---------- */
+.briefPage { max-width: 760px; margin: 0 auto; }
+.bTitle { font-family: var(--serif); font-size: clamp(26px, 3.4vw, 38px); line-height: 1.15; margin: 6px 0 10px; }
+.bWeather { font-family: var(--serif); font-size: 19px; margin: 0 0 18px; }
+.bBlock { margin-bottom: 22px; }
+.bBlock h4 { font-family: var(--serif); font-size: 19px; margin: 0 0 4px; padding-bottom: 4px; border-bottom: 2px solid var(--ink); }
+
+/* ---------- Berge ---------- */
+.peaks { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+.peak { background: var(--paper); border: 1px solid var(--line); padding: 14px; }
+.pName { font-family: var(--serif); font-size: 18px; font-weight: 700; }
+.pName small { font-family: var(--sans); font-size: 12px; font-weight: 400; color: var(--muted); }
+.pNow { display: flex; align-items: center; gap: 10px; margin: 4px 0; }
+.pIcon { font-size: 30px; }
+.pT { font-family: var(--serif); font-size: 34px; font-weight: 700; }
+.peak .hint { margin: 0; }
+.cams { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin-bottom: 14px; }
+.cam { margin: 0; background: var(--paper); border: 1px solid var(--line); }
+.cam img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: var(--line); }
+.cam figcaption { padding: 6px 10px; font-size: 14px; font-weight: 600; }
+.cam.broken img { display: none; }
+.cam.broken figcaption::after { content: " – Bild nicht erreichbar"; font-weight: 400; color: var(--muted); }
+.camLinks { margin-top: 6px; }
+
+/* ---------- Push-Einrichtung ---------- */
+#pushBox .ghost, #pushBox .primary { margin: 0 6px 6px 0; }
+.pushSetup { margin-top: 10px; }
+.secret { margin: 8px 0; }
+.secret b { display: block; font-size: 12px; font-family: ui-monospace, Menlo, monospace; }
+.secret textarea { font: 12px ui-monospace, Menlo, monospace; word-break: break-all; }
+.secret .copyBtn { margin-top: 4px; }

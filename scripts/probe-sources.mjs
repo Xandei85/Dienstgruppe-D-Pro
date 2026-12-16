@@ -5,8 +5,8 @@ import { writeFile, mkdir } from "node:fs/promises";
 const UA = "Mozilla/5.0 (compatible; WatzmannPost/2.0; news ticker; +https://github.com/Xandei85/Dienstgruppe-D-Pro)";
 const T = (url, kind, note = "") => ({ url, kind, note });
 
-const ROUND = process.env.PROBE_ROUND || "2";
-const targets = {
+const ROUND = process.env.PROBE_ROUND || "3";
+const targets2 = {
   gdelt: [T("https://api.gdeltproject.org/api/v2/doc/doc?query=sourcelang:german&mode=ArtList&format=json&maxrecords=5&timespan=2h&sort=hybridrel", "data"),
           T("https://api.gdeltproject.org/api/v2/doc/doc?query=%28ukraine%29&mode=ArtList&format=json&maxrecords=5&timespan=3h", "data"),
           T("https://www.gdeltproject.org/about.html", "terms")],
@@ -30,6 +30,33 @@ const targets = {
   lawinen: [T("https://lawinenwarndienst.bayern.de/feed/", "data"), T("https://lawinen-warnung.eu/bulletin/DE-BY/latest", "page"),
             T("https://static.lawinen-warnung.eu/bulletins/latest/DE-BY.json", "data"), T("https://lawinen-warnung.eu/", "page")],
 };
+const G = "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist&format=json&maxrecords=75&timespan=6h&sort=datedesc&query=";
+const targets3 = {
+  gdelt: [T(G + encodeURIComponent("sourcelang:german (regierung OR krieg OR wahl OR anschlag)"), "data"),
+          T(G + encodeURIComponent("sourcelang:english (government OR war OR election OR attack)"), "data"),
+          T(G + encodeURIComponent("sourcelang:german (regierung OR krieg OR wahl OR anschlag)"), "data")],
+  lra: [T("https://www.lra-bgl.de/", "discover"), T("https://www.lra-bgl.de/aktuelles1/details/news/kunsteisbahn-am-koenigssee-wiedereroeffnet/", "text")],
+  nationalpark: [T("https://www.nationalpark-berchtesgaden.bayern.de/", "discover"),
+                 T("https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26", "text"),
+                 T("https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/index.htm", "text")],
+  bundesregierung: [T("https://www.bundesregierung.de/breg-de/impressum", "text")],
+  bayern: [T("https://www.bayern.de/presse/pressemitteilungen/", "page"), T("https://www.bayern.de/feed/", "data")],
+  schoenau1: [T("https://www.gemeinde-schoenau.de/feed/", "data"), T("https://www.gemeinde-schoenau.de/", "discover")],
+  schoenau2: [T("https://www.schoenau-koenigssee.com/aktuelles/aktuelles", "text"), T("https://www.schoenau-koenigssee.com/", "discover")],
+  freilassing: [T("https://www.freilassing.de/pressemitteilungen/", "text"), T("https://www.freilassing.de/wp-json/wp/v2/posts?per_page=3", "data"), T("https://www.freilassing.de/", "discover")],
+  badreichenhall: [T("https://www.bad-reichenhall.de/", "discover"), T("https://www.bad-reichenhall.de/aktuelles", "text")],
+  marktschellenberg: [T("https://www.marktschellenberg.de/startseite", "discover"), T("https://www.marktschellenberg.de/startseite", "text")],
+  berchtesgaden: [T("https://www.berchtesgaden.de/", "discover")],
+  lawinen: [T("https://lawinenwarndienst.bayern.de/", "discover"),
+            T("https://static.lawinen-warnung.eu/bulletins/latest/DE-BY_de_CAAMLv6.json", "data"),
+            T("https://static.lawinen-warnung.eu/bulletins/latest/DE-BY_de.json", "data"),
+            T("https://lawinen-warnung.eu/bulletin/latest?headless=1&province=DE-BY", "scripts")],
+  bbc: [T("https://feeds.bbci.co.uk/news/world/rss.xml", "data"), T("https://feeds.bbci.co.uk/news/rss.xml", "data")],
+  eu: [T("https://ec.europa.eu/commission/presscorner/api/rss?language=de", "data")],
+  dwd: [T("https://api.brightsky.dev/alerts?warn_cell_id=809172116", "data")],
+};
+const targets = ROUND === "3" ? targets3 : targets2;
+const LEGAL_RE = /impressum|nutzungsbeding|rechtliche|rechtshinweis|copyright|lizenz|terms/i;
 
 const TERMS_RE = /(unrestricted|without fee|redistribut|citation|cite|pressemitteilung|rss|feed|nutzung|nutzungsbedingung|nicht[- ]?kommerziell|non-commercial|privat|vervielf|verbreit|urheber|copyright|licen[cs]e|lizenz|reuse|weiterverwend|quellenangabe|attribution|credit|geonutzv|datenlizenz|cc[- ]by|creative commons|frei verwend|abdruck|honorarfrei)/i;
 
@@ -89,6 +116,14 @@ for (const [name, list] of Object.entries(targets)) {
     const entry = { url: t.url, kind: t.kind, status: r.status, error: r.error, finalUrl: r.finalUrl !== t.url ? r.finalUrl : undefined, type: r.type, bytes: r.bytes, ms: r.ms };
     if (t.kind === "data") Object.assign(entry, sample(r));
     if (t.kind === "page" && r.body) entry.links = feedLinks(r.body, r.finalUrl || t.url);
+    if (t.kind === "text" && r.body) entry.text = text(r.body).filter((l) => l.length > 25).slice(0, 80).map((l) => l.slice(0, 400));
+    if (t.kind === "scripts" && r.body) entry.scripts = [...r.body.matchAll(/(?:src|href)=["']([^"']+\.(?:js|json)[^"']*)["']/g)].map((m) => m[1]).slice(0, 20);
+    if (t.kind === "discover" && r.body) {
+      const legal = [...new Set([...r.body.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]{0,80}?)<\/a>/gi)].filter((m) => LEGAL_RE.test(m[1] + m[2])).map((m) => { try { return new URL(m[1], r.finalUrl || t.url).href; } catch { return null; } }).filter(Boolean))].slice(0, 3);
+      entry.links = feedLinks(r.body, r.finalUrl || t.url);
+      entry.legal = [];
+      for (const u of legal) { const lr = await fetchOne(u); entry.legal.push({ url: u, status: lr.status, excerpts: lr.body ? text(lr.body).filter((l) => l.length > 30 && TERMS_RE.test(l)).slice(0, 25).map((l) => l.slice(0, 700)) : [] }); }
+    }
     if (t.kind === "terms" && r.body) entry.termsExcerpts = text(r.body).filter((l) => l.length > 30 && TERMS_RE.test(l)).slice(0, 40).map((l) => l.slice(0, 900));
     entry.robots = await robots(t.url);
     result.sources[name].push(entry);

@@ -20,7 +20,7 @@
   <header class="masthead">
     <div class="mastTop">
       <span id="today"></span>
-      <span id="updated" aria-live="polite"></span>
+      <span class="mtRight"><a href="#webcams" id="wxMini" class="wxMini"></a><span id="updated" aria-live="polite"></span></span>
     </div>
     <div class="mastBrand">
       <a href="#welt" class="logo" aria-label="Watzmann-Ticker, Startseite">
@@ -34,16 +34,21 @@
   <nav class="nav" aria-label="Rubriken">
     <div class="navInner">
       <div class="tabs" role="tablist">
+        <a role="tab" href="#top" data-tab="top" class="tabTop">Schlagzeilen</a>
         <a role="tab" href="#welt" data-tab="welt">Welt</a>
         <a role="tab" href="#bgl" data-tab="bgl">Berchtesgaden</a>
         <a role="tab" href="#polizei" data-tab="polizei">Polizei</a>
         <a role="tab" href="#webcams" data-tab="webcams">Webcams</a>
       </div>
-      <button class="reload" id="reload" aria-label="Neu laden" title="Neu laden">
+      <a class="iconBtn" href="#suche" id="searchBtn" aria-label="Suche" title="Suche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
+      <a class="iconBtn" href="#merkliste" aria-label="Merkliste" title="Merkliste"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><b class="dot" id="bmCount" hidden></b></a>
+      <a class="iconBtn" href="#einstellungen" aria-label="Einstellungen" title="Einstellungen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a>
+      <button class="reload iconBtn" id="reload" aria-label="Neu laden" title="Neu laden">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>
       </button>
     </div>
   </nav>
+  <div class="ticker" id="ticker" hidden><span class="tkLabel">Aktuell</span><div class="tkTrack"><div class="tkMove" id="tkMove"></div></div></div>
 
   <main class="wrap" id="main"></main>
   <footer class="foot wrap" id="foot"></footer>

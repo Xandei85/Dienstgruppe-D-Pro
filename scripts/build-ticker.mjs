@@ -21,7 +21,7 @@ const UA = "WatzmannTicker/1.0 (privater Nachrichtenticker; +https://github.com/
 const NOW = Date.now();
 const HOUR = 3600e3;
 const MODEL = cfg.model || "claude-haiku-5-5";
-const MAX_GENERATIONS = 16; // Obergrenze je Lauf (Kostenbremse)
+const MAX_GENERATIONS = 26; // Obergrenze je Lauf (Kostenbremse)
 const REGEN_MIN_AGE = 60 * 60e3; // Text frühestens nach 60 Min. neu erzeugen, außer es kommt eine neue Quelle dazu
 const CLUSTER_EVERY = 30 * 60e3; // KI-Zusammenfassung gleicher Ereignisse höchstens alle 30 Min.
 let generated = 0; // Zahl der KI-Aufrufe in diesem Lauf (wird in ask() hochgezählt)
@@ -86,6 +86,7 @@ const decode = (s = "") => s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1").replac
 const strip = (s) => decode(decode(s || "")).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
 const tag = (xml, name) => (xml.match(new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)</${name}>`, "i")) || [])[1] || "";
 const iso = (d) => { const t = Date.parse(d); return Number.isFinite(t) ? new Date(t).toISOString() : null; };
+const pathOf = (url) => { try { return new URL(url).pathname; } catch { return ""; } };
 const domainOf = (url) => { try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; } };
 const fmt = (d) => new Date(d).toLocaleString("de-DE", { timeZone: "Europe/Berlin", dateStyle: "medium", timeStyle: "short" });
 const item = (src, o) => ({ id: hash(o.url + "|" + o.title), src: src.id, tab: src.tab, publisher: src.name, domain: domainOf(o.url), lang: src.lang, text: "", cites: [], ...o });
@@ -335,7 +336,10 @@ for (const i of all) {
   items.push(i);
 }
 const ageH = (i) => (NOW - Date.parse(i.date)) / HOUR;
+const PAYWALL = new RegExp(cfg.paywallPattern || "(^|[/\\-_.])(plus|premium|abo|paid|paywall|subscriber)([/\\-_.]|$)", "i");
 const welt = items.filter((i) => i.tab === "welt" && ageH(i) < 36 && ageH(i) > -2);
+// Schlagzeilen: frischeste Weltnachrichten (12 Std.), eigene Quellen + Welt-Quellen, ohne Bezahl-Artikel
+const top = items.filter((i) => (i.tab === "top" || (i.tab === "welt" && !i.viaGdelt)) && ageH(i) < 12 && ageH(i) > -2 && !PAYWALL.test(pathOf(i.url)) && !/\b(plus|premium|abo)\b\s*[:|]|\+\s*$|^\s*\+|BILDplus|SPIEGEL\+|F\+|Z\+|SZ Plus/i.test(i.title));
 const bgl = items.filter((i) => i.tab === "bgl" && (i.warning || (ageH(i) < 24 * 21 && ageH(i) > -2)));
 for (const i of items.filter((i) => i.tab === "polizei")) { const { tok, ...rest } = i; cache.police[i.id] = rest; }
 for (const [k, v] of Object.entries(cache.police)) if (NOW - Date.parse(v.date) > 30 * 24 * HOUR) delete cache.police[k];
@@ -387,11 +391,12 @@ async function ask(system, user, outSchema, maxTokens = 3000) {
   return JSON.parse(txt);
 }
 
-async function clusterWorld(groups) {
-  const state = cache.cluster;
-  const byId = new Map(welt.map((i) => [i.id, i]));
+async function clusterWorld(groups, pool = welt, key = "cluster", focus = "weltweit bedeutendsten") {
+  cache[key] ||= { at: 0, events: [] };
+  const state = cache[key];
+  const byId = new Map(pool.map((i) => [i.id, i]));
   const known = new Set(state.events.flatMap((e) => e.ids));
-  const fresh = welt.filter((i) => !known.has(i.id)).length;
+  const fresh = pool.filter((i) => !known.has(i.id)).length;
   const due = client && groups.length > 1 && (NOW - state.at >= CLUSTER_EVERY || !state.events.length) && fresh > 0;
   if (due) {
     const cand = groups.map((g, k) => ({ g, k, score: independent(g.items) * 2 - ageH(g.items[0]) / 6 })).sort((a, b) => b.score - a.score).slice(0, 140);
@@ -400,8 +405,8 @@ async function clusterWorld(groups) {
       const r = await ask(
         "Du ordnest Nachrichtenmeldungen. Jede Zeile ist eine Gruppe: Kennung | Quellen | Überschrift (Deutsch oder Englisch). " +
         "Fasse Gruppen zusammen, die dasselbe konkrete Ereignis betreffen (auch über Sprachen hinweg). " +
-        "Wähle dann die bis zu 20 weltweit bedeutendsten Ereignisse aus und bewerte ihre Tragweite mit importance von 1 (gering) bis 10 (sehr groß): " +
-        "Menschenleben, Zahl der Betroffenen, internationale Politik, Sicherheit und Wirtschaft zählen viel; Sport, Unterhaltung, Prominente und Regionales wenig. Nutze nur die Zeilen, erfinde nichts.",
+        `Wähle dann die bis zu 20 ${focus} Ereignisse aus und bewerte ihre Tragweite mit importance von 1 (gering) bis 10 (sehr groß): " +
+        "Menschenleben, Zahl der Betroffenen, internationale Politik, Sicherheit und Wirtschaft zählen viel; Sport, Unterhaltung, Prominente und Regionales wenig. Nutze nur die Zeilen, erfinde nichts.`,
         lines,
         schema({ events: { type: "array", items: schema({ groups: { type: "array", items: { type: "string" } }, importance: { type: "integer" } }) } }),
         4000,
@@ -411,13 +416,13 @@ async function clusterWorld(groups) {
         const ids = e.groups.map((x) => groups[Number(String(x).replace(/\D/g, ""))]).filter(Boolean).flatMap((g) => g.items.map((i) => i.id));
         if (ids.length) events.push({ ids: [...new Set(ids)], importance: Math.max(1, Math.min(10, e.importance | 0)) });
       }
-      if (events.length) { cache.cluster = { at: NOW, events }; log(`KI-Zusammenfassung: ${events.length} Ereignisse aus ${cand.length} Gruppen`); }
+      if (events.length) { cache[key] = { at: NOW, events }; log(`KI-Zusammenfassung (${key}): ${events.length} Ereignisse aus ${cand.length} Gruppen`); }
     } catch (e) { log("Ereignis-Zusammenfassung fehlgeschlagen, nutze letzten Stand:", e.message); }
   }
   // Ereignisse aus gespeichertem Stand + neue Meldungen anhängen
   const used = new Set();
   const events = [];
-  for (const e of cache.cluster.events) {
+  for (const e of cache[key].events) {
     const its = e.ids.map((id) => byId.get(id)).filter(Boolean).filter((i) => !used.has(i.id));
     if (!its.length) continue;
     its.forEach((i) => used.add(i.id));
@@ -428,7 +433,7 @@ async function clusterWorld(groups) {
     if (!rest.length) continue;
     const host = events.find((e) => e.items.some((j) => g.items.includes(j)) || rest.some((i) => e.items.some((j) => jaccard(i.tok, j.tok) >= 0.35)));
     rest.forEach((i) => used.add(i.id));
-    if (host) host.items.push(...rest); else events.push({ items: rest, importance: client && cache.cluster.events.length ? 2 : 3 });
+    if (host) host.items.push(...rest); else events.push({ items: rest, importance: client && cache[key].events.length ? 2 : 3 });
   }
   return events;
 }
@@ -440,13 +445,16 @@ const score = (e, perHour) => {
 
 const weltEvents = (await clusterWorld(pregroup(welt))).filter((e) => !e.items.every((i) => i.viaGdelt) || independent(e.items) >= 3);
 const bglEvents = pregroup(bgl).map((g) => ({ items: g.items, importance: Math.max(...g.items.map((i) => i.importance || 4)) }));
+const topEvents = await clusterWorld(pregroup(top), top, "clusterTop", "aktuell wichtigsten und meistbeachteten");
+const topTop = topEvents.map((e) => ({ ...e, score: score(e, 0.6) })).sort((a, b) => b.score - a.score).slice(0, 15);
 const topWelt = weltEvents.map((e) => ({ ...e, score: score(e, 0.15) })).sort((a, b) => b.score - a.score).slice(0, 10);
 const topBgl = bglEvents.map((e) => ({ ...e, score: score(e, 0.8 / 24) })).sort((a, b) => b.score - a.score).slice(0, 10);
 // Polizei: einfach die neuesten Meldungen
 const topPol = pregroup(pol).map((g) => ({ items: g.items, importance: 4 })).sort((a, b) => Date.parse(b.items[0].date) - Date.parse(a.items[0].date)).slice(0, 12);
 
 // ---------------------------------------------------------------- Texte schreiben
-const STORY_V = 2; // Version der Textform (2 = Vorspann + Absätze + Foto-Thema)
+const STORY_V = 2;
+const BOULEVARD = `\nStil für diesen Bereich (Schlagzeilen): wie eine Boulevardzeitung – kurze, packende Überschrift (höchstens 60 Zeichen), knackige kurze Sätze, direkte Sprache. Trotzdem gilt Regel 1 streng: nur belegte Fakten, nichts übertreiben, nichts zuspitzen, was nicht in den Quellen steht, keine Wertungen über Personen.`; // Version der Textform (2 = Vorspann + Absätze + Foto-Thema)
 const CATEGORIES = ["Politik", "Konflikte", "Wirtschaft", "Unglück", "Justiz", "Gesellschaft", "Umwelt", "Wetter", "Natur", "Verkehr", "Gesundheit", "Wissenschaft", "Kultur", "Sport", "Gemeinde", "Polizei"];
 const SYSTEM = `Du schreibst Berichte für ein deutschsprachiges Nachrichtenportal (Handy und Computer).
 Regeln:
@@ -557,23 +565,24 @@ async function writeStory(e, tab) {
   const needs = !old?.ai || old.v !== STORY_V || (old.factsKey !== factsKey && (indep > (old.indep || 0) || NOW - old.aiAt >= REGEN_MIN_AGE));
   if (client && needs && generations < MAX_GENERATIONS) {
     generations++;
-    const perSource = tab === "welt" ? 2500 : 3500;
+    const perSource = tab === "welt" || tab === "top" ? 2500 : 3500;
     const material = its.reduce((n, i) => n + Math.min(perSource, (i.text || "").length), 0);
     const size = headlineOnly ? "nur Vorspann, keine Absätze" : material < 400 ? "1 kurzer Absatz" : material < 1500 ? "2 Absätze" : material < 4000 ? "3 Absätze" : "4 bis 5 Absätze";
     const src = its.map((i, k) => {
       const cites = i.cites.length ? `\nZitierte Medien: ${i.cites.map((c) => c.name).join(", ")}` : "";
       return `[${k + 1}] ${i.publisher} – ${fmt(i.date)}\nÜberschrift: ${i.title}${i.text && i.text !== i.title ? `\nText: ${i.text.slice(0, perSource)}` : ""}${cites}`;
     }).join("\n\n");
-    const user = `Jetzt: ${fmt(NOW)} (deutsche Zeit).\nBereich: ${tab === "welt" ? "Weltnachrichten" : tab === "polizei" ? "Polizeimeldungen Raum Berchtesgaden" : "Berchtesgadener Land"}\n${headlineOnly ? "Achtung: Es liegen nur Überschriften vor.\n" : ""}Umfang: ${size}.\nZahl unabhängiger Quellen: ${indep}\nRubriken: ${CATEGORIES.join(", ")}\n\nQuellen:\n${src}`;
+    const user = `Jetzt: ${fmt(NOW)} (deutsche Zeit).\nBereich: ${tab === "top" ? "Schlagzeilen aus aller Welt" : tab === "welt" ? "Weltnachrichten" : tab === "polizei" ? "Polizeimeldungen Raum Berchtesgaden" : "Berchtesgadener Land"}\n${headlineOnly ? "Achtung: Es liegen nur Überschriften vor.\n" : ""}Umfang: ${size}.\nZahl unabhängiger Quellen: ${indep}\nRubriken: ${CATEGORIES.join(", ")}\n\nQuellen:\n${src}`;
     const out = schema({
       headline: { type: "string" }, teaser: { type: "string" }, paragraphs: { type: "array", items: { type: "string" } },
       contradiction: { type: "boolean" }, category: { type: "string", enum: CATEGORIES }, imageTopic: { type: "string" },
     });
     const all = (r) => [r.teaser || "", ...(r.paragraphs || [])];
     try {
-      let r = await ask(SYSTEM, user, out, 4000);
+      const system = tab === "top" ? SYSTEM + BOULEVARD : SYSTEM;
+      let r = await ask(system, user, out, 4000);
       let copied = copiedPassage(all(r), sourceTexts);
-      if (copied) { r = await ask(SYSTEM, user + `\n\nDein letzter Entwurf enthielt die wörtlich übernommene Passage „${copied}“. Formuliere alles neu und eigenständig.`, out, 4000); copied = copiedPassage(all(r), sourceTexts); }
+      if (copied) { r = await ask(system, user + `\n\nDein letzter Entwurf enthielt die wörtlich übernommene Passage „${copied}“. Formuliere alles neu und eigenständig.`, out, 4000); copied = copiedPassage(all(r), sourceTexts); }
       const teaser = (r.teaser || "").trim();
       const paragraphs = headlineOnly ? [] : (r.paragraphs || []).map((s) => s.trim()).filter(Boolean).slice(0, 6);
       if (copied || !teaser || !r.headline) throw new Error(copied ? "Text zu nah an der Quelle" : "leere Antwort");
@@ -590,7 +599,7 @@ async function writeStory(e, tab) {
   story.indep = story.ai && story.aiAt !== NOW ? old.indep : indep;
   cache.stories[key] = story;
 
-  const fallbackTopic = tab === "welt" ? "" : (its.map((i) => (i.title + " " + i.text).match(PLACES)?.[0]).find(Boolean) || "Berchtesgaden");
+  const fallbackTopic = tab === "welt" || tab === "top" ? "" : (its.map((i) => (i.title + " " + i.text).match(PLACES)?.[0]).find(Boolean) || "Berchtesgaden");
   const topic = await topicInfo(story.imageTopic || (fallbackTopic && fallbackTopic.replace(/^Sch(ö|oe)nau$/i, "Schönau am Königssee").replace(/^K(ö|oe)nigs+ee$/i, "Königssee")));
 
   const links = [];
@@ -605,21 +614,24 @@ async function writeStory(e, tab) {
     ai: story.ai, aiAt: story.ai ? new Date(story.aiAt).toISOString() : null,
     time: its[0].date, dateOnly: !!its[0].dateOnly, sourceCount: indep, singleSource: indep <= 1, contradiction: story.contradiction, headlineOnly,
     warning: its.some((i) => i.warning), sources: links.slice(0, 8),
+    importance: e.importance || 0,
+    breaking: tab === "top" && (e.importance || 0) >= 7 && Math.min(...e.items.map(ageH)) < 1.5,
     image: topic?.image || null,
     background: topic?.text ? { title: topic.title, url: topic.url, text: topic.text } : null,
   };
 }
 
-const stories = { welt: [], bgl: [], polizei: [] };
+const stories = { top: [], welt: [], bgl: [], polizei: [] };
 for (const e of topWelt) stories.welt.push(await writeStory(e, "welt"));
+for (const e of topTop) stories.top.push(await writeStory(e, "top"));
 for (const e of topBgl) stories.bgl.push(await writeStory(e, "bgl"));
 for (const e of topPol) stories.polizei.push(await writeStory(e, "polizei"));
 const webcams = await findWebcams();
-log(`Welt: ${stories.welt.length}, Berchtesgaden: ${stories.bgl.length}, Polizei: ${stories.polizei.length}, Webcams: ${webcams.length}, neue KI-Texte: ${Object.values(stories).flat().filter((x) => x.aiAt && Date.parse(x.aiAt) === NOW).length}`);
+log(`Schlagzeilen: ${stories.top.length}, Welt: ${stories.welt.length}, Berchtesgaden: ${stories.bgl.length}, Polizei: ${stories.polizei.length}, Webcams: ${webcams.length}, neue KI-Texte: ${Object.values(stories).flat().filter((x) => x.aiAt && Date.parse(x.aiAt) === NOW).length}`);
 
 // ---------------------------------------------------------------- Speichern
 // Zwischenspeicher aufräumen (alles, was 3 Tage nicht mehr gebraucht wurde)
-for (const [k, v] of Object.entries(cache.stories)) if (NOW - (v.used || 0) > (v.tab === "welt" ? 3 : 31) * 24 * HOUR) delete cache.stories[k];
+for (const [k, v] of Object.entries(cache.stories)) if (NOW - (v.used || 0) > (v.tab === "welt" || v.tab === "top" ? 3 : 31) * 24 * HOUR) delete cache.stories[k];
 for (const [k, v] of Object.entries(cache.pages)) if (NOW - (v.used || 0) > 14 * 24 * HOUR) delete cache.pages[k];
 for (const [k, v] of Object.entries(cache.firstSeen)) if (NOW - v > 31 * 24 * HOUR) delete cache.firstSeen[k];
 for (const [k, v] of Object.entries(cache.images)) if (NOW - (v.used || 0) > 14 * 24 * HOUR) delete cache.images[k];

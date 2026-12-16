@@ -114,6 +114,33 @@
       "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe",
       "placesOnly": true,
       "readDetails": true
+    },
+    {
+      "id": "bbc-top",
+      "tab": "top",
+      "type": "rss",
+      "name": "BBC News",
+      "url": "https://feeds.bbci.co.uk/news/rss.xml",
+      "lang": "en",
+      "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
+    },
+    {
+      "id": "dw",
+      "tab": "top",
+      "type": "rss",
+      "name": "Deutsche Welle",
+      "url": "https://rss.dw.com/xml/rss-de-top",
+      "lang": "de",
+      "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
+    },
+    {
+      "id": "npr",
+      "tab": "top",
+      "type": "rss",
+      "name": "NPR",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "lang": "en",
+      "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
     }
   ],
   "excluded": [
@@ -144,6 +171,14 @@
     {
       "name": "presseportal.de (Bundespolizei)",
       "reason": "Die robots.txt sperrt Übersichtsseiten und RSS-Feeds für automatische Abrufe."
+    },
+    {
+      "name": "BILD, SPIEGEL, FAZ, Welt, SZ, Zeit",
+      "reason": "Teile hinter Bezahlschranke (BILDplus, SPIEGEL+ usw.) und Nutzungsbedingungen erlauben keine Weiterverwendung. Stattdessen frei zugängliche Quellen; Bezahl-Artikel werden zusätzlich herausgefiltert."
+    },
+    {
+      "name": "The Guardian, Al Jazeera",
+      "reason": "Die robots.txt sperrt den RSS-Feed für automatische Abrufe."
     }
   ],
   "places": "(Berchtesgaden(?!er)|Sch(ö|oe)nau|K(ö|oe)nigs+ee|Ramsau|Marktschellenberg|Bischofswiesen|Jenner|Watzmann|Ro(ß|ss)feld|Obersalzberg|Kehlstein|Hintersee|Untersberg|Stangga(ß|ss)|Loipl|Wimbachklamm|Hochkalter|Scharitzkehl|Ettenberg)",

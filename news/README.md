@@ -1,7 +1,7 @@
 # Watzmann-Ticker
 
 Nachrichten-Ticker mit eigenen Kurzberichten, ohne Werbung und ohne Tracking.
-Vier Reiter: **Welt** (10 wichtigste Ereignisse), **Berchtesgaden** (bis zu 10 Meldungen aus Ort und Landkreis),
+Fünf Reiter: **Schlagzeilen** (neueste Weltnachrichten im Boulevard-Stil, nur frei zugängliche Quellen ohne Abo, mit Eilmeldungen), **Welt** (10 wichtigste Ereignisse), **Berchtesgaden** (bis zu 10 Meldungen aus Ort und Landkreis),
 **Polizei** (Meldungen aus Berchtesgaden, Schönau a. Königssee, Ramsau, Marktschellenberg, Bischofswiesen) und
 **Webcams** (foto-webcam.eu + Bergwetter von Open-Meteo). Jede Meldung öffnet eine Artikelseite mit Vorspann, Absätzen,
 Foto und Hintergrund.
@@ -27,6 +27,12 @@ scripts/build-ticker.mjs  ──►  news/data/ticker.json  ──►  news/app.
 - **Ohne Schlüssel** (oder wenn die KI ablehnt/ausfällt) bleibt der letzte Text stehen bzw. es wird nur die Überschrift gezeigt.
 - **robots.txt** jeder Quelle wird vor dem Abruf geprüft.
 
+## Persönliche Extras (nur im Browser gespeichert)
+
+Laufband mit den neuesten Schlagzeilen, Wetter für Berchtesgaden im Kopf, Suche über alle Reiter (Taste „/“),
+Merkliste (Artikel bleiben offline lesbar), „Neu“-Markierung seit dem letzten Besuch, Vorlesen, Schriftgröße,
+Einstellungen (Startreiter, Reiter ausblenden, Laufband an/aus).
+
 ## Fotos und Hintergrund
 
 Die KI nennt zu jeder Meldung ein passendes Thema (meist den Ort). Dazu holt der Server den Artikel der deutschen
@@ -50,8 +56,8 @@ Die Liste steht in `news/ticker-sources.json` (Name, Adresse, Lizenz). Geprüft 
 | BGL | Nationalpark Berchtesgaden | amtliche Mitteilungen, mit Quellenangabe |
 | BGL | Deutscher Wetterdienst (über Bright Sky) | offene DWD-Daten (GeoNutzV) |
 | BGL | Lawinenwarndienst Bayern (RSS) | Pressemitteilungen frei |
-| Polizei | Polizei Bayern, Pressemitteilungen | robots.txt sperrt nur die PDF-Ablage (/mam/) und Fahndungen; nur Meldungen mit den 5 Orten |
-| Polizei | Bundespolizeidirektion München (presseportal RSS) | zur Veröffentlichung freigegeben; nur Meldungen mit den 5 Orten |
+| Polizei | Polizeipräsidium Oberbayern Süd (RSS) | offizieller Feed, robots.txt erlaubt /rss/; nur Meldungen mit den 5 Orten |
+| Schlagzeilen | BBC, Deutsche Welle, NPR (RSS) | frei zugänglich, Feeds zur nicht-kommerziellen Nutzung mit Quellenangabe; Bezahl-Artikel werden gefiltert |
 
 Nicht eingebaut (Gründe auch in `ticker-sources.json` → `excluded`): t-online, tagesschau.de, UN News,
 Bundesregierung, die Gemeinde-Webseiten und der Lawinenlagebericht.

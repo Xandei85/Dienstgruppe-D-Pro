@@ -36,7 +36,9 @@ cache.cluster ||= { at: 0, events: [] };
 cache.firstSeen ||= {};
 cache.usage ||= {};
 
-const client = process.env.ANTHROPIC_API_KEY ? new Anthropic({ maxRetries: 3, timeout: 90e3 }) : null;
+// Leerzeichen/Zeilenumbrüche entfernen, die beim Einfügen am Handy oft mitkommen
+const API_KEY = (process.env.ANTHROPIC_API_KEY || "").replace(/\s+/g, "");
+let client = API_KEY ? new Anthropic({ apiKey: API_KEY, maxRetries: 3, timeout: 90e3 }) : null;
 log(client ? `KI aktiv (${MODEL})` : "Kein ANTHROPIC_API_KEY gesetzt – Ticker läuft ohne KI-Texte.");
 
 // ---------------------------------------------------------------- Abrufen
@@ -291,12 +293,14 @@ function addUsage(u) {
   e.calls++; e.input += u?.input_tokens || 0; e.output += u?.output_tokens || 0;
 }
 async function ask(system, user, outSchema, maxTokens = 3000) {
+  if (!client) throw new Error("KI nicht verfügbar");
   const res = await client.messages.create({
     model: MODEL, max_tokens: maxTokens, system,
     output_config: { effort: "low", format: { type: "json_schema", schema: outSchema } },
     messages: [{ role: "user", content: user }],
   });
   addUsage(res.usage);
+  generated++;
   if (res.stop_reason === "refusal") throw new Error("Anfrage von der KI abgelehnt");
   if (res.stop_reason === "max_tokens") throw new Error("Antwort zu lang abgebrochen");
   const txt = res.content.filter((b) => b.type === "text").map((b) => b.text).join("");
@@ -380,6 +384,7 @@ function copiedPassage(sentences, sources) {
 }
 
 let generations = 0;
+let generated = 0;
 const usedKeys = new Set();
 async function writeStory(e, tab) {
   const its = [...e.items].sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 8);
@@ -414,6 +419,7 @@ async function writeStory(e, tab) {
       if (copied || !sentences.length || !r.headline) throw new Error(copied ? "Text zu nah an der Quelle" : "leere Antwort");
       Object.assign(story, { headline: r.headline.trim(), sentences, contradiction: !!r.contradiction, ai: true, aiAt: NOW });
     } catch (err) {
+      if (err instanceof Anthropic.AuthenticationError || err instanceof Anthropic.PermissionDeniedError || /header/i.test(err.message)) { log("Schlüssel ungültig – KI für diesen Lauf abgeschaltet:", err.message); client = null; }
       log(`  Text für „${story.headline.slice(0, 50)}“ nicht erzeugt: ${err.message}`);
     }
   }
@@ -437,7 +443,7 @@ async function writeStory(e, tab) {
 const stories = { welt: [], bgl: [] };
 for (const e of topWelt) stories.welt.push(await writeStory(e, "welt"));
 for (const e of topBgl) stories.bgl.push(await writeStory(e, "bgl"));
-log(`Welt: ${stories.welt.length}, Berchtesgaden: ${stories.bgl.length}, neue KI-Texte: ${generations}`);
+log(`Welt: ${stories.welt.length}, Berchtesgaden: ${stories.bgl.length}, neue KI-Texte: ${stories.welt.concat(stories.bgl).filter((x) => x.aiAt && Date.parse(x.aiAt) === NOW).length}`);
 
 // ---------------------------------------------------------------- Speichern
 // Zwischenspeicher aufräumen (alles, was 3 Tage nicht mehr gebraucht wurde)

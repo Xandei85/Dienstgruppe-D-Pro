@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:43:30.380Z",
+ "generated": "2026-12-16T19:13:22.930Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,22 +8,55 @@
  "tabs": {
   "welt": [
    {
-    "id": "ff6dda013bf9",
-    "headline": "Indien: Im Kohlebergwerk Chinakuri in Asansol steigt die Zahl der Toten auf 18",
-    "sentences": [
-     "Rettungskräfte haben laut Wikipedia unter Berufung auf Al Jazeera im Kohlebergwerk Chinakuri in Asansol im Bundesstaat West Bengal zehn weitere Leichen gefunden.",
-     "Damit steigt die Zahl der Todesopfer der Explosion vom Sonntag auf 18.",
-     "Am Vortag hatte Reuters, über Wikipedia wiedergegeben, von sieben geborgenen Leichen und acht Toten berichtet.",
-     "Laut diesem Bericht waren damals noch mehr als 50 Bergleute eingeschlossen und die Rettungsarbeiten liefen weiter.",
-     "Zu möglichen Überlebenden unter den Verschütteten machen die vorliegenden Quellen keine Angaben."
+    "id": "1c327242f147",
+    "headline": "Zwei UN-Blauhelmsoldaten in Südsyrien getötet",
+    "teaser": "Im Süden Syriens sind nach Angaben der Vereinten Nationen zwei nepalesische UN-Friedenssoldaten ums Leben gekommen. Laut Wikipedia wurden zudem 15 weitere verletzt.",
+    "paragraphs": [
+     "Nach Darstellung des israelischen Militärs wurden die Soldaten aus Nepal durch Artilleriefeuer getötet, das versehentlich eine Einrichtung der Vereinten Nationen traf. Der Vorfall ereignete sich laut Berichten nahe dem Hermon-Gebirge. Auch UN-Generalsekretär Guterres äußerte sich zu dem Vorfall."
     ],
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
-    "time": "2026-12-16T12:00:00.000Z",
-    "dateOnly": true,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T18:08:21.000Z",
+    "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/hyej11xez7g"
+     }
+    ],
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "ff6dda013bf9",
+    "headline": "Im Kohlebergwerk Chinakuri in Indien steigt die Zahl der Toten auf 18",
+    "teaser": "Nach einer Explosion in einer Kohlemine im indischen Asansol im Bundesstaat West Bengal sind laut Berichten inzwischen 18 Todesopfer zu beklagen. Rettungskräfte suchen weiter nach Verschütteten.",
+    "paragraphs": [
+     "Nach Angaben von Wikipedia, die sich auf Al Jazeera beruft, haben Rettungskräfte zehn weitere Leichen im Bergwerk Chinakuri gefunden. Damit erhöht sich die Zahl der Todesopfer der Explosion vom Sonntag auf 18.",
+     "Bereits am Vortag hatte Reuters laut Wikipedia gemeldet, dass sieben Leichen geborgen wurden und die Zahl der Toten damals bei acht lag. Zugleich seien mehr als 50 Bergleute noch eingeschlossen gewesen, wobei die Rettungsarbeiten weiterliefen. Die BBC beschreibt die Lage der Angehörigen als quälendes Warten, während Rettungskräfte versuchen, die übrigen Eingeschlossenen zu erreichen."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": true,
     "headlineOnly": false,
     "warning": false,
     "sources": [
@@ -36,23 +69,37 @@
       "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
      },
      {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss"
+     },
+     {
       "name": "Reuters",
       "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/"
      }
-    ]
+    ],
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Swarnadip"
+    },
+    "background": {
+     "title": "Asansol",
+     "url": "https://de.wikipedia.org/wiki/Asansol",
+     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
+    }
    },
    {
-    "id": "edc5d721309e",
-    "headline": "US-Staatsanwaltschaft erhebt erneut Anklage gegen Schauspieler Timothy Busfield",
-    "sentences": [
-     "Die US-Staatsanwaltschaft hat laut BBC News die Anklage wegen sexuellen Kindesmissbrauchs gegen den Schauspieler Timothy Busfield erneut eingereicht.",
-     "Die Vorwürfe stammen von jungen Darstellern, mit denen Busfield an der Serie The Cleaning Lady gearbeitet hat.",
-     "Busfield weist die Vorwürfe zurück und bestreitet jegliches Fehlverhalten."
-    ],
+    "id": "ab8bc0065454",
+    "headline": "Vier Tanker in der Straße von Hormus nach Explosionen gemeldet",
+    "teaser": "Laut den Revolutionsgarden der iranischen Marine sind in der Straße von Hormus vier Tanker nach Explosionen betroffen, nachdem sie offenbar Seeminen getroffen haben.",
+    "paragraphs": [],
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-16T18:43:30.380Z",
-    "time": "2026-12-16T18:10:29.000Z",
-    "dateOnly": false,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T12:00:00.000Z",
+    "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -60,23 +107,123 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr1ewx1n0ejvo?at_medium=RSS&at_campaign=rss"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/5xvref?update=5252207"
      }
-    ]
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+    },
+    "background": {
+     "title": "Straße von Hormus",
+     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
+     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
+    }
    },
    {
-    "id": "1c327242f147",
-    "headline": "Zwei UN-Friedenssoldaten in Südsyrien getötet",
-    "sentences": [
-     "Laut BBC News sind in Südsyrien zwei UN-Friedenssoldaten aus Nepal ums Leben gekommen.",
-     "Nach Angaben des israelischen Militärs traf Artilleriefeuer versehentlich eine UN-Einrichtung.",
-     "UN-Generalsekretär Guterres macht die israelische Seite für den Tod der beiden Soldaten verantwortlich."
+    "id": "bfd2e1a6809b",
+    "headline": "Größter Gefangenenaustausch zwischen Ukraine und Russland in Belarus",
+    "teaser": "In Belarus haben Russland und die Ukraine einen Austausch von Kriegsgefangenen begonnen, der nach Angaben der Quellen der größte seit Kriegsbeginn ist. Laut BBC News nahmen auch die US-Gesandten Kushner und Witkoff daran teil.",
+    "paragraphs": [
+     "Die Angaben zur Zahl der Freigelassenen gehen auseinander. Laut BBC News wurden zwischen Dienstag und Mittwoch mehr als 2.000 Kriegsgefangene getauscht. Ein früherer Bericht desselben Senders sprach dagegen von rund 1.000 Gefangenen, die am Dienstag übergeben wurden, und kündigte weitere Übergaben für die kommenden Tage an.",
+     "Die Wikipedia-Seite zum aktuellen Geschehen nennt Gomel als Ort einer ersten Etappe, bei der 500 Kriegsgefangene übergeben wurden. Insgesamt sind demnach 3.404 Gefangene vorgesehen. Die Quellen widersprechen sich somit bei den Zahlen, und der Austausch dauert noch an."
     ],
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
-    "time": "2026-12-16T18:08:21.000Z",
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T14:22:58.000Z",
     "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+     },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
+     }
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C._%D0%A1%D1%82%D0%B0%D0%B4%D1%8B%D1%91%D0%BD_%D0%A6%D1%8D%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B.JPG/500px-%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C._%D0%A1%D1%82%D0%B0%D0%B4%D1%8B%D1%91%D0%BD_%D0%A6%D1%8D%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C._%D0%A1%D1%82%D0%B0%D0%B4%D1%8B%D1%91%D0%BD_%D0%A6%D1%8D%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Александр Липилин"
+    },
+    "background": {
+     "title": "Homel",
+     "url": "https://de.wikipedia.org/wiki/Homel",
+     "text": "Homel bzw. Gomel ( belarussisch Гомель .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Homel , russisch Гомель Gomel ) ist mit über 530.000 Einwohnern die zweitgrößte Stadt in Belarus . Sie ist der administrative Sitz der Homelskaja Woblasz und des Rajons Homel ."
+    }
+   },
+   {
+    "id": "87d3e82e90cd",
+    "headline": "G20-Gipfel in Miami: Trump sieht Putin für Deal offen, Selenskyj nicht",
+    "teaser": "Beim G20-Gipfel in Miami hat US-Präsident Trump zum Abschluss erklärt, Putin wolle eine Vereinbarung, Selenskyj nicht. Die Ukraine dominierte die Gespräche, Fortschritte bei der KI-Regulierung gab es laut BBC kaum.",
+    "paragraphs": [
+     "Nach Angaben der BBC stand beim zweitägigen Treffen die Ukraine im Mittelpunkt, während sich in der Frage der Regulierung künstlicher Intelligenz kaum etwas bewegte. Bei seiner Pressekonferenz zum Ende des letzten Tages in Florida äußerte sich Trump zu beiden Präsidenten im Ukraine-Konflikt.",
+     "Laut BBC traten bei dem Gipfel Differenzen zwischen den USA und ihren engsten Partnern im Umgang mit Russland deutlich zutage. Die Europäische Kommission teilte mit, Kommissionspräsidentin Ursula von der Leyen habe zwischen dem 13. und 15. Dezember an dem Treffen teilgenommen, das die USA ausgerichtet hatten."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T13:15:44.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2856"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Government of Brazil - Planalto Palace"
+    },
+    "background": {
+     "title": "G20",
+     "url": "https://de.wikipedia.org/wiki/G20",
+     "text": "Die G20 (Abkürzung für Gruppe der Zwanzig ) ist ein seit 1999 bestehender informeller Zusammenschluss aus 19 Staaten, der Europäischen Union und der Afrikanischen Union . Die G20 repräsentiert die wichtigsten Industrie- und Schwellenländer und dient vor allem als Forum für Probleme des internationalen Wirtschafts- und Finanzsystems , aber auch zur Koordination bei weiteren globalen Themen wie Klimapolitik , Frauenrechte , Bildungschancen , Migration und Terrorismus ."
+    }
+   },
+   {
+    "id": "13db855f255d",
+    "headline": "Mehrere Seeleute bei Angriff auf Tanker vor Dschibuti getötet",
+    "teaser": "Vor der Küste Dschibutis, nahe der Meerenge Bab al-Mandab, sind bei einem Angriff auf einen Tanker mehrere Seeleute ums Leben gekommen, wie die Wikipedia-Seite zum aktuellen Geschehen am 16.12.2026 meldet.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T12:00:00.000Z",
+    "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -84,44 +231,35 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "1a43b21d7f49",
-    "headline": "Paar in Florida nach Tod eines Babys durch Haustier-Waschbär angeklagt",
-    "sentences": [
-     "Laut Polizei sind in Florida ein Paar angeklagt worden, nachdem ein Waschbär, der als Haustier gehalten wurde, ein Baby in einer von zu Hause betriebenen Kinderbetreuung getötet hat.",
-     "Den Angaben der Ermittler zufolge konnte das Tier in der Einrichtung frei herumlaufen.",
-     "Der Waschbär soll eingeschläfert werden."
-    ],
-    "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
-    "time": "2026-12-16T17:46:06.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyl4ey63lqo?at_medium=RSS&at_campaign=rss"
+      "name": "Al Jazeera",
+      "url": "https://aje.news/5xvref?update=5252276"
      }
-    ]
+    ],
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ethiopia_hornafrica.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ethiopia_hornafrica.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Sansculotte at German Wikipedia"
+    },
+    "background": {
+     "title": "Bab al-Mandab",
+     "url": "https://de.wikipedia.org/wiki/Bab_al-Mandab",
+     "text": "Der Bab al-Mandab ( arabisch باب المندب , DMG Bāb al-mandab ‚Tor der Tränen‘ , andere Übersetzungen: Tor der Trauer oder Tor der Wehklagen ), in Deutschland ebenfalls gebräuchlich ist die Schreibung Bab el-Mandeb , ist eine rund 27 Kilometer breite Meeresstraße . Sie verbindet das Rote Meer mit dem Golf von Aden , der ein Teil des Arabischen Meeres und damit des Indischen Ozeans ist. Die Anrainerstaaten sind Jemen , Eritrea und Dschibuti ."
+    }
    },
    {
     "id": "ab945b737b94",
     "headline": "Kuba kündigt Freilassung von über 700 Gefangenen vor Weihnachten an",
-    "sentences": [
-     "Kuba hat nach eigenen Angaben die Freilassung von mehr als 700 Gefangenen vor Weihnachten angekündigt.",
-     "Laut Oppositionsmedien sind bisher nur wenige davon tatsächlich freigekommen, darunter einige politische Gefangene."
-    ],
+    "teaser": "Die kubanische Regierung hat nach eigenen Angaben die Freilassung von mehr als 700 Häftlingen vor Weihnachten angekündigt. Laut Oppositionsmedien sind bislang nur wenige Personen freigekommen, darunter einige politische Gefangene.",
+    "paragraphs": [],
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
+    "aiAt": "2026-12-16T19:03:52.094Z",
     "time": "2026-12-16T17:45:34.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -134,17 +272,106 @@
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
      }
-    ]
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
    },
    {
-    "id": "d0ffb9bb42c7",
-    "headline": "US-Supreme-Court nimmt Berufung Trumps im Fall E. Jean Carroll an",
-    "sentences": [
-     "Der US-Supreme-Court hat laut BBC News entschieden, sich mit der Berufung von Donald Trump im Fall E. Jean Carroll zu befassen."
+    "id": "f31ea5ea9da7",
+    "headline": "Angriffe im Südwesten Pakistans fordern zahlreiche Todesopfer",
+    "teaser": "Im pakistanischen Belutschistan sind nach Angaben aus einer Quelle mindestens zehn Zivilisten und ein Soldat getötet worden. Die Angriffe ereigneten sich an der Küstenstraße bei Pasni im Distrikt Gwadar.",
+    "paragraphs": [
+     "Laut der Meldung wurden außerdem drei weitere Menschen verletzt. Bewaffnete der Belutschistan-Befreiungsfront sollen Sicherheitskräfte attackiert und auf Fahrzeuge entlang des Makran-Küstenhighways geschossen haben.",
+     "In den anschließenden Gefechten seien sechs Angreifer getötet worden. Die Angaben stammen aus einer Zusammenstellung, die sich auf den Sender Al Jazeera beruft; weitere unabhängige Bestätigungen liegen nicht vor."
     ],
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
-    "time": "2026-12-16T16:54:50.000Z",
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+     }
+    ],
+    "image": null,
+    "background": {
+     "title": "Belutschistan",
+     "url": "https://de.wikipedia.org/wiki/Belutschistan",
+     "text": "Belutschistan ( belutschisch .mw-parser-output .Arab a,.mw-parser-output a bdi.Arab{text-decoration:none!important}.mw-parser-output .Arab{font-size:120%} بلۏچستان ; englisch transkribiert auch Baluchistān und Beluchistan ) ist eine geographische Region im Iranischen Hochland , die sich über den Osten Irans , den Süden Afghanistans und den Südwesten Pakistans erstreckt. Die Fläche beträgt etwa 690.000 km²."
+    }
+   },
+   {
+    "id": "6a6bbe456421",
+    "headline": "Erdbeben in China: Zahl der Toten steigt auf 62",
+    "teaser": "Bei einem Erdbeben der Stärke Mw 5,4 in den chinesischen Provinzen Ningxia und Gansu sind nach jüngsten Angaben 62 Menschen ums Leben gekommen.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-15T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_15"
+     },
+     {
+      "name": "AFP via Hong Kong Free Press",
+      "url": "https://hongkongfp.com/2026/12/15/earthquake-kills-62-injures-almost-150-in-chinas-freezing-northwest/"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
+     }
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Xixia.jpg/500px-Xixia.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Xixia.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Edescas2"
+    },
+    "background": {
+     "title": "Ningxia",
+     "url": "https://de.wikipedia.org/wiki/Ningxia",
+     "text": "Ningxia oder alternativ Ningsia ( chinesisch .mw-parser-output .Hant{font-size:110%} 寧夏 / 宁夏 , Pinyin Níngxià ) ist ein Autonomes Gebiet im Nordwesten der Volksrepublik China . Der vollständige chinesische Name ist Níngxià Huízú Zìzhìqū 宁夏回族自治区, Autonomes Gebiet Ningxia der Hui-Nationalität ."
+    }
+   },
+   {
+    "id": "5520b81e2439",
+    "headline": "Unruhen stellen Libanons Entwaffnungsversprechen für Hisbollah auf die Probe",
+    "teaser": "Im Libanon geraten die Pläne der Regierung zur Entwaffnung der Hisbollah laut BBC News unter Druck, nachdem es zu Unruhen gekommen ist.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T06:09:13.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -154,116 +381,32 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss"
      }
-    ]
-   },
-   {
-    "id": "3afb34144063",
-    "headline": "Eisenkot verurteilt rassistische Angriffe auf Araber bei Protest in Jerusalem",
-    "sentences": [
-     "Laut BBC News hat Gadi Eisenkot die Angriffe auf Araber bei einer Demonstration gegen die Regierung in Jerusalem scharf verurteilt.",
-     "Demonstrierende hätten eine rote Linie überschritten, indem sie Passanten und Autofahrer angegriffen haben, so Eisenkot.",
-     "Die Angriffe werden in dem Bericht als rassistisch bezeichnet."
     ],
-    "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
-    "time": "2026-12-16T16:02:12.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "27adf39030ad",
-    "headline": "Ex-Goldman-Sachs-Banker in den USA zu zehn Jahren Haft verurteilt",
-    "sentences": [
-     "Ein früherer Banker von Goldman Sachs ist in den USA zu zehn Jahren Haft verurteilt worden, weil er ghanaische Amtsträger bestochen haben soll.",
-     "Das US-Gericht hat die beteiligten Beamten nicht namentlich genannt.",
-     "In Ghana wurde im Zusammenhang mit der Sache bislang niemand angeklagt."
-    ],
-    "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
-    "time": "2026-12-16T15:46:04.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9rkgy38xz4ko?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "a6cf48780506",
-    "headline": "US-Gesandte Kushner und Witkoff bei größtem Gefangenenaustausch zwischen Ukraine und Russland",
-    "sentences": [
-     "Laut BBC News wurden in Belarus zwischen Dienstag und Mittwoch mehr als 2.000 Kriegsgefangene zwischen der Ukraine und Russland ausgetauscht.",
-     "Es handelt sich laut BBC News um den größten Austausch dieser Art seit Beginn des russischen Krieges.",
-     "Die US-Gesandten Kushner und Witkoff waren bei dem Austausch anwesend."
-    ],
-    "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
-    "time": "2026-12-16T14:22:58.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "id": "9ab9029a196b",
-    "headline": "Kritik an Plänen des Rassemblement National für Gedenken an Auschwitz-Überlebende",
-    "sentences": [
-     "Die französische Partei Rassemblement National steht in der Kritik, weil sie an einer Trauerfeier für eine Auschwitz-Überlebende teilnehmen will.",
-     "Laut BBC News erklärte Marine Le Pen, eine nationale Gedenkfeier gehöre dem ganzen Land.",
-     "Die Familie von Ginette Kolinka hatte die Partei zuvor aufgefordert, sich nicht daran zu beteiligen."
-    ],
-    "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
-    "time": "2026-12-16T14:21:56.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beirut%2C_Central_District%2C_Nejmeh_Square.jpg/500px-Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Heinz Hövel"
+    },
+    "background": {
+     "title": "Libanon",
+     "url": "https://de.wikipedia.org/wiki/Libanon",
+     "text": "Libanon ([ .mw-parser-output .IPA a{text-decoration:none} ˈliːbanɔn ] oder der Libanon , amtlich: Libanesische Republik ; arabisch الجمهورية اللبنانية ) ist ein Staat in Vorderasien am Mittelmeer . Er grenzt im Norden und Osten an Syrien und im Süden entlang der Blauen Linie an Israel . Im Westen wird er vom Mittelmeer begrenzt. Der Libanon wird zum Maschrek und zur Levante gerechnet. In ihm lebten 2022 etwa 5,5 Millionen Menschen, knapp die Hälfte davon in der Hauptstadtregion Beirut . Die beiden nächstgrößten Städte sind Tripoli im Norden und Sidon im Süden."
+    }
    }
   ],
   "bgl": [
    {
     "id": "c9baf63b41c8",
     "headline": "Frostwarnung für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau",
-    "sentences": [
-     "Der Deutsche Wetterdienst warnt amtlich vor leichtem Frost bis -3 °C in Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau."
-    ],
+    "teaser": "Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt von Mittwochabend, 16.12.2026, 20:00 Uhr, bis Donnerstag, 17.12.2026, 10:00 Uhr.",
+    "paragraphs": [],
+    "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
+    "aiAt": "2026-12-16T19:03:52.094Z",
     "time": "2026-12-16T19:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -276,19 +419,70 @@
       "name": "Deutscher Wetterdienst",
       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
-    ]
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
+    },
+    "background": {
+     "title": "Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
+     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+    }
+   },
+   {
+    "id": "c7cceb4e96a1",
+    "headline": "Biotonne im Winter: Tipps gegen festgefrorenen Bioabfall",
+    "teaser": "Das Landratsamt Berchtesgadener Land gibt Hinweise, wie sich die Biotonne bei Frost problemlos leeren lässt. Die Kommunale Abfallwirtschaft rät unter anderem, feuchte Abfälle vorab zu binden und die Tonne frostgeschützt aufzustellen.",
+    "paragraphs": [
+     "Nach Angaben des Landratsamts sorgen nächtliche Minusgrade im Landkreis schon jetzt für erste Schwierigkeiten bei der Müllabfuhr, auch wenn bisher nur wenig Schnee liegt. Bei leichtem Dauerfrost können Deckel vereisen und feuchte Essensreste wie nasses Laub oder wasserhaltiges Obst und Gemüse am Behälter festfrieren, sodass sich der Inhalt beim Entleeren nicht mehr löst.",
+     "Thomas Hartenberger, Leiter der Kommunalen Abfallwirtschaft, bittet die Haushalte um Mithilfe und warnt vor Plastiktüten sowie angeblich kompostierbaren Beuteln, weil diese den Kompost verunreinigen. Laut Behörde lässt sich das Risiko mit einfachen Maßnahmen deutlich senken: Feuchte Küchenabfälle abtropfen lassen oder in Zeitungspapier einwickeln, den Boden leicht mit Zeitungspapier oder kleinen Zweigen auslegen und Schichten mit trockenem Strukturmaterial abwechseln.",
+     "Der Inhalt sollte im Winter nicht zusammengedrückt werden, da verdichteter Bioabfall zu einem festen Block gefriert. Den Deckelrand sollte man trocken halten oder eine Pappe dazwischenklemmen. Ein frostgeschützter Standplatz, etwa an einer Hauswand, ist laut Landratsamt vorteilhaft. Ein Anspruch auf eine Nachleerungstour besteht nicht; die nächste Leerung erfolgt im regulären Turnus laut Abfallkalender."
+    ],
+    "category": "Umwelt",
+    "ai": true,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T11:23:19.848Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/"
+     }
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Biotonne_lub_2023-04-11.jpg/960px-Berlin_Biotonne_lub_2023-04-11.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Berlin_Biotonne_lub_2023-04-11.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Lukas Beck"
+    },
+    "background": {
+     "title": "Biotonne",
+     "url": "https://de.wikipedia.org/wiki/Biotonne",
+     "text": "Die Biotonne ist ein Behälter aus Kunststoff mit Deckel, in dem die im Haushalt anfallenden biologisch verwertbaren Abfallstoffe entsorgt werden können. In Deutschland und Österreich ist die Biotonne braun oder grün gefärbt, in der Schweiz stehen grüne Behälter im Einsatz. Im Gegensatz zur übrigen Abfallentsorgung ist die dort Grünabfuhr genannte Entsorgung je nach Gemeinde extrem unterschiedlich oder sogar gar nicht organisiert. Zürich z. B. bot seine Grünabfuhr erst im Jahr 2013 an."
+    }
    },
    {
     "id": "8d75fb0387b8",
-    "headline": "Neue Doppelspitze beim Trägerverein der Biosphärenregion Berchtesgadener Land",
-    "sentences": [
-     "Laut Landratsamt Berchtesgadener Land führen nun Landrat Michael Koller und Dr. Anja Friedrich-Hussong den Trägerverein der Biosphärenregion an.",
-     "Koller hatte den Vorsitz bereits zum 1. Mai von Bernhard Kern übernommen, weil die Vereinssatzung den amtierenden Landrat zum Vorsitzenden bestimmt.",
-     "Anton Kern, der seit 2010 stellvertretender Vorsitzender war, trat nach 16 Jahren nicht erneut an.",
-     "Friedrich-Hussong, Geschäftsführerin der Berchtesgadener Land Wirtschaftsservice GmbH, war als einzige Bewerberin in der Mitgliederversammlung ohne Gegenstimme gewählt worden."
+    "headline": "Neues Führungsduo im Trägerverein der Biosphärenregion Berchtesgadener Land",
+    "teaser": "Im Trägerverein Biosphärenregion Berchtesgadener Land steht eine neue stellvertretende Vorsitzende fest: Dr. Anja Friedrich-Hussong wurde bei der Mitgliederversammlung gewählt. Landrat Michael Koller führt den Verein als Erster Vorsitzender weiter.",
+    "paragraphs": [
+     "Landrat Michael Koller hatte den Vereinsvorsitz bereits zum 1. Mai von seinem Vorgänger Bernhard Kern übernommen, weil die Vereinssatzung vorsieht, dass der amtierende Landrat zugleich Vorsitzender des Trägervereins ist. Der bisherige stellvertretende Vorsitzende Anton Kern trat nach 16 Jahren im Amt nicht erneut an. Koller würdigte ihn in der Sitzung für seine langjährige Arbeit, unter anderem seit 2010 als stellvertretender Vorsitzender.",
+     "Als einzige Kandidatin für das Amt wurde Dr. Anja Friedrich-Hussong, Geschäftsführerin der Berchtesgadener Land Wirtschaftsservice GmbH, ohne Gegenstimme gewählt. Sie kündigte nach eigenen Angaben an, sich mit großem Engagement in die Vereinsarbeit einzubringen. Koller gratulierte ihr und zeigte sich zuversichtlich über die künftige Zusammenarbeit.",
+     "Der Trägerverein besteht aus Vertretern des Landkreises, der 15 Kommunen, öffentlicher Träger, Verbände sowie gesellschaftlicher Gruppen wie Land- und Forstwirtschaft oder Wirtschaft. Er setzt sich laut Landratsamt für Natur und Landschaft, nachhaltiges Wirtschaften und Bewusstseinsbildung ein."
     ],
+    "category": "Umwelt",
     "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
+    "aiAt": "2026-12-16T19:03:52.094Z",
     "time": "2026-12-16T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -301,45 +495,31 @@
       "name": "Landratsamt Berchtesgadener Land",
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/neues-fuehrungsduo-fuer-den-traegerverein-biosphaerenregion/"
      }
-    ]
-   },
-   {
-    "id": "c7cceb4e96a1",
-    "headline": "Biotonne im Winter: Tipps gegen festgefrorene Abfälle",
-    "sentences": [
-     "Laut Landratsamt Berchtesgadener Land sorgen nächtliche Minusgrade bereits jetzt für Probleme bei der Müllabfuhr mit Biotonnen.",
-     "Vereiste Deckel und festgefrorene feuchte Abfälle wie nasses Laub oder wasserreiches Obst und Gemüse können verhindern, dass sich die Tonne vollständig leeren lässt.",
-     "Die Kommunale Abfallwirtschaft rät, feuchte Küchenabfälle abtropfen zu lassen oder in Zeitungspapier zu wickeln und den Tonnenboden mit etwas Zeitungspapier oder kleinen Zweigen auszulegen.",
-     "Plastiktüten und sogenannte kompostierbare Beutel sollen laut Behörde nicht verwendet werden, da sie den Kompost verunreinigen.",
-     "Eine extra Nachleerung gibt es laut Landratsamt bei nicht geleerter Tonne nicht; die nächste Leerung erfolgt im regulären Turnus."
     ],
-    "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
-    "time": "2026-12-15T09:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Landratsamt Berchtesgadener Land",
-      "url": "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/"
-     }
-    ]
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Herbst_in_den_Berchtesgadener_Alpen.jpg/500px-Herbst_in_den_Berchtesgadener_Alpen.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Herbst_in_den_Berchtesgadener_Alpen.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Jörg Braukmann"
+    },
+    "background": {
+     "title": "Biosphärenreservat Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Berchtesgadener_Land",
+     "text": "Das Biosphärenreservat Berchtesgadener Land mit der Selbstbezeichnung Biosphärenregion Berchtesgadener Land umschließt mit seinen 840 km² das gesamte Gebiet des Landkreises Berchtesgadener Land in Bayern ( Deutschland ). Es stellt eine Erweiterung des Biosphärenreservats Berchtesgaden (auch: Alpenpark Berchtesgaden ) mit seinerzeit 467 km² Gebietsfläche dar, dem am 20. November 1990 von der UNESCO das Prädikat „UNESCO Biosphärenreservat “ verliehen wurde."
+    }
    },
    {
     "id": "1edaca7a180d",
-    "headline": "Geologe Thomas Hornung eröffnet Winter-Vortragsreihe im Nationalpark Berchtesgaden",
-    "sentences": [
-     "Laut Nationalpark Berchtesgaden startet die Winter-Vortragsreihe mit einem Abend über die Erdgeschichte der Berchtesgadener Berge.",
-     "Der Geologe und Buchautor Dr. Thomas Hornung soll am 11. Dezember im Nationalparkzentrum Haus der Berge in Berchtesgaden sprechen, Beginn ist abends um sieben.",
-     "Der Vortrag mit dem Titel „Berge lesen“ behandelt laut Mitteilung rund 250 Millionen Jahre Erdgeschichte, die sich in Tälern, Wäldern und auf den Gipfeln abzeichnet.",
-     "Die Veranstaltung ist Teil des alpenweiten Festivals „Berge lesen“ der Alpenkonvention und ist kostenlos."
+    "headline": "Geologe Thomas Hornung spricht über Erdgeschichte der Berchtesgadener Berge",
+    "teaser": "Im Nationalparkzentrum Haus der Berge in Berchtesgaden startet die Winter-Vortragsreihe des Nationalparks mit einem Abend zur Geologie der Region. Der Geologe und Buchautor Thomas Hornung wird dabei die Erdgeschichte der Berge erläutern.",
+    "paragraphs": [
+     "Laut Nationalpark Berchtesgaden erzählen die Berge der Region von rund 250 Millionen Jahren Erdgeschichte, die teils zwischen Tälern, Wäldern und Almweiden verborgen liegt und teils an den Gipfeln sichtbar ist. Der Referent will in Schlaglichtern und Höhepunkten zeigen, wie sich diese Spuren in den Gesteinen lesen lassen.",
+     "Die Veranstaltung ist Teil des alpenweiten Festivals „Berge lesen“ der Alpenkonvention, das das alpine Kulturerbe und die Bergwelt in den Mittelpunkt stellt. Der Eintritt ist laut Veranstalter frei."
     ],
+    "category": "Wissenschaft",
     "ai": true,
-    "aiAt": "2026-12-16T18:43:30.380Z",
+    "aiAt": "2026-12-16T19:08:46.503Z",
     "time": "2026-12-07T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -352,20 +532,31 @@
       "name": "Nationalpark Berchtesgaden",
       "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26"
      }
-    ]
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
+    },
+    "background": {
+     "title": "Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
+     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+    }
    },
    {
     "id": "b2b851be35e0",
-    "headline": "Siegerbilder des Naturfotowettbewerbs im Berchtesgadener „Haus der Berge“ zu sehen",
-    "sentences": [
-     "Laut Nationalpark Berchtesgaden sind im Nationalparkzentrum „Haus der Berge“ noch bis 28. Februar 2027 die Gewinnerfotos des Wettbewerbs „Europäischer Naturfotograf des Jahres 2025“ ausgestellt.",
-     "Die Schau umfasst 66 großformatige Aufnahmen aus Tierfotografie, Pflanzen- und Pilzmotiven, Landschafts- und Unterwasserfotografie sowie der Kategorie „Atelier Natur“.",
-     "Die Bilder entstanden ohne digitale Bildmanipulation; die Gesellschaft für Naturfotografie will damit das Verständnis für die Natur fördern und den Naturschutz unterstützen.",
-     "Der Eintritt zur Ausstellung ist frei, die Ausstellungsräume befinden sich im Untergeschoss des Zentrums in der Hanielstraße 7 in Berchtesgaden.",
-     "Das Haus hat täglich von frühmorgens bis in den späten Nachmittag geöffnet; weitere Informationen gibt es laut Mitteilung auf der Website des Nationalparks."
+    "headline": "Siegerfotos des Wettbewerbs Europäischer Naturfotograf des Jahres im Haus der Berge",
+    "teaser": "Im Nationalparkzentrum Haus der Berge in Berchtesgaden sind die Siegerbilder des Fotowettbewerbs Europäischer Naturfotograf des Jahres 2025 zu sehen. Die Ausstellung läuft bis zum 28. Februar 2027 und ist kostenfrei.",
+    "paragraphs": [
+     "Ausgezeichnet wurden Aufnahmen aus der Tierfotografie in drei Kategorien sowie aus fünf weiteren Naturthemen, darunter Pflanzen und Pilze, Landschafts- und Unterwasserfotografie sowie die Kategorie Atelier Natur mit künstlerischen Schwerpunkten. Eine internationale Jury hat die Auswahl getroffen, veranstaltet wird der Wettbewerb von der Gesellschaft für Naturfotografie (GDT).",
+     "Insgesamt 66 großformatige Fotografien sind im Untergeschoss des Nationalparkzentrums zu sehen; die Bilder verzichten nach Angaben der Veranstalter auf digitale Bildmanipulation und sollen das Verständnis für die Natur fördern. Das Haus der Berge in der Hanielstraße 7 ist täglich von 9 bis 17 Uhr geöffnet, weitere Informationen gibt es laut Nationalpark Berchtesgaden auf dessen Webseite."
     ],
+    "category": "Kultur",
     "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
+    "aiAt": "2026-12-16T19:03:52.094Z",
     "time": "2026-12-04T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -378,20 +569,32 @@
       "name": "Nationalpark Berchtesgaden",
       "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=49/26"
      }
-    ]
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Watzmann3.jpg/1280px-Watzmann3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Watzmann3.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Nachtgiger"
+    },
+    "background": {
+     "title": "Nationalpark Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Nationalpark_Berchtesgaden",
+     "text": "Der Nationalpark Berchtesgaden in den Gemeinden Ramsau bei Berchtesgaden , Schönau am Königssee und Berchtesgaden in den Berchtesgadener Alpen im bayerischen Landkreis Berchtesgadener Land ist der einzige deutsche Nationalpark in den Alpen ."
+    }
    },
    {
     "id": "7ba3d4e2546f",
-    "headline": "Lawinenlagebericht Bayern: Gefahrenstufen künftig höhen- und expositionsgenau",
-    "sentences": [
-     "Laut Lawinenwarndienst Bayern wird der Lawinenlagebericht für den Bayerischen Alpenraum in dieser Saison umgestellt.",
-     "Auf der Karte wird nur noch die höchste prognostizierte Gefahrenstufe einer Vorhersageregion in einer Farbe gezeigt.",
-     "Die Gefahrenstufen werden zusätzlich nach Exposition ausgegeben und in einem dreidimensionalen Berg dargestellt.",
-     "Über das Bergsymbol und den Button Details lässt sich diese Darstellung aufrufen.",
-     "Der Dienst weist darauf hin, dass die Umstellung trotz weniger Farben mehr Detail liefert."
+    "headline": "Lawinenlagebericht Bayern: Gefahrenstufen künftig nach Höhe und Exposition",
+    "teaser": "Der Lawinenwarndienst Bayern hat die Darstellung seines Lawinenlageberichts für den Bayerischen Alpenraum umgestellt. Die Gefahrenstufen werden seit diesem Winter zusätzlich nach Höhenlage und Himmelsrichtung ausgewiesen.",
+    "paragraphs": [
+     "Auf der Übersichtskarte erscheint jede Vorhersageregion nun in einer einzigen Farbe, die jeweils die höchste prognostizierte Gefahrenstufe zeigt. Die bisherige Trennung in Lagen oberhalb und unterhalb der Waldgrenze entfällt damit, wie der Lawinenwarndienst Bayern in einer Mitteilung vom 2. Dezember erläutert. Auf den ersten Blick wirke die Karte dadurch weniger detailliert, tatsächlich sei das Gegenteil der Fall.",
+     "Hinter einer Vorhersageregion verbirgt sich ein Bergsymbol mit einer groben Übersicht über die Abhängigkeit der Gefahrenstufen von der Höhe sowie über die vorherrschenden Lawinenprobleme. Über die Detailansicht gelangt man zu einem dreidimensionalen Berg, auf dem die Stufen sowohl nach Höhenlage als auch nach Exposition dargestellt sind. Laut Lawinenwarndienst ist dies möglich, weil inzwischen genügend Daten zum Schneedeckenaufbau und zum Lawinengeschehen in verschiedenen Höhen und Expositionen vorliegen.",
+     "Die Lawinenwarner müssen die Gefahrenstufe damit nicht mehr nur für eine ganze Höhenstufe festlegen, sondern zusätzlich für einzelne Himmelsrichtungen. Maßgeblich ist meist das ausgeprägteste Lawinenproblem samt dem Bereich, in dem es am stärksten auftritt. Wenn sich ein Problem je nach Höhe oder Ausrichtung unterschiedlich stark zeigt oder mehrere Probleme zusammenfallen, können die Grenzen zwischen den Stufen jedoch unscharf verlaufen."
     ],
+    "category": "Natur",
     "ai": true,
-    "aiAt": "2026-12-16T18:38:09.199Z",
+    "aiAt": "2026-12-16T19:03:52.094Z",
     "time": "2026-12-02T13:48:19.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -404,14 +607,32 @@
       "name": "Lawinenwarndienst Bayern",
       "url": "https://lawinenwarndienst.bayern.de/neue-dimension-lawinenwarnung/"
      }
-    ]
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Günter Seggebäing, Coesfeld"
+    },
+    "background": {
+     "title": "Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
+     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
+    }
    },
    {
     "id": "e600a6e10991",
-    "headline": "Woche der Abfallvermeidung",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Landkreis beteiligt sich an Woche der Abfallvermeidung",
+    "teaser": "Das Landratsamt Berchtesgadener Land macht vom 21. bis 29. November 2026 bei der Europäischen Woche der Abfallvermeidung mit. Im Fokus stehen das Weitergeben statt Wegwerfen und Aktionen an den Wertstoffhöfen.",
+    "paragraphs": [
+     "Die Kommunale Abfallwirtschaft setzt dabei auf direkten Dialog an den Wertstoffhöfen. Abfallberater Andreas Wurm informiert die Bürgerinnen und Bürger vor Ort über Alternativen zur Entsorgung und wirbt für den landkreiseigenen Online-Verschenkmarkt, der kostenlos und ohne Account genutzt werden kann.",
+     "Laut Landratsamt sollen zudem regionale Flohmarkttermine auf der Plattform iverschwendnix.de bekannt gemacht werden. Landrat Michael Koller betont nach Angaben des Landratsamts die Bedeutung von Information und Aufklärung in der Abfallwirtschaft.",
+     "Die Europäische Woche der Abfallvermeidung gilt als europaweit größte Aufklärungskampagne zu diesem Thema und steht 2026 unter dem Motto „Ressourcen wertschätzen. Bewusst entscheiden!“. Flohmärkte und Second-Hand-Angebote sollen laut Quelle Rohstoffe, Energie und CO₂-Emissionen einsparen."
+    ],
+    "category": "Umwelt",
+    "ai": true,
+    "aiAt": "2026-12-16T19:09:58.492Z",
     "time": "2026-11-29T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -424,14 +645,32 @@
       "name": "Landratsamt Berchtesgadener Land",
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/woche-der-abfallvermeidung/"
      }
-    ]
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Günter Seggebäing, Coesfeld"
+    },
+    "background": {
+     "title": "Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
+     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
+    }
    },
    {
     "id": "c1ba1b622111",
-    "headline": "Kinder stärken - Zukunft gestalten / Lehrkräftefortbildung aller \"Nationalpark- und Biosphärenschulen\"",
-    "sentences": [],
-    "ai": false,
-    "aiAt": null,
+    "headline": "Lehrkräfte aus 15 Nationalpark- und Biosphärenschulen bilden sich in Bad Reichenhall fort",
+    "teaser": "Bei der jährlichen Fortbildung der 15 Nationalpark- und Biosphärenschulen in Bad Reichenhall stand das Thema „Kinder stärken – Zukunft gestalten“ im Mittelpunkt. Die Veranstaltung fand laut Pressemitteilung des Nationalparks Berchtesgaden vom 26.11.2026 statt.",
+    "paragraphs": [
+     "Den Vortrag über Naturerfahrung als Raum für Entwicklung und Sinnfindung hielt der Erziehungswissenschaftler Ulrich Gebhard von der Universität Bielefeld. Nach seinen Worten ist selbstbestimmtes Spiel in der Natur schon ab früher Kindheit wichtig, da es die seelische Entwicklung, die Gesundheit und das Umweltbewusstsein fördert.",
+     "Im zweiten Teil probierten die Lehrkräfte altersgerechte Methoden zur Projektplanung aus. Ziel ist, Schülerinnen und Schüler an Entscheidungen an ihrer Schule zu beteiligen und ausgewählte Ideen umzusetzen.",
+     "Nach Angaben des Nationalparks stärkt diese Mitgestaltung, etwa in einer Zukunftswerkstatt, das Selbstwirksamkeitsgefühl junger Menschen und gilt als Demokratiebildung."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-16T19:08:46.503Z",
     "time": "2026-11-26T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -444,18 +683,69 @@
       "name": "Nationalpark Berchtesgaden",
       "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=48/26"
      }
-    ]
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Watzmann3.jpg/1280px-Watzmann3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Watzmann3.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Nachtgiger"
+    },
+    "background": {
+     "title": "Nationalpark Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Nationalpark_Berchtesgaden",
+     "text": "Der Nationalpark Berchtesgaden in den Gemeinden Ramsau bei Berchtesgaden , Schönau am Königssee und Berchtesgaden in den Berchtesgadener Alpen im bayerischen Landkreis Berchtesgadener Land ist der einzige deutsche Nationalpark in den Alpen ."
+    }
    }
-  ]
+  ],
+  "polizei": []
  },
+ "webcams": [
+  {
+   "name": "Jenner Süd",
+   "img": "https://www.foto-webcam.eu/webcam/jenner-sued/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/jenner-sued/"
+  },
+  {
+   "name": "Jenner Ost",
+   "img": "https://www.foto-webcam.eu/webcam/jenner-ost/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/jenner-ost/"
+  },
+  {
+   "name": "Funtensee",
+   "img": "https://www.foto-webcam.eu/webcam/funtensee/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/funtensee/"
+  },
+  {
+   "name": "Funtenseetauern",
+   "img": "https://www.foto-webcam.eu/webcam/funtenseetauern/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/funtenseetauern/"
+  },
+  {
+   "name": "Ramsau",
+   "img": "https://www.foto-webcam.eu/webcam/hotel-lindenhof/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/hotel-lindenhof/"
+  },
+  {
+   "name": "Hochstaufen / Bad Reichenhall",
+   "img": "https://www.foto-webcam.eu/webcam/hochstaufen/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/hochstaufen/"
+  },
+  {
+   "name": "Hochstaufen Ost",
+   "img": "https://www.foto-webcam.eu/webcam/salzburg/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/salzburg/"
+  }
+ ],
+ "webcamLicense": "Bilder von foto-webcam.eu, direkt von dort geladen; Rechte bei den jeweiligen Kamerabetreibern",
  "sources": [
   {
    "id": "bbc",
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 26,
-   "ms": 4485,
+   "count": 27,
+   "ms": 378,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -464,7 +754,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 856,
+   "ms": 266,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -473,7 +763,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 19754,
+   "ms": 18952,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -482,7 +772,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 735,
+   "ms": 952,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -491,7 +781,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 2347,
+   "ms": 1880,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -500,7 +790,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4548,
+   "ms": 18111,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -509,7 +799,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 4651,
+   "ms": 11829,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -518,7 +808,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 1935,
+   "ms": 2444,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -527,8 +817,17 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2387,
+   "ms": 2849,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
+  },
+  {
+   "id": "polizei-bayern",
+   "name": "Polizeipräsidium Oberbayern Süd",
+   "tab": "polizei",
+   "ok": true,
+   "count": 0,
+   "ms": 2719,
+   "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   }
  ],
  "excluded": [
@@ -549,22 +848,22 @@
    "reason": "Der Feed funktioniert, es sind aber keine Nutzungsbedingungen für die Weiterverwendung zu finden."
   },
   {
-   "name": "Polizei Bayern",
-   "reason": "Die robots.txt verbietet das automatische Abrufen der Pressemitteilungen."
-  },
-  {
    "name": "Gemeinden (Berchtesgaden, Bischofswiesen, Schönau a. Königssee, Ramsau, Marktschellenberg, Bad Reichenhall, Freilassing)",
    "reason": "Keine maschinenlesbaren Meldungen (nur Tourismusseiten, JavaScript-Seiten oder PDFs) bzw. Weiterverwendung nur mit Zustimmung."
   },
   {
    "name": "Lawinenlagebericht (Gefahrenstufen)",
    "reason": "Keine offene Datenadresse für Bayern gefunden; die Meldungen des Lawinenwarndienstes sind enthalten."
+  },
+  {
+   "name": "presseportal.de (Bundespolizei)",
+   "reason": "Die robots.txt sperrt Übersichtsseiten und RSS-Feeds für automatische Abrufe."
   }
  ],
  "costThisMonth": {
-  "calls": 29,
-  "input": 48959,
-  "output": 13491,
-  "usd": 0.012
+  "calls": 57,
+  "input": 118645,
+  "output": 30368,
+  "usd": 0.027
  }
 }

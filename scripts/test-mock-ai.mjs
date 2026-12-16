@@ -16,7 +16,8 @@ const server = createServer((req, res) => {
       out = { events: ids.slice(0, 20).map((g, k) => ({ groups: [g], importance: 10 - (k % 10) })) };
     } else {
       const head = (user.match(/Überschrift: (.*)/) || [])[1] || "Test";
-      out = { headline: "TEST: " + head.slice(0, 60), sentences: ["Erster Testsatz.", "Zweiter Testsatz.", "Dritter Testsatz."], contradiction: false };
+      const topic = /Polizei/.test(user) ? "Schönau am Königssee" : /Berchtesgadener Land/.test(user) ? "Berchtesgaden" : "Asansol";
+      out = { headline: "TEST: " + head.slice(0, 60), teaser: "Vorspann im Test.", paragraphs: ["Erster Testabsatz mit zwei Sätzen. Noch ein Satz.", "Zweiter Testabsatz."], contradiction: false, category: /Polizei/.test(user) ? "Polizei" : "Politik", imageTopic: topic };
     }
     res.writeHead(200, { "content-type": "application/json" });
     res.end(JSON.stringify({ id: "msg_test", type: "message", role: "assistant", model: r.model, content: [{ type: "text", text: JSON.stringify(out) }], stop_reason: "end_turn", usage: { input_tokens: 1000, output_tokens: 200 } }));
@@ -24,7 +25,7 @@ const server = createServer((req, res) => {
 });
 server.listen(8787, () => {
   const run = (n) => new Promise((ok) => {
-    const p = spawn("node", ["scripts/build-ticker.mjs"], { stdio: "inherit", env: { ...process.env, ANTHROPIC_API_KEY: "test", ANTHROPIC_BASE_URL: "http://127.0.0.1:8787" } });
+    const p = spawn("node", [...(process.env.MOCK_FETCH ? ["--import", process.env.MOCK_FETCH] : []), "scripts/build-ticker.mjs"], { stdio: "inherit", env: { ...process.env, ANTHROPIC_API_KEY: "test", ANTHROPIC_BASE_URL: "http://127.0.0.1:8787" } });
     p.on("exit", (code) => { console.log(`--- Lauf ${n} beendet (${code}), KI-Aufrufe bisher: ${calls}`); ok(code); });
   });
   (async () => {

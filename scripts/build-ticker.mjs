@@ -24,6 +24,7 @@ const MODEL = cfg.model || "claude-haiku-5-5";
 const MAX_GENERATIONS = 16; // Obergrenze je Lauf (Kostenbremse)
 const REGEN_MIN_AGE = 60 * 60e3; // Text frühestens nach 60 Min. neu erzeugen, außer es kommt eine neue Quelle dazu
 const CLUSTER_EVERY = 30 * 60e3; // KI-Zusammenfassung gleicher Ereignisse höchstens alle 30 Min.
+let generated = 0; // Zahl der KI-Aufrufe in diesem Lauf (wird in ask() hochgezählt)
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const hash = (s) => createHash("sha1").update(s).digest("hex").slice(0, 12);
 const log = (...a) => console.log(...a);
@@ -35,6 +36,10 @@ cache.stories ||= {}; // erzeugte Texte je Ereignis
 cache.cluster ||= { at: 0, events: [] };
 cache.firstSeen ||= {};
 cache.usage ||= {};
+cache.images ||= {};
+cache.police ||= {}; // Polizeimeldungen aus dem Raum Berchtesgaden 30 Tage aufheben (der Feed zeigt nur die neuesten) // Fotos + Hintergrund aus Wikipedia/Wikimedia Commons je Thema
+const PLACES = new RegExp(cfg.places || "Berchtesgaden", "i");
+const srcCfg = (id) => cfg.sources.find((s) => s.id === id) || {};
 
 // Leerzeichen/Zeilenumbrüche entfernen, die beim Einfügen am Handy oft mitkommen
 const API_KEY = (process.env.ANTHROPIC_API_KEY || "").replace(/[^\x21-\x7E]/g, ""); // auch unsichtbare Zeichen
@@ -156,7 +161,7 @@ function findDate(text) {
 }
 async function readPage(url) {
   const c = cache.pages[url];
-  if (c && c.v === 3 && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
+  if (c && c.v === 4 && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
   const html = await get(url);
   const { document } = parseHTML(html);
   const meta = (n) => document.querySelector(`meta[name="${n}"], meta[property="${n}"]`)?.getAttribute("content") || "";
@@ -222,8 +227,80 @@ async function fetchDwd(src) {
   });
 }
 
+// Polizei Bayern: Übersicht der Pressemitteilungen, Detailseiten lesen und nur Meldungen aus dem
+// Raum Berchtesgaden behalten. robots.txt sperrt nur /mam/ (PDF-Ablage) und Fahndungen.
+async function fetchPolizei(src) {
+  const html = await get(src.url);
+  const found = [...html.matchAll(/<a[^>]+href=["']([^"']*\/aktuelles\/pressemitteilungen\/[^"'#?]*\d[^"'#?]*)["'][^>]*>([\s\S]{0,400}?)<\/a>/gi)]
+    .map((m) => ({ url: new URL(decode(m[1]), src.url).href, label: strip(m[2]) }));
+  const uniq = [...new Map(found.map((f) => [f.url, f])).values()];
+  // erst Meldungen, deren Titel schon einen Ort nennt, dann die neuesten übrigen (Detailseiten werden zwischengespeichert)
+  const pick = [...uniq.filter((f) => PLACES.test(f.label)), ...uniq.filter((f) => !PLACES.test(f.label)).slice(0, 25)].slice(0, 40);
+  const out = [];
+  for (const f of pick) {
+    try {
+      const p = await readPage(f.url);
+      if (p.title && PLACES.test(p.title + " " + p.text.slice(0, 1500))) out.push(item(src, { title: p.title, text: p.text, url: f.url, date: p.date, dateOnly: p.dateOnly, police: true }));
+    } catch (e) { log(`  ${src.id}: ${f.url} → ${e.message}`); }
+    if (!cache.pages[f.url] || cache.pages[f.url].fetched === NOW) await sleep(300);
+  }
+  if (!uniq.length) {
+    // Hinweise für die Fehlersuche: wie lädt die Seite ihre Meldungen nach?
+    const hints = [...new Set([...html.matchAll(/(?:src|href|data-[a-z-]+)=["']([^"']*(?:\.js|json|api|presse|suche)[^"']*)["']/gi)].map((m) => m[1]))].slice(0, 30);
+    const pm = [...new Set([...html.matchAll(/href=["']([^"']*pressemitteil[^"']*)["']/gi)].map((m) => m[1]))].slice(0, 15);
+    const around = (html.match(/.{0,300}(Berchtesgaden|Pressemitteilung vom|Oberbayern S(ü|&uuml;)d).{0,300}/s) || [""])[0].replace(/\s+/g, " ");
+    log(`  ${src.id}: Übersicht ohne Links (${html.length} Zeichen). Verweise: ${hints.join(" ")} | Presse-Links: ${pm.join(" ")} | Ausschnitt: ${around}`);
+    throw new Error("keine Meldungen in der Übersicht gefunden");
+  }
+  return out;
+}
+
+// Webcams von foto-webcam.eu: feste Liste + automatisch gefundene Kameras aus der Region
+async function findWebcams() {
+  const re = new RegExp(cfg.webcamSearch || "berchtesgaden", "i");
+  const cams = new Map((cfg.webcams || []).map((c) => [c.id, { name: c.name, id: c.id }]));
+  try {
+    const html = await get("https://www.foto-webcam.eu/", 15000);
+    for (const [, id, label] of html.matchAll(/href=["'](?:https?:\/\/www\.foto-webcam\.eu)?\/webcam\/([a-z0-9-]+)\/["'][^>]*>([\s\S]{0,300}?)<\/a>/gi)) {
+      const name = strip(label).slice(0, 60) || id;
+      if (!cams.has(id) && (re.test(id) || re.test(name))) cams.set(id, { name, id });
+    }
+  } catch (e) { log("foto-webcam.eu nicht erreichbar:", e.message); }
+  return [...cams.values()].slice(0, 24).map((c) => ({
+    name: c.name, img: `https://www.foto-webcam.eu/webcam/${c.id}/current/1200.jpg`, page: `https://www.foto-webcam.eu/webcam/${c.id}/`,
+  }));
+}
+
+// presseportal.de: Übersichtsseite einer Dienststelle (der RSS-Feed ist per robots.txt gesperrt)
+async function fetchPresseportal(src) {
+  const html = await get(src.url);
+  const found = [...html.matchAll(/<a[^>]+href=["']([^"']*\/blaulicht\/pm\/\d+\/\d+)["'][^>]*>([\s\S]{0,400}?)<\/a>/gi)]
+    .map((m) => ({ url: new URL(decode(m[1]), src.url).href, label: strip(m[2]) }));
+  const uniq = [...new Map(found.map((f) => [f.url, f])).values()];
+  if (!uniq.length) throw new Error("keine Meldungen in der Übersicht gefunden");
+  const out = [];
+  for (const f of uniq.filter((f) => PLACES.test(f.label)).slice(0, 15)) {
+    try {
+      const p = await readPage(f.url);
+      if (p.title && PLACES.test(p.title + " " + p.text.slice(0, 1500))) out.push(item(src, { title: p.title, text: p.text, url: f.url, date: p.date, dateOnly: p.dateOnly, police: true }));
+    } catch (e) { log(`  ${src.id}: ${f.url} → ${e.message}`); }
+    await sleep(300);
+  }
+  return out;
+}
+
 const fetchers = {
-  rss: async (s) => parseRss(await get(s.url), s),
+  presseportal: fetchPresseportal,
+  rss: async (s) => {
+    const list = parseRss(await get(s.url), s);
+    const keep = s.placesOnly ? list.filter((i) => PLACES.test(i.title + " " + i.text)) : list;
+    if (s.readDetails) for (const i of keep) {
+      try { const p = await readPage(i.url); if (p.text.length > (i.text || "").length) i.text = p.text; } catch (e) { log(`  ${s.id}: ${i.url} → ${e.message}`); }
+    }
+    if (s.tab === "polizei") log(`  ${s.id}: ${list.length} Meldungen im Feed, ${keep.length} aus dem Raum Berchtesgaden`);
+    return keep;
+  },
+  polizei: fetchPolizei,
   wikipedia: fetchWikipedia,
   gdelt: fetchGdelt,
   lra: (s) => fetchListAndDetails(s, /href=["']([^"']*\/aktuelles1\/details\/news\/[^"'#?]+)["']/gi, 10),
@@ -260,6 +337,9 @@ for (const i of all) {
 const ageH = (i) => (NOW - Date.parse(i.date)) / HOUR;
 const welt = items.filter((i) => i.tab === "welt" && ageH(i) < 36 && ageH(i) > -2);
 const bgl = items.filter((i) => i.tab === "bgl" && (i.warning || (ageH(i) < 24 * 21 && ageH(i) > -2)));
+for (const i of items.filter((i) => i.tab === "polizei")) { const { tok, ...rest } = i; cache.police[i.id] = rest; }
+for (const [k, v] of Object.entries(cache.police)) if (NOW - Date.parse(v.date) > 30 * 24 * HOUR) delete cache.police[k];
+const pol = Object.values(cache.police).filter((i) => ageH(i) < 24 * 30 && ageH(i) > -2);
 
 // ---------------------------------------------------------------- Gleiche Ereignisse finden
 const STOP = new Set("the and for with from that this was were has have had will are after over into about amid says said than their they its his her not but more new who what when where how why der die das und mit von für auf den dem des ein eine einer eines ist sind wird werden wurde nach bei aus zum zur über unter auch sich nicht noch wie vor als bis gegen seit beim im in am an zu um es sie er".split(" "));
@@ -362,17 +442,25 @@ const weltEvents = (await clusterWorld(pregroup(welt))).filter((e) => !e.items.e
 const bglEvents = pregroup(bgl).map((g) => ({ items: g.items, importance: Math.max(...g.items.map((i) => i.importance || 4)) }));
 const topWelt = weltEvents.map((e) => ({ ...e, score: score(e, 0.15) })).sort((a, b) => b.score - a.score).slice(0, 10);
 const topBgl = bglEvents.map((e) => ({ ...e, score: score(e, 0.8 / 24) })).sort((a, b) => b.score - a.score).slice(0, 10);
+// Polizei: einfach die neuesten Meldungen
+const topPol = pregroup(pol).map((g) => ({ items: g.items, importance: 4 })).sort((a, b) => Date.parse(b.items[0].date) - Date.parse(a.items[0].date)).slice(0, 12);
 
 // ---------------------------------------------------------------- Texte schreiben
-const SYSTEM = `Du schreibst Kurzberichte für einen deutschsprachigen Nachrichtenticker, der auf dem Handy gelesen wird.
+const STORY_V = 2; // Version der Textform (2 = Vorspann + Absätze + Foto-Thema)
+const CATEGORIES = ["Politik", "Konflikte", "Wirtschaft", "Unglück", "Justiz", "Gesellschaft", "Umwelt", "Wetter", "Natur", "Verkehr", "Gesundheit", "Wissenschaft", "Kultur", "Sport", "Gemeinde", "Polizei"];
+const SYSTEM = `Du schreibst Berichte für ein deutschsprachiges Nachrichtenportal (Handy und Computer).
 Regeln:
 1. Verwende ausschließlich Fakten, die in den gelieferten Quellen stehen. Ergänze nichts aus eigenem Wissen: keine Vorgeschichte, keine Einordnung, keine Vermutungen, keine Wertungen.
-2. Formuliere komplett eigenständig auf Deutsch. Übernimm keine Sätze und keine längeren Wortfolgen aus den Quellen. Gib nicht einfach einen einzelnen Artikel in anderen Worten wieder, sondern führe die Fakten aller Quellen zusammen.
+2. Formuliere komplett eigenständig auf Deutsch. Übernimm keine Sätze und keine längeren Wortfolgen aus den Quellen. Gib nicht einfach einen einzelnen Artikel in anderen Worten wieder, sondern führe die Fakten aller Quellen zusammen und ordne sie neu.
 3. headline: sachliche deutsche Überschrift, höchstens 80 Zeichen, ohne Doppelpunkt-Floskeln.
-4. sentences: 3 bis 5 kurze, klare Sätze. Wichtigstes zuerst. Nenne bei wichtigen Angaben, wer sie macht (z. B. „laut Landratsamt“).
-5. Steht in den Quellen nur eine Überschrift und kein weiterer Text, dann gib genau einen Satz zurück, der nur diese Information knapp wiedergibt – nichts ergänzen.
-6. Widersprechen sich Quellen (Zahlen, Ursachen, Zeitpunkte, Verantwortliche), benenne den Widerspruch offen mit den Quellennamen und setze contradiction auf true. Sonst false.
-7. Keine wörtlichen Zitate, keine Aufzählungszeichen, keine Hinweise auf diese Regeln.`;
+4. teaser: Vorspann aus 1 bis 2 Sätzen mit dem Wichtigsten (wer, was, wann, wo).
+5. paragraphs: der eigentliche Bericht in Absätzen zu je 2 bis 4 Sätzen. Wiederhole den Vorspann nicht. Halte dich an den genannten Umfang – lieber kürzer als etwas erfinden. Nenne bei wichtigen Angaben, wer sie macht (z. B. „laut Landratsamt“, „nach Angaben der Polizei“).
+6. Stehen in den Quellen nur Überschriften, dann ist teaser genau ein Satz, der nur diese Information knapp wiedergibt, und paragraphs bleibt leer.
+7. Widersprechen sich Quellen (Zahlen, Ursachen, Zeitpunkte, Verantwortliche), benenne den Widerspruch offen mit den Quellennamen und setze contradiction auf true. Sonst false.
+8. Polizeimeldungen: keine vollen Namen von Beschuldigten oder Opfern, keine Hausnummern; Alter und Wohnort wie in der Quelle sind in Ordnung.
+9. category: genau eine Rubrik aus der Liste.
+10. imageTopic: Titel eines Artikels der deutschen Wikipedia, der ein passendes Foto zum Ort oder Thema hat – am besten der konkrete Ort (Stadt, Gemeinde, Region, Berg, Gewässer, Land) oder eine Institution. Niemals eine Person. Leerer Text, wenn nichts passt.
+11. Keine wörtlichen Zitate, keine Aufzählungszeichen, keine Hinweise auf diese Regeln.`;
 
 const words = (s) => s.toLowerCase().replace(/[^\p{L}\p{N} ]+/gu, " ").split(/\s+/).filter(Boolean);
 function copiedPassage(sentences, sources) {
@@ -383,12 +471,75 @@ function copiedPassage(sentences, sources) {
   return null;
 }
 
+// Foto und Hintergrund zu einem Thema: Artikel der deutschen Wikipedia (frei lizenziert, CC BY-SA),
+// Foto nur, wenn es auf Wikimedia Commons liegt und Urheber + Lizenz dort lesbar sind.
+async function topicInfo(topic) {
+  topic = String(topic || "").trim().slice(0, 100);
+  if (!topic) return null;
+  const c = cache.images[topic];
+  if (c && c.v === 4 && NOW - c.at < (c.info?.image ? 14 * 24 : 6) * HOUR) { c.used = NOW; return c.info; }
+  let info = null;
+  try {
+    const pageUrl = "https://de.wikipedia.org/wiki/" + encodeURIComponent(topic.replace(/ /g, "_"));
+    const html = await get(pageUrl);
+    if (/Begriffskl(ä|&auml;)rung/.test((html.match(/<div id="catlinks"[\s\S]*?<\/div>\s*<\/div>/) || [""])[0]) || /id="bkl"/.test(html)) throw new Error("Begriffsklärung");
+    const { document } = parseHTML(html);
+    const title = strip(document.querySelector("#firstHeading")?.textContent || topic);
+    let text = "";
+    for (const p of document.querySelectorAll(".mw-parser-output p")) {
+      if (p.closest("table, .infobox, .navbox, .metadata, .hatnote, figure")) continue;
+      const t = strip(p.innerHTML.replace(/<sup[\s\S]*?<\/sup>/gi, "").replace(/<span class="mw-empty-elt"><\/span>/g, ""));
+      if (t.length > 80) { text = t; break; }
+    }
+    if (text.length > 700) text = text.slice(0, 700).replace(/\s+\S*$/, "") + " …";
+    const finalUrl = "https://de.wikipedia.org/wiki/" + encodeURIComponent(title.replace(/ /g, "_"));
+    info = { title, url: finalUrl, text, image: null };
+    // Titelbild: nur echte Fotos (JPEG) von Wikimedia Commons – Flaggen, Wappen und Karten (SVG/PNG) überspringen.
+    // Erst das og:image der Seite, sonst das erste größere Foto im Artikel (z. B. in der Infobox).
+    const COMMONS = /^https:\/\/(?:upload|thumb)\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?[0-9a-f]\/[0-9a-f]{2}\/([^/?#]+\.jpe?g)(?:[/?#]|$)/i;
+    const cands = [];
+    const ogTag = document.querySelector('meta[property="og:image"]')?.getAttribute("content") || "";
+    if (ogTag) cands.push(ogTag.replace(/\?.*$/, ""));
+    for (const img of document.querySelectorAll(".mw-parser-output img")) {
+      if ((+img.getAttribute("width") || 0) < 200 || img.closest(".navbox, .metadata, .noprint")) continue;
+      const set = (img.getAttribute("srcset") || "").split(",").map((x) => x.trim().split(" ")[0]).filter(Boolean);
+      cands.push((set.pop() || img.getAttribute("src") || "").replace(/^\/\//, "https://").replace(/\?.*$/, ""));
+      if (cands.length > 8) break;
+    }
+    const og = cands.find((u) => COMMONS.test(u)) || "";
+    const m = og.match(COMMONS);
+    log(`  Thema „${topic}“: ${og ? "Foto " + decodeURIComponent(m[1]).slice(0, 80) : "kein passendes Foto"}`);
+    if (m) {
+      const file = decodeURIComponent(m[1]);
+      const filePage = "https://commons.wikimedia.org/wiki/File:" + encodeURIComponent(file.replace(/ /g, "_"));
+      let fh;
+      try { fh = await get(filePage); } catch (err) { throw new Error(`Commons-Seite ${filePage}: ${err.message}`); }
+      const { document: fd } = parseHTML(fh);
+      const license = strip(fd.querySelector(".licensetpl_short")?.textContent || "");
+      const licenseUrl = fd.querySelector(".licensetpl_link")?.textContent?.trim() || "";
+      const authorCell = fd.querySelector("#fileinfotpl_aut")?.nextElementSibling;
+      const author = strip(authorCell?.textContent || "").replace(/\s*\(talk\)|\s*\(Diskussion\)/gi, "").slice(0, 80);
+      if (!license) log(`  Foto ${file}: keine Lizenzangabe lesbar`);
+      if (license && /public domain|gemeinfrei|^cc|pd|gfdl/i.test(license)) {
+        info.image = { src: og, page: filePage, license, licenseUrl: /^https?:\/\//.test(licenseUrl) ? licenseUrl : "", author: author || "unbekannt" };
+      }
+    }
+  } catch (e) { log(`  Thema „${topic}“: ${e.message}`); }
+  cache.images[topic] = { v: 4, at: NOW, used: NOW, info };
+  return info;
+}
+
 let generations = 0;
-let generated = 0;
 const usedKeys = new Set();
 async function writeStory(e, tab) {
   const its = [...e.items].sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 8);
   const indep = independent(e.items);
+  // Amtliche Pressemitteilungen (EU, Staatsregierung): ganzen Text lesen, damit der Bericht ausführlicher wird
+  for (const i of its) {
+    if (srcCfg(i.src).fullText && (i.text || "").length < 800) {
+      try { const p = await readPage(i.url); if (p.text.length > (i.text || "").length) i.text = p.text; } catch (err) { log(`  Volltext ${i.url}: ${err.message}`); }
+    }
+  }
   const headlineOnly = its.every((i) => !i.text || i.text.length < 30);
   // Ereignis-Schlüssel: bleibt gleich, solange sich die Meldungen überschneiden
   let key = Object.keys(cache.stories).find((k) => !usedKeys.has(k) && cache.stories[k].tab === tab && cache.stories[k].ids.some((id) => e.items.some((i) => i.id === id)));
@@ -400,24 +551,36 @@ async function writeStory(e, tab) {
   const story = {
     id: key, tab, factsKey, ids: e.items.map((i) => i.id), indep, headlineOnly, used: NOW,
     headline: old?.headline || its.find((i) => i.lang === "de")?.title || its[0].title,
-    sentences: old?.sentences || [], contradiction: old?.contradiction || false, ai: old?.ai || false, aiAt: old?.aiAt || 0,
+    sentences: old?.sentences || [], teaser: old?.teaser || "", paragraphs: old?.paragraphs || [], category: old?.category || "", imageTopic: old?.imageTopic || "",
+    contradiction: old?.contradiction || false, ai: old?.ai || false, aiAt: old?.aiAt || 0, v: old?.v || 1,
   };
-  const needs = !old?.ai || (old.factsKey !== factsKey && (indep > (old.indep || 0) || NOW - old.aiAt >= REGEN_MIN_AGE));
+  const needs = !old?.ai || old.v !== STORY_V || (old.factsKey !== factsKey && (indep > (old.indep || 0) || NOW - old.aiAt >= REGEN_MIN_AGE));
   if (client && needs && generations < MAX_GENERATIONS) {
     generations++;
+    const perSource = tab === "welt" ? 2500 : 3500;
+    const material = its.reduce((n, i) => n + Math.min(perSource, (i.text || "").length), 0);
+    const size = headlineOnly ? "nur Vorspann, keine Absätze" : material < 400 ? "1 kurzer Absatz" : material < 1500 ? "2 Absätze" : material < 4000 ? "3 Absätze" : "4 bis 5 Absätze";
     const src = its.map((i, k) => {
       const cites = i.cites.length ? `\nZitierte Medien: ${i.cites.map((c) => c.name).join(", ")}` : "";
-      return `[${k + 1}] ${i.publisher} – ${fmt(i.date)}\nÜberschrift: ${i.title}${i.text && i.text !== i.title ? `\nText: ${i.text.slice(0, tab === "bgl" ? 2500 : 900)}` : ""}${cites}`;
+      return `[${k + 1}] ${i.publisher} – ${fmt(i.date)}\nÜberschrift: ${i.title}${i.text && i.text !== i.title ? `\nText: ${i.text.slice(0, perSource)}` : ""}${cites}`;
     }).join("\n\n");
-    const user = `Jetzt: ${fmt(NOW)} (deutsche Zeit).\n${headlineOnly ? "Achtung: Es liegen nur Überschriften vor.\n" : ""}Zahl unabhängiger Quellen: ${indep}\n\nQuellen:\n${src}`;
-    const out = schema({ headline: { type: "string" }, sentences: { type: "array", items: { type: "string" } }, contradiction: { type: "boolean" } });
+    const user = `Jetzt: ${fmt(NOW)} (deutsche Zeit).\nBereich: ${tab === "welt" ? "Weltnachrichten" : tab === "polizei" ? "Polizeimeldungen Raum Berchtesgaden" : "Berchtesgadener Land"}\n${headlineOnly ? "Achtung: Es liegen nur Überschriften vor.\n" : ""}Umfang: ${size}.\nZahl unabhängiger Quellen: ${indep}\nRubriken: ${CATEGORIES.join(", ")}\n\nQuellen:\n${src}`;
+    const out = schema({
+      headline: { type: "string" }, teaser: { type: "string" }, paragraphs: { type: "array", items: { type: "string" } },
+      contradiction: { type: "boolean" }, category: { type: "string", enum: CATEGORIES }, imageTopic: { type: "string" },
+    });
+    const all = (r) => [r.teaser || "", ...(r.paragraphs || [])];
     try {
-      let r = await ask(SYSTEM, user, out);
-      let copied = copiedPassage(r.sentences || [], sourceTexts);
-      if (copied) { r = await ask(SYSTEM, user + `\n\nDein letzter Entwurf enthielt die wörtlich übernommene Passage „${copied}“. Formuliere alles neu und eigenständig.`, out); copied = copiedPassage(r.sentences || [], sourceTexts); }
-      const sentences = (r.sentences || []).map((s) => s.trim()).filter(Boolean).slice(0, headlineOnly ? 1 : 5);
-      if (copied || !sentences.length || !r.headline) throw new Error(copied ? "Text zu nah an der Quelle" : "leere Antwort");
-      Object.assign(story, { headline: r.headline.trim(), sentences, contradiction: !!r.contradiction, ai: true, aiAt: NOW });
+      let r = await ask(SYSTEM, user, out, 4000);
+      let copied = copiedPassage(all(r), sourceTexts);
+      if (copied) { r = await ask(SYSTEM, user + `\n\nDein letzter Entwurf enthielt die wörtlich übernommene Passage „${copied}“. Formuliere alles neu und eigenständig.`, out, 4000); copied = copiedPassage(all(r), sourceTexts); }
+      const teaser = (r.teaser || "").trim();
+      const paragraphs = headlineOnly ? [] : (r.paragraphs || []).map((s) => s.trim()).filter(Boolean).slice(0, 6);
+      if (copied || !teaser || !r.headline) throw new Error(copied ? "Text zu nah an der Quelle" : "leere Antwort");
+      Object.assign(story, {
+        headline: r.headline.trim(), teaser, paragraphs, sentences: [teaser], category: r.category || "", imageTopic: (r.imageTopic || "").trim(),
+        contradiction: !!r.contradiction, ai: true, aiAt: NOW, v: STORY_V,
+      });
     } catch (err) {
       if (err instanceof Anthropic.AuthenticationError || err instanceof Anthropic.PermissionDeniedError || /header/i.test(err.message)) { log("Schlüssel ungültig – KI für diesen Lauf abgeschaltet:", err.message); client = null; }
       log(`  Text für „${story.headline.slice(0, 50)}“ nicht erzeugt: ${err.message}`);
@@ -427,6 +590,9 @@ async function writeStory(e, tab) {
   story.indep = story.ai && story.aiAt !== NOW ? old.indep : indep;
   cache.stories[key] = story;
 
+  const fallbackTopic = tab === "welt" ? "" : (its.map((i) => (i.title + " " + i.text).match(PLACES)?.[0]).find(Boolean) || "Berchtesgaden");
+  const topic = await topicInfo(story.imageTopic || (fallbackTopic && fallbackTopic.replace(/^Sch(ö|oe)nau$/i, "Schönau am Königssee").replace(/^K(ö|oe)nigs+ee$/i, "Königssee")));
+
   const links = [];
   const addLink = (name, url) => { if (url && !links.some((l) => l.url === url || l.name === name)) links.push({ name, url }); };
   for (const i of its) {
@@ -434,22 +600,29 @@ async function writeStory(e, tab) {
     for (const c of i.cites) addLink(c.name || c.domain, c.url);
   }
   return {
-    id: key, headline: story.headline, sentences: story.sentences, ai: story.ai, aiAt: story.ai ? new Date(story.aiAt).toISOString() : null,
+    id: key, headline: story.headline, teaser: story.teaser || story.sentences.join(" "), paragraphs: story.paragraphs.length ? story.paragraphs : (story.teaser ? [] : story.sentences.slice(1)),
+    category: story.category || (tab === "polizei" ? "Polizei" : its.some((i) => i.warning) ? "Wetter" : ""),
+    ai: story.ai, aiAt: story.ai ? new Date(story.aiAt).toISOString() : null,
     time: its[0].date, dateOnly: !!its[0].dateOnly, sourceCount: indep, singleSource: indep <= 1, contradiction: story.contradiction, headlineOnly,
     warning: its.some((i) => i.warning), sources: links.slice(0, 8),
+    image: topic?.image || null,
+    background: topic?.text ? { title: topic.title, url: topic.url, text: topic.text } : null,
   };
 }
 
-const stories = { welt: [], bgl: [] };
+const stories = { welt: [], bgl: [], polizei: [] };
 for (const e of topWelt) stories.welt.push(await writeStory(e, "welt"));
 for (const e of topBgl) stories.bgl.push(await writeStory(e, "bgl"));
-log(`Welt: ${stories.welt.length}, Berchtesgaden: ${stories.bgl.length}, neue KI-Texte: ${stories.welt.concat(stories.bgl).filter((x) => x.aiAt && Date.parse(x.aiAt) === NOW).length}`);
+for (const e of topPol) stories.polizei.push(await writeStory(e, "polizei"));
+const webcams = await findWebcams();
+log(`Welt: ${stories.welt.length}, Berchtesgaden: ${stories.bgl.length}, Polizei: ${stories.polizei.length}, Webcams: ${webcams.length}, neue KI-Texte: ${Object.values(stories).flat().filter((x) => x.aiAt && Date.parse(x.aiAt) === NOW).length}`);
 
 // ---------------------------------------------------------------- Speichern
 // Zwischenspeicher aufräumen (alles, was 3 Tage nicht mehr gebraucht wurde)
-for (const [k, v] of Object.entries(cache.stories)) if (NOW - (v.used || 0) > 3 * 24 * HOUR) delete cache.stories[k];
+for (const [k, v] of Object.entries(cache.stories)) if (NOW - (v.used || 0) > (v.tab === "welt" ? 3 : 31) * 24 * HOUR) delete cache.stories[k];
 for (const [k, v] of Object.entries(cache.pages)) if (NOW - (v.used || 0) > 14 * 24 * HOUR) delete cache.pages[k];
-for (const [k, v] of Object.entries(cache.firstSeen)) if (NOW - v > 3 * 24 * HOUR) delete cache.firstSeen[k];
+for (const [k, v] of Object.entries(cache.firstSeen)) if (NOW - v > 31 * 24 * HOUR) delete cache.firstSeen[k];
+for (const [k, v] of Object.entries(cache.images)) if (NOW - (v.used || 0) > 14 * 24 * HOUR) delete cache.images[k];
 const month = new Date(NOW).toISOString().slice(0, 7);
 const u = cache.usage[month] || { calls: 0, input: 0, output: 0 };
 const costUsd = +(u.input / 1e6 * 0.10 + u.output / 1e6 * 0.50).toFixed(3);
@@ -459,6 +632,8 @@ const result = {
   intervalMinutes: 15,
   ai: { enabled: !!client, model: MODEL },
   tabs: stories,
+  webcams,
+  webcamLicense: cfg.webcamLicense || "",
   sources: status.map((s) => ({ ...s, license: cfg.sources.find((c) => c.id === s.id)?.license })),
   excluded: cfg.excluded,
   costThisMonth: { ...u, usd: costUsd },

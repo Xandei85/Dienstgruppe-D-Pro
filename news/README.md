@@ -57,7 +57,7 @@ Die Liste steht in `news/ticker-sources.json` (Name, Adresse, Lizenz). Geprüft 
 | BGL | Deutscher Wetterdienst (über Bright Sky) | offene DWD-Daten (GeoNutzV) |
 | BGL | Lawinenwarndienst Bayern (RSS) | Pressemitteilungen frei |
 | Polizei | Polizeipräsidium Oberbayern Süd (RSS) | offizieller Feed, robots.txt erlaubt /rss/; nur Meldungen mit den 5 Orten |
-| Schlagzeilen | BBC, The Guardian, Deutsche Welle, Al Jazeera, NPR (RSS) | frei zugänglich, Feeds zur nicht-kommerziellen Nutzung mit Quellenangabe; Bezahl-Artikel werden gefiltert |
+| Schlagzeilen | BBC, Deutsche Welle, NPR (RSS) | frei zugänglich, Feeds zur nicht-kommerziellen Nutzung mit Quellenangabe; Bezahl-Artikel werden gefiltert |
 
 Nicht eingebaut (Gründe auch in `ticker-sources.json` → `excluded`): t-online, tagesschau.de, UN News,
 Bundesregierung, die Gemeinde-Webseiten und der Lawinenlagebericht.

@@ -5,7 +5,7 @@ import { writeFile, mkdir } from "node:fs/promises";
 const UA = "Mozilla/5.0 (compatible; WatzmannPost/2.0; news ticker; +https://github.com/Xandei85/Dienstgruppe-D-Pro)";
 const T = (url, kind, note = "") => ({ url, kind, note });
 
-const ROUND = process.env.PROBE_ROUND || "3";
+const ROUND = process.env.PROBE_ROUND || "4";
 const targets2 = {
   gdelt: [T("https://api.gdeltproject.org/api/v2/doc/doc?query=sourcelang:german&mode=ArtList&format=json&maxrecords=5&timespan=2h&sort=hybridrel", "data"),
           T("https://api.gdeltproject.org/api/v2/doc/doc?query=%28ukraine%29&mode=ArtList&format=json&maxrecords=5&timespan=3h", "data"),
@@ -55,7 +55,20 @@ const targets3 = {
   eu: [T("https://ec.europa.eu/commission/presscorner/api/rss?language=de", "data")],
   dwd: [T("https://api.brightsky.dev/alerts?warn_cell_id=809172116", "data")],
 };
-const targets = ROUND === "3" ? targets3 : targets2;
+const targets4 = {
+  lawinenjs: [T("https://lawinen-warnung.eu/assets/main-BJuEOAfc.js", "urls")],
+  wikipedia: [T("https://en.wikipedia.org/w/api.php?action=parse&page=Portal:Current_events/2026_December_15&prop=text&format=json&formatversion=2", "raw"),
+              T("https://de.wikipedia.org/w/api.php?action=parse&page=Wikipedia:Hauptseite/Aktuelles&prop=text&format=json&formatversion=2", "raw"),
+              T("https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use", "terms")],
+  lra: [T("https://www.lra-bgl.de/aktuelles1/details/news/kunsteisbahn-am-koenigssee-wiedereroeffnet/", "raw"), T("https://www.lra-bgl.de/aktuelles1/", "raw")],
+  nationalpark: [T("https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26", "raw"),
+                 T("https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/index.htm", "raw")],
+  freilassing: [T("https://www.freilassing.de/pressemitteilungen/", "raw"), T("https://www.freilassing.de/impressum/", "text")],
+  dwd: [T("https://www.dwd.de/DWD/warnungen/warnapp/json/warnings.json", "raw")],
+  lwdfeed: [T("https://lawinenwarndienst.bayern.de/feed/", "raw")],
+};
+const targets = ROUND === "4" ? targets4 : ROUND === "3" ? targets3 : targets2;
+const MARKERS = /<h1|<time|news-text|itemprop="(?:articleBody|datePublished|headline)"|class="[^"]*(?:date|datum|teaser|news|content|artikel|article)[^"]*"|PMNr=|Böllerverbot|Berchtesgaden|Current events|<item/gi;
 const LEGAL_RE = /impressum|nutzungsbeding|rechtliche|rechtshinweis|copyright|lizenz|terms/i;
 
 const TERMS_RE = /(unrestricted|without fee|redistribut|citation|cite|pressemitteilung|rss|feed|nutzung|nutzungsbedingung|nicht[- ]?kommerziell|non-commercial|privat|vervielf|verbreit|urheber|copyright|licen[cs]e|lizenz|reuse|weiterverwend|quellenangabe|attribution|credit|geonutzv|datenlizenz|cc[- ]by|creative commons|frei verwend|abdruck|honorarfrei)/i;
@@ -117,6 +130,12 @@ for (const [name, list] of Object.entries(targets)) {
     if (t.kind === "data") Object.assign(entry, sample(r));
     if (t.kind === "page" && r.body) entry.links = feedLinks(r.body, r.finalUrl || t.url);
     if (t.kind === "text" && r.body) entry.text = text(r.body).filter((l) => l.length > 25).slice(0, 80).map((l) => l.slice(0, 400));
+    if (t.kind === "urls" && r.body) entry.urls = [...new Set([...r.body.matchAll(/["'`]((?:https?:)?\/\/[^"'`\s]{6,160}|\/[a-z0-9_\-\/]*(?:bulletin|caaml|json)[^"'`\s]{0,100})["'`]/gi)].map((m) => m[1]))].filter((u) => /bulletin|json|caaml|static|api/i.test(u)).slice(0, 60);
+    if (t.kind === "raw" && r.body) {
+      const b = r.body; const snips = []; let last = -2000;
+      for (const m of b.matchAll(MARKERS)) { if (m.index - last < 1500) continue; last = m.index; snips.push(b.slice(Math.max(0, m.index - 200), m.index + 1300)); if (snips.length >= 6) break; }
+      entry.snips = snips.length ? snips : [b.slice(0, 2500)];
+    }
     if (t.kind === "scripts" && r.body) entry.scripts = [...r.body.matchAll(/(?:src|href)=["']([^"']+\.(?:js|json)[^"']*)["']/g)].map((m) => m[1]).slice(0, 20);
     if (t.kind === "discover" && r.body) {
       const legal = [...new Set([...r.body.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]{0,80}?)<\/a>/gi)].filter((m) => LEGAL_RE.test(m[1] + m[2])).map((m) => { try { return new URL(m[1], r.finalUrl || t.url).href; } catch { return null; } }).filter(Boolean))].slice(0, 3);

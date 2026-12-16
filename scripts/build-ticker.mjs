@@ -36,7 +36,8 @@ cache.stories ||= {}; // erzeugte Texte je Ereignis
 cache.cluster ||= { at: 0, events: [] };
 cache.firstSeen ||= {};
 cache.usage ||= {};
-cache.images ||= {}; // Fotos + Hintergrund aus Wikipedia/Wikimedia Commons je Thema
+cache.images ||= {};
+cache.police ||= {}; // Polizeimeldungen aus dem Raum Berchtesgaden 30 Tage aufheben (der Feed zeigt nur die neuesten) // Fotos + Hintergrund aus Wikipedia/Wikimedia Commons je Thema
 const PLACES = new RegExp(cfg.places || "Berchtesgaden", "i");
 const srcCfg = (id) => cfg.sources.find((s) => s.id === id) || {};
 
@@ -336,7 +337,9 @@ for (const i of all) {
 const ageH = (i) => (NOW - Date.parse(i.date)) / HOUR;
 const welt = items.filter((i) => i.tab === "welt" && ageH(i) < 36 && ageH(i) > -2);
 const bgl = items.filter((i) => i.tab === "bgl" && (i.warning || (ageH(i) < 24 * 21 && ageH(i) > -2)));
-const pol = items.filter((i) => i.tab === "polizei" && ageH(i) < 24 * 30 && ageH(i) > -2);
+for (const i of items.filter((i) => i.tab === "polizei")) { const { tok, ...rest } = i; cache.police[i.id] = rest; }
+for (const [k, v] of Object.entries(cache.police)) if (NOW - Date.parse(v.date) > 30 * 24 * HOUR) delete cache.police[k];
+const pol = Object.values(cache.police).filter((i) => ageH(i) < 24 * 30 && ageH(i) > -2);
 
 // ---------------------------------------------------------------- Gleiche Ereignisse finden
 const STOP = new Set("the and for with from that this was were has have had will are after over into about amid says said than their they its his her not but more new who what when where how why der die das und mit von für auf den dem des ein eine einer eines ist sind wird werden wurde nach bei aus zum zur über unter auch sich nicht noch wie vor als bis gegen seit beim im in am an zu um es sie er".split(" "));
@@ -474,7 +477,7 @@ async function topicInfo(topic) {
   topic = String(topic || "").trim().slice(0, 100);
   if (!topic) return null;
   const c = cache.images[topic];
-  if (c && c.v === 2 && NOW - c.at < (c.info?.image ? 14 * 24 : 6) * HOUR) { c.used = NOW; return c.info; }
+  if (c && c.v === 3 && NOW - c.at < (c.info?.image ? 14 * 24 : 6) * HOUR) { c.used = NOW; return c.info; }
   let info = null;
   try {
     const pageUrl = "https://de.wikipedia.org/wiki/" + encodeURIComponent(topic.replace(/ /g, "_"));
@@ -522,7 +525,7 @@ async function topicInfo(topic) {
       }
     }
   } catch (e) { log(`  Thema „${topic}“: ${e.message}`); }
-  cache.images[topic] = { v: 2, at: NOW, used: NOW, info };
+  cache.images[topic] = { v: 3, at: NOW, used: NOW, info };
   return info;
 }
 

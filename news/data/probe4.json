@@ -1,0 +1,536 @@
+{
+ "checked": "2026-12-16T11:18:00.522Z",
+ "sources": {
+  "lawinenjs": [
+   {
+    "url": "https://lawinen-warnung.eu/assets/main-BJuEOAfc.js",
+    "kind": "urls",
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "bytes": 462779,
+    "ms": 969,
+    "urls": [
+     "https://${e.params.id}/wp-json/wp/v2/categories?${t}",
+     "https://${e.params.id}/wp-json/wp/v2/posts?${n}",
+     "https://${e.params.id}/wp-json/wp/v2/posts/${t}?${n}",
+     "/bulletin",
+     "https://lawinenwarndienst.ktn.gv.at/lawinenwarnung/avalanche-bulletin-en",
+     "https://static.avalanche.report/bulletins/latest/{region}_{lang}_CAAMLv6.json",
+     "https://static.avalanche.report/bulletins/{date}/{date}_{region}_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/latest/AT-03_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/{date}/{date}_AT-03_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/latest/AT-04_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/{date}/{date}_AT-04_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/latest/AT-05_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/{date}/{date}_AT-05_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/latest/AT-06_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/{date}/{date}_AT-06_{lang}_CAAMLv6.json",
+     "https://static.avalanche.report/bulletins/latest/AT-07_{lang}_CAAMLv6.json",
+     "https://static.avalanche.report/bulletins/{date}/{date}_AT-07_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/latest/AT-08_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/{date}/{date}_AT-08_{lang}_CAAMLv6.json",
+     "https://aws.slf.ch/api/bulletin/caaml/{lang}/json",
+     "https://aws.slf.ch/api/bulletin/caaml/{lang}/json?activeAt={date}T12:00:00.000Z",
+     "https://www.horskasluzba.cz/cz/avalanche-json",
+     "https://static.lawinen-warnung.eu/bulletins/latest/DE-BY_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/{date}/{date}_DE-BY_{lang}_CAAMLv6.json",
+     "https://static.lauegi.report/albina_files/latest/ES-CT-L_{lang}_CAAMLv6.json",
+     "https://static.lauegi.report/albina_files/{date}/{date}_ES-CT-L_{lang}_CAAMLv6.json",
+     "https://bpa.icgc.cat/api/apiext/butlletiglobal?values={date};3",
+     "https://bpa.icgc.cat/api/apiext/butlletiglobal?values={date};1",
+     "https://bpa.icgc.cat/api/apiext/butlletiglobal?values={date};2",
+     "https://www.sais.gov.uk/api?action=getForecast",
+     "https://bollettini.aineva.it/albina_files/latest/IT-21_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/{date}/{date}_IT-21_{lang}_CAAMLv6.json",
+     "https://servizimeteomont.csifa.carabinieri.it/api/meteomontweb/previsioni/getprevisionivalanghe/data?data={date}",
+     "https://bollettini.aineva.it/albina_files/latest/IT-23_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/{date}/{date}_IT-23_{lang}_CAAMLv6.json",
+     "https://www.livigno.eu/en/avalanche-bulletin",
+     "https://bollettini.aineva.it/albina_files/latest/IT-25-SO-LI_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/{date}/{date}_IT-25-SO-LI_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/latest/IT-25_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/{date}/{date}_IT-25_{lang}_CAAMLv6.json",
+     "https://static.avalanche.report/bulletins/latest/IT-32-BZ_{lang}_CAAMLv6.json",
+     "https://static.avalanche.report/bulletins/{date}/{date}_IT-32-BZ_{lang}_CAAMLv6.json",
+     "https://static.avalanche.report/bulletins/latest/IT-32-TN_{lang}_CAAMLv6.json",
+     "https://static.avalanche.report/bulletins/{date}/{date}_IT-32-TN_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/latest/IT-34_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/{date}/{date}_IT-34_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/latest/IT-36_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/{date}/{date}_IT-36_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/latest/IT-57_{lang}_CAAMLv6.json",
+     "https://bollettini.aineva.it/albina_files/{date}/{date}_IT-57_{lang}_CAAMLv6.json",
+     "https://api01.nve.no/hydrology/forecast/avalanche/v6.3.0/api/AvalancheWarningByRegion/Detail/{micro_region}/2/",
+     "https://api01.nve.no/hydrology/forecast/avalanche/v6.3.0/api/AvalancheWarningByRegion/Detail/{micro_region}/1/",
+     "https://meteo.arso.gov.si/met/sl/weather/bulletin/mountain/avalanche/bulletin/",
+     "https://static.lawinen-warnung.eu/bulletins/latest/{region}_{lang}_CAAMLv6.json",
+     "https://static.lawinen-warnung.eu/bulletins/{date}/{date}_{region}_{lang}_CAAMLv6.json",
+     "https://static.laviny.sk/bulletins/latest/{lang}_CAAMLv6_2022.json",
+     "https://static.laviny.sk/bulletins/{date}/{date}_{lang}_CAAMLv6_2022.json",
+     "https://www.meteo.gov.ua/en/_attns-snigo.json",
+     "/bulletin/latest",
+     "/bulletin/:date"
+    ],
+    "robots": {
+     "status": 200,
+     "rules": []
+    }
+   }
+  ],
+  "wikipedia": [
+   {
+    "url": "https://en.wikipedia.org/w/api.php?action=parse&page=Portal:Current_events/2026_December_15&prop=text&format=json&formatversion=2",
+    "kind": "raw",
+    "status": 200,
+    "type": "application/json; charset=utf-8",
+    "bytes": 14333,
+    "ms": 128,
+    "snips": [
+     "{\"parse\":{\"title\":\"Portal:Current events/2026 December 15\",\"pageid\":85051646,\"text\":\"<div class=\\\"mw-content-ltr mw-parser-output\\\" lang=\\\"en\\\" dir=\\\"ltr\\\"><style data-mw-deduplicate=\\\"TemplateStyles:r1372288606\\\">.mw-parser-output .current-events-main{margin:0.5em 0;padding:0.3em;background-color:var(--background-color-base,#fff);color:inherit;border:1px #cef2e0 solid}.mw-parser-output .current-events-heading{background-color:#cef2e0;color:inherit;font-weight:bold}@media screen{html.skin-theme-clientpref-night .mw-parser-output .current-events-main{border-color:#0b281a}html.skin-theme-clientpref-night .mw-parser-output .current-events-heading{background-color:#0b281a}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .current-events-main{border-color:#0b281a}html.skin-theme-clientpref-os .mw-parser-output .current-events-heading{background-color:#0b281a}}.mw-parser-output .current-events-title{padding:0.4em}.mw-parser-output .current-events-navbar{list-style:none;margin:0;font-size:small}.mw-parser-output .current-events-navbar li{display:inline-block;padding:0 0.4em}.mw-parser-output .current-events-content{padding:0 0.3em}.mw-parser-output .current-events-content-heading{margin-top:0.3em;font-weight:bold}.mw-parser-output .current-events-more{border-width:2px",
+     "suse/story/\\\">(GMA News)</a></li></ul></li></ul>\\n</div></div><div class=\\\"current-events-nav\\\" role=\\\"navigation\\\">\\n        <div><a href=\\\"/wiki/Portal:Current_events/December_2026\\\" title=\\\"Portal:Current events/December 2026\\\">Month<div>December 2026</div></a></div><a href=\\\"/wiki/Portal:Current_events/2026_December_14\\\" title=\\\"Portal:Current events/2026 December 14\\\">Previous day<div>December 14</div></a><a href=\\\"/wiki/Portal:Current_events/2026_December_16\\\" title=\\\"Portal:Current events/2026 December 16\\\">Next day<div>December 16</div></a></div></div>\\n<!-- \\nNewPP limit report\\nParsed by mw‐api‐ext.codfw.main‐97cfdb5f4‐vmllv\\nCached time: 20261216050337\\nCache expiry: 2592000\\nReduced expiry: false\\nComplications: []\\nCPU time usage: 0.069 seconds\\nReal time usage: 0.082 seconds\\nPreprocessor visited node count: 915/1000000\\nRevision size: 4518/2097152 bytes\\nPost‐expand include size: 4441/2097152 bytes\\nTemplate argument size: 308/2097152 bytes\\nHighest expansion depth: 14/100\\nExpensive parser function count: 0/500\\nUnstrip recursion depth: 0/20\\nUnstrip post‐expand size: 1908/5000000 bytes\\nLua time usage: 0.008/10.000 seconds\\nLua memory usage: 1408380/52428800 bytes\\nNumber of Wikibase entities loaded: 0/500\\n-->\\n<!--\\nTransclusion expansion time report (%,ms,calls,template)\\n100.00%   55.806      1 -total\\n 86.58%   48.317      2 Template:Current_events\\n 28.06%   15.656      1 Template:Start_date\\n 14.09%    7.865      4 Template:Extract\\n 13.21%    7.370   "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: MJ12bot",
+      "Disallow: /",
+      "User-agent: Mediapartners-Google*",
+      "Disallow: /",
+      "User-agent: IsraBot",
+      "Disallow:",
+      "User-agent: Orthogaffe",
+      "Disallow:",
+      "User-agent: UbiCrawler",
+      "Disallow: /",
+      "User-agent: DOC",
+      "Disallow: /",
+      "User-agent: Zao",
+      "Disallow: /",
+      "User-agent: sitecheck.internetseer.com",
+      "Disallow: /",
+      "User-agent: Zealbot",
+      "Disallow: /",
+      "User-agent: MSIECrawler",
+      "Disallow: /",
+      "User-agent: SiteSnagger",
+      "Disallow: /",
+      "User-agent: WebStripper",
+      "Disallow: /",
+      "User-agent: WebCopier",
+      "Disallow: /",
+      "User-agent: Fetch",
+      "Disallow: /",
+      "User-agent: Offline Explorer",
+      "Disallow: /",
+      "User-agent: Teleport",
+      "Disallow: /",
+      "User-agent: TeleportPro",
+      "Disallow: /",
+      "User-agent: WebZIP",
+      "Disallow: /",
+      "User-agent: linko",
+      "Disallow: /",
+      "User-agent: HTTrack",
+      "Disallow: /"
+     ]
+    }
+   },
+   {
+    "url": "https://de.wikipedia.org/w/api.php?action=parse&page=Wikipedia:Hauptseite/Aktuelles&prop=text&format=json&formatversion=2",
+    "kind": "raw",
+    "status": 200,
+    "type": "application/json; charset=utf-8",
+    "bytes": 12980,
+    "ms": 191,
+    "snips": [
+     "{\"parse\":{\"title\":\"Wikipedia:Hauptseite/Aktuelles\",\"pageid\":4339817,\"text\":\"<div class=\\\"mw-content-ltr mw-parser-output\\\" lang=\\\"de\\\" dir=\\\"ltr\\\"><style data-mw-deduplicate=\\\"TemplateStyles:r268264664\\\">.mw-parser-output ol.breadcrumb-nav-container,.mw-parser-output ul.breadcrumb-nav-container{list-style-image:none;list-style-position:outside;list-style-type:none;margin:0.2em 0;padding-left:0}.mw-parser-output ol.breadcrumb-nav-container>li,.mw-parser-output ul.breadcrumb-nav-container>li{display:inline;margin-right:1.5em;padding:0}.mw-parser-output ol.breadcrumb-nav-midsep>li,.mw-parser-output ul.breadcrumb-nav-midsep>li,.mw-parser-output ol.breadcrumb-nav-pipe>li,.mw-parser-output ul.breadcrumb-nav-pipe>li{margin-right:0}.mw-parser-output ol.breadcrumb-nav-midsep>li::after,.mw-parser-output ul.breadcrumb-nav-midsep>li::after,.mw-parser-output ol.breadcrumb-nav-pipe>li::after,.mw-parser-output ul.breadcrumb-nav-pipe>li::after{margin-left:0.2em;margin-right:0.2em}.mw-parser-output ol.breadcrumb-nav-midsep>li::after,.mw-parser-output ul.breadcrumb-nav-midsep>li::after{content:\\\"\\\\a0 ▪\\\"}.mw-parser-output ol.breadcrumb-nav-pipe>li::after,.mw-parser-output ul.breadcrumb-nav-pipe>li::after{content:\\\"\\\\a0 |\\\"}.mw-parser-output ol.breadcrumb-nav-midsep>li:last-child::after,.mw-parser-output ul.breadcrumb-nav-midsep>li:last-child::after,.mw-parser-output ol.breadcrumb-nav-pipe>li:last-child::after,.mw-parser-output ul.breadcrumb-nav-pipe>li:last-child::after{display:none}.mw-parser-output ul+ul.breadcrumb-nav-container,.mw-parser-output div+ul.breadcrumb-nav-container{margin-top:0.5em}.mw-parser-output .center .breadcrumb-nav-container{margin-left:auto;margin-right:auto;text-align:center}.mw-parser-output .center .breadcrumb-nav-container>li{margin-left:0.75em;margin-right:0.75em}.mw-parser-output #hauptseite-toc,.mw-parser-output .hauptseite-upward{display:none}.mw-parser-output .hauptseite-box{display:table;margin-left:auto;margin-right:auto;margin-top:1em}.mw-parser-output #willkommen p:first-child{margin-top:0}.mw-parser-output .hauptseite-box-title{font-family:inherit;font-size:1em;font-weight:bold;line-height:1.5;display:block!important}.mw-parser-output .hauptseite-preview-wikidata{color:var(--color-subtle,#54595d)}@media only screen{.mw-parser-output #spalten{overflow:auto;padding-bottom:1px}.mw-parser-output #links,.mw-parser-output #rechts{float:left;width:calc(50% - 0.5em - 0.005px)}.mw-parser-output #links{margin-right:1em}.mw-parser-output #links .h"
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: MJ12bot",
+      "Disallow: /",
+      "User-agent: Mediapartners-Google*",
+      "Disallow: /",
+      "User-agent: IsraBot",
+      "Disallow:",
+      "User-agent: Orthogaffe",
+      "Disallow:",
+      "User-agent: UbiCrawler",
+      "Disallow: /",
+      "User-agent: DOC",
+      "Disallow: /",
+      "User-agent: Zao",
+      "Disallow: /",
+      "User-agent: sitecheck.internetseer.com",
+      "Disallow: /",
+      "User-agent: Zealbot",
+      "Disallow: /",
+      "User-agent: MSIECrawler",
+      "Disallow: /",
+      "User-agent: SiteSnagger",
+      "Disallow: /",
+      "User-agent: WebStripper",
+      "Disallow: /",
+      "User-agent: WebCopier",
+      "Disallow: /",
+      "User-agent: Fetch",
+      "Disallow: /",
+      "User-agent: Offline Explorer",
+      "Disallow: /",
+      "User-agent: Teleport",
+      "Disallow: /",
+      "User-agent: TeleportPro",
+      "Disallow: /",
+      "User-agent: WebZIP",
+      "Disallow: /",
+      "User-agent: linko",
+      "Disallow: /",
+      "User-agent: HTTrack",
+      "Disallow: /"
+     ]
+    }
+   },
+   {
+    "url": "https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use",
+    "kind": "terms",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 151294,
+    "ms": 261,
+    "termsExcerpts": [
+     "people around the world to collect and develop educational content and either publish it under a free license or dedicate it to the public domain.",
+     "our articles and other media under free and open licenses.",
+     "— You do not violate copyright, post illegal content, or violate other applicable laws that follow human rights principles.",
+     "You License Freely Your Contributions",
+     "— You generally must license your contributions and edits to our websites or Projects under a free and open license (unless your contribution is in the public domain).",
+     "(UCoC), which apply to all Project editions. The largest of our Projects is Wikipedia, but we host other Projects too, each with different objectives and work methods. Each Project edition has a team of contributors, editors or authors who work together to create and manage the content on that Project edition. You are welcome to join these teams and work with them to improve these Projects. Since we are dedicated to making content freely accessible to the public, content you contribute is made available under a free license or released in the public domain.",
+     "Please be aware that you are legally responsible for all of your contributions, edits, and reuse of Wikimedia content under the laws of the United States of America and other applicable laws (which may include laws where you or the subject of your contributions are located). This means it is important that you exercise caution when posting, modifying or reusing content. In light of this responsibility, we have some rules about what you cannot do, most of which are either for your own protection or for the protection of other users like yourself. Please keep in mind that the content we host is for general informational purposes only, so if you need expert advice for a particular question (such as medical, legal, or financial issues), you should seek the help of an appropriate professional. We also include other important notices and disclaimers, so please read these Terms of Use in their ",
+     ". However, we act only as a hosting service provider, maintaining the infrastructure and organizational framework. This infrastructure and framework allow our users to build the Projects by contributing and editing content themselves. They also allow our users to reuse that content. The infrastructure we maintain includes specialized technological infrastructure that enables users to programmatically interact with and reuse content on Projects (referred to as \"Application Programming Interface\" or \"APIs\"), and mobile applications.",
+     "You are legally responsible for your edits and contributions on the Projects, your reuse of content on the Projects, your use of the APIs, and your use of our services more generally. For your own protection you should exercise caution and avoid taking any actions that may result in criminal or civil liability under any applicable laws. For clarity, applicable law includes at least the laws of the United States of America and the State of California. For other countries, this is determined on a case-by-case basis. Although we may not agree with such actions, we warn users—particularly the editors, contributors, and authors—that non-U.S. authorities may seek to apply other country laws to you, including local laws where you live or where you view or edit content. We generally cannot offer any protection, guarantee, immunity or indemnification against the application of such laws.",
+     "Although our Projects host a great deal of information that pertains to professional topics, including medical, legal, or financial issues, this content is presented for general informational purposes only. It should not be taken as professional advice. Please seek independent professional counseling from someone who is licensed or qualified in the applicable area in lieu of acting on any information, opinion, or advice contained in one of the Project Websites.",
+     "Infringing copyrights, trademarks, patents, or other proprietary rights under the applicable law.",
+     "such actions are not for personal gain (except for credit for your work);",
+     "Although you have considerable freedoms for reuse of the content on the Project Websites, it is important that, at the Wikimedia Foundation, we protect our trademark rights so that we can protect our users from fraudulent impersonators. Because of this, we ask that you please respect our trademarks. All Wikimedia Foundation trademarks belong to the Wikimedia Foundation, and any use of our trade names, trademarks, service marks, logos, or domain names must be in compliance with these Terms of Use and in compliance with our",
+     "To grow the commons of free knowledge and free culture, all users contributing to the Projects or Project Websites are required to grant broad permissions to the general public to redistribute and reuse their contributions freely, so long as that use is properly attributed and the same freedom to reuse and redistribute is granted to any derivative works. In keeping with our goal of providing free information to the widest possible audience, we require that when necessary all submitted content be licensed so that it is freely reusable by anyone who may access it.",
+     "Text to which you hold the copyright:",
+     "When you submit text to which you hold the copyright, you agree to license it under:",
+     "Creative Commons Attribution-ShareAlike 4.0 International License",
+     "Reusers may comply with either license or both.",
+     "The only exception is if the Project edition or feature requires a different license. In that case, you agree to license any text you contribute under the particular license prescribed by the Project edition or the feature.",
+     "Please note that these licenses do allow commercial uses of your contributions, as long as such uses are compliant with the terms of the respective licenses. Where you own Sui Generis Database Rights covered by CC BY-SA 4.0, you waive these rights. As an example, this means facts you contribute to the projects may be reused freely without attribution.",
+     "Attribution is an important part of these licenses. We consider it giving credit where credit is due – to authors like yourself. When you contribute text, you agree to be attributed in any of the following fashions:",
+     "Through hyperlink (where possible) or URL to an alternative, stable online copy that is freely accessible, which conforms with the relevant license, and which provides credit to the authors in a manner equivalent to the credit given on the Project Website; or",
+     "You may import text that you have found elsewhere or that you have co-authored with others, but in such case you represent and warrant that the text is available under terms that are compatible with CC BY-SA (or, as explained above, another license when exceptionally required by the Project edition or feature). For a list of compatible licenses, see",
+     "You agree that, if you import text under a CC license that requires attribution, you must credit the author(s) in a reasonable fashion. Where such credit is commonly given through page histories (such as Wikimedia-internal copying), it is sufficient to give attribution in the edit summary, which is recorded in the page history, when importing the text. The attribution requirements are sometimes too intrusive for particular circumstances (regardless of the license), and there may be instances where the Wikimedia community decides that imported text cannot be used for that reason.",
+     "Non-text media on the Projects are available under a variety of different licenses that support the general goal of allowing unrestricted reuse and redistribution. When you contribute non-text media, you agree to comply with the requirements for such licenses as described in our",
+     "Except as consistent with your license, you agree that you will not unilaterally revoke or seek invalidation of any license that you have granted under these Terms of Use for text content or non-text media contributed to the Projects or features, even if you terminate use of our services.",
+     "Reuse of content that we host is welcome, though exceptions exist for content contributed under \"fair use\" or similar exemptions under applicable copyright law. Any reuse must comply with the underlying license(s).",
+     "When you reuse or redistribute a text page developed by the Wikimedia community, you agree to attribute the authors in any of the following fashions:",
+     "Through hyperlink (where possible) or URL to an alternative, stable online copy that is freely accessible, which conforms with the license, and which provides credit to the authors in a manner equivalent to the credit given on the Project Website; or",
+     "If the text content was imported from another source, it is possible that the content is licensed under a compatible CC BY-SA license but not GFDL (as described in \"Importing text,\" above). In that case, you agree to comply with the compatible CC BY-SA license and do not have the option to relicense it under GFDL. To determine the license that applies to the content that you seek to reuse or redistribute, you should review the page footer, page history, and discussion page.",
+     "In addition, please be aware that text that originated from external sources and was imported into a Project may be under a license that attaches additional attribution requirements. Users agree to indicate these additional attribution requirements clearly. Depending on the Project, such requirements may appear, for example, in a banner or other notations pointing out that some or all of the content was originally published elsewhere. Where there are such visible notations, reusers should preserve them.",
+     "For any non-text media, you agree to comply with the applicable license under which the work has been made available (which can be discovered by clicking on the work and looking at the licensing section on its description page or reviewing an applicable source page for that work). When reusing any content that we host, you agree to comply with the relevant attribution requirements as they pertain to the underlying license or licenses.",
+     "Modifications or additions to material that you reuse:",
+     "When modifying or making additions to text that you have obtained from a Project Website, you agree to license the modified or added content under CC BY-SA 4.0 or later (or, as explained above, another license when exceptionally required by the specific Project edition or feature).",
+     "When modifying or making additions to any non-text media that you have obtained from a Project website, you agree to license the modified or added content in accordance with whatever license under which the work has been made available.",
+     "With both text content and non-text media, you agree to clearly indicate that the original work has been modified. If you are reusing text content in a wiki, it is sufficient to indicate in the page history that you made a change to the imported text. For each copy or modified version that you distribute, you agree to include a licensing notice stating which license the work is released under, along with either a hyperlink or URL to the text of the license or a copy of the license itself.",
+     "Please note that due to the harmonization of international copyright law, in many cases it will be possible to submit a notice of copyright violation under either your local law or US law. To be valid under US law, a copyright notice must follow the requirements of the DMCA, listed below.",
+     "The Wikimedia Foundation wants to ensure that the content that we host can be reused by other users without fear of liability and that it is not infringing the proprietary rights of others. In fairness to our users, as well as to other creators and copyright holders, our policy is to respond to notices of alleged infringement that comply with the formalities of the Digital Millennium Copyright Act (\"DMCA\"). Pursuant to the DMCA, we will terminate, in appropriate circumstances, users and account holders of our system and network who are repeat infringers on our Projects and services.",
+     "Alternatively, you may make a request to our community, which often handles copyright issues faster and more effectively than the process prescribed under the DMCA. In that case, you can post a notice explaining your copyright concerns. For a non-exhaustive and non-authoritative list of the relevant processes for the different Project editions,",
+     "visit the Copyright Problems page"
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: MJ12bot",
+      "Disallow: /",
+      "User-agent: Mediapartners-Google*",
+      "Disallow: /",
+      "User-agent: IsraBot",
+      "Disallow:",
+      "User-agent: Orthogaffe",
+      "Disallow:",
+      "User-agent: UbiCrawler",
+      "Disallow: /",
+      "User-agent: DOC",
+      "Disallow: /",
+      "User-agent: Zao",
+      "Disallow: /",
+      "User-agent: sitecheck.internetseer.com",
+      "Disallow: /",
+      "User-agent: Zealbot",
+      "Disallow: /",
+      "User-agent: MSIECrawler",
+      "Disallow: /",
+      "User-agent: SiteSnagger",
+      "Disallow: /",
+      "User-agent: WebStripper",
+      "Disallow: /",
+      "User-agent: WebCopier",
+      "Disallow: /",
+      "User-agent: Fetch",
+      "Disallow: /",
+      "User-agent: Offline Explorer",
+      "Disallow: /",
+      "User-agent: Teleport",
+      "Disallow: /",
+      "User-agent: TeleportPro",
+      "Disallow: /",
+      "User-agent: WebZIP",
+      "Disallow: /",
+      "User-agent: linko",
+      "Disallow: /",
+      "User-agent: HTTrack",
+      "Disallow: /"
+     ]
+    }
+   }
+  ],
+  "lra": [
+   {
+    "url": "https://www.lra-bgl.de/aktuelles1/details/news/kunsteisbahn-am-koenigssee-wiedereroeffnet/",
+    "kind": "raw",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "bytes": 470118,
+    "ms": 853,
+    "snips": [
+     "wiedereröffnet - Landratsamt BGL</title>\n<meta name=\"generator\" content=\"TYPO3 CMS\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name=\"description\" content=\"Landratsamt Berchtesgadener Land\">\n<meta name=\"author\" content=\"Studio Mitte Digital Media\">\n<meta name=\"keywords\" content=\"Landratsamt Berchtesgadener Land\">\n<meta name=\"robots\" content=\"index,follow\">\n\n\n<link rel=\"stylesheet\" href=\"/build/app.css?1797403929\" media=\"all\">\n\n\n\n\n<script>\n/*klaro-trans*/\nvar klaroConfigTranslations = {\n                lang: 'de',\n                \n                translations: {\n                    de: {\"consentModal\":{\"title\":\"Informationen, die wir sammeln\",\"description\":\"Hier k\\u00f6nnen sie einsehen und anpassen, welche Informationen wir \\u00fcber sie sammeln.\",\"privacyPolicy\":{\"name\":\"Datenschutzerkl\\u00e4rung--\",\"text\":\"Bitte lesen sie unsere {privacyPolicy}.\"}},\"ok\":\"Alle akzeptieren\",\"close\":\"Schlie\\u00dfen\",\"decline\":\"Ablehnen\",\"save\":\"Speichern\",\"poweredBy\":\"\",\"googleTagManager\":{\"description\":\"Einbinden von zus\\u00e4tzlichem JavaScript\"},\"googleAnalytics\":{\"description\":\"Sammeln von Besucherstatistiken\"},\"purposes\":{\"analytics\":\"Sammeln von Besucherstatistiken\",\"security\":\"Sicherheit\",\"livechat\":\"Live Chat\",\"advertising\":\"Anzeigen von Werbung\",\"styling\":\"Styling\",\"general\":\"Allgemein\",\"personalized\":\"Personalisiertes Marketing\"},\"consentNotice\":{\"description\":\"F\\u00fcr die Einbindung von externen Diensten ist Ihre Zustimmung erforderlich.\",\"changeDesc",
+     "/\",\"name\":\"Details\"}}]}]</script>\n\n</head>\n<body data-id=\"654\" class=\"\">\n\n\n\n\n\n\n\n\n\n<template id=\"overlayTmpl\">\n    <dialog class=\"outbound-link-overlay\">\n        <div class=\"overlay\">\n            <div class=\"overlay-content\">\n                <h2>Sie verlassen jetzt unsere Webseite</h2>\n                <p>Bitte beachten Sie, dass dieser Link eine Website öffnet, für deren Inhalt wir nicht verantwortlich sind und auf die unsere Datenschutzbestimmungen keine Anwendung findet.</p>\n                <a href=\"#\" class=\"continue-js btn btn-primary\">Weiter</a>\n                <button class=\"close-js btn btn-secondary\">Abbrechen</button>\n            </div>\n        </div>\n    </dialog>\n</template>\n\n\n\n        <dialog class=\"notification-module-popup\" data-uid=\"1235\">\n    <div class=\"notification-module-header\">\n        <button class=\"notification-module-hide notification-module-hide-js\" type=\"button\"><svg role=\"img\" aria-label=\"Schließen\" width=\"12\" height=\"12\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\"><title>Schließen</title><line x1=\"1\" y1=\"11\" x2=\"11\" y2=\"1\" stroke-width=\"1\"></line><line x1=\"1\" y1=\"1\" x2=\"11\" y2=\"11\" stroke-width=\"1\"></line></svg></button>\n        <img alt=\"Landratsamt Berchtesgadener Land\" src=\"/build/img/logos/lra-bgl-logo.svg\" width=\"100\" height=\"100\" />\n    </div>\n    <div class=\"notification-module-content\">\n        <h2>Wir sind gerne persönlich für Sie da</h2>\n        <div>\n            <p>Das Landratsamt Berchtesgadener Land bittet für alle persönlichen Erl",
+     ">vertrauliche Nachrichten</strong> aus Datenschutzgründen per Post und nicht per E-Mail. Adressieren Sie alle <strong>Post-Sendungen</strong> an das Landratsamt an die folgende Anschrift: Landratsamt Berchtesgadener Land, Salzburger Str. 64, 83435 Bad Reichenhall.</p>\n        </div>\n        <div class=\"mt-3 text-center\">\n            <button class=\"notification-module-hide-js btn btn-primary\" type=\"button\">Schließen</button>\n        </div>\n    </div>\n</dialog>\n    \n\n<!-- default layout for content pages -->\n<div id=\"page-wrapper\" class=\"row-offcanvas row-offcanvas-left \" data-disablefont=\"0\">\n    <div>\n    <!-- Mobile -->\n    <a class=\"skiplink d-md-none\" href=\"/aktuelles1/details/news/kunsteisbahn-am-koenigssee-wiedereroeffnet/#skip-mainNav-mobile\"><span class=\"container\">Springe zur Haupt-Navigation</span></a>\n    <a class=\"skiplink d-lg-none\" href=\"/aktuelles1/details/news/kunsteisbahn-am-koenigssee-wiedereroeffnet/#skip-search-mobile\"><span class=\"container\">Springe zur Suche</span></a>\n\n    <!-- Desktop -->\n    <a class=\"skiplink\" href=\"/aktuelles1/details/news/kunsteisbahn-am-koenigssee-wiedereroeffnet/#skip-meta\"><span class=\"container\">Springe zur Meta-Navigation</span></a>\n    <a class=\"skiplink d-none d-md-block\" href=\"/aktuelles1/details/news/kunsteisbahn-am-koenigssee-wiedereroeffnet/#skip-top\"><span class=\"container\">Springe zur Top-Navigation</span></a>\n    <a class=\"skiplink d-none d-md-block\" href=\"/aktuelles1/details/news/kunsteisbahn-am-koenigssee-wiedereroef",
+     "ter\"><span class=\"container\">Springe zum Footer</span></a>\n</div>\n\n<header class=\"top\">\n    <div class=\"container\">\n        <div class=\"row\">\n            <div class=\"col-md-2\"></div>\n            <div class=\"col-md-10 d-flex justify-content-end\" id=\"skip-mainNav-mobile\">\n                \n\n    \n\n    <div id=\"mobile-trigger\" data-action=\"open\" data-arg=\"slide-menu-10\" data-target=\"#mobile-menu\" class=\"slide-menu__control mr-auto d-flex align-items-center d-md-none\" aria-label=\"Mobile Navigation\">\n        <span class=\"hidden\">Mobile Navigation</span>\n        <span class=\"hamburger\"> \n            <span class=\"line\"></span> \n            <span class=\"line\"></span> \n            <span class=\"line\"></span> \n        </span>\n    </div>\n\n    <div>\n        <div class=\"slide-menu__overlay\"></div>\n        <nav id=\"mobile-menu\" class=\"slide-menu\" data-open-target=\"slide-menu-10\" aria-label=\"Mobiles Menü\">\n            <div class=\"slide-menu__controls\">\n                <button class=\"slide-menu__control slide-menu--invisible-on-root-level\" data-action=\"back\" data-arg=\"close-fold\" aria-label=\"Eine Menüebene zurück navigieren\" title=\"Zurück\"></button>\n                <div class=\"slide-menu__name\">\n                    <span class=\"slide-menu__title\">\n                        Landratsamt <wbr>Berchtesgadener Land\n                    </span>\n                </div>\n                <button class=\"slide-menu__control\" data-action=\"close\" aria-label=\"Menü schließen\" title=\"Schließen\">╳</button>\n         ",
+     "   \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-624\" href=\"/t/der-landkreis/gemeinden/gemeinde-ramsau-b-berchtesgaden/\">Gemeinde Ramsau b. Berchtesgaden</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-630\" href=\"/t/der-landkreis/gemeinden/gemeinde-saaldorf-surheim/\">Gemeinde Saaldorf-Surheim</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-629\" href=\"/t/der-landkreis/gemeinden/gemeinde-schneizlreuth/\">Gemeinde Schneizlreuth</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-625\" href=\"/t/der-landkreis/gemeinden/gemeinde-schoenau-a-koenigssee/\">Gemeinde Schönau a. Königssee</a>\n                                            ",
+     "               \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-621\" href=\"/t/der-landkreis/gemeinden/markt-berchtesgaden/\">Markt Berchtesgaden</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-622\" href=\"/t/der-landkreis/gemeinden/markt-marktschellenberg/\">Markt Marktschellenberg</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-623\" href=\"/t/der-landkreis/gemeinden/markt-teisendorf/\">Markt Teisendorf</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-617\" href=\"/t/der-landkreis/gemeinden/stadt-bad-reichenhall/\">Stadt Bad Reichenhall</a>\n                                                        \n                                 "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /typo3/",
+      "Disallow: /typo3_src/",
+      "Allow: /typo3/sysext/frontend/Resources/Public/*"
+     ]
+    }
+   },
+   {
+    "url": "https://www.lra-bgl.de/aktuelles1/",
+    "kind": "raw",
+    "status": 200,
+    "type": "text/html; charset=utf-8",
+    "bytes": 478547,
+    "ms": 290,
+    "snips": [
+     "itle>Aktuelles - Landratsamt BGL</title>\n<meta name=\"generator\" content=\"TYPO3 CMS\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<meta name=\"description\" content=\"Landratsamt Berchtesgadener Land\">\n<meta name=\"author\" content=\"Studio Mitte Digital Media\">\n<meta name=\"keywords\" content=\"Landratsamt Berchtesgadener Land\">\n<meta name=\"robots\" content=\"index,follow\">\n\n\n<link rel=\"stylesheet\" href=\"/build/app.css?1797403929\" media=\"all\">\n\n\n\n\n<script>\n/*klaro-trans*/\nvar klaroConfigTranslations = {\n                lang: 'de',\n                \n                translations: {\n                    de: {\"consentModal\":{\"title\":\"Informationen, die wir sammeln\",\"description\":\"Hier k\\u00f6nnen sie einsehen und anpassen, welche Informationen wir \\u00fcber sie sammeln.\",\"privacyPolicy\":{\"name\":\"Datenschutzerkl\\u00e4rung--\",\"text\":\"Bitte lesen sie unsere {privacyPolicy}.\"}},\"ok\":\"Alle akzeptieren\",\"close\":\"Schlie\\u00dfen\",\"decline\":\"Ablehnen\",\"save\":\"Speichern\",\"poweredBy\":\"\",\"googleTagManager\":{\"description\":\"Einbinden von zus\\u00e4tzlichem JavaScript\"},\"googleAnalytics\":{\"description\":\"Sammeln von Besucherstatistiken\"},\"purposes\":{\"analytics\":\"Sammeln von Besucherstatistiken\",\"security\":\"Sicherheit\",\"livechat\":\"Live Chat\",\"advertising\":\"Anzeigen von Werbung\",\"styling\":\"Styling\",\"general\":\"Allgemein\",\"personalized\":\"Personalisiertes Marketing\"},\"consentNotice\":{\"description\":\"F\\u00fcr die Einbindung von externen Diensten ist Ihre Zustimmung erforderlich.\",\"changeDesc",
+     "\",\"name\":\"Aktuelles\"}}]}]</script>\n\n</head>\n<body data-id=\"39\" class=\"\">\n\n\n\n\n\n\n\n\n\n<template id=\"overlayTmpl\">\n    <dialog class=\"outbound-link-overlay\">\n        <div class=\"overlay\">\n            <div class=\"overlay-content\">\n                <h2>Sie verlassen jetzt unsere Webseite</h2>\n                <p>Bitte beachten Sie, dass dieser Link eine Website öffnet, für deren Inhalt wir nicht verantwortlich sind und auf die unsere Datenschutzbestimmungen keine Anwendung findet.</p>\n                <a href=\"#\" class=\"continue-js btn btn-primary\">Weiter</a>\n                <button class=\"close-js btn btn-secondary\">Abbrechen</button>\n            </div>\n        </div>\n    </dialog>\n</template>\n\n\n\n        <dialog class=\"notification-module-popup\" data-uid=\"1235\">\n    <div class=\"notification-module-header\">\n        <button class=\"notification-module-hide notification-module-hide-js\" type=\"button\"><svg role=\"img\" aria-label=\"Schließen\" width=\"12\" height=\"12\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\"><title>Schließen</title><line x1=\"1\" y1=\"11\" x2=\"11\" y2=\"1\" stroke-width=\"1\"></line><line x1=\"1\" y1=\"1\" x2=\"11\" y2=\"11\" stroke-width=\"1\"></line></svg></button>\n        <img alt=\"Landratsamt Berchtesgadener Land\" src=\"/build/img/logos/lra-bgl-logo.svg\" width=\"100\" height=\"100\" />\n    </div>\n    <div class=\"notification-module-content\">\n        <h2>Wir sind gerne persönlich für Sie da</h2>\n        <div>\n            <p>Das Landratsamt Berchtesgadener Land bittet für alle persönlichen Erl",
+     ">vertrauliche Nachrichten</strong> aus Datenschutzgründen per Post und nicht per E-Mail. Adressieren Sie alle <strong>Post-Sendungen</strong> an das Landratsamt an die folgende Anschrift: Landratsamt Berchtesgadener Land, Salzburger Str. 64, 83435 Bad Reichenhall.</p>\n        </div>\n        <div class=\"mt-3 text-center\">\n            <button class=\"notification-module-hide-js btn btn-primary\" type=\"button\">Schließen</button>\n        </div>\n    </div>\n</dialog>\n    \n\n<!-- default layout for content pages -->\n<div id=\"page-wrapper\" class=\"row-offcanvas row-offcanvas-left \" data-disablefont=\"0\">\n    <div>\n    <!-- Mobile -->\n    <a class=\"skiplink d-md-none\" href=\"/aktuelles1/#skip-mainNav-mobile\"><span class=\"container\">Springe zur Haupt-Navigation</span></a>\n    <a class=\"skiplink d-lg-none\" href=\"/aktuelles1/#skip-search-mobile\"><span class=\"container\">Springe zur Suche</span></a>\n\n    <!-- Desktop -->\n    <a class=\"skiplink\" href=\"/aktuelles1/#skip-meta\"><span class=\"container\">Springe zur Meta-Navigation</span></a>\n    <a class=\"skiplink d-none d-md-block\" href=\"/aktuelles1/#skip-top\"><span class=\"container\">Springe zur Top-Navigation</span></a>\n    <a class=\"skiplink d-none d-md-block\" href=\"/aktuelles1/#skip-mainnav\"><span class=\"container\">Springe zur Haupt-Navigation</span></a>\n    <a class=\"skiplink d-none d-lg-block\" href=\"/aktuelles1/#skip-search\"><span class=\"container\">Springe zur Suche</span></a>\n\n    \n        <a class=\"skiplink d-none d-md-block\" href=\"/aktuelles1",
+     "ter\"><span class=\"container\">Springe zum Footer</span></a>\n</div>\n\n<header class=\"top\">\n    <div class=\"container\">\n        <div class=\"row\">\n            <div class=\"col-md-2\"></div>\n            <div class=\"col-md-10 d-flex justify-content-end\" id=\"skip-mainNav-mobile\">\n                \n\n    \n\n    <div id=\"mobile-trigger\" data-action=\"open\" data-arg=\"slide-menu-10\" data-target=\"#mobile-menu\" class=\"slide-menu__control mr-auto d-flex align-items-center d-md-none\" aria-label=\"Mobile Navigation\">\n        <span class=\"hidden\">Mobile Navigation</span>\n        <span class=\"hamburger\"> \n            <span class=\"line\"></span> \n            <span class=\"line\"></span> \n            <span class=\"line\"></span> \n        </span>\n    </div>\n\n    <div>\n        <div class=\"slide-menu__overlay\"></div>\n        <nav id=\"mobile-menu\" class=\"slide-menu\" data-open-target=\"slide-menu-10\" aria-label=\"Mobiles Menü\">\n            <div class=\"slide-menu__controls\">\n                <button class=\"slide-menu__control slide-menu--invisible-on-root-level\" data-action=\"back\" data-arg=\"close-fold\" aria-label=\"Eine Menüebene zurück navigieren\" title=\"Zurück\"></button>\n                <div class=\"slide-menu__name\">\n                    <span class=\"slide-menu__title\">\n                        Landratsamt <wbr>Berchtesgadener Land\n                    </span>\n                </div>\n                <button class=\"slide-menu__control\" data-action=\"close\" aria-label=\"Menü schließen\" title=\"Schließen\">╳</button>\n         ",
+     "   \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-624\" href=\"/t/der-landkreis/gemeinden/gemeinde-ramsau-b-berchtesgaden/\">Gemeinde Ramsau b. Berchtesgaden</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-630\" href=\"/t/der-landkreis/gemeinden/gemeinde-saaldorf-surheim/\">Gemeinde Saaldorf-Surheim</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-629\" href=\"/t/der-landkreis/gemeinden/gemeinde-schneizlreuth/\">Gemeinde Schneizlreuth</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-625\" href=\"/t/der-landkreis/gemeinden/gemeinde-schoenau-a-koenigssee/\">Gemeinde Schönau a. Königssee</a>\n                                            ",
+     "               \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-621\" href=\"/t/der-landkreis/gemeinden/markt-berchtesgaden/\">Markt Berchtesgaden</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-622\" href=\"/t/der-landkreis/gemeinden/markt-marktschellenberg/\">Markt Marktschellenberg</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-623\" href=\"/t/der-landkreis/gemeinden/markt-teisendorf/\">Markt Teisendorf</a>\n                                                        \n                                                    </li>\n                                                \n                                                    <li class=\"\">\n                                                        <a id=\"slide-menu-617\" href=\"/t/der-landkreis/gemeinden/stadt-bad-reichenhall/\">Stadt Bad Reichenhall</a>\n                                                        \n                                 "
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /typo3/",
+      "Disallow: /typo3_src/",
+      "Allow: /typo3/sysext/frontend/Resources/Public/*"
+     ]
+    }
+   }
+  ],
+  "nationalpark": [
+   {
+    "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26",
+    "kind": "raw",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 78355,
+    "ms": 750,
+    "snips": [
+     "tanceBegin template=\"/Templates/service_presse_ebene4.dwt\" codeOutsideHTMLIsLocked=\"false\" -->\r\n\t<head>\r\n\t\t<!-- InstanceBeginEditable name=\"head\" -->\r\n\t\t<title>Pressemitteilungen aus dem Nationalpark Berchtesgaden</title>\r\n\t\t<meta name=\"description\" content=\"Hier sind alle Pressemitteilungen aufgelistet.\" />\r\n\t\t<meta name=\"keywords\" content=\"NationalparkBerchtesgaden, Pressemitteilungen\" />\r\n\t\t<meta name=\"keytomain\" content=\"0\" />\r\n\t\t<meta name=\"date\" content=\"2023-04-19\" />\r\n\t\t<meta name=\"update-date\" content=\"2023-04-19\" />\r\n\t\t<meta name=\"expires\" content=\"2024-04-18\" />\r\n\t\t<meta name=\"copyright\" content=\"Nationalparkverwaltung Berchtesgaden\" />\r\n\t\t<meta name=\"copyright_ID\" content=\"159\" />\r\n\t\t<meta name=\"web\" content=\"npbgd\" />\r\n\t\t<meta name=\"lang\" content=\"de\" />\r\n\t\t<meta name=\"ConfigHeader\" content=\"11000011\" />\r\n\t\t<meta name=\"ConfigFooter\" content=\"100100000000\" />\r\n\t\t<meta name=\"ConfigConvertTor\" content=\"000\" />\r\n\t\t<meta name=\"robots\" content=\"index, follow\" />\r\n\t\t<meta name=\"template_header_data\" content=\"internet_webServicePressePressemitteilungen\" />\r\n\t\t<meta name=\"template_footer_stamp\" content=\"20220208141028929\" />\r\n\t\t<meta name=\"template_header_stamp\" content=\"20220209100320089\" />\r\n\t\t<meta name=\"template_metainfo\" content=\"standard\" />\r\n\t\t<meta name=\"template_header\" content=\"standard\" />\r\n\t\t<meta name=\"template_footer\" content=\"standard\" />\r\n\t\t<meta name=\"DC.TITLE\" content=\"Pressemitteilungen aus dem Nationalpark Berchtesgaden\" />\r\n\t\t<meta name=\"DC.DATE.CREAT",
+     "ION\" content=\"2023-04-19\" />\r\n\t\t<meta name=\"DC.DATE.MODIFIED\" content=\"2023-04-19\" />\r\n\t\t<meta name=\"DC.DATE.VALIDTO\" content=\"2024-04-18\" />\r\n\t\t<meta name=\"DC.RIGHTS\" content=\"Nationalparkverwaltung Berchtesgaden\" />\r\n\t\t<meta name=\"DC.LANGUAGE\" content=\"de\" />\r\n\t\t<meta name=\"authority\" content=\"Nationalparkverwaltung Berchtesgaden\" />\r\n  <meta name=\"authority_ID\" content=\"139\" />\r\n  <meta name=\"DC.CREATOR.CORPORATE\" content=\"Nationalparkverwaltung Berchtesgaden\" />\r\n\t<!-- InstanceEndEditable -->\r\n\r\n        <!-- Klaro Beginn -->\r\n\t\t<!--?php include $_SERVER[\"DOCUMENT_ROOT\"].\"/include/php/klaro.php\";?-->\r\n\t\t<!-- Klaro Ende -->\r\n        \r\n        <meta charset=\"utf-8\">\r\n        <meta name=\"viewport\" content=\"width=device-width, height=device-height, initial-scale=1.0\">\r\n        <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n        <link rel=\"icon\" href=\"/images/favicon.svg\" type=\"image/x-icon\">\r\n    \r\n        <!-- Beginn Script Button -->\r\n        <!--?php include $_SERVER[\"DOCUMENT_ROOT\"].\"/include/php/accordeon.php\"; ?--> \r\n        <!-- Ende Script Button -->\r\n\r\n        <!-- Beginn Script Button -->\r\n                <link rel=\"stylesheet\" href=\"/css/bootstrap.css\">\r\n        <link rel=\"stylesheet\" href=\"/css/fonts.css\">        <link rel=\"stylesheet\" href=\"/css/fonts_lato.css\">        <link rel=\"stylesheet\" href=\"/css/fonts_poppins.css\">        <link rel=\"stylesheet\" href=\"/css/style.css\">\r\n\r\n        <link href=\"/responsive/css/global_breit.css\" type=\"text/css\" rel=\"st",
+     "adc04b;\r\n  color: white;\r\n}\r\n\r\n</style>\r\n \r\n        <!-- Ende Script Button -->\r\n\r\n        <!-- Beginn Script Button -->\r\n        <!-- Beginn eye-able -->\r\n<script async src=\"https://www.nationalpark-berchtesgaden.bayern.de/eyeable/public/js/www.nationalpark-berchtesgaden.bayern.de.js\"></script>\r\n<script async src=\"https://www.nationalpark-berchtesgaden.bayern.de/eyeable/public/js/eyeAble.js\"></script>\r\n<!-- Ende eye-able -->\r\n \r\n        <!-- Ende Script Button -->\r\n\r\n\t\t<!-- Matomo Beginn -->\r\n\t\t<!-- Matomo -->\r\n<script>\r\n  var _paq = window._paq = window._paq || [];\r\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\r\n    _paq.push(['requireCookieConsent']);\r\n_paq.push([\"setDocumentTitle\", document.domain + \"/\" + document.title]);\r\n  _paq.push([\"setCookieDomain\", \"*.www.nationalpark-berchtesgaden.bayern.de\"]);\r\n  _paq.push([\"disableCookies\"]);\r\n  _paq.push(['trackPageView']);\r\n  _paq.push(['enableLinkTracking']);\r\n  (function() {\r\n    var u=\"//stmuv-statistik.bybn.de/analytics/\";\r\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\r\n    _paq.push(['setSiteId', '6']);\r\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\r\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\r\n  })();\r\n</script>\r\n<noscript><p><img referrerpolicy=\"no-referrer-when-downgrade\" src=\"//stmuv-statistik.bybn.de/analytics/matomo.php?idsite=6&amp;rec=1\" style=\"border:0;\" alt=\"Matomo\" /></p></noscript>\r\n<!-- End Mat",
+     "</span></button>\r\n                  <!-- RD Navbar Brand-->\r\n                  <div class=\"rd-navbar-brand\"><a title=\"Zur Startseite des Internetangebots\" class=\"brand\" href=\"https://www.nationalpark-berchtesgaden.bayern.de/index.htm\"><img src=\"../../../images/schriftzug_nationalpark_420x66.png\" alt=\"Das Bild zeigt das Logo und den Schriftzug Nationalpark Berchtesgaden neben dem kleinen Bayerischen Staatswappen\" /></a></div>\r\n                </div>\r\n                <div class=\"rd-navbar-collapse\">\r\n                 \r\n                  <ul class=\"list-inline list-inline-xs list-inline-middle\">\r\n                    <li><a title=\"English language\" class=\"icon-square-classic fa-language novi-icon\" href=\"../../../../english/index.htm\"></a></li>\r\n                    <li><a title=\"Gebärdensprache\" class=\"icon-square-classic fa-sign-language novi-icon\" href=\"../../../service/sprachen/gebaerdensprache/index.htm\"></a></li>\r\n                    <li><a title=\"Leichte Sprache\" class=\"icon-square-classic fa-file-text-o novi-icon\" href=\"../../../service/sprachen/leichte_sprache/index.htm\"></a></li>\r\n                    <li><a title=\"Kontrast ändern\" class=\"icon-square-classic fa-adjust novi-icon\" href=\"../../../service/hinweise/farbkontrast/index.htm\"></a></li>\r\n                    <li><a title=\"Schrift vergössern\" class=\"icon-square-classic fa-font novi-icon\" href=\"../../../service/hinweise/schrift/index.htm\"></a></li>\r\n                    <li><a title=\"Barrierefreiheitserklärung\" class=\"i",
+     "classic fa-wheelchair-alt novi-icon\" href=\"../../../service/hinweise/barrierefreiheit/index.htm\"></a></li>\r\n                    <!--<li><a title=\"Externer Link zum Instagram Account des Nationalparks Berchtesgaden\" class=\"icon-square-classic fa-instagram novi-icon\" href=\"https://www.instagram.com/nationalparkberchtesgaden/\"></a></li>\r\n                    <li><a title=\"Externer Link zum Facebook-Auftritt des Nationalparks Berchtesgaden\" class=\"icon-square-classic fa-facebook-f novi-icon\" href=\"https://www.facebook.com/npv.bgd\"></a></li>\r\n                    <li><a title=\"Externer Link zum YouTube Kanal des Nationalparks Berchtesgaden\" class=\"icon-square-classic fa-youtube novi-icon\" href=\"https://www.youtube.com/channel/UCBRYBLtsB_7KD4-YJ86d9jA\"></a></li>-->\r\n                  </ul>\r\n                </div>\r\n              </div>\r\n            </div>\r\n \r\n        <!-- Ende Kopfleiste -->\r\n\r\n            <div class=\"rd-navbar-main-outer\">\r\n              <div class=\"rd-navbar-main\">\r\n                <div class=\"rd-navbar-main-element\">\r\n                  <div class=\"rd-navbar-nav-wrap\">\r\n                    <!-- RD Navbar Nav-->\r\n                    <ul class=\"rd-navbar-nav\">\r\n\r\n    <!-- Beginn - Navigation Startseite -->\r\n        <!-- Beginn Megamenü Home -->\r\n                              <li class=\"rd-nav-item\"><a class=\"rd-nav-link\" title=\"Startseite des Nationalparks Berchtesgaden\" href=\"../../../../../../index.htm\">Start</a>\r\n                        <!-- RD Navbar Dropdown-->\r\n",
+     "es/index.htm\" title=\"Allgemeines\">Allgemeines</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../index.htm\" title=\"Startseite von www.nationalpark-berchtesgaden.bayern.de\">&raquo; Startseite</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../service/allgemeines/sitemap/index.htm\" title=\"Sitemap\">&raquo; Sitemap</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../service/allgemeines/fragen/index.htm\" title=\"Häufige Fragen\">&raquo; Häufige Fragen</a></li>\r\n                            </ul>\r\n\r\n                          </li>\r\n\r\n                          <li class=\"rd-megamenu-item\">\r\n                            \r\n                            <ul class=\"rd-megamenu-list\">\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link-fett\" href=\"../../../../../../service/sprachen/index.htm\" title=\"Sprachen\">Sprachen</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../service/sprachen/englisch/index.htm\" title=\"Englisch\">&raquo; Englisch</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../service/sprachen/gebaerdensprache/index.htm\" title=\"Gebärdensprache\">&raquo; Gebärdensprache</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../service/sprachen/leichte_sprache/ind"
+    ],
+    "robots": {
+     "status": 404,
+     "rules": []
+    }
+   },
+   {
+    "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/index.htm",
+    "kind": "raw",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 95283,
+    "ms": 770,
+    "snips": [
+     "ssemitteilungen 2026</title>\r\n        <meta name=\"description\" content=\"Hier finden Sie die Pressemitteilungen chronologisch geordnet aus dem Jahr 2026. Alle wichtigen Informationen des Nationalparks Berchtesgaden werden hier angezeigt.\" />\r\n        <meta name=\"keywords\" content=\"2026, NationalparkBerchtesgaden, Pressemitteilungen, Presseinfos\" />\r\n        <meta name=\"keytomain\" content=\"0\" />\r\n        <meta name=\"date\" content=\"2026-01-21\" />\r\n        <meta name=\"update-date\" content=\"2026-01-21\" />\r\n        <meta name=\"expires\" content=\"2027-01-21\" />\r\n        <meta name=\"copyright\" content=\"Nationalparkverwaltung Berchtesgaden\" />\r\n        <meta name=\"copyright_ID\" content=\"159\" />\r\n        <meta name=\"web\" content=\"npbgd2019\" />\r\n        <meta name=\"lang\" content=\"de\" />\r\n        <meta name=\"ConfigHeader\" content=\"11000001\" />\r\n        <meta name=\"ConfigFooter\" content=\"100100000000\" />\r\n        <meta name=\"ConfigConvertTor\" content=\"000\" />\r\n        <meta name=\"robots\" content=\"index, follow\" />\r\n        <meta name=\"template_header_data\" content=\"internet_webServicePressePressemitteilungen\" />\r\n        <meta name=\"template_footer_stamp\" content=\"20220208141028929\" />\r\n        <meta name=\"template_header_stamp\" content=\"20220209100320089\" />\r\n        <meta name=\"template_metainfo\" content=\"standard\" />\r\n        <meta name=\"template_header\" content=\"standard\" />\r\n        <meta name=\"template_footer\" content=\"standard\" />\r\n        <meta name=\"DC.TITLE\" content=\"Pressemittei",
+     "-01-21\" />\r\n        <meta name=\"DC.DATE.MODIFIED\" content=\"2026-01-21\" />\r\n        <meta name=\"DC.DATE.VALIDTO\" content=\"2027-01-21\" />\r\n        <meta name=\"DC.RIGHTS\" content=\"Nationalparkverwaltung Berchtesgaden\" />\r\n        <meta name=\"DC.LANGUAGE\" content=\"de\" />\r\n<meta name=\"authority\" content=\"Nationalparkverwaltung Berchtesgaden\" />\r\n  <meta name=\"authority_ID\" content=\"139\" />\r\n  <meta name=\"DC.CREATOR.CORPORATE\" content=\"Nationalparkverwaltung Berchtesgaden\" />\r\n  <!-- scripts für sortierbare Tabelle -->\r\n  <script src=\"/sort/script.js\">\r\n    </script>\r\n  <script src=\"/sort/packed.js\">\r\n    </script>\r\n  <link href=\"/sort/style.css\" rel=\"stylesheet\" />\r\n  <!-- Ende scripts für sortierbare Tabelle -->\r\n  <!-- InstanceEndEditable -->\r\n\r\n        <!-- Klaro Beginn -->\r\n\t\t<!--?php include $_SERVER[\"DOCUMENT_ROOT\"].\"/include/php/klaro.php\";?-->\r\n\t\t<!-- Klaro Ende -->\r\n        \r\n        <meta charset=\"utf-8\">\r\n        <meta name=\"viewport\" content=\"width=device-width, height=device-height, initial-scale=1.0\">\r\n        <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\r\n        <link rel=\"icon\" href=\"/images/favicon.svg\" type=\"image/x-icon\">\r\n    \r\n        <!-- Beginn Script Button -->\r\n        <!--?php include $_SERVER[\"DOCUMENT_ROOT\"].\"/include/php/accordeon.php\"; ?--> \r\n        <!-- Ende Script Button -->\r\n\r\n        <!-- Beginn Script Button -->\r\n                <link rel=\"stylesheet\" href=\"/css/bootstrap.css\">\r\n        <link rel=\"stylesheet\" href=\"/css/fonts.css\">     ",
+     "adc04b;\r\n  color: white;\r\n}\r\n\r\n</style>\r\n \r\n        <!-- Ende Script Button -->\r\n\r\n        <!-- Beginn Script Button -->\r\n        <!-- Beginn eye-able -->\r\n<script async src=\"https://www.nationalpark-berchtesgaden.bayern.de/eyeable/public/js/www.nationalpark-berchtesgaden.bayern.de.js\"></script>\r\n<script async src=\"https://www.nationalpark-berchtesgaden.bayern.de/eyeable/public/js/eyeAble.js\"></script>\r\n<!-- Ende eye-able -->\r\n \r\n        <!-- Ende Script Button -->\r\n\r\n\t\t<!-- Matomo Beginn -->\r\n\t\t<!-- Matomo -->\r\n<script>\r\n  var _paq = window._paq = window._paq || [];\r\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\r\n    _paq.push(['requireCookieConsent']);\r\n_paq.push([\"setDocumentTitle\", document.domain + \"/\" + document.title]);\r\n  _paq.push([\"setCookieDomain\", \"*.www.nationalpark-berchtesgaden.bayern.de\"]);\r\n  _paq.push([\"disableCookies\"]);\r\n  _paq.push(['trackPageView']);\r\n  _paq.push(['enableLinkTracking']);\r\n  (function() {\r\n    var u=\"//stmuv-statistik.bybn.de/analytics/\";\r\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\r\n    _paq.push(['setSiteId', '6']);\r\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\r\n    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\r\n  })();\r\n</script>\r\n<noscript><p><img referrerpolicy=\"no-referrer-when-downgrade\" src=\"//stmuv-statistik.bybn.de/analytics/matomo.php?idsite=6&amp;rec=1\" style=\"border:0;\" alt=\"Matomo\" /></p></noscript>\r\n<!-- End Mat",
+     "</span></button>\r\n                  <!-- RD Navbar Brand-->\r\n                  <div class=\"rd-navbar-brand\"><a title=\"Zur Startseite des Internetangebots\" class=\"brand\" href=\"https://www.nationalpark-berchtesgaden.bayern.de/index.htm\"><img src=\"../../../images/schriftzug_nationalpark_420x66.png\" alt=\"Das Bild zeigt das Logo und den Schriftzug Nationalpark Berchtesgaden neben dem kleinen Bayerischen Staatswappen\" /></a></div>\r\n                </div>\r\n                <div class=\"rd-navbar-collapse\">\r\n                 \r\n                  <ul class=\"list-inline list-inline-xs list-inline-middle\">\r\n                    <li><a title=\"English language\" class=\"icon-square-classic fa-language novi-icon\" href=\"../../../../english/index.htm\"></a></li>\r\n                    <li><a title=\"Gebärdensprache\" class=\"icon-square-classic fa-sign-language novi-icon\" href=\"../../../service/sprachen/gebaerdensprache/index.htm\"></a></li>\r\n                    <li><a title=\"Leichte Sprache\" class=\"icon-square-classic fa-file-text-o novi-icon\" href=\"../../../service/sprachen/leichte_sprache/index.htm\"></a></li>\r\n                    <li><a title=\"Kontrast ändern\" class=\"icon-square-classic fa-adjust novi-icon\" href=\"../../../service/hinweise/farbkontrast/index.htm\"></a></li>\r\n                    <li><a title=\"Schrift vergössern\" class=\"icon-square-classic fa-font novi-icon\" href=\"../../../service/hinweise/schrift/index.htm\"></a></li>\r\n                    <li><a title=\"Barrierefreiheitserklärung\" class=\"i",
+     "classic fa-wheelchair-alt novi-icon\" href=\"../../../service/hinweise/barrierefreiheit/index.htm\"></a></li>\r\n                    <!--<li><a title=\"Externer Link zum Instagram Account des Nationalparks Berchtesgaden\" class=\"icon-square-classic fa-instagram novi-icon\" href=\"https://www.instagram.com/nationalparkberchtesgaden/\"></a></li>\r\n                    <li><a title=\"Externer Link zum Facebook-Auftritt des Nationalparks Berchtesgaden\" class=\"icon-square-classic fa-facebook-f novi-icon\" href=\"https://www.facebook.com/npv.bgd\"></a></li>\r\n                    <li><a title=\"Externer Link zum YouTube Kanal des Nationalparks Berchtesgaden\" class=\"icon-square-classic fa-youtube novi-icon\" href=\"https://www.youtube.com/channel/UCBRYBLtsB_7KD4-YJ86d9jA\"></a></li>-->\r\n                  </ul>\r\n                </div>\r\n              </div>\r\n            </div>\r\n \r\n        <!-- Ende Kopfleiste -->\r\n\r\n            <div class=\"rd-navbar-main-outer\">\r\n              <div class=\"rd-navbar-main\">\r\n                <div class=\"rd-navbar-main-element\">\r\n                  <div class=\"rd-navbar-nav-wrap\">\r\n                    <!-- RD Navbar Nav-->\r\n                    <ul class=\"rd-navbar-nav\">\r\n\r\n    <!-- Beginn - Navigation Startseite -->\r\n        <!-- Beginn Megamenü Home -->\r\n                              <li class=\"rd-nav-item\"><a class=\"rd-nav-link\" title=\"Startseite des Nationalparks Berchtesgaden\" href=\"../../../../../../index.htm\">Start</a>\r\n                        <!-- RD Navbar Dropdown-->\r\n",
+     "es/index.htm\" title=\"Allgemeines\">Allgemeines</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../index.htm\" title=\"Startseite von www.nationalpark-berchtesgaden.bayern.de\">&raquo; Startseite</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../service/allgemeines/sitemap/index.htm\" title=\"Sitemap\">&raquo; Sitemap</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../service/allgemeines/fragen/index.htm\" title=\"Häufige Fragen\">&raquo; Häufige Fragen</a></li>\r\n                            </ul>\r\n\r\n                          </li>\r\n\r\n                          <li class=\"rd-megamenu-item\">\r\n                            \r\n                            <ul class=\"rd-megamenu-list\">\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link-fett\" href=\"../../../../../../service/sprachen/index.htm\" title=\"Sprachen\">Sprachen</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../service/sprachen/englisch/index.htm\" title=\"Englisch\">&raquo; Englisch</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../service/sprachen/gebaerdensprache/index.htm\" title=\"Gebärdensprache\">&raquo; Gebärdensprache</a></li>\r\n\t\t\t<li class=\"rd-megamenu-list-item\"><a class=\"rd-megamenu-list-link\" href=\"../../../../../../service/sprachen/leichte_sprache/ind"
+    ],
+    "robots": {
+     "status": 404,
+     "rules": []
+    }
+   }
+  ],
+  "freilassing": [
+   {
+    "url": "https://www.freilassing.de/pressemitteilungen/",
+    "kind": "raw",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 367524,
+    "ms": 813,
+    "snips": [
+     "s-section-header .w-tabs-section-control:before{top:0;left:.45em;transform:none}.w-tabs-sections.icon_chevron>div>.w-tabs-section-header .w-tabs-section-control:after{top:.45em;left:0;transform:none}.Berchtesgadener_Land img{max-width:125px!important}.oval{ height:350%;width:100%;border-radius:50%;background-color:rgb(167,0,14,0.6) ;transform:rotate(20deg)}.header_1{transform:rotate(-20deg);opacity:1}.beitrag-startseite-ja{border:0 20px 20px 0!important;border-width:1px!important;border-color:#000000!important}.layout_1011816 .w-grid-item-h{border:1px solid #CECECE;background-color:#ffffff;border-radius:0 20px 20px 0;overflow:hidden}@media (min-width:752px) and (max-width:1280px){position:inherit!important}img{border:0!important;border-style:none!important;border-width:0px!important;outline :none!important}a img{border:0!important;border-style:none!important;border-width:0px!important;outline :none!important}a:active,:focus{outline:none;border:none!important;border-width:0px!important;border-style:none!important;-moz-outline-style:none!important}.w-image-h{border:0!important;border-style:none!important;outline :none!important;border-width:0px!important}.vc_column-inner.us_custom_c57a8d10{padding-right:0!important}@media(max-width:375px){.no-touch .l-subheader.at_middle a:hover,.no-touch .l-header.bg_transparent .l-subheader.at_middle .w-dropdown.opened a:hover{color:#333333}}.no-touch .ush_menu_1 .w-nav-item:not(.level_1)>a:focus,.no-touch .ush_menu_1 .w-nav-item:not(.level_1",
+     "ass=\"w-nav-icon style_hamburger_1\" style=\"--icon-thickness:3px\"><div></div></div></a><ul class=\"w-nav-list level_1 hide_for_mobiles hover_simple\">\n<!-- begin mega_main_menu -->\n<div id=\"us_main_menu\" class=\"mega_main_menu us_main_menu primary_style-flat icons-disable_first_lvl first-lvl-align-justify first-lvl-separator-none direction-horizontal fullwidth-disable pushing_content-disable mobile_minimized-disable dropdowns_trigger-hover dropdowns_animation-anim_2 no-search no-woo_cart no-buddypress responsive-disable coercive_styles-disable indefinite_location_mode-disable language_direction-ltr version-2-2-2 mega_main\">\n\t<div class=\"menu_holder\">\n\t<div class=\"mmm_fullwidth_container\"></div><!-- /.fullwidth_container -->\n\t\t<div class=\"menu_inner\" role=\"navigation\">\n\t\t\t<span class=\"nav_logo\">\n\t\t\t\t<a class=\"logo_link\" href=\"https://www.freilassing.de\" title=\"Stadt Freilassing\">\n\t\t\t\t\t<img src=\"https://www.freilassing.de/wp-content/plugins/mega_main_menu/framework/src/img/megamain-logo-120x120.png\" alt=\"Stadt Freilassing\" />\n\t\t\t\t</a>\n\t\t\t\t<span class=\"mobile_toggle\" data-target=\"#main_ul-us_main_menu\" aria-expanded=\"false\" aria-controls=\"main_ul-us_main_menu\">\n\t\t\t\t\t<span class=\"mobile_button\">\n\t\t\t\t\t\tMenu &nbsp;\n\t\t\t\t\t\t<span class=\"symbol_menu\">&equiv;</span>\n\t\t\t\t\t\t<span class=\"symbol_cross\">&#x2573;</span>\n\t\t\t\t\t</span><!-- /.mobile_button -->\n\t\t\t\t</span><!-- /.mobile_toggle -->\n\t\t\t</span><!-- /.nav_logo -->\n\t\t\t\t<ul id=\"main_ul-us_main_menu\" class=\"mega_main_menu_ul\" role=\"menubar\" ar",
+     "efault_style drop_to_right submenu_default_width columns1\">\n\t<span class=\"item_link  disable_icon\" aria-haspopup=\"true\" aria-expanded=\"false\" role=\"menuitem\" tabindex=\"0\">\n\t\t<i class=\"\"></i> \n\t\t<span class=\"link_content\">\n\t\t\t<span class=\"link_text\">\n\t\t\t\tRathaus\n\t\t\t</span><!-- /.link_text -->\n\t\t</span><!-- /.link_content -->\n\t</span><!-- /.item_link -->\n\t<div class=\"mega_dropdown\"><ul class=\"mega-wrap\" aria-expanded=\"false\" aria-hidden=\"true\" role=\"menu\" aria-label=\"\"><div class=\"menu-text\">\n\t\t\t\t<span>Rathaus</span>\n\t\t\t</div>\n\t\t\t<div class=\"first-level-sub\" style=\"min-height: 3000px;\">\n\t<li id=\"menu-item-1008383\" class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-1008383 default_dropdown default_style drop_to_right submenu_default_width columns1\">\n\t\t<a href=\"#\" class=\"item_link  with_icon\" aria-haspopup=\"true\" aria-expanded=\"false\" role=\"menuitem\" tabindex=\"0\">\n\t\t\t<i class=\"im-icon-arrow-right-17\"></i> \n\t\t\t<span class=\"link_content\">\n\t\t\t\t<span class=\"link_text\">\n\t\t\t\t\tBürgerservice\n\t\t\t\t</span><!-- /.link_text -->\n\t\t\t</span><!-- /.link_content -->\n\t\t</a><!-- /.item_link -->\n\t\t<div class=\"mega_dropdown\"><ul class=\"mega-wrap\" aria-expanded=\"false\" aria-hidden=\"true\" role=\"menu\" aria-label=\"Bürgerservice\"><div class=\"menu-text\">\n\t\t\t\t<span>Bürgerservice</span>\n\t\t\t</div>\n\t\t\t<div class=\"first-level-sub\" style=\"min-height: 3000px;\">\n\t\t<li id=\"menu-item-168\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-168 default_dropdown default_style",
+     "drop_to_right submenu_default_width columns1\">\n\t\t\t<a href=\"https://www.freilassing.de/digitales-rathaus/\" class=\"item_link  disable_icon\" role=\"menuitem\" tabindex=\"0\">\n\t\t\t\t<i class=\"\"></i> \n\t\t\t\t<span class=\"link_content\">\n\t\t\t\t\t<span class=\"link_text\">\n\t\t\t\t\t\tDigitales Rathaus\n\t\t\t\t\t</span><!-- /.link_text -->\n\t\t\t\t</span><!-- /.link_content -->\n\t\t\t</a><!-- /.item_link -->\n\t\t</li>\n\t\t<li id=\"menu-item-165\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-165 default_dropdown default_style drop_to_right submenu_default_width columns1\">\n\t\t\t<a href=\"https://www.freilassing.de/ansprechpartner/\" class=\"item_link  disable_icon\" role=\"menuitem\" tabindex=\"0\">\n\t\t\t\t<i class=\"\"></i> \n\t\t\t\t<span class=\"link_content\">\n\t\t\t\t\t<span class=\"link_text\">\n\t\t\t\t\t\tAnsprechpartner\n\t\t\t\t\t</span><!-- /.link_text -->\n\t\t\t\t</span><!-- /.link_content -->\n\t\t\t</a><!-- /.item_link -->\n\t\t</li>\n\t\t<li id=\"menu-item-179\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-179 default_dropdown default_style drop_to_right submenu_default_width columns1\">\n\t\t\t<a href=\"https://www.freilassing.de/terminvereinbarung/\" class=\"item_link  disable_icon\" role=\"menuitem\" tabindex=\"0\">\n\t\t\t\t<i class=\"\"></i> \n\t\t\t\t<span class=\"link_content\">\n\t\t\t\t\t<span class=\"link_text\">\n\t\t\t\t\t\tTerminvereinbarung\n\t\t\t\t\t</span><!-- /.link_text -->\n\t\t\t\t</span><!-- /.link_content -->\n\t\t\t</a><!-- /.item_link -->\n\t\t</li>\n\t\t<li id=\"menu-item-1019734\" class=\"menu-item menu-item-type-post_type menu-item-object-page m",
+     "drop_to_right submenu_default_width columns1\">\n\t\t\t<a href=\"https://www.freilassing.de/kommunalwahl-2026/\" class=\"item_link  disable_icon\" role=\"menuitem\" tabindex=\"0\">\n\t\t\t\t<i class=\"\"></i> \n\t\t\t\t<span class=\"link_content\">\n\t\t\t\t\t<span class=\"link_text\">\n\t\t\t\t\t\tKommunalwahl 2026\n\t\t\t\t\t</span><!-- /.link_text -->\n\t\t\t\t</span><!-- /.link_content -->\n\t\t\t</a><!-- /.item_link -->\n\t\t</li>\n\t\t</div></ul></div><!-- /.mega_dropdown -->\n\t</li>\n\t<li id=\"menu-item-1008384\" class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-1008384 default_dropdown default_style drop_to_right submenu_default_width columns1\">\n\t\t<a href=\"#\" class=\"item_link  with_icon\" aria-haspopup=\"true\" aria-expanded=\"false\" role=\"menuitem\" tabindex=\"0\">\n\t\t\t<i class=\"im-icon-arrow-right-17\"></i> \n\t\t\t<span class=\"link_content\">\n\t\t\t\t<span class=\"link_text\">\n\t\t\t\t\tPolitik\n\t\t\t\t</span><!-- /.link_text -->\n\t\t\t</span><!-- /.link_content -->\n\t\t</a><!-- /.item_link -->\n\t\t<div class=\"mega_dropdown\"><ul class=\"mega-wrap\" aria-expanded=\"false\" aria-hidden=\"true\" role=\"menu\" aria-label=\"Politik\"><div class=\"menu-text\">\n\t\t\t\t<span>Politik</span>\n\t\t\t</div>\n\t\t\t<div class=\"first-level-sub\" style=\"min-height: 3000px;\">\n\t\t<li id=\"menu-item-1006200\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-1006200 default_dropdown default_style drop_to_right submenu_default_width columns1\">\n\t\t\t<a href=\"https://www.freilassing.de/buergermeister/\" class=\"item_link  disable_icon\" role=\"menuitem\" tabindex=\"0\">\n\t\t\t\t<",
+     "yle drop_to_right submenu_default_width columns1\">\n\t\t\t<a href=\"https://www.freilassing.de/stadtrat-2026/\" class=\"item_link  disable_icon\" role=\"menuitem\" tabindex=\"0\">\n\t\t\t\t<i class=\"\"></i> \n\t\t\t\t<span class=\"link_content\">\n\t\t\t\t\t<span class=\"link_text\">\n\t\t\t\t\t\tStadtrat\n\t\t\t\t\t</span><!-- /.link_text -->\n\t\t\t\t</span><!-- /.link_content -->\n\t\t\t</a><!-- /.item_link -->\n\t\t</li>\n\t\t<li id=\"menu-item-1024071\" class=\"menu-item menu-item-type-post_type menu-item-object-page menu-item-1024071 default_dropdown default_style drop_to_right submenu_default_width columns1\">\n\t\t\t<a href=\"https://www.freilassing.de/ladungen-und-protokolle/\" class=\"item_link  disable_icon\" role=\"menuitem\" tabindex=\"0\">\n\t\t\t\t<i class=\"\"></i> \n\t\t\t\t<span class=\"link_content\">\n\t\t\t\t\t<span class=\"link_text\">\n\t\t\t\t\t\tLadungen und Protokolle\n\t\t\t\t\t</span><!-- /.link_text -->\n\t\t\t\t</span><!-- /.link_content -->\n\t\t\t</a><!-- /.item_link -->\n\t\t</li>\n\t\t</div></ul></div><!-- /.mega_dropdown -->\n\t</li>\n\t<li id=\"menu-item-1008385\" class=\"menu-item menu-item-type-custom menu-item-object-custom menu-item-1008385 default_dropdown default_style drop_to_right submenu_default_width columns1\">\n\t\t<a href=\"#\" class=\"item_link  with_icon\" aria-haspopup=\"true\" aria-expanded=\"false\" role=\"menuitem\" tabindex=\"0\">\n\t\t\t<i class=\"im-icon-arrow-right-17\"></i> \n\t\t\t<span class=\"link_content\">\n\t\t\t\t<span class=\"link_text\">\n\t\t\t\t\tOrtsrecht\n\t\t\t\t</span><!-- /.link_text -->\n\t\t\t</span><!-- /.link_content -->\n\t\t</a><!-- /.item_link -->\n\t\t<div class=\"mega_dropdown\"><"
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /wp-admin/",
+      "Allow: /wp-admin/admin-ajax.php"
+     ]
+    }
+   },
+   {
+    "url": "https://www.freilassing.de/impressum/",
+    "kind": "text",
+    "status": 200,
+    "type": "text/html; charset=UTF-8",
+    "bytes": 297787,
+    "ms": 270,
+    "text": [
+     "Impressum &#8211; Stadt Freilassing",
+     "Bebauungspläne – Flächennutzungsplan",
+     "KITA und OGTS Einschreibung",
+     "Kinder & Jugendtreffpunkte",
+     "Netzwerk der Nächstenliebe",
+     "Erlebnisregion Rupertiwinkel",
+     "Standortprofil Freilassing",
+     "Berchtesgadener Land Wirtschaftsservice GmbH",
+     "Wirtschaftsforum Freilassing",
+     "Berchtesgadener Land Wirtschaftsservice GmbH",
+     "Wirtschaftsforum Freilassing",
+     "Ihr Gewerbe in Freilassing",
+     "Ihr Gewerbe in Freilassing",
+     "Energieverbund Freilassing",
+     "Abfallentsorgung & Wertstoffhof",
+     "Gestaltungshandbuch Innenstadt",
+     "Machbarkeitsstudie Bahnhofsumfeld",
+     "Bebauungspläne / Flächennutzungsplan",
+     "Erweiterungsneubau Mittelschule",
+     "„Aufbruch Innenstadt“: Neugestaltung Hauptstraße/Fußgängerzone",
+     "Barrierefreier Ausbau Bahnhof",
+     "Bebauungspläne / Flächennutzungsplan",
+     "[maxmegamenu location=max_mega_menu_1]",
+     "Aktuelles aus der Verwaltung.",
+     "Bürgerservice & Bekanntmachungen",
+     "Erster Bürgermeister Markus Hiebl",
+     "Telefon: +49 (08654) 3099-0",
+     "Telefax: +49 (08654) 3099-150",
+     "Stadtverwaltung Freilassing",
+     "Inhaltlich Verantwortlicher gemäß § 6 MDStV: Tanja Weichold, Öffentlichkeitsarbeit",
+     "Alle Rechte liegen bei der Stadt Freilassing.",
+     "Die Stadt Freilassing ist eine Körperschaft des Öffentlichen Rechts.",
+     "Umsatzsteuer-Identifikationsnummer gemäß § 27 a Umsatzsteuergesetz:",
+     "Trotz sorgfältiger inhaltlicher Kontrolle übernimmt die Stadt Freilassing keine Haftung für die Inhalte externer Links. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich.",
+     "Hinweise zur sicheren E-Mail Kommunikation",
+     "Sie können uns gerne per E-Mail kontaktieren.",
+     "Eine schriftformersetzende Nachricht können Sie uns zukommen lassen, indem Sie Ihre E-Mail mit einer qualifizierten elektronischen Signatur versehen. Bitte richten Sie diese Nachricht ausschließlich an:",
+     "poststelle@freilassing.de.",
+     "Verschlüsselte E-Mails werden momentan noch nicht von uns entgegengenommen. Wir bitten um Verständnis.",
+     "Telefonische Erreichbarkeit",
+     "08.00 Uhr &#8211; 12.00 Uhr",
+     "14.00 Uhr &#8211; 16.30 Uhr",
+     "08.00 Uhr &#8211; 12.00 Uhr",
+     "und nach Terminvereinbarung",
+     "Bankverbindungen der Stadt Freilassing",
+     "Sparkasse Berchtesgadener Land",
+     "IBAN.: DE56 7105 0000 0000 1000 24",
+     "Voba-Raiba Oberbayern Südost e.G.",
+     "IBAN.: DE24 7109 0000 0002 7048 38",
+     "Nach unten scrollen für alle Einstellungen",
+     "Barrierefreiheitserklärung"
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow: /wp-admin/",
+      "Allow: /wp-admin/admin-ajax.php"
+     ]
+    }
+   }
+  ],
+  "dwd": [
+   {
+    "url": "https://www.dwd.de/DWD/warnungen/warnapp/json/warnings.json",
+    "kind": "raw",
+    "status": 200,
+    "type": "application/json",
+    "bytes": 22525,
+    "ms": 633,
+    "snips": [
+     "warnWetter.loadWarnings({\"time\":1797419665000,\"warnings\":{\"109176000\":[{\"state\":\"Bayern\",\"type\":4,\"level\":2,\"start\":1797415200000,\"regionName\":\"Kreis Eichstätt\",\"end\":1797440400000,\"description\":\"Durch aufliegende Wolken treten oberhalb 400 m gebietsweise Sichtweiten unter 100 Metern auf.\",\"event\":\"NEBEL\",\"headline\":\"Amtliche WARNUNG vor NEBEL\",\"instruction\":\"Hinweis auf: mögliche starke Sichteinschränkungen. \\nHandlungsempfehlungen: \\nFahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen\",\"stateShort\":\"BY\",\"altitudeStart\":400,\"altitudeEnd\":null}],\"915085002\":[{\"state\":\"Sachsen-Anhalt\",\"type\":1,\"level\":3,\"start\":1797375600000,\"regionName\":\"Kreis Harz - Bergland (Oberharz)\",\"end\":1797548400000,\"description\":\"Es treten oberhalb 1000 m Sturmböen mit Geschwindigkeiten zwischen 70 km/h (20 m/s, 38 kn, Bft 8) und 85 km/h (24 m/s, 47 kn, Bft 9) aus südwestlicher Richtung auf.\",\"event\":\"STURMBÖEN\",\"headline\":\"Amtliche WARNUNG vor STURMBÖEN\",\"instruction\":\"Gefahr durch: einzelne herabstürzende Äste; umherfliegende Gegenstände. \\nHandlungsempfehlungen: \\nfrei stehende Objekte sichern (z.B. Leinwände und Möbel); z.B. Zelte und Abdeckungen befestigen; im Freien auf herabfallende Gegenstände (z.B. Äste) achten\",\"stateShort\":\"SA\",\"altitudeStart\":1000,\"altitudeEnd\":null}],\"109773000\":[{\"state\":\"Bayern\",\"type\":4,\"level\":2,\"start\":1797415200000,\"regionName\":\"Kreis Dillingen a.d. Donau\",\"end\":1797440400000,\"description\":\"Durch aufliegende Wolken treten oberhalb 400 m gebietsweise Sichtweiten unter 100 Metern auf.\",\"event\":\"NEBEL\",\"headline\":\"Amtliche WARNUNG vor NEBEL\",\"instruction\":\"Hinweis auf: mögliche starke Sichteinschränkungen. \\nHandlungsempfehlungen: \\nFahrverhalten an plötzlich auftretende Sichtbehinderungen (Nebelbänke) anpassen\",\"stateShort\":\"BY\",\"altitudeStart\":400,\"altitudeEnd\":null}],\"903455002\":[{\"state\":\"Niedersachsen\",\"type\":1,\"level\":2,\"start\":1797411600000,\"regionName\":\"Kreis Friesland - Küste\",\"end\":1797462000000,\"description\":\"Es treten Windböen mit Geschwindigkeiten um 55 km/h (15 m/s, 30 kn, Bft 7) aus südwestlicher Richtung auf.\",\"event\":\"WINDBÖEN\",\"headline\":\"Amtliche WARNUNG vor WINDBÖEN\",\"instruction\":\"Hinweis auf: umherfliegende leichte Gegenstände. \\nHandlungsempfehlungen: \\nlose Gegenstände sichern; z.B. Zelte und Abdeckungen befestigen\",\"stateShort\":\"NS\",\"altitudeStart\":null,\"altitudeEnd\":null}],\"901054001\":[{\"state\":\"Schleswig-Holstein\",\"type\":1,\"level\":2,\"start\":1797386400000,\"regionName\":\"Kreis Nordfriesland - Binn"
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: D115Crawler",
+      "Disallow:",
+      "User-agent: Googlebot",
+      "Disallow:",
+      "User-agent: msnbot",
+      "Disallow:",
+      "User-agent: Slurp",
+      "Disallow:",
+      "User-agent: BMVBSbot",
+      "Disallow:",
+      "User-agent: *",
+      "Disallow: /",
+      "Crawl-delay: 10"
+     ]
+    }
+   }
+  ],
+  "lwdfeed": [
+   {
+    "url": "https://lawinenwarndienst.bayern.de/feed/",
+    "kind": "raw",
+    "status": 200,
+    "type": "application/rss+xml; charset=UTF-8",
+    "bytes": 190991,
+    "ms": 4065,
+    "snips": [
+     "rn.de/wp-content/uploads/2023/08/lwdb-png-copy.png</url>\n\t<title>Lawinenwarndienst Bayern</title>\n\t<link>https://lawinenwarndienst.bayern.de/</link>\n\t<width>32</width>\n\t<height>32</height>\n</image> \n\t<item>\n\t\t<title>Eine neue Dimension der Lawinenwarnung</title>\n\t\t<link>https://lawinenwarndienst.bayern.de/neue-dimension-lawinenwarnung/</link>\n\t\t\n\t\t<dc:creator><![CDATA[Thomas]]></dc:creator>\n\t\t<pubDate>Wed, 02 Dec 2026 13:48:19 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Blog & Wissen]]></category>\n\t\t<category><![CDATA[Definitionen & Begriffe]]></category>\n\t\t<category><![CDATA[Wissen]]></category>\n\t\t<category><![CDATA[3D-Berg]]></category>\n\t\t<category><![CDATA[Gefahrenstufe]]></category>\n\t\t<category><![CDATA[Lawinenlagebericht]]></category>\n\t\t<category><![CDATA[Lawinenprobleme]]></category>\n\t\t<guid isPermaLink=\"false\">https://lawinenwarndienst.bayern.de/?p=6754</guid>\n\n\t\t\t\t\t<description><![CDATA[<p>Das Aussehen des Lawinenlageberichts hat sich geändert. Highlight ist die höhenstufen- und expositionsabhängige Darstellung der Gefahrenstufen anhand eines 3D-Berges.</p>\n<p>Der Beitrag <a href=\"https://lawinenwarndienst.bayern.de/neue-dimension-lawinenwarnung/\">Eine neue Dimension der Lawinenwarnung</a> erschien zuerst auf <a href=\"https://lawinenwarndienst.bayern.de\">Lawinenwarndienst Bayern</a>.</p>\n]]></description>\n\t\t\t\t\t\t\t\t\t\t<content:encoded><![CDATA[\t\t<div data-elementor-type=\"wp-post\" data-elementor-id=\"6754\" class=\"elementor elementor-6754\" data-elementor-post-type=\"post\">\n\t\t\t\t\t\t",
+     "warnung/\">Eine neue Dimension der Lawinenwarnung</a> erschien zuerst auf <a href=\"https://lawinenwarndienst.bayern.de\">Lawinenwarndienst Bayern</a>.</p>\n]]></content:encoded>\n\t\t\t\t\t\n\t\t\n\t\t\n\t\t\t</item>\n\t\t<item>\n\t\t<title>Messstationen: Modernisierung einer Schneemessstation &#8211; Beitrag BR Abendschau</title>\n\t\t<link>https://lawinenwarndienst.bayern.de/messstationen-modernisierung-einer-schneemessstation-beitrag-br-abendschau/</link>\n\t\t\n\t\t<dc:creator><![CDATA[Clemens Hölz]]></dc:creator>\n\t\t<pubDate>Tue, 17 Nov 2026 15:36:02 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Blog & Wissen]]></category>\n\t\t<category><![CDATA[Presse]]></category>\n\t\t<category><![CDATA[Pressespiegel]]></category>\n\t\t<category><![CDATA[BR Abendschau]]></category>\n\t\t<category><![CDATA[Lawinenlagebericht]]></category>\n\t\t<category><![CDATA[Lawinenwarndienst Bayern]]></category>\n\t\t<category><![CDATA[Lawinenwarnzentrale]]></category>\n\t\t<category><![CDATA[Messstation]]></category>\n\t\t<category><![CDATA[Sicherheit]]></category>\n\t\t<guid isPermaLink=\"false\">https://lawinenwarndienst.bayern.de/?p=6729</guid>\n\n\t\t\t\t\t<description><![CDATA[<p>Im Fernsehbeitrag für die BR Abendschau wird der Techniker der Lawinenwarnzentrale bei dem Umbau einer Messstation begleitet.</p>\n<p>Der Beitrag <a href=\"https://lawinenwarndienst.bayern.de/messstationen-modernisierung-einer-schneemessstation-beitrag-br-abendschau/\">Messstationen: Modernisierung einer Schneemessstation &#8211; Beitrag BR Abendschau</a> erschien zuerst auf <a href=\"https://la",
+     " Schneemessstation &#8211; Beitrag BR Abendschau</a> erschien zuerst auf <a href=\"https://lawinenwarndienst.bayern.de\">Lawinenwarndienst Bayern</a>.</p>\n]]></content:encoded>\n\t\t\t\t\t\n\t\t\n\t\t\n\t\t\t</item>\n\t\t<item>\n\t\t<title>Rückblick auf eine ereignisreiche Wintersaison 2025/26</title>\n\t\t<link>https://lawinenwarndienst.bayern.de/wintersaison-2025-26/</link>\n\t\t\n\t\t<dc:creator><![CDATA[Quirin Stimm]]></dc:creator>\n\t\t<pubDate>Wed, 03 Jun 2026 11:49:08 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Aktuelle Meldungen]]></category>\n\t\t<category><![CDATA[Altschnee]]></category>\n\t\t<category><![CDATA[Lawinenwarnzentrale]]></category>\n\t\t<category><![CDATA[Lawinenwinter 25/26]]></category>\n\t\t<category><![CDATA[Saisonende]]></category>\n\t\t<category><![CDATA[Schneehöhen]]></category>\n\t\t<category><![CDATA[Starkschneefälle]]></category>\n\t\t<category><![CDATA[Winterrückblick]]></category>\n\t\t<guid isPermaLink=\"false\">https://lawinenwarndienst.bayern.de/?p=6652</guid>\n\n\t\t\t\t\t<description><![CDATA[<p>Die Wintersaison 2025/26 war anfangs durch geringe Schneemengen, ein über weite Strecken bestehendes Altschneeproblem sowie von kurzen, aber ergiebigen Schneefällen geprägt. Die Lawinenwarnzentrale blickt zurück.</p>\n<p>Der Beitrag <a href=\"https://lawinenwarndienst.bayern.de/wintersaison-2025-26/\">Rückblick auf eine ereignisreiche Wintersaison 2025/26</a> erschien zuerst auf <a href=\"https://lawinenwarndienst.bayern.de\">Lawinenwarndienst Bayern</a>.</p>\n]]></description>\n\t\t\t\t\t\t\t\t\t\t<content:encoded><![CDATA[\n<p class=",
+     " außergewöhnlich bezeichnet werden. Eine solche Situation tritt so schätzungsweise nur alle zehn Jahre auf. Besonders betroffen waren die Hochlagen der Allgäuer Alpen sowie Teile der Werdenfelser und Berchtesgadener Alpen. Die heikle Schnee- und Lawinensituation im Februar betraf große Teile des Alpenraumes. Im Bayerischen Alpenraum kam es während dieser Zeit glücklicherweise zu keinem tödlichen Unfall auf Grund von Lawinen. <a href=\"https://lawinenwarndienst.bayern.de/lawinensituation-februar/\">Hier geht es zum detaillierten Beitrag, in dem die Lawinensituation vom Februar beschrieben wird.</a></p>\n\n\n\n<figure data-wp-context=\"{&quot;galleryId&quot;:&quot;6b227377ee42e&quot;}\" data-wp-interactive=\"core/gallery\" class=\"wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-4 is-layout-flex wp-block-gallery-is-layout-flex\">\n<figure data-wp-context=\"{&quot;imageId&quot;:&quot;6b227377eeaa1&quot;}\" data-wp-interactive=\"core/image\" data-wp-key=\"6b227377eeaa1\" class=\"wp-block-image size-full wp-lightbox-container\"><img decoding=\"async\" width=\"747\" height=\"546\" data-wp-class--hide=\"state.isContentHidden\" data-wp-class--show=\"state.isContentVisible\" data-wp-init=\"callbacks.setButtonStyles\" data-wp-on--click=\"actions.showLightbox\" data-wp-on--load=\"callbacks.setButtonStyles\" data-wp-on--pointerdown=\"actions.preloadImage\" data-wp-on--pointerenter=\"actions.preloadImageWithDelay\" data-wp-on--pointerleave=\"actions.cancelPreload\" data-wp-on-window--resize=\"callbacks",
+     ". Die Schneedecke zog sich Mitte April zunehmend in die schattigen Hochlagen zurück. Die Südseiten waren bis in eine Höhe von 2.000 m schneefrei, nordseitig gab es ab 1.300 m im Allgäu und 1.500 m in Berchtesgaden noch eine geschlossene Schneedecke. Skitouren waren noch möglich, aber mit längeren Tragepassagen und Anfahrten verbunden.<br>Die Schneedecke war in allen Höhenlagen stark durchfeuchtet und Nassschnee das dominierende Lawinenproblem. Von einzelnen nassen Locker- und Gleitschneelawinen wurde berichtet. Die Lawinengefahr unterlag in den schneereichen Gebieten häufig einem Tagesgang und stieg hier im Tagesverlauf auf erheblich (Gefahrenstufe 3) oder mäßig (Gefahrenstufe 2) an. In den Vorbergen beschränkte sich eine mögliche Lawinengefahr auf einzelne Stellen mit Schneeresten in den schattseitigen Gipfel- und Kammlagen. Die Lawinengefahr in den Vorbergen war überwiegend gering (Gefahrenstufe 1). Für den 27.04.2026 wurde der letzte Lawinenlagebericht der Saison 2025/2026 verfasst.</p>\n\n\n\n<figure data-wp-context=\"{&quot;galleryId&quot;:&quot;6b227377f07e8&quot;}\" data-wp-interactive=\"core/gallery\" class=\"wp-block-gallery has-nested-images columns-default is-cropped wp-block-gallery-6 is-layout-flex wp-block-gallery-is-layout-flex\">\n<figure data-wp-context=\"{&quot;imageId&quot;:&quot;6b227377f0d8e&quot;}\" data-wp-interactive=\"core/image\" data-wp-key=\"6b227377f0d8e\" class=\"wp-block-image size-full wp-lightbox-container\"><img decoding=\"async\" data-wp-class--hide=\"state.isCon",
+     "ick auf eine ereignisreiche Wintersaison 2025/26</a> erschien zuerst auf <a href=\"https://lawinenwarndienst.bayern.de\">Lawinenwarndienst Bayern</a>.</p>\n]]></content:encoded>\n\t\t\t\t\t\n\t\t\n\t\t\n\t\t\t</item>\n\t\t<item>\n\t\t<title>Ende einer ereignisreichen Wintersaison</title>\n\t\t<link>https://lawinenwarndienst.bayern.de/ende-einer-ereignisreichen-wintersaison/</link>\n\t\t\n\t\t<dc:creator><![CDATA[Quirin Stimm]]></dc:creator>\n\t\t<pubDate>Mon, 27 Apr 2026 12:08:13 +0000</pubDate>\n\t\t\t\t<category><![CDATA[Presse]]></category>\n\t\t<category><![CDATA[Pressemitteilungen]]></category>\n\t\t<category><![CDATA[Lawinenwarnzentrale]]></category>\n\t\t<category><![CDATA[Winterrückblick]]></category>\n\t\t<category><![CDATA[Wintersaison 2025/2026]]></category>\n\t\t<guid isPermaLink=\"false\">https://lawinenwarndienst.bayern.de/?p=6639</guid>\n\n\t\t\t\t\t<description><![CDATA[<p>Bei frühlingshaftem Wetter und milden Temperaturen ist die Schneedecke im bayerischen Alpenraum stark zurückgegangen. Skitouren sind nur noch sehr eingeschränkt möglich. Ein ereignisreicher Winter geht in Bayern ohne tödlichen Lawinenunfall zu Ende und die Lawinenwarnzentrale im Bayerischen Landesamt für Umwelt (LfU) zieht Bilanz.</p>\n<p>Der Beitrag <a href=\"https://lawinenwarndienst.bayern.de/ende-einer-ereignisreichen-wintersaison/\">Ende einer ereignisreichen Wintersaison</a> erschien zuerst auf <a href=\"https://lawinenwarndienst.bayern.de\">Lawinenwarndienst Bayern</a>.</p>\n]]></description>\n\t\t\t\t\t\t\t\t\t\t<content:encoded><![CDATA[<p>\n\n\n<h2 class=\"wp-block-h"
+    ],
+    "robots": {
+     "status": 200,
+     "rules": [
+      "User-agent: *",
+      "Disallow:"
+     ]
+    }
+   }
+  ]
+ }
+}

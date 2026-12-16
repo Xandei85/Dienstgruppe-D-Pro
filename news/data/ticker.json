@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:12:18.997Z",
+ "generated": "2026-12-16T19:13:22.930Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -77,7 +77,13 @@
       "url": "https://www.reuters.com/world/asia-pacific/india-coal-mine-blast-death-toll-rises-8-army-joins-rescue-effort-2026-12-16/"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Swarnadip"
+    },
     "background": {
      "title": "Asansol",
      "url": "https://de.wikipedia.org/wiki/Asansol",
@@ -109,7 +115,13 @@
       "url": "https://aje.news/5xvref?update=5252207"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+    },
     "background": {
      "title": "Straße von Hormus",
      "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
@@ -148,7 +160,13 @@
       "url": "https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C._%D0%A1%D1%82%D0%B0%D0%B4%D1%8B%D1%91%D0%BD_%D0%A6%D1%8D%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B.JPG/500px-%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C._%D0%A1%D1%82%D0%B0%D0%B4%D1%8B%D1%91%D0%BD_%D0%A6%D1%8D%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D0%BC%D0%B5%D0%BB%D1%8C._%D0%A1%D1%82%D0%B0%D0%B4%D1%8B%D1%91%D0%BD_%D0%A6%D1%8D%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Александр Липилин"
+    },
     "background": {
      "title": "Homel",
      "url": "https://de.wikipedia.org/wiki/Homel",
@@ -183,7 +201,13 @@
       "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Government of Brazil - Planalto Palace"
+    },
     "background": {
      "title": "G20",
      "url": "https://de.wikipedia.org/wiki/G20",
@@ -215,7 +239,13 @@
       "url": "https://aje.news/5xvref?update=5252276"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ethiopia_hornafrica.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ethiopia_hornafrica.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Sansculotte at German Wikipedia"
+    },
     "background": {
      "title": "Bab al-Mandab",
      "url": "https://de.wikipedia.org/wiki/Bab_al-Mandab",
@@ -243,7 +273,13 @@
       "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
     "background": {
      "title": "Kuba",
      "url": "https://de.wikipedia.org/wiki/Kuba",
@@ -314,7 +350,13 @@
       "url": "https://www.reuters.com/business/environment/earthquake-northwest-china-kills-14-state-media-reports-2026-12-14/"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Xixia.jpg/500px-Xixia.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Xixia.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Edescas2"
+    },
     "background": {
      "title": "Ningxia",
      "url": "https://de.wikipedia.org/wiki/Ningxia",
@@ -342,7 +384,13 @@
       "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beirut%2C_Central_District%2C_Nejmeh_Square.jpg/500px-Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Heinz Hövel"
+    },
     "background": {
      "title": "Libanon",
      "url": "https://de.wikipedia.org/wiki/Libanon",
@@ -372,11 +420,55 @@
       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
+    },
     "background": {
      "title": "Berchtesgaden",
      "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
      "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+    }
+   },
+   {
+    "id": "c7cceb4e96a1",
+    "headline": "Biotonne im Winter: Tipps gegen festgefrorenen Bioabfall",
+    "teaser": "Das Landratsamt Berchtesgadener Land gibt Hinweise, wie sich die Biotonne bei Frost problemlos leeren lässt. Die Kommunale Abfallwirtschaft rät unter anderem, feuchte Abfälle vorab zu binden und die Tonne frostgeschützt aufzustellen.",
+    "paragraphs": [
+     "Nach Angaben des Landratsamts sorgen nächtliche Minusgrade im Landkreis schon jetzt für erste Schwierigkeiten bei der Müllabfuhr, auch wenn bisher nur wenig Schnee liegt. Bei leichtem Dauerfrost können Deckel vereisen und feuchte Essensreste wie nasses Laub oder wasserhaltiges Obst und Gemüse am Behälter festfrieren, sodass sich der Inhalt beim Entleeren nicht mehr löst.",
+     "Thomas Hartenberger, Leiter der Kommunalen Abfallwirtschaft, bittet die Haushalte um Mithilfe und warnt vor Plastiktüten sowie angeblich kompostierbaren Beuteln, weil diese den Kompost verunreinigen. Laut Behörde lässt sich das Risiko mit einfachen Maßnahmen deutlich senken: Feuchte Küchenabfälle abtropfen lassen oder in Zeitungspapier einwickeln, den Boden leicht mit Zeitungspapier oder kleinen Zweigen auslegen und Schichten mit trockenem Strukturmaterial abwechseln.",
+     "Der Inhalt sollte im Winter nicht zusammengedrückt werden, da verdichteter Bioabfall zu einem festen Block gefriert. Den Deckelrand sollte man trocken halten oder eine Pappe dazwischenklemmen. Ein frostgeschützter Standplatz, etwa an einer Hauswand, ist laut Landratsamt vorteilhaft. Ein Anspruch auf eine Nachleerungstour besteht nicht; die nächste Leerung erfolgt im regulären Turnus laut Abfallkalender."
+    ],
+    "category": "Umwelt",
+    "ai": true,
+    "aiAt": "2026-12-16T19:03:52.094Z",
+    "time": "2026-12-16T11:23:19.848Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/"
+     }
+    ],
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Biotonne_lub_2023-04-11.jpg/960px-Berlin_Biotonne_lub_2023-04-11.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Berlin_Biotonne_lub_2023-04-11.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Lukas Beck"
+    },
+    "background": {
+     "title": "Biotonne",
+     "url": "https://de.wikipedia.org/wiki/Biotonne",
+     "text": "Die Biotonne ist ein Behälter aus Kunststoff mit Deckel, in dem die im Haushalt anfallenden biologisch verwertbaren Abfallstoffe entsorgt werden können. In Deutschland und Österreich ist die Biotonne braun oder grün gefärbt, in der Schweiz stehen grüne Behälter im Einsatz. Im Gegensatz zur übrigen Abfallentsorgung ist die dort Grünabfuhr genannte Entsorgung je nach Gemeinde extrem unterschiedlich oder sogar gar nicht organisiert. Zürich z. B. bot seine Grünabfuhr erst im Jahr 2013 an."
     }
    },
    {
@@ -404,43 +496,17 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/neues-fuehrungsduo-fuer-den-traegerverein-biosphaerenregion/"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Herbst_in_den_Berchtesgadener_Alpen.jpg/500px-Herbst_in_den_Berchtesgadener_Alpen.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Herbst_in_den_Berchtesgadener_Alpen.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Jörg Braukmann"
+    },
     "background": {
      "title": "Biosphärenreservat Berchtesgadener Land",
      "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Berchtesgadener_Land",
      "text": "Das Biosphärenreservat Berchtesgadener Land mit der Selbstbezeichnung Biosphärenregion Berchtesgadener Land umschließt mit seinen 840 km² das gesamte Gebiet des Landkreises Berchtesgadener Land in Bayern ( Deutschland ). Es stellt eine Erweiterung des Biosphärenreservats Berchtesgaden (auch: Alpenpark Berchtesgaden ) mit seinerzeit 467 km² Gebietsfläche dar, dem am 20. November 1990 von der UNESCO das Prädikat „UNESCO Biosphärenreservat “ verliehen wurde."
-    }
-   },
-   {
-    "id": "c7cceb4e96a1",
-    "headline": "Biotonne im Winter: Tipps gegen festgefrorenen Bioabfall",
-    "teaser": "Das Landratsamt Berchtesgadener Land gibt Hinweise, wie sich die Biotonne bei Frost problemlos leeren lässt. Die Kommunale Abfallwirtschaft rät unter anderem, feuchte Abfälle vorab zu binden und die Tonne frostgeschützt aufzustellen.",
-    "paragraphs": [
-     "Nach Angaben des Landratsamts sorgen nächtliche Minusgrade im Landkreis schon jetzt für erste Schwierigkeiten bei der Müllabfuhr, auch wenn bisher nur wenig Schnee liegt. Bei leichtem Dauerfrost können Deckel vereisen und feuchte Essensreste wie nasses Laub oder wasserhaltiges Obst und Gemüse am Behälter festfrieren, sodass sich der Inhalt beim Entleeren nicht mehr löst.",
-     "Thomas Hartenberger, Leiter der Kommunalen Abfallwirtschaft, bittet die Haushalte um Mithilfe und warnt vor Plastiktüten sowie angeblich kompostierbaren Beuteln, weil diese den Kompost verunreinigen. Laut Behörde lässt sich das Risiko mit einfachen Maßnahmen deutlich senken: Feuchte Küchenabfälle abtropfen lassen oder in Zeitungspapier einwickeln, den Boden leicht mit Zeitungspapier oder kleinen Zweigen auslegen und Schichten mit trockenem Strukturmaterial abwechseln.",
-     "Der Inhalt sollte im Winter nicht zusammengedrückt werden, da verdichteter Bioabfall zu einem festen Block gefriert. Den Deckelrand sollte man trocken halten oder eine Pappe dazwischenklemmen. Ein frostgeschützter Standplatz, etwa an einer Hauswand, ist laut Landratsamt vorteilhaft. Ein Anspruch auf eine Nachleerungstour besteht nicht; die nächste Leerung erfolgt im regulären Turnus laut Abfallkalender."
-    ],
-    "category": "Umwelt",
-    "ai": true,
-    "aiAt": "2026-12-16T19:03:52.094Z",
-    "time": "2026-12-15T09:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Landratsamt Berchtesgadener Land",
-      "url": "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/"
-     }
-    ],
-    "image": null,
-    "background": {
-     "title": "Biotonne",
-     "url": "https://de.wikipedia.org/wiki/Biotonne",
-     "text": "Die Biotonne ist ein Behälter aus Kunststoff mit Deckel, in dem die im Haushalt anfallenden biologisch verwertbaren Abfallstoffe entsorgt werden können. In Deutschland und Österreich ist die Biotonne braun oder grün gefärbt, in der Schweiz stehen grüne Behälter im Einsatz. Im Gegensatz zur übrigen Abfallentsorgung ist die dort Grünabfuhr genannte Entsorgung je nach Gemeinde extrem unterschiedlich oder sogar gar nicht organisiert. Zürich z. B. bot seine Grünabfuhr erst im Jahr 2013 an."
     }
    },
    {
@@ -467,7 +533,13 @@
       "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
+    },
     "background": {
      "title": "Berchtesgaden",
      "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
@@ -498,7 +570,13 @@
       "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=49/26"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Watzmann3.jpg/1280px-Watzmann3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Watzmann3.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Nachtgiger"
+    },
     "background": {
      "title": "Nationalpark Berchtesgaden",
      "url": "https://de.wikipedia.org/wiki/Nationalpark_Berchtesgaden",
@@ -530,7 +608,13 @@
       "url": "https://lawinenwarndienst.bayern.de/neue-dimension-lawinenwarnung/"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Günter Seggebäing, Coesfeld"
+    },
     "background": {
      "title": "Berchtesgadener Land",
      "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
@@ -562,7 +646,13 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/woche-der-abfallvermeidung/"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Günter Seggebäing, Coesfeld"
+    },
     "background": {
      "title": "Berchtesgadener Land",
      "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
@@ -594,7 +684,13 @@
       "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=48/26"
      }
     ],
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Watzmann3.jpg/1280px-Watzmann3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Watzmann3.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Nachtgiger"
+    },
     "background": {
      "title": "Nationalpark Berchtesgaden",
      "url": "https://de.wikipedia.org/wiki/Nationalpark_Berchtesgaden",
@@ -649,7 +745,7 @@
    "tab": "welt",
    "ok": true,
    "count": 27,
-   "ms": 249,
+   "ms": 378,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -658,7 +754,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 406,
+   "ms": 266,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -667,7 +763,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 19305,
+   "ms": 18952,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -676,7 +772,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 719,
+   "ms": 952,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -685,7 +781,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 1345,
+   "ms": 1880,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -694,7 +790,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4266,
+   "ms": 18111,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -703,7 +799,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 4482,
+   "ms": 11829,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -712,7 +808,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 1765,
+   "ms": 2444,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -721,7 +817,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2281,
+   "ms": 2849,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -730,7 +826,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1943,
+   "ms": 2719,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   }
  ],

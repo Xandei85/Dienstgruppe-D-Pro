@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:00:26.384Z",
+ "generated": "2026-12-17T15:03:02.397Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -1480,8 +1480,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 25,
-   "ms": 395,
+   "count": 26,
+   "ms": 459,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1490,7 +1490,7 @@
    "tab": "welt",
    "ok": true,
    "count": 17,
-   "ms": 265,
+   "ms": 366,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1499,7 +1499,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18485,
+   "ms": 18500,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1508,7 +1508,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 479,
+   "ms": 508,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1517,7 +1517,7 @@
    "tab": "welt",
    "ok": true,
    "count": 6,
-   "ms": 1503,
+   "ms": 2136,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1526,7 +1526,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 7240,
+   "ms": 7294,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1535,7 +1535,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 9072,
+   "ms": 10537,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1544,7 +1544,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 3,
-   "ms": 1825,
+   "ms": 2429,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1553,7 +1553,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2034,
+   "ms": 2867,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1562,7 +1562,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1801,
+   "ms": 2275,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1571,7 +1571,7 @@
    "tab": "top",
    "ok": true,
    "count": 34,
-   "ms": 985,
+   "ms": 1523,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1580,7 +1580,7 @@
    "tab": "top",
    "ok": true,
    "count": 18,
-   "ms": 1051,
+   "ms": 2831,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1589,7 +1589,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1152,
+   "ms": 2212,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],

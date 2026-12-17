@@ -1,9 +1,9 @@
 # Watzmann-Ticker
 
 Nachrichten-Ticker mit eigenen Kurzberichten, ohne Werbung und ohne Tracking.
-Fünf Reiter: **Schlagzeilen** (neueste Weltnachrichten im Boulevard-Stil, nur frei zugängliche Quellen ohne Abo, mit Eilmeldungen), **Welt** (10 wichtigste Ereignisse), **Berchtesgaden** (bis zu 10 Meldungen aus Ort und Landkreis),
+Sechs Reiter: **Schlagzeilen** (neueste Weltnachrichten im Boulevard-Stil, nur frei zugängliche Quellen ohne Abo, mit Eilmeldungen), **Welt** (10 wichtigste Ereignisse), **Berchtesgaden** (bis zu 10 Meldungen aus Ort und Landkreis),
 **Polizei** (Meldungen aus Berchtesgaden, Schönau a. Königssee, Ramsau, Marktschellenberg, Bischofswiesen) und
-**Webcams** (foto-webcam.eu + Bergwetter von Open-Meteo). Jede Meldung öffnet eine Artikelseite mit Vorspann, Absätzen,
+**Wetter** (Morgen-Wetterbericht mit Flugwetter für Gleitschirm, siehe unten) und **Webcams** (ramsau.de, foto-webcam.eu). Jede Meldung öffnet eine Artikelseite mit Vorspann, Absätzen,
 Foto und Hintergrund.
 
 ## So funktioniert es
@@ -29,7 +29,7 @@ scripts/build-ticker.mjs  ──►  news/data/ticker.json  ──►  news/app.
 
 ## Persönliche Extras (nur im Browser gespeichert)
 
-Laufband mit den neuesten Schlagzeilen, Wetter für Berchtesgaden im Kopf, Suche über alle Reiter (Taste „/“),
+Wetter für Berchtesgaden im Kopf, Suche über alle Reiter (Taste „/“),
 Merkliste (Artikel bleiben offline lesbar), „Neu“-Markierung seit dem letzten Besuch, Vorlesen, Schriftgröße,
 Einstellungen (Startreiter, Reiter ausblenden, Laufband an/aus).
 
@@ -43,9 +43,24 @@ letzten 12 Stunden. Weltkarte mit Kamerafahrt zu jedem Ereignis, Stichpunkte, Sy
   der letzten 12 Stunden aus `news/data/ticker.json`. Claude wählt 5 bis 7 Ereignisse, schreibt den Sprechertext und nennt
   die Kartenposition. Ergebnis: `news/data/briefing.json` (aktueller und die letzten 6 Lageberichte). Kosten: ein KI-Aufruf
   je Lagebericht, weniger als 1 Cent.
-- Das „Video“ spielt `news/briefing.js` im Browser ab (Karte: Natural Earth, gemeinfrei). Vorgelesen wird mit der
-  Sprachausgabe des Geräts, die Stimme lässt sich in den Einstellungen wählen. Ohne Ton läuft es mit Untertiteln.
+- Das „Video“ spielt `news/briefing.js` im Browser ab (Karte: Natural Earth, gemeinfrei).
+- **Sprecherstimme:** `scripts/tts.mjs` macht daraus auf dem Server eine MP3 mit Zeitmarken je Szene (`news/data/audio/`),
+  Untertitel und Szenenwechsel laufen synchron dazu. Reihenfolge: **OpenAI gpt-4o-mini-tts** (Secret `OPENAI_API_KEY`,
+  sehr natürlich, ca. 1–2 Cent je Lagebericht) → **ElevenLabs** (Secret `ELEVENLABS_API_KEY`) → **Piper „Thorsten“**
+  (freie neuronale Stimme, kostenlos, ohne Schlüssel). Einstellbar in `ticker-sources.json` → `briefing.tts`.
+  Es bleiben nur die letzten 3 Sprecherdateien liegen (je ca. 1 MB); ältere Berichte liest das Gerät vor.
 - Sofort neu erstellen: Actions → „Ticker aktualisieren“ → „Run workflow“ → Haken bei „Lagebericht-Video jetzt neu erstellen“.
+
+## Wetterbericht mit Flugwetter (einmal am Morgen)
+
+`scripts/build-wetter.mjs` läuft nach jedem Ticker-Lauf, schreibt aber nur einmal am Tag ab **05:15 Uhr** einen Bericht
+(`ticker-sources.json` → `wetter`). Grundlage sind vier Wettermodelle über Open-Meteo: **ICON-D2** (DWD, 2 km, das
+genaueste für den Alpenrand), **ICON-EU**, **ECMWF IFS** und das KI-Wettermodell **ECMWF AIFS**, dazu die Luftdruckdifferenz
+Bozen–Innsbruck für Föhn und die DWD-Warnungen. Claude (`claude-sonnet-5-5`, ein Aufruf am Tag, wenige Cent) vergleicht die
+Modelle und schreibt Tagesprognose, Bergwetter, Aussichten und die Flugwetter-Bewertung für Gleitschirm (Höhenwind 1500/3000 m,
+Föhn, Thermik, Wolkenbasis, Gewitter). Ergebnis: `news/data/wetter.json`. Aktuelles Wetter, 24 Stunden, 7 Tage und Bergwetter
+lädt die App live von Open-Meteo. Austro Control und DHV sind verlinkt (deren Texte dürfen nicht übernommen werden).
+Sofort neu erstellen: „Run workflow“ → Haken bei „Wetterbericht jetzt neu erstellen“.
 
 ## Fotos und Hintergrund
 

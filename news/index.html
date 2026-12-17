@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Watzmann-Ticker</title>
-  <meta name="description" content="Nachrichtenportal: die wichtigsten Ereignisse der Welt, Meldungen und Polizeiberichte aus dem Berchtesgadener Land und Webcams – ohne Werbung." />
+  <meta name="description" content="Nachrichtenportal: die wichtigsten Ereignisse der Welt, Meldungen und Polizeiberichte aus dem Berchtesgadener Land, Wetter mit Flugwetter und Webcams – ohne Werbung." />
   <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#111214" media="(prefers-color-scheme: dark)" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -18,17 +18,14 @@
 </head>
 <body>
   <header class="masthead">
-    <div class="mastTop">
-      <span id="today"></span>
-      <span class="mtRight"><a href="#webcams" id="wxMini" class="wxMini"></a><span id="updated" aria-live="polite"></span></span>
-    </div>
-    <div class="mastBrand">
-      <a href="#welt" class="logo" aria-label="Watzmann-Ticker, Startseite">
+    <div class="mastRow">
+      <a href="#top" class="logo" aria-label="Watzmann-Ticker, Startseite">
         <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 26 L11 11 L15 16 L21 5 L30 26 Z" fill="currentColor"/><path d="M21 5 L23.5 9.5 L21.5 9 L20 10.5 L18.6 8.8 Z" fill="var(--bg)"/></svg>
         <span>Watzmann<em>Ticker</em></span>
       </a>
-      <p class="claim">Nachrichten aus der Welt und dem Berchtesgadener Land</p>
+      <div class="mastMeta"><a href="#wetter" id="wxMini" class="wxMini" aria-label="Wetter"></a><span id="updated" aria-live="polite"></span></div>
     </div>
+    <p class="claim"><span id="today"></span> · Nachrichten aus der Welt und dem Berchtesgadener Land</p>
   </header>
 
   <nav class="nav" aria-label="Rubriken">
@@ -38,6 +35,7 @@
         <a role="tab" href="#welt" data-tab="welt">Welt</a>
         <a role="tab" href="#bgl" data-tab="bgl">Berchtesgaden</a>
         <a role="tab" href="#polizei" data-tab="polizei">Polizei</a>
+        <a role="tab" href="#wetter" data-tab="wetter">Wetter</a>
         <a role="tab" href="#webcams" data-tab="webcams">Webcams</a>
       </div>
       <a class="iconBtn" href="#suche" id="searchBtn" aria-label="Suche" title="Suche"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
@@ -48,7 +46,6 @@
       </button>
     </div>
   </nav>
-  <div class="ticker" id="ticker" hidden><span class="tkLabel">Aktuell</span><div class="tkTrack"><div class="tkMove" id="tkMove"></div></div></div>
 
   <main class="wrap" id="main"></main>
   <footer class="foot wrap" id="foot"></footer>
@@ -62,6 +59,7 @@
 
   <script src="world-map.js"></script>
   <script src="briefing.js"></script>
+  <script src="wetter.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

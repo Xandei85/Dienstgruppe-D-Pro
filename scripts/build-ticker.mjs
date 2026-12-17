@@ -256,20 +256,21 @@ async function fetchPolizei(src) {
   return out;
 }
 
-// Webcams von foto-webcam.eu: feste Liste + automatisch gefundene Kameras aus der Region
+// Webcams: feste Liste (foto-webcam.eu per id oder eigene Bildadresse per img/page) + automatisch gefundene
+// Kameras von foto-webcam.eu aus der Region. webcamExclude sperrt gleichnamige Kameras anderswo (z. B. Ramsau am Dachstein).
 async function findWebcams() {
   const re = new RegExp(cfg.webcamSearch || "berchtesgaden", "i");
-  const cams = new Map((cfg.webcams || []).map((c) => [c.id, { name: c.name, id: c.id }]));
+  const exclude = new Set(cfg.webcamExclude || []);
+  const fw = (id) => ({ img: `https://www.foto-webcam.eu/webcam/${id}/current/1200.jpg`, page: `https://www.foto-webcam.eu/webcam/${id}/` });
+  const cams = new Map((cfg.webcams || []).map((c) => [c.id || c.img, c.img ? { name: c.name, img: c.img, page: c.page || c.img, credit: c.credit || "" } : { name: c.name, ...fw(c.id), credit: "foto-webcam.eu" }]));
   try {
     const html = await get("https://www.foto-webcam.eu/", 15000);
     for (const [, id, label] of html.matchAll(/href=["'](?:https?:\/\/www\.foto-webcam\.eu)?\/webcam\/([a-z0-9-]+)\/["'][^>]*>([\s\S]{0,300}?)<\/a>/gi)) {
       const name = strip(label).slice(0, 60) || id;
-      if (!cams.has(id) && (re.test(id) || re.test(name))) cams.set(id, { name, id });
+      if (!cams.has(id) && !exclude.has(id) && (re.test(id) || re.test(name))) cams.set(id, { name, ...fw(id), credit: "foto-webcam.eu" });
     }
   } catch (e) { log("foto-webcam.eu nicht erreichbar:", e.message); }
-  return [...cams.values()].slice(0, 24).map((c) => ({
-    name: c.name, img: `https://www.foto-webcam.eu/webcam/${c.id}/current/1200.jpg`, page: `https://www.foto-webcam.eu/webcam/${c.id}/`,
-  }));
+  return [...cams.values()].filter((c) => /^https:\/\//.test(c.img)).slice(0, 24);
 }
 
 // presseportal.de: Übersichtsseite einer Dienststelle (der RSS-Feed ist per robots.txt gesperrt)

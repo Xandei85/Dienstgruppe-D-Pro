@@ -11,10 +11,14 @@ on:
         description: "Lagebericht-Video jetzt neu erstellen"
         type: boolean
         default: false
+      wetter:
+        description: "Wetterbericht jetzt neu erstellen"
+        type: boolean
+        default: false
   # sofort laufen, wenn Quellen oder Skript geändert werden
   push:
     branches: [main, "claude/**"]
-    paths: ["news/ticker-sources.json", "scripts/build-ticker.mjs", "scripts/build-briefing.mjs", "scripts/package*.json", ".github/workflows/ticker.yml"]
+    paths: ["news/ticker-sources.json", "scripts/build-ticker.mjs", "scripts/build-briefing.mjs", "scripts/build-wetter.mjs", "scripts/tts.mjs", "scripts/package*.json", ".github/workflows/ticker.yml"]
 
 permissions:
   contents: write
@@ -26,7 +30,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -40,13 +44,40 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/build-ticker.mjs
-      - name: Lagebericht (morgens und abends, letzte 12 Stunden)
-        # macht nur etwas, wenn die nächste Lagebericht-Uhrzeit erreicht ist (siehe ticker-sources.json → briefing)
+      - name: Wetterbericht (einmal am Morgen)
+        # macht nur etwas, wenn wetter.at erreicht ist und es für heute noch keinen Bericht gibt
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WETTER_FORCE: ${{ inputs.wetter && '1' || '' }}
+        run: node scripts/build-wetter.mjs
+      - name: Ist ein Lagebericht fällig?
+        id: due
+        env:
           BRIEFING_FORCE: ${{ inputs.lagebericht && '1' || '' }}
-        run: node scripts/build-briefing.mjs
+        run: node scripts/build-briefing.mjs --check
+      - name: Sprecherstimme vorbereiten (Piper, kostenlos)
+        if: steps.due.outputs.due == '1'
+        continue-on-error: true
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg >/dev/null)
+          pip install --quiet --disable-pip-version-check piper-tts
+      - uses: actions/cache@v4
+        if: steps.due.outputs.due == '1'
+        with:
+          path: ~/.cache/piper-voices
+          key: piper-voices-v1
+      - name: Lagebericht (morgens und abends, letzte 12 Stunden)
+        # macht nur etwas, wenn die nächste Lagebericht-Uhrzeit erreicht ist (siehe ticker-sources.json → briefing)
+        if: steps.due.outputs.due == '1'
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # optional für die beste Stimme (Settings → Secrets → Actions); ohne Schlüssel spricht die freie Piper-Stimme
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          BRIEFING_FORCE: ${{ inputs.lagebericht && '1' || '' }}
+        run: PIPER_VOICES="$HOME/.cache/piper-voices" node scripts/build-briefing.mjs
       - name: Ergebnis speichern
         run: |
           git config user.name "ticker-bot"

@@ -3,90 +3,50 @@
   "key": "2026-12-17-morgen",
   "slot": "morgen",
   "label": "Morgen-Lagebericht",
-  "generated": "2026-12-17T05:39:27.542Z",
-  "from": "2026-12-16T17:39:27.542Z",
-  "to": "2026-12-17T05:39:27.542Z",
+  "generated": "2026-12-17T15:01:11.305Z",
+  "from": "2026-12-17T03:01:11.305Z",
+  "to": "2026-12-17T15:01:11.305Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Donnerstagmorgen",
-  "overall": "angespannt",
-  "intro": "Guten Morgen. Dies ist der Lagebericht für Donnerstag, 17. Dezember, 06:39 Uhr, für die letzten zwölf Stunden. Die wichtigsten Themen sind der Tod von UN-Soldaten in Syrien, Explosionen an Tankern in der Straße von Hormus und das Veto gegen ein Epstein-Gesetz.",
-  "outro": "Das war die Lage am Morgen. Wir melden uns mit den nächsten Entwicklungen.",
+  "title": "Lage am Donnerstagnachmittag im Überblick",
+  "overall": "erhöht",
+  "intro": "Guten Tag, willkommen zum Lagebericht für Donnerstag, den 17. Dezember, um 16:01 Uhr. Er umfasst die vergangenen zwölf Stunden und berichtet über ein Schiffsunglück vor Dschibuti, eine Kohlemine in Indien, die Absetzung der philippinischen Vizepräsidentin und ein neues Handelsabkommen zwischen Indien und der EU.",
+  "outro": "Das war die Lage am Donnerstagnachmittag. Wir melden uns mit dem nächsten Lagebericht zurück.",
   "segments": [
    {
-    "region": "Naher Osten",
-    "place": "Golanhöhen, Südsyrien",
-    "lat": 33.1,
-    "lon": 35.8,
+    "region": "Ostafrika",
+    "place": "Dschibuti",
+    "lat": 11.59,
+    "lon": 43.15,
     "zoom": 3,
-    "headline": "Vier UN-Blauhelmsoldaten in Südsyrien getötet",
+    "headline": "Tanker vor Dschibuti in Brand, Seeleute vermisst",
     "facts": [
-     "Vier nepalesische UN-Soldaten getötet",
-     "Israelische Armee: Versehentlicher Artillerie-Einschlag",
-     "Laut Wikipedia 15 weitere Blauhelme verletzt"
+     "Tanker Lilac nach Angaben der Behörden in Brand",
+     "Sieben Besatzungsmitglieder laut einer Quelle vermisst",
+     "Küstenwache koordiniert die Suche"
     ],
-    "narration": "Im Süden Syriens sind nach Angaben der Vereinten Nationen vier nepalesische Blauhelmsoldaten ums Leben gekommen. Die israelische Armee spricht von einem versehentlichen Einschlag eigener Artilleriegranaten. Laut einer Wikipedia-Liste wurden außerdem 15 weitere Soldaten verletzt.",
+    "narration": "Vor der Küste Dschibutis ist ein Tanker in Brand geraten. Nach Angaben der Behörden gelten sieben Besatzungsmitglieder als vermisst, eine andere Quelle nennt vier. Die Ursache des Feuers ist noch unbekannt, die Küstenwache koordiniert die Rettungsarbeiten.",
     "level": "hoch",
-    "time": "2026-12-17T04:43:02.000Z",
+    "time": "2026-12-17T14:42:20.000Z",
     "tab": "welt",
-    "storyId": "6d128f6186b9",
+    "storyId": "d79d19ddc316",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg/500px-%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "erez ashkenazi"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Djibouti_relief_location_map.jpg/960px-Djibouti_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Djibouti_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
     },
-    "sourceCount": 2,
+    "sourceCount": 3,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     {
-      "name": "Ynet News",
-      "url": "https://www.ynetnews.com/article/hyej11xez7g"
-     }
-    ]
-   },
-   {
-    "region": "Naher Osten",
-    "place": "Straße von Hormus",
-    "lat": 26.6,
-    "lon": 56.3,
-    "zoom": 3,
-    "headline": "Tanker nach Explosionen, Seeleute vermisst",
-    "facts": [
-     "Vier Tanker nach Explosionen gemeldet",
-     "Vier Seeleute vor Dschibuti vermisst",
-     "Huthi-Angriff laut Berichten als Ursache genannt"
-    ],
-    "narration": "In der Straße von Hormus sind nach iranischen Angaben vier Tanker nach Explosionen betroffen, vermutlich durch Seeminen. Vor der Küste Dschibutis werden nach dem Untergang eines Tankers vier Seeleute vermisst. Die Küstenwache koordiniert die Suche.",
-    "level": "hoch",
-    "time": "2026-12-16T12:00:00.000Z",
-    "tab": "welt",
-    "storyId": "ab8bc0065454",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "MODIS Land Rapid Response Team, NASA GSFC"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/5xvref?update=5252207"
      },
      {
       "name": "Al Jazeera",
@@ -99,150 +59,238 @@
     ]
    },
    {
-    "region": "Europa",
-    "place": "Washington",
-    "lat": 38.9,
-    "lon": -77,
-    "zoom": 2,
-    "headline": "Trump stoppt Epstein-Akten-Gesetz mit Veto",
-    "facts": [
-     "Veto gegen Gesetz zu Epstein-Akten",
-     "Veto wenige Minuten vor Fristende",
-     "Laut BBC News"
-    ],
-    "narration": "US-Präsident Donald Trump hat ein Gesetz zur Veröffentlichung weiterer Epstein-Akten per Veto gestoppt. Laut BBC ging das Veto nur wenige Minuten vor Ablauf einer Frist ein.",
-    "level": "mittel",
-    "time": "2026-12-17T05:07:15.000Z",
-    "tab": "welt",
-    "storyId": "8a1dff32a695",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "(top)Cezary p(bottom)MattWade"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Lateinamerika",
-    "place": "Havanna, Kuba",
-    "lat": 23.1,
-    "lon": -82.4,
-    "zoom": 2,
-    "headline": "Kuba begnadigt über 700 Gefangene",
-    "facts": [
-     "Regierung nennt mehr als 700 Begnadigungen",
-     "Auch politische Gefangene betroffen",
-     "Quellen widersprechen sich bei Freilassungen"
-    ],
-    "narration": "Die kubanische Regierung hat nach eigenen Angaben mehr als 700 Häftlinge begnadigt, darunter auch politische Gefangene. Die Quellen widersprechen sich, wie viele bereits tatsächlich freigelassen wurden.",
-    "level": "mittel",
-    "time": "2026-12-16T23:35:16.000Z",
-    "tab": "top",
-    "storyId": "034043e86898",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Europa",
-    "place": "London und Ukraine",
-    "lat": 51.5,
-    "lon": -0.1,
-    "zoom": 2,
-    "headline": "Giftangriffe auf ukrainische Soldaten gemeldet",
-    "facts": [
-     "Rund 60 ukrainische Soldaten betroffen",
-     "Verdächtige teils Kinder laut Polizei",
-     "Russland soll Mädchen angeworben haben"
-    ],
-    "narration": "Laut Polizei sollen rund 60 ukrainische Soldaten Opfer von Vergiftungen geworden sein. Unter den Verdächtigen befinden sich nach Angaben der Polizei mehrere Kinder. Weitere Einzelheiten zu Ort und Ablauf liegen bislang nicht vor.",
-    "level": "mittel",
-    "time": "2026-12-17T04:15:58.000Z",
-    "tab": "top",
-    "storyId": "1af5a271a2da",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Very_friendly_MPS_officers_in_London.jpg/500px-Very_friendly_MPS_officers_in_London.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Very_friendly_MPS_officers_in_London.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Octagon"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly447ve481o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Ostasien",
-    "place": "Seoul, Südkorea",
-    "lat": 37.5,
-    "lon": 126.9,
+    "region": "Asien",
+    "place": "Chinakuri-Kohlemine, Asansol",
+    "lat": 23.68,
+    "lon": 86.98,
     "zoom": 4,
-    "headline": "Asiana Airlines geht in Korean Air auf",
+    "headline": "Kohlemine in Indien: Zahl der Toten steigt auf 33",
     "facts": [
-     "Letzter Asiana-Flug absolviert",
-     "Fusion mit Korean Air vollzogen",
-     "Meldung laut Yonhap"
+     "Explosion am Sonntag in der Chinakuri-Mine",
+     "15 weitere Leichen gefunden",
+     "Zahl der Toten laut Wikipedia 33"
     ],
-    "narration": "Die südkoreanische Fluggesellschaft Asiana Airlines ist nach ihrem letzten Flug mit Korean Air zusammengeschlossen worden. Weitere Details liegen laut Yonhap bislang nicht vor.",
-    "level": "niedrig",
-    "time": "2026-12-17T05:38:40.526Z",
+    "narration": "Weiter nach Indien. In der Chinakuri-Kohlemine im Bundesstaat West Bengal steigt die Zahl der Todesopfer nach einer Explosion am Sonntag auf 33. Rettungskräfte haben weitere 15 Leichen gefunden.",
+    "level": "hoch",
+    "time": "2026-12-17T06:22:05.000Z",
     "tab": "welt",
-    "storyId": "cdf17fb17664",
+    "storyId": "93b6d584509b",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HL7791%40PEK_%2820241225141256%29.jpg/1280px-HL7791%40PEK_%2820241225141256%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:HL7791%40PEK_(20241225141256).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg/500px-Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_(cropped).jpg",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "N509FZ"
+     "author": "Ank Kumar"
     },
     "sourceCount": 3,
     "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
+     },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
      },
      {
-      "name": "Yonhap",
-      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+      "name": "AFP",
+      "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+     }
+    ]
+   },
+   {
+    "region": "Asien",
+    "place": "Manila",
+    "lat": 14.6,
+    "lon": 120.98,
+    "zoom": 4,
+    "headline": "Sara Duterte als Vizepräsidentin abgesetzt",
+    "facts": [
+     "Senat verurteilte Duterte im Amtsenthebungsverfahren",
+     "Dauerhaftes Verbot für öffentliche Ämter",
+     "Gründe in den Quellen unterschiedlich"
+    ],
+    "narration": "Auf den Philippinen wurde Vizepräsidentin Sara Duterte vom Senat im Amtsenthebungsverfahren ihres Amtes enthoben. Sie darf laut Urteil dauerhaft kein öffentliches Amt mehr bekleiden. Die Quellen nennen unterschiedliche Gründe für den Schuldspruch.",
+    "level": "hoch",
+    "time": "2026-12-17T12:42:13.000Z",
+    "tab": "top",
+    "storyId": "5e6ccafb60cb",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
+    },
+    "sourceCount": 5,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "Korean Air Newsroom",
-      "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
      },
      {
-      "name": "NHK",
-      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+      "name": "AFP",
+      "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+     },
+     {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "Brüssel",
+    "lat": 50.85,
+    "lon": 4.35,
+    "zoom": 4,
+    "headline": "Indien und EU unterzeichnen Freihandelsabkommen",
+    "facts": [
+     "Abkommen nach fast zwei Jahrzehnten Verhandlungen",
+     "Unterzeichnung in Brüssel",
+     "Datum laut Quellen nicht eindeutig"
+    ],
+    "narration": "Auch in Europa gibt es eine wichtige Nachricht aus Brüssel. Indien und die Europäische Union haben dort ein Freihandelsabkommen unterzeichnet. Es folgt auf fast zwei Jahrzehnte Verhandlungen und soll Märkte öffnen.",
+    "level": "mittel",
+    "time": "2026-12-17T06:22:05.000Z",
+    "tab": "welt",
+    "storyId": "93b6d584509b",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg/500px-Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Ank Kumar"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "Brüssel",
+    "lat": 50.85,
+    "lon": 4.35,
+    "zoom": 4,
+    "headline": "EU beschließt 22. Sanktionspaket gegen Russland",
+    "facts": [
+     "Mitgliedstaaten nehmen Sanktionspaket an",
+     "Maßnahmen im Energiebereich enthalten",
+     "Auch Häfen und Flughäfen in Russland gelistet"
+    ],
+    "narration": "Die Mitgliedstaaten der Europäischen Union haben das 22. Sanktionspaket gegen Russland angenommen. Laut Europäischer Kommission enthält es Maßnahmen im Energiebereich. Ziel ist es, die Fähigkeit einzuschränken, die Kriegswirtschaft aufrechtzuerhalten.",
+    "level": "mittel",
+    "time": "2026-12-17T08:34:49.000Z",
+    "tab": "welt",
+    "storyId": "aaaa61ff7d7d",
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:(Ursula_von_der_Leyen)_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_(cropped).jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "European Parliament from EU"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "Brüssel",
+    "lat": 50.85,
+    "lon": 4.35,
+    "zoom": 4,
+    "headline": "TikTok soll 1,9 Milliarden Euro Strafe zahlen",
+    "facts": [
+     "Strafe von 1,9 Milliarden Euro verhängt",
+     "Suchtfördernde Funktionen sollen abgestellt werden",
+     "TikTok kündigt Berufung an"
+    ],
+    "narration": "Ebenfalls in Europa wurde die Videoplattform TikTok zu einer Geldstrafe von 1,9 Milliarden Euro verurteilt. Zudem soll das Unternehmen suchtfördernde Funktionen abschalten. TikTok widerspricht der Entscheidung und kündigt an, Berufung einzulegen.",
+    "level": "mittel",
+    "time": "2026-12-17T14:03:48.000Z",
+    "tab": "welt",
+    "storyId": "6b609841588b",
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:(Ursula_von_der_Leyen)_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_(cropped).jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "European Parliament from EU"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ]
+   },
+   {
+    "region": "Heimat",
+    "place": "Berchtesgaden und Ramsau",
+    "lat": 47.63,
+    "lon": 13,
+    "zoom": 4,
+    "headline": "Sturmwarnung für Berchtesgaden und Ramsau",
+    "facts": [
+     "Starke Böen aus Süden angekündigt",
+     "Oberhalb 1500 Meter Sturmböen bis Bft 9",
+     "Herabfallende Äste möglich"
+    ],
+    "narration": "Aus dem Berchtesgadener Land warnt der Deutsche Wetterdienst vor starken Böen für Berchtesgaden und Ramsau. Laut aktualisierter Warnung sind oberhalb von 1500 Metern Sturmböen mit 70 bis 85 Kilometern pro Stunde zu erwarten. Der Wetterdienst rät, lose Gegenstände zu sichern und im Freien auf herabfallende Äste zu achten.",
+    "level": "mittel",
+    "time": "2026-12-18T08:00:00.000Z",
+    "tab": "bgl",
+    "storyId": "490858df4a85",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
     ]
    }
@@ -250,21 +298,65 @@
   "next": {
    "label": "Abend-Lagebericht",
    "at": "2026-12-17T20:00:00.000Z"
+  },
+  "audio": {
+   "src": "data/audio/2026-12-17-morgen-mxrosv0p.mp3",
+   "duration": 122.276,
+   "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+   "provider": "piper",
+   "scenes": [
+    {
+     "start": 0.4,
+     "end": 16.84
+    },
+    {
+     "start": 17.54,
+     "end": 30.25
+    },
+    {
+     "start": 30.95,
+     "end": 42.37
+    },
+    {
+     "start": 43.07,
+     "end": 55.86
+    },
+    {
+     "start": 56.56,
+     "end": 67.85
+    },
+    {
+     "start": 68.55,
+     "end": 82.72
+    },
+    {
+     "start": 83.42,
+     "end": 96.94
+    },
+    {
+     "start": 97.64,
+     "end": 116.73
+    },
+    {
+     "start": 117.43,
+     "end": 121.58
+    }
+   ]
   }
  },
  "archive": [],
  "usage": {
   "2026-12": {
-   "calls": 1,
-   "input": 7033,
-   "output": 1811
+   "calls": 3,
+   "input": 28293,
+   "output": 11109
   }
  },
- "generated": "2026-12-17T05:39:27.542Z",
+ "generated": "2026-12-17T15:01:11.305Z",
  "costThisMonth": {
-  "calls": 1,
-  "input": 7033,
-  "output": 1811,
-  "usd": 0.002
+  "calls": 3,
+  "input": 28293,
+  "output": 11109,
+  "usd": 0.008
  }
 }

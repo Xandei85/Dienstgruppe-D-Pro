@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:00:33.844Z",
+ "generated": "2026-12-17T05:38:40.526Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -7,6 +7,57 @@
  },
  "tabs": {
   "top": [
+   {
+    "id": "89a534d46dcd",
+    "headline": "Asiana Airlines fliegt nicht mehr: Fusion mit Korean Air",
+    "teaser": "Die südkoreanische Fluggesellschaft Asiana Airlines ist nach ihrem letzten Flug mit Korean Air zusammengeschlossen worden, berichtet Yonhap laut Wikipedia.",
+    "paragraphs": [
+     "Laut einer Meldung der Nachrichtenagentur Yonhap, die in der Wikipedia-Übersicht aktueller Ereignisse aufgeführt ist, hat Asiana Airlines nach ihrem letzten Flug die Fusion mit Korean Air vollzogen.",
+     "Weitere Details zu Zeitpunkt, Umfang oder Hintergründen der Zusammenlegung liegen in der vorliegenden Quelle nicht vor."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-17T00:38:48.722Z",
+    "time": "2026-12-17T05:38:40.526Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
+      "name": "Yonhap",
+      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+     },
+     {
+      "name": "Korean Air Newsroom",
+      "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
+     },
+     {
+      "name": "NHK",
+      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HL7791%40PEK_%2820241225141256%29.jpg/1280px-HL7791%40PEK_%2820241225141256%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:HL7791%40PEK_(20241225141256).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "N509FZ"
+    },
+    "background": {
+     "title": "Asiana Airlines",
+     "url": "https://de.wikipedia.org/wiki/Asiana_Airlines",
+     "text": "Asiana Airlines ( koreanisch 아시아나 항공 ) war eine südkoreanische Fluggesellschaft mit Sitz in Seoul und Basis auf dem nahegelegenen Flughafen Incheon . Sie war Mitglied der Luftfahrtallianz Star Alliance , bevor sie am 17. Dezember 2026 in Korean Air aufging."
+    }
+   },
    {
     "id": "1b06e8e5ae05",
     "headline": "Vier UN-Blauhelme bei Golan getötet",
@@ -47,57 +98,6 @@
     }
    },
    {
-    "id": "89a534d46dcd",
-    "headline": "Asiana Airlines fliegt nicht mehr: Fusion mit Korean Air",
-    "teaser": "Die südkoreanische Fluggesellschaft Asiana Airlines ist nach ihrem letzten Flug mit Korean Air zusammengeschlossen worden, berichtet Yonhap laut Wikipedia.",
-    "paragraphs": [
-     "Laut einer Meldung der Nachrichtenagentur Yonhap, die in der Wikipedia-Übersicht aktueller Ereignisse aufgeführt ist, hat Asiana Airlines nach ihrem letzten Flug die Fusion mit Korean Air vollzogen.",
-     "Weitere Details zu Zeitpunkt, Umfang oder Hintergründen der Zusammenlegung liegen in der vorliegenden Quelle nicht vor."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-17T00:38:48.722Z",
-    "time": "2026-12-17T05:00:33.844Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     },
-     {
-      "name": "Yonhap",
-      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
-     },
-     {
-      "name": "Korean Air Newsroom",
-      "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
-     },
-     {
-      "name": "NHK",
-      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HL7791%40PEK_%2820241225141256%29.jpg/1280px-HL7791%40PEK_%2820241225141256%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:HL7791%40PEK_(20241225141256).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "N509FZ"
-    },
-    "background": {
-     "title": "Asiana Airlines",
-     "url": "https://de.wikipedia.org/wiki/Asiana_Airlines",
-     "text": "Asiana Airlines ( koreanisch 아시아나 항공 ) war eine südkoreanische Fluggesellschaft mit Sitz in Seoul und Basis auf dem nahegelegenen Flughafen Incheon . Sie war Mitglied der Luftfahrtallianz Star Alliance , bevor sie am 17. Dezember 2026 in Korean Air aufging."
-    }
-   },
-   {
     "id": "034043e86898",
     "headline": "Kuba begnadigt über 700 Gefangene",
     "teaser": "Die kubanische Regierung hat nach eigenen Angaben mehr als 700 Häftlinge begnadigt, darunter auch politische Gefangene. Die Quellen berichten von einem Schritt, der zeitlich vor Weihnachten erfolgt.",
@@ -125,7 +125,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 6,
+    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
@@ -138,6 +138,80 @@
      "title": "Kuba",
      "url": "https://de.wikipedia.org/wiki/Kuba",
      "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "339bc42150e3",
+    "headline": "Trump stoppt Epstein-Akten-Gesetz mit Veto",
+    "teaser": "US-Präsident Trump hat ein Gesetz gestoppt, das weitere Akten zum verstorbenen Sexualstraftäter Jeffrey Epstein zur Veröffentlichung verpflichtet hätte, und das kurz vor Fristende.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T05:38:40.526Z",
+    "time": "2026-12-17T05:07:15.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "(top)Cezary p(bottom)MattWade"
+    },
+    "background": {
+     "title": "Weißes Haus",
+     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fes_Haus",
+     "text": "Das Weiße Haus ( englisch White House ) in Washington, D.C. ist Amts- und offizieller Regierungssitz des Präsidenten der Vereinigten Staaten von Amerika. Als Metonym ist es namensgebend für den Mitarbeiterstab des US-Präsidenten, das Executive Office of the President of the United States , ebenfalls meist als „Weißes Haus“ bezeichnet. Mitunter ist auch die ganze US-Regierung gemeint, vergleichbar den Begriffen 10 Downing Street , dem Ballhausplatz oder historisch der Wilhelmstraße ."
+    }
+   },
+   {
+    "id": "1af5a271a2da",
+    "headline": "London: Polizei patrouilliert nach Drohmail an Moscheen",
+    "teaser": "Die Londoner Polizei verstärkt nach einer Drohmail die Präsenz rund um Moscheen und islamische Schulen.",
+    "paragraphs": [
+     "Laut Metropolitan Police wurde die E-Mail als gezielt bedrohlich eingestuft, die Behörde sieht darin den Versuch, Schaden und Angst zu verursachen. Nach ihren Angaben gibt es jedoch keine Hinweise auf eine unmittelbar bevorstehende tatsächliche Gefahr."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-17T05:00:33.844Z",
+    "time": "2026-12-17T04:15:58.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly447ve481o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Very_friendly_MPS_officers_in_London.jpg/500px-Very_friendly_MPS_officers_in_London.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Very_friendly_MPS_officers_in_London.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Octagon"
+    },
+    "background": {
+     "title": "Metropolitan Police Service",
+     "url": "https://de.wikipedia.org/wiki/Metropolitan_Police_Service",
+     "text": "Der Metropolitan Police Service ( MPS ; üblicherweise als Metropolitan Police oder umgangssprachlich auch als The Met bezeichnet) ist die Polizeibehörde von Greater London (mit Ausnahme des Stadtteils City of London , der seine eigene Polizei, die City of London Police , unterhält). Ende 2021 zählte die Metropolitan Police 33.076 Polizeibeamte."
     }
    },
    {
@@ -179,32 +253,6 @@
     }
    },
    {
-    "id": "87fc2425a286",
-    "headline": "Zinsentscheidung steht auf der Kippe",
-    "teaser": "Vor der Entscheidung am Donnerstag ist offen, ob die Zinsen steigen. Laut BBC News erwarten die meisten Analysten eine Erhöhung von 4 auf 4,25 Prozent.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-17T00:07:29.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
     "id": "2e4bf52834dc",
     "headline": "NHS warnt: Blutreserven kritisch niedrig",
     "teaser": "Der britische Gesundheitsdienst NHS warnt, dass die Blutbestände kritisch niedrig sind und Operationen abgesagt werden könnten. Laut BBC News fehlen vor allem die Blutgruppen 0 negativ, B negativ und Ro.",
@@ -241,16 +289,14 @@
     }
    },
    {
-    "id": "26d2552821d8",
-    "headline": "Trump-Regierung lockert Waffenregel in US-Nationalparks",
-    "teaser": "Die Trump-Regierung hat laut BBC eine Änderung beschlossen, die Waffen in Einrichtungen der US-Nationalparks zulässt.",
-    "paragraphs": [
-     "Besucher dürfen allerdings weiterhin keine Schusswaffe benutzen oder abfeuern, solange das nicht ausdrücklich gesetzlich erlaubt ist."
-    ],
-    "category": "Politik",
+    "id": "7fb94c0cb8eb",
+    "headline": "BBC-Finanzpläne sorgen für Schlagzeilen",
+    "teaser": "Die britischen Zeitungen berichten am Donnerstag ausführlich über die Finanzierungspläne der BBC.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-17T02:20:44.000Z",
+    "aiAt": "2026-12-17T05:38:40.526Z",
+    "time": "2026-12-17T05:29:45.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -260,60 +306,148 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/People_watching_Beehive_Geyser_erupt_with_Lion_Geyser_in_the_background_%28eee40dc2-32d1-451b-8db2-5546df8fce3c%29.jpg/1280px-People_watching_Beehive_Geyser_erupt_with_Lion_Geyser_in_the_background_%28eee40dc2-32d1-451b-8db2-5546df8fce3c%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:People_watching_Beehive_Geyser_erupt_with_Lion_Geyser_in_the_background_(eee40dc2-32d1-451b-8db2-5546df8fce3c).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "English: Jacob W. Frank"
-    },
-    "background": {
-     "title": "Yellowstone-Nationalpark",
-     "url": "https://de.wikipedia.org/wiki/Yellowstone-Nationalpark",
-     "text": "Der Yellowstone-Nationalpark ist ein Nationalpark in den Vereinigten Staaten . Er wurde am 1. März 1872 gegründet und ist damit der älteste Nationalpark der Welt. Er liegt zum überwiegenden Teil im Bundesstaat Wyoming und ist das Herz des Größeren Yellowstone-Ökosystems . Namensgeber ist der größte Fluss im Park, der Yellowstone River ."
-    }
-   },
-   {
-    "id": "1af5a271a2da",
-    "headline": "London: Polizei patrouilliert nach Drohmail an Moscheen",
-    "teaser": "Die Londoner Polizei verstärkt nach einer Drohmail die Präsenz rund um Moscheen und islamische Schulen.",
-    "paragraphs": [
-     "Laut Metropolitan Police wurde die E-Mail als gezielt bedrohlich eingestuft, die Behörde sieht darin den Versuch, Schaden und Angst zu verursachen. Nach ihren Angaben gibt es jedoch keine Hinweise auf eine unmittelbar bevorstehende tatsächliche Gefahr."
-    ],
-    "category": "Polizei",
-    "ai": true,
-    "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-17T04:15:58.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly447ve481o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Very_friendly_MPS_officers_in_London.jpg/500px-Very_friendly_MPS_officers_in_London.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Very_friendly_MPS_officers_in_London.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Octagon"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/BBCBroadcastingHouse.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:BBCBroadcastingHouse.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Zizzu02"
     },
     "background": {
-     "title": "Metropolitan Police Service",
-     "url": "https://de.wikipedia.org/wiki/Metropolitan_Police_Service",
-     "text": "Der Metropolitan Police Service ( MPS ; üblicherweise als Metropolitan Police oder umgangssprachlich auch als The Met bezeichnet) ist die Polizeibehörde von Greater London (mit Ausnahme des Stadtteils City of London , der seine eigene Polizei, die City of London Police , unterhält). Ende 2021 zählte die Metropolitan Police 33.076 Polizeibeamte."
+     "title": "British Broadcasting Corporation",
+     "url": "https://de.wikipedia.org/wiki/British_Broadcasting_Corporation",
+     "text": "Die British Broadcasting Corporation , kurz BBC [ .mw-parser-output .IPA a{text-decoration:none} biːbiːˈsiː ], ist eine öffentlich-rechtliche Rundfunkanstalt des Vereinigten Königreichs , die mehrere Hörfunk - und Fernsehprogramme sowie einen Internet-Nachrichtendienst betreibt. Sie hat ihren Sitz im Broadcasting House in Westminster , London, und ist die älteste nationale Rundfunkanstalt der Welt."
+    }
+   },
+   {
+    "id": "4847f233ecdf",
+    "headline": "Nvidia-Chef Huang räumt weitere Begegnungen ein",
+    "teaser": "Nvidia-Chef Huang hat laut BBC News vor dem US-Kongress weitere sexuelle Begegnungen eingeräumt.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-17T05:38:40.526Z",
+    "time": "2026-12-17T00:18:13.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1280px-2788-2888_San_Tomas_Expwy.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Coolcaesar"
+    },
+    "background": {
+     "title": "Nvidia",
+     "url": "https://de.wikipedia.org/wiki/Nvidia",
+     "text": "Die Nvidia Corporation (Eigen ­ schreibweise: NVIDIA, Aussprache: .mw-parser-output .IPA a{text-decoration:none} /ɛnˈvɪdiə/ , von lateinisch invidia „Neid“) ist ein US-amerikanisches Technologieunternehmen und einer der größten Entwickler von Grafik ­ prozessoren und Chipsätzen für Personal Computer , Server und Spielkonsolen . Der Hauptsitz liegt im kalifornischen Santa Clara . Das Unternehmen hielt auf dem Markt der diskreten Desktop- Grafikkarten im zweiten Quartal des Jahres 2022 einen Anteil von über 80 %. Die Nvidia Corporation besitzt keine eigenen Fertigungsstätten und arbeitet somit nach dem Fabless -Prinzip."
+    }
+   },
+   {
+    "id": "87fc2425a286",
+    "headline": "Zinsentscheidung steht auf der Kippe",
+    "teaser": "Vor der Entscheidung am Donnerstag ist offen, ob die Zinsen steigen. Laut BBC News erwarten die meisten Analysten eine Erhöhung von 4 auf 4,25 Prozent.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-17T05:00:33.844Z",
+    "time": "2026-12-17T00:07:29.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "bb966f6837ca",
+    "headline": "Blair wollte enge Beziehung zu Putin",
+    "teaser": "Neue, vom Cabinet Office veröffentlichte Dokumente zu einem Telefonat aus dem Jahr 1999 zeigen, dass der damalige britische Premierminister Tony Blair eine Beziehung zu Wladimir Putin aufbauen wollte.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T05:00:33.844Z",
+    "time": "2026-12-17T00:59:09.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "a81701905a6e",
+    "headline": "Großbritannien erwartet wärmstes Jahr aller Zeiten",
+    "teaser": "Laut dem Met Office wird 2026 in Großbritannien voraussichtlich das wärmste Jahr seit Beginn der Messungen. Die durchschnittliche Jahrestemperatur würde damit den bisherigen Rekord übertreffen.",
+    "paragraphs": [
+     "Nach Angaben des britischen Wetterdienstes Met Office soll es der zweite Rekordwert in Folge sein. Der Bericht der BBC stützt sich auf diese Einschätzung und nennt keine weiteren Details zu den Messwerten."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-17T05:00:33.844Z",
+    "time": "2026-12-17T00:51:09.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kreuzschnabel"
+    },
+    "background": {
+     "title": "Vereinigtes Königreich",
+     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
+     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
     }
    },
    {
@@ -353,104 +487,6 @@
     }
    },
    {
-    "id": "c93a46e08e00",
-    "headline": "Nvidia-Chef Huang gesteht weitere Kontakte vor US-Kongress",
-    "teaser": "Nvidia-Chef Jensen Huang hat laut BBC gegenüber US-Kongressmitgliedern weitere sexuelle Begegnungen mit Ausländern eingeräumt. Die Enthüllung könnte die Kontrolle über ihn verstärken, wenige Wochen nach seiner Wiedereinsetzung als Konzernchef.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-17T00:38:48.722Z",
-    "time": "2026-12-17T00:18:13.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1280px-2788-2888_San_Tomas_Expwy.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Coolcaesar"
-    },
-    "background": {
-     "title": "Nvidia",
-     "url": "https://de.wikipedia.org/wiki/Nvidia",
-     "text": "Die Nvidia Corporation (Eigen ­ schreibweise: NVIDIA, Aussprache: .mw-parser-output .IPA a{text-decoration:none} /ɛnˈvɪdiə/ , von lateinisch invidia „Neid“) ist ein US-amerikanisches Technologieunternehmen und einer der größten Entwickler von Grafik ­ prozessoren und Chipsätzen für Personal Computer , Server und Spielkonsolen . Der Hauptsitz liegt im kalifornischen Santa Clara . Das Unternehmen hielt auf dem Markt der diskreten Desktop- Grafikkarten im zweiten Quartal des Jahres 2022 einen Anteil von über 80 %. Die Nvidia Corporation besitzt keine eigenen Fertigungsstätten und arbeitet somit nach dem Fabless -Prinzip."
-    }
-   },
-   {
-    "id": "92d68c4c22fb",
-    "headline": "Oberster US-Gerichtshof prüft Urteil gegen Trump",
-    "teaser": "Der Supreme Court der USA will ein Urteil im Fall E. Jean Carroll gegen Donald Trump überprüfen. Das berichtet die BBC.",
-    "paragraphs": [],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-17T00:38:48.722Z",
-    "time": "2026-12-16T21:50:42.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg/1280px-Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Joe Ravi"
-    },
-    "background": {
-     "title": "Oberster Gerichtshof der Vereinigten Staaten",
-     "url": "https://de.wikipedia.org/wiki/Oberster_Gerichtshof_der_Vereinigten_Staaten",
-     "text": "Der Oberste Gerichtshof der Vereinigten Staaten ( englisch Supreme Court of the United States [ .mw-parser-output .IPA a{text-decoration:none} sʊˈpɹiːm kɔɹt ], abgekürzt SCOTUS ) ist das oberste rechtsprechende Staatsorgan der Vereinigten Staaten . Neben diesem obersten Bundesgericht existieren auf Ebene der Bundesstaaten Oberste Gerichtshöfe der Bundesstaaten ( englisch State Supreme Courts ), die teils auch abweichende Bezeichnungen tragen können."
-    }
-   },
-   {
-    "id": "bb966f6837ca",
-    "headline": "Blair wollte enge Beziehung zu Putin",
-    "teaser": "Neue, vom Cabinet Office veröffentlichte Dokumente zu einem Telefonat aus dem Jahr 1999 zeigen, dass der damalige britische Premierminister Tony Blair eine Beziehung zu Wladimir Putin aufbauen wollte.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-17T00:59:09.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
     "id": "e5105cfe72e1",
     "headline": "Doechii-Klage: Capitol Records soll Gotye nicht bezahlt haben",
     "teaser": "Rapperin Doechii und ihr Label machen in einer Klage Capitol Records dafür verantwortlich, dass Gotye für die Nutzung seines Songs in ihrem Hit Anxiety nicht bezahlt wurde.",
@@ -477,55 +513,16 @@
     "background": null
    },
    {
-    "id": "a81701905a6e",
-    "headline": "Großbritannien erwartet wärmstes Jahr aller Zeiten",
-    "teaser": "Laut dem Met Office wird 2026 in Großbritannien voraussichtlich das wärmste Jahr seit Beginn der Messungen. Die durchschnittliche Jahrestemperatur würde damit den bisherigen Rekord übertreffen.",
+    "id": "26d2552821d8",
+    "headline": "Trump-Regierung lockert Waffenregel in US-Nationalparks",
+    "teaser": "Die Trump-Regierung hat laut BBC eine Änderung beschlossen, die Waffen in Einrichtungen der US-Nationalparks zulässt.",
     "paragraphs": [
-     "Nach Angaben des britischen Wetterdienstes Met Office soll es der zweite Rekordwert in Folge sein. Der Bericht der BBC stützt sich auf diese Einschätzung und nennt keine weiteren Details zu den Messwerten."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-17T00:51:09.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
-    },
-    "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
-    }
-   },
-   {
-    "id": "bf326768106a",
-    "headline": "Neue BBC-Gebühr für jeden Haushalt geplant",
-    "teaser": "Das zuständige britische Kulturressort hat laut BBC einen Plan für eine neue Rundfunkgebühr vorgelegt, die jeden Haushalt betreffen soll. Die Vorlage wurde am Dienstagabend bekannt.",
-    "paragraphs": [
-     "Der Plan sieht vor, dass die Gebühr für alle Haushalte gelten soll. BBC-Generaldirektor Matt Brittin begrüßte den Vorschlag und erklärte, der Sender müsse sich neu aufstellen, um seine Leistungen für die Öffentlichkeit zu erbringen.",
-     "Eine weitere Meldung der BBC, verfasst vom Faktencheck-Team BBC Verify, befasst sich damit, wie sich das geplante neue Finanzierungssystem auf die Einnahmen des Senders auswirken würde."
+     "Besucher dürfen allerdings weiterhin keine Schusswaffe benutzen oder abfeuern, solange das nicht ausdrücklich gesetzlich erlaubt ist."
     ],
     "category": "Politik",
     "ai": true,
     "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-16T21:27:42.000Z",
+    "time": "2026-12-17T02:20:44.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -535,22 +532,22 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/BBCBroadcastingHouse.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:BBCBroadcastingHouse.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Zizzu02"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/People_watching_Beehive_Geyser_erupt_with_Lion_Geyser_in_the_background_%28eee40dc2-32d1-451b-8db2-5546df8fce3c%29.jpg/1280px-People_watching_Beehive_Geyser_erupt_with_Lion_Geyser_in_the_background_%28eee40dc2-32d1-451b-8db2-5546df8fce3c%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:People_watching_Beehive_Geyser_erupt_with_Lion_Geyser_in_the_background_(eee40dc2-32d1-451b-8db2-5546df8fce3c).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "English: Jacob W. Frank"
     },
     "background": {
-     "title": "British Broadcasting Corporation",
-     "url": "https://de.wikipedia.org/wiki/British_Broadcasting_Corporation",
-     "text": "Die British Broadcasting Corporation , kurz BBC [ .mw-parser-output .IPA a{text-decoration:none} biːbiːˈsiː ], ist eine öffentlich-rechtliche Rundfunkanstalt des Vereinigten Königreichs , die mehrere Hörfunk - und Fernsehprogramme sowie einen Internet-Nachrichtendienst betreibt. Sie hat ihren Sitz im Broadcasting House in Westminster , London, und ist die älteste nationale Rundfunkanstalt der Welt."
+     "title": "Yellowstone-Nationalpark",
+     "url": "https://de.wikipedia.org/wiki/Yellowstone-Nationalpark",
+     "text": "Der Yellowstone-Nationalpark ist ein Nationalpark in den Vereinigten Staaten . Er wurde am 1. März 1872 gegründet und ist damit der älteste Nationalpark der Welt. Er liegt zum überwiegenden Teil im Bundesstaat Wyoming und ist das Herz des Größeren Yellowstone-Ökosystems . Namensgeber ist der größte Fluss im Park, der Yellowstone River ."
     }
    }
   ],
@@ -586,7 +583,7 @@
       "url": "https://www.ynetnews.com/article/hyej11xez7g"
      }
     ],
-    "importance": 7,
+    "importance": 8,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg/500px-%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg",
@@ -602,65 +599,14 @@
     }
    },
    {
-    "id": "cdf17fb17664",
-    "headline": "Asiana Airlines absolviert letzten Flug und geht in Korean Air auf",
-    "teaser": "Die südkoreanische Fluggesellschaft Asiana Airlines hat nach ihrem letzten Flug die Fusion mit Korean Air vollzogen, wie die Quellen am 17.12.2026 melden.",
+    "id": "93b6d584509b",
+    "headline": "EU und Indien unterzeichnen Freihandelsabkommen in Brüssel",
+    "teaser": "In Brüssel haben die Europäische Union und Indien ein Freihandelsabkommen unterzeichnet. Nach Angaben von Wikipedia (Current events) folgt die Unterzeichnung auf fast zwei Jahrzehnte Verhandlungen.",
     "paragraphs": [],
     "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-17T05:00:33.844Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     },
-     {
-      "name": "Yonhap",
-      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
-     },
-     {
-      "name": "Korean Air Newsroom",
-      "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
-     },
-     {
-      "name": "NHK",
-      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HL7791%40PEK_%2820241225141256%29.jpg/1280px-HL7791%40PEK_%2820241225141256%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:HL7791%40PEK_(20241225141256).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "N509FZ"
-    },
-    "background": {
-     "title": "Asiana Airlines",
-     "url": "https://de.wikipedia.org/wiki/Asiana_Airlines",
-     "text": "Asiana Airlines ( koreanisch 아시아나 항공 ) war eine südkoreanische Fluggesellschaft mit Sitz in Seoul und Basis auf dem nahegelegenen Flughafen Incheon . Sie war Mitglied der Luftfahrtallianz Star Alliance , bevor sie am 17. Dezember 2026 in Korean Air aufging."
-    }
-   },
-   {
-    "id": "93b6d584509b",
-    "headline": "EU und Indien unterzeichnen Freihandelsabkommen in Brüssel",
-    "teaser": "In Brüssel haben die EU und Indien am 16. Dezember 2026 ein Freihandelsabkommen unterzeichnet. Es folgt auf fast zwei Jahrzehnte Verhandlungen.",
-    "paragraphs": [
-     "Bei dem Treffen mit Ministerpräsident Narendra Modi waren Ursula von der Leyen als Präsidentin der Europäischen Kommission und António Costa als Präsident des Europäischen Rates dabei. Nach Angaben der Europäischen Kommission gab es dazu eine gemeinsame Erklärung beider Seiten.",
-     "Laut Wikipedia-Eintrag zur Tagesaktualität wurde das Abkommen nach nahezu zwei Jahrzehnten Verhandlungen unterzeichnet, berichtet unter Berufung auf die Nachrichtenagentur AFP über France 24. Die Quellen enthalten keine weiteren Einzelheiten zum Inhalt des Abkommens."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-17T00:38:48.722Z",
-    "time": "2026-12-16T13:51:12.000Z",
+    "aiAt": "2026-12-17T05:38:40.526Z",
+    "time": "2026-12-16T13:24:51.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -670,7 +616,7 @@
     "sources": [
      {
       "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/de/statement_26_2861"
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859"
      },
      {
       "name": "Wikipedia (Current events)",
@@ -681,7 +627,7 @@
       "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
      }
     ],
-    "importance": 6,
+    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
@@ -721,7 +667,7 @@
       "url": "https://aje.news/5xvref?update=5252207"
      }
     ],
-    "importance": 7,
+    "importance": 8,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
@@ -737,46 +683,41 @@
     }
    },
    {
-    "id": "87d3e82e90cd",
-    "headline": "G20-Gipfel in Miami: Ukraine dominiert, Differenzen zwischen USA und Partnern",
-    "teaser": "Beim G20-Gipfel in Miami, der am Dienstag endete, stand die Ukraine im Mittelpunkt, während bei der KI-Regulierung kaum Fortschritte erzielt wurden. Laut BBC hat US-Präsident Trump den Gipfel mit der Aussage beendet, Putin wolle eine Einigung, Selenskyj dagegen nicht.",
+    "id": "8a1dff32a695",
+    "headline": "Trump legt Veto gegen Gesetz zu Epstein-Akten ein",
+    "teaser": "US-Präsident Donald Trump hat ein Gesetz zur Veröffentlichung weiterer Akten im Zusammenhang mit dem verstorbenen Sexualstraftäter Jeffrey Epstein per Veto gestoppt. Das berichtet die BBC kurz vor Ablauf einer Frist.",
     "paragraphs": [
-     "Nach Angaben der Europäischen Kommission nahm Kommissionspräsidentin Ursula von der Leyen zwischen dem 13. und 15. Dezember am Gipfel teil, den der US-Präsident ausrichtete. Die Kommission sieht darin eine Stärkung der geopolitischen Position der EU.",
-     "Der BBC zufolge zeigte der Gipfel auch Meinungsverschiedenheiten zwischen den USA und ihren engsten Partnern in der Russland-Frage. Die Quellen unterscheiden sich in ihrer Darstellung: Während die Kommission den Gipfel vor allem als Erfolg für die EU beschreibt, betont die BBC die Gegensätze."
+     "Das Gesetz hätte die Regierung verpflichtet, weitere Dokumente im Zusammenhang mit Epstein freizugeben. Laut BBC News ging das Veto nur wenige Minuten vor Ablauf der Frist ein."
     ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-16T13:15:44.000Z",
+    "aiAt": "2026-12-17T05:38:40.526Z",
+    "time": "2026-12-17T05:07:15.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2856"
-     },
-     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Government of Brazil - Planalto Palace"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "(top)Cezary p(bottom)MattWade"
     },
     "background": {
-     "title": "G20",
-     "url": "https://de.wikipedia.org/wiki/G20",
-     "text": "Die G20 (Abkürzung für Gruppe der Zwanzig ) ist ein seit 1999 bestehender informeller Zusammenschluss aus 19 Staaten, der Europäischen Union und der Afrikanischen Union . Die G20 repräsentiert die wichtigsten Industrie- und Schwellenländer und dient vor allem als Forum für Probleme des internationalen Wirtschafts- und Finanzsystems , aber auch zur Koordination bei weiteren globalen Themen wie Klimapolitik , Frauenrechte , Bildungschancen , Migration und Terrorismus ."
+     "title": "Weißes Haus",
+     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fes_Haus",
+     "text": "Das Weiße Haus ( englisch White House ) in Washington, D.C. ist Amts- und offizieller Regierungssitz des Präsidenten der Vereinigten Staaten von Amerika. Als Metonym ist es namensgebend für den Mitarbeiterstab des US-Präsidenten, das Executive Office of the President of the United States , ebenfalls meist als „Weißes Haus“ bezeichnet. Mitunter ist auch die ganze US-Regierung gemeint, vergleichbar den Begriffen 10 Downing Street , dem Ballhausplatz oder historisch der Wilhelmstraße ."
     }
    },
    {
@@ -808,7 +749,7 @@
       "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ethiopia_hornafrica.jpg",
@@ -821,124 +762,6 @@
      "title": "Bab al-Mandab",
      "url": "https://de.wikipedia.org/wiki/Bab_al-Mandab",
      "text": "Der Bab al-Mandab ( arabisch باب المندب , DMG Bāb al-mandab ‚Tor der Tränen‘ , andere Übersetzungen: Tor der Trauer oder Tor der Wehklagen ), in Deutschland ebenfalls gebräuchlich ist die Schreibung Bab el-Mandeb , ist eine rund 27 Kilometer breite Meeresstraße . Sie verbindet das Rote Meer mit dem Golf von Aden , der ein Teil des Arabischen Meeres und damit des Indischen Ozeans ist. Die Anrainerstaaten sind Jemen , Eritrea und Dschibuti ."
-    }
-   },
-   {
-    "id": "bfd2e1a6809b",
-    "headline": "Größter Gefangenenaustausch zwischen Ukraine und Russland in Belarus",
-    "teaser": "Zwischen Dienstag und Mittwoch wurden in Belarus über 2.000 Kriegsgefangene zwischen der Ukraine und Russland ausgetauscht, laut BBC News der größte Austausch dieser Art seit Beginn des russischen Krieges. Die US-Gesandten Kushner und Witkoff nahmen an dem Austausch teil.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-17T00:38:48.722Z",
-    "time": "2026-12-16T14:22:58.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Swamp_lake_Balarus.jpg/500px-Swamp_lake_Balarus.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Swamp_lake_Balarus.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "User:Hades"
-    },
-    "background": {
-     "title": "Belarus",
-     "url": "https://de.wikipedia.org/wiki/Belarus",
-     "text": "Belarus ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeːlaʀʊs ]/[ ˈbɛlaʀʊs ]/[ belaˈʀʊs ]; belarussisch Беларусь \"}}\"> \\u0411\\u0435\\u043b\\u0430\\u0440\\u0443\\u0441\\u044c \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9091 (bel)-Ssvb-\\u0411\\u0435\\u043b\\u0430\\u0440\\u0443\\u0441\\u044c.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Беларусь .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Belarus bzw. russisch Беларусь \"}}\"> …"
-    }
-   },
-   {
-    "id": "4357d1bfa855",
-    "headline": "Ukrainische Soldaten offenbar durch Vergiftungen angegriffen – Verdächtige teils Kinder",
-    "teaser": "Laut Polizei sind rund 60 ukrainische Soldaten einer Taktik zum Opfer gefallen, bei der Mädchen in gefährdeter Lage eingesetzt worden sein sollen. Unter den Verdächtigen befinden sich mehrere Kinder.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-17T00:30:57.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
-    },
-    "background": {
-     "title": "Ukraine",
-     "url": "https://de.wikipedia.org/wiki/Ukraine",
-     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
-    }
-   },
-   {
-    "id": "ff6dda013bf9",
-    "headline": "Rettungskräfte bergen in Kohlemine bei Asansol zehn Leichen",
-    "teaser": "In der Kohlemine Chinakuri bei Asansol im indischen Bundesstaat West Bengal haben Rettungskräfte zehn Leichen gefunden, die Zahl der Todesopfer nach der Explosion am Sonntag steigt damit auf 18.",
-    "paragraphs": [
-     "Angehörige der eingeschlossenen Bergleute warten laut BBC-Korrespondentin Azadeh Moshiri vor Ort in großer Anspannung, während Rettungskräfte versuchen, die übrigen verschütteten Arbeiter zu erreichen."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-17T00:38:48.722Z",
-    "time": "2026-12-16T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "author": "Swarnadip"
-    },
-    "background": {
-     "title": "Asansol",
-     "url": "https://de.wikipedia.org/wiki/Asansol",
-     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
     }
    },
    {
@@ -962,7 +785,7 @@
       "url": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/NYC_Montage_2014_4_-_Jleon.jpg/960px-NYC_Montage_2014_4_-_Jleon.jpg",
@@ -975,6 +798,169 @@
      "title": "New York City",
      "url": "https://de.wikipedia.org/wiki/New_York_City",
      "text": "New York City ( AE : [ .mw-parser-output .IPA a{text-decoration:none} nuːˈjɔɹk ], offiziell auch City of New York , Abkürzung NYC ) ist eine Weltstadt an der Ostküste der Vereinigten Staaten . Die Stadt liegt im Bundesstaat New York und ist mit rund 8,5 Millionen Einwohnern (2024) die bevölkerungsreichste Stadt des Landes."
+    }
+   },
+   {
+    "id": "bfd2e1a6809b",
+    "headline": "Größter Gefangenenaustausch zwischen Ukraine und Russland in Belarus",
+    "teaser": "Zwischen Dienstag und Mittwoch wurden in Belarus über 2.000 Kriegsgefangene zwischen der Ukraine und Russland ausgetauscht, laut BBC News der größte Austausch dieser Art seit Beginn des russischen Krieges. Die US-Gesandten Kushner und Witkoff nahmen an dem Austausch teil.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-17T00:38:48.722Z",
+    "time": "2026-12-16T14:22:58.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Swamp_lake_Balarus.jpg/500px-Swamp_lake_Balarus.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Swamp_lake_Balarus.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "User:Hades"
+    },
+    "background": {
+     "title": "Belarus",
+     "url": "https://de.wikipedia.org/wiki/Belarus",
+     "text": "Belarus ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeːlaʀʊs ]/[ ˈbɛlaʀʊs ]/[ belaˈʀʊs ]; belarussisch Беларусь \"}}\"> \\u0411\\u0435\\u043b\\u0430\\u0440\\u0443\\u0441\\u044c \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9091 (bel)-Ssvb-\\u0411\\u0435\\u043b\\u0430\\u0440\\u0443\\u0441\\u044c.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Беларусь .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Belarus bzw. russisch Беларусь \"}}\"> …"
+    }
+   },
+   {
+    "id": "cdf17fb17664",
+    "headline": "Asiana Airlines absolviert letzten Flug und geht in Korean Air auf",
+    "teaser": "Die südkoreanische Fluggesellschaft Asiana Airlines hat nach ihrem letzten Flug die Fusion mit Korean Air vollzogen, wie die Quellen am 17.12.2026 melden.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-17T05:00:33.844Z",
+    "time": "2026-12-17T05:38:40.526Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
+      "name": "Yonhap",
+      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+     },
+     {
+      "name": "Korean Air Newsroom",
+      "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
+     },
+     {
+      "name": "NHK",
+      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HL7791%40PEK_%2820241225141256%29.jpg/1280px-HL7791%40PEK_%2820241225141256%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:HL7791%40PEK_(20241225141256).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "N509FZ"
+    },
+    "background": {
+     "title": "Asiana Airlines",
+     "url": "https://de.wikipedia.org/wiki/Asiana_Airlines",
+     "text": "Asiana Airlines ( koreanisch 아시아나 항공 ) war eine südkoreanische Fluggesellschaft mit Sitz in Seoul und Basis auf dem nahegelegenen Flughafen Incheon . Sie war Mitglied der Luftfahrtallianz Star Alliance , bevor sie am 17. Dezember 2026 in Korean Air aufging."
+    }
+   },
+   {
+    "id": "4357d1bfa855",
+    "headline": "Ukrainische Soldaten offenbar durch Vergiftungen angegriffen – Verdächtige teils Kinder",
+    "teaser": "Laut Polizei sind rund 60 ukrainische Soldaten einer Taktik zum Opfer gefallen, bei der Mädchen in gefährdeter Lage eingesetzt worden sein sollen. Unter den Verdächtigen befinden sich mehrere Kinder.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-17T05:00:33.844Z",
+    "time": "2026-12-17T00:30:57.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+    },
+    "background": {
+     "title": "Ukraine",
+     "url": "https://de.wikipedia.org/wiki/Ukraine",
+     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
+    }
+   },
+   {
+    "id": "87d3e82e90cd",
+    "headline": "G20-Gipfel in Miami: Ukraine dominiert, Differenzen zwischen USA und Partnern",
+    "teaser": "Beim G20-Gipfel in Miami, der am Dienstag endete, stand die Ukraine im Mittelpunkt, während bei der KI-Regulierung kaum Fortschritte erzielt wurden. Laut BBC hat US-Präsident Trump den Gipfel mit der Aussage beendet, Putin wolle eine Einigung, Selenskyj dagegen nicht.",
+    "paragraphs": [
+     "Nach Angaben der Europäischen Kommission nahm Kommissionspräsidentin Ursula von der Leyen zwischen dem 13. und 15. Dezember am Gipfel teil, den der US-Präsident ausrichtete. Die Kommission sieht darin eine Stärkung der geopolitischen Position der EU.",
+     "Der BBC zufolge zeigte der Gipfel auch Meinungsverschiedenheiten zwischen den USA und ihren engsten Partnern in der Russland-Frage. Die Quellen unterscheiden sich in ihrer Darstellung: Während die Kommission den Gipfel vor allem als Erfolg für die EU beschreibt, betont die BBC die Gegensätze."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T05:00:33.844Z",
+    "time": "2026-12-16T13:15:44.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2856"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Government of Brazil - Planalto Palace"
+    },
+    "background": {
+     "title": "G20",
+     "url": "https://de.wikipedia.org/wiki/G20",
+     "text": "Die G20 (Abkürzung für Gruppe der Zwanzig ) ist ein seit 1999 bestehender informeller Zusammenschluss aus 19 Staaten, der Europäischen Union und der Afrikanischen Union . Die G20 repräsentiert die wichtigsten Industrie- und Schwellenländer und dient vor allem als Forum für Probleme des internationalen Wirtschafts- und Finanzsystems , aber auch zur Koordination bei weiteren globalen Themen wie Klimapolitik , Frauenrechte , Bildungschancen , Migration und Terrorismus ."
     }
    }
   ],
@@ -1344,7 +1330,7 @@
    "tab": "welt",
    "ok": true,
    "count": 28,
-   "ms": 265,
+   "ms": 127,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1353,7 +1339,7 @@
    "tab": "welt",
    "ok": true,
    "count": 14,
-   "ms": 490,
+   "ms": 314,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1361,8 +1347,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18495,
+   "error": "HTTP 429",
+   "ms": 20001,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1371,7 +1357,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 852,
+   "ms": 368,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1380,7 +1366,7 @@
    "tab": "welt",
    "ok": true,
    "count": 6,
-   "ms": 1578,
+   "ms": 911,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1389,7 +1375,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18781,
+   "ms": 16480,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1398,7 +1384,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 9882,
+   "ms": 6916,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1407,7 +1393,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 2,
-   "ms": 2263,
+   "ms": 1367,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1416,7 +1402,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2546,
+   "ms": 1537,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1425,7 +1411,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1951,
+   "ms": 1227,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1434,7 +1420,7 @@
    "tab": "top",
    "ok": true,
    "count": 35,
-   "ms": 922,
+   "ms": 455,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1443,7 +1429,7 @@
    "tab": "top",
    "ok": true,
    "count": 11,
-   "ms": 1469,
+   "ms": 656,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1452,7 +1438,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1519,
+   "ms": 682,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1495,9 +1481,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 115,
-  "input": 236501,
-  "output": 64339,
-  "usd": 0.056
+  "calls": 122,
+  "input": 251113,
+  "output": 69222,
+  "usd": 0.06
  }
 }

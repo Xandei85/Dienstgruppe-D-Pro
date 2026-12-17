@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:54:03.747Z",
+ "generated": "2026-12-17T14:56:31.855Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -384,42 +384,6 @@
     }
    },
    {
-    "id": "f89827fc7f82",
-    "headline": "Selenskyj: Trump stellt sich auf Russlands Seite",
-    "teaser": "Der ukrainische Präsident Selenskyj wirft Trump vor, sich bei dem G20-Gipfel in Miami auf die Seite Russlands zu stellen.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-17T05:48:49.542Z",
-    "time": "2026-12-17T10:58:14.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Miami_collage_20110330.jpg/960px-Miami_collage_20110330.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Miami_collage_20110330.jpg",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "Averette"
-    },
-    "background": {
-     "title": "Miami",
-     "url": "https://de.wikipedia.org/wiki/Miami",
-     "text": "Miami [ .mw-parser-output .IPA a{text-decoration:none} maɪˈæmɪ ] (City of Miami) ist eine Stadt und der Verwaltungssitz des Miami-Dade County im US-Bundesstaat Florida mit 543.297 Einwohnern (Stand: 2025). Das Stadtgebiet hat eine Größe von 143,1 km². Die Stadt ist Teil der Metropolregion Miami mit etwa 6,1 Millionen Einwohnern. Der Name „Miami“ kommt von dem indianischen Wort Mayaimi („großes Wasser“), mit dem der Lake Mayaimi (heute Lake Okeechobee ) und der dort lebende Indianerstamm Mayaimi bezeichnet wurde. Die Stadt liegt an der Mündung des Miami River in die Biscayne Bay , die ein Teil des Atlantischen Ozeans ist. Nach Jacksonville ist Miami die zweitgrößte Stadt Floridas. Die …"
-    }
-   },
-   {
     "id": "4bcb001d5424",
     "headline": "Poundland gerettet: Last-Minute-Deal sichert Jobs",
     "teaser": "Die britische Billigkette Poundland ist nach Angaben der BBC durch einen Last-Minute-Deal gerettet worden. Laut BBC sollen mehr als 10.000 Arbeitsplätze erhalten bleiben.",
@@ -566,6 +530,42 @@
      "title": "Europäische Kommission",
      "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Kommission",
      "text": "Die Europäische Kommission (abgekürzt EK , im offiziellen Schriftverkehr häufig KOM ), kurz EU-Kommission , ist ein supranationales Organ der Europäischen Union (EU). Im politischen System der EU nimmt sie vor allem Aufgaben der Exekutive wahr und entspricht damit der Regierung in staatlichen Systemen. Sie hat jedoch noch weitere Funktionen: So überwacht sie als „Hüterin der Verträge“ etwa die Einhaltung des Europarechts durch die EU-Mitgliedstaaten und kann gegebenenfalls Klage gegen einen EU-Staat beim Europäischen Gerichtshof erheben. Zudem hat sie, bis auf einige in den EU-Verträgen genannte Fälle, das alleinige Initiativrecht im EU-Gesetzgebungsverfahren ."
+    }
+   },
+   {
+    "id": "27d50e15fb1d",
+    "headline": "Selenskyj weist Trump-Aussage zurück",
+    "teaser": "Der ukrainische Präsident Selenskyj nennt eine Aussage von Trump, die Ukraine wolle keinen Friedensdeal, \"Unsinn\". Trump habe sich beim G20-Gipfel in Miami nach Ansicht Selenskyjs auf die Seite Russlands gestellt.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T14:56:31.855Z",
+    "time": "2026-12-17T14:55:05.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Government of Brazil - Planalto Palace"
+    },
+    "background": {
+     "title": "G20",
+     "url": "https://de.wikipedia.org/wiki/G20",
+     "text": "Die G20 (Abkürzung für Gruppe der Zwanzig ) ist ein seit 1999 bestehender informeller Zusammenschluss aus 19 Staaten, der Europäischen Union und der Afrikanischen Union . Die G20 repräsentiert die wichtigsten Industrie- und Schwellenländer und dient vor allem als Forum für Probleme des internationalen Wirtschafts- und Finanzsystems , aber auch zur Koordination bei weiteren globalen Themen wie Klimapolitik , Frauenrechte , Bildungschancen , Migration und Terrorismus ."
     }
    },
    {
@@ -907,44 +907,6 @@
     }
    },
    {
-    "id": "aacecb7c79d2",
-    "headline": "Selenskyj weist Trump-Aussage zu Friedensabkommen als Unsinn zurück",
-    "teaser": "Der ukrainische Präsident Selenskyj hat eine Äußerung von Donald Trump zu einem Friedensabkommen mit Russland zurückgewiesen. Die Information stammt von BBC News.",
-    "paragraphs": [
-     "Selenskyj warf Trump nach dessen Bemerkungen beim G20-Gipfel in Miami vor, sich auf die Seite Russlands zu stellen. Laut BBC News bezeichnete Selenskyj die Darstellung, die Ukraine wolle kein Friedensabkommen, als Unsinn."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-17T13:48:59.306Z",
-    "time": "2026-12-17T10:58:14.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
-    },
-    "background": {
-     "title": "Ukraine",
-     "url": "https://de.wikipedia.org/wiki/Ukraine",
-     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
-    }
-   },
-   {
     "id": "ff6dda013bf9",
     "headline": "Kohlemine in Asansol: Zahl der Toten steigt auf 33",
     "teaser": "In der Kohlemine Chinakuri im indischen Asansol (Bundesstaat West Bengal) sind nach einer Explosion am Sonntag weitere 15 Leichen gefunden worden. Die Zahl der Todesopfer steigt damit laut Wikipedia-Ticker auf 33.",
@@ -1021,9 +983,86 @@
      "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
      "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
     }
+   },
+   {
+    "id": "6fe784c79d36",
+    "headline": "Südafrika kritisiert Nigeria und Kenia wegen Schweigens zum G20-Ausschluss",
+    "teaser": "Südafrika hat Nigeria und Kenia dafür kritisiert, dass sie sich nicht zum Ausschluss des Landes vom G20-Gipfel geäußert haben. Laut BBC News hatte Donald Trump Südafrika nicht zum jüngsten Gipfel eingeladen, nachdem er die Regierung in mehreren Punkten kritisiert hatte.",
+    "paragraphs": [
+     "Nach Angaben der BBC News hat Donald Trump Südafrika nicht zu dem zuletzt abgehaltenen G20-Gipfel eingeladen. Vorausgegangen seien Kritikpunkte Trumps an der südafrikanischen Regierung zu mehreren Themen."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T14:56:31.855Z",
+    "time": "2026-12-17T10:55:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Government of Brazil - Planalto Palace"
+    },
+    "background": {
+     "title": "G20",
+     "url": "https://de.wikipedia.org/wiki/G20",
+     "text": "Die G20 (Abkürzung für Gruppe der Zwanzig ) ist ein seit 1999 bestehender informeller Zusammenschluss aus 19 Staaten, der Europäischen Union und der Afrikanischen Union . Die G20 repräsentiert die wichtigsten Industrie- und Schwellenländer und dient vor allem als Forum für Probleme des internationalen Wirtschafts- und Finanzsystems , aber auch zur Koordination bei weiteren globalen Themen wie Klimapolitik , Frauenrechte , Bildungschancen , Migration und Terrorismus ."
+    }
    }
   ],
   "bgl": [
+   {
+    "id": "490858df4a85",
+    "headline": "Deutscher Wetterdienst warnt vor Sturmböen in Berchtesgaden und Ramsau",
+    "teaser": "Der Deutsche Wetterdienst warnt für Berchtesgaden und Ramsau im Berchtesgadener Land vor kräftigen Böen aus südlicher Richtung. Die Warnungen gelten für den 18. Dezember 2026 und den folgenden Tag.",
+    "paragraphs": [
+     "Oberhalb von 1500 Metern sind nach Angaben des Deutschen Wetterdienstes Sturmböen mit Geschwindigkeiten zwischen 70 und 85 km/h zu erwarten. Gewarnt wird vor einzelnen herabstürzenden Ästen und umherfliegenden Gegenständen. Die Warnung gilt von 06:00 Uhr am 18. Dezember bis 03:00 Uhr am 19. Dezember 2026.",
+     "In Föhntälern sind laut einer weiteren Warnung des Wetterdienstes von 09:00 Uhr Windböen mit bis zu 60 km/h ebenfalls aus Süden möglich. Leichte Gegenstände könnten davonfliegen, weshalb empfohlen wird, lose Dinge wie Zelte und Abdeckungen zu befestigen. Diese Warnung ist bis 00:00 Uhr am 19. Dezember gültig."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-17T14:56:31.855Z",
+    "time": "2026-12-18T08:00:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": true,
+    "sources": [
+     {
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ramsau_Kirche_mit_Wagendrischelhorn_2.jpg/500px-Ramsau_Kirche_mit_Wagendrischelhorn_2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_Kirche_mit_Wagendrischelhorn_2.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Jörg Braukmann"
+    },
+    "background": {
+     "title": "Ramsau bei Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Ramsau_bei_Berchtesgaden",
+     "text": "Ramsau bei Berchtesgaden (amtlich: Ramsau b.Berchtesgaden ) ist eine Gemeinde im oberbayerischen Landkreis Berchtesgadener Land . Die Ramsauer Pfarrkirche St. Sebastian und der Hintersee sind weltbekannte Motive der Landschaftsmalerei . Ramsau ist heilklimatischer Kurort und das erste Bergsteigerdorf Deutschlands. Der Nationalpark Berchtesgaden nimmt über 82 Prozent der Gemeindefläche ein."
+    }
+   },
    {
     "id": "40a686dd8b30",
     "headline": "Leichter Frost in Bad Reichenhall und Freilassing erwartet",
@@ -1443,8 +1482,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 26,
-   "ms": 146,
+   "count": 25,
+   "ms": 316,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1453,7 +1492,7 @@
    "tab": "welt",
    "ok": true,
    "count": 17,
-   "ms": 156,
+   "ms": 120,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1461,8 +1500,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "HTTP 429",
-   "ms": 19012,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18065,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1471,7 +1510,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 585,
+   "ms": 450,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1480,7 +1519,7 @@
    "tab": "welt",
    "ok": true,
    "count": 6,
-   "ms": 2257,
+   "ms": 1684,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1489,7 +1528,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 17986,
+   "ms": 7268,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1498,7 +1537,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 10446,
+   "ms": 9484,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1506,8 +1545,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 1,
-   "ms": 2703,
+   "count": 3,
+   "ms": 2004,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1516,7 +1555,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3410,
+   "ms": 2278,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1525,7 +1564,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2764,
+   "ms": 2318,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1534,7 +1573,7 @@
    "tab": "top",
    "ok": true,
    "count": 34,
-   "ms": 1146,
+   "ms": 892,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1543,7 +1582,7 @@
    "tab": "top",
    "ok": true,
    "count": 18,
-   "ms": 4428,
+   "ms": 3502,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1552,7 +1591,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2453,
+   "ms": 2038,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1595,9 +1634,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 169,
-  "input": 349470,
-  "output": 100792,
-  "usd": 0.085
+  "calls": 172,
+  "input": 355245,
+  "output": 102779,
+  "usd": 0.087
  }
 }

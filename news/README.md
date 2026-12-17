@@ -33,6 +33,20 @@ Laufband mit den neuesten Schlagzeilen, Wetter für Berchtesgaden im Kopf, Suche
 Merkliste (Artikel bleiben offline lesbar), „Neu“-Markierung seit dem letzten Besuch, Vorlesen, Schriftgröße,
 Einstellungen (Startreiter, Reiter ausblenden, Laufband an/aus).
 
+## Lagebericht-Video (morgens und abends)
+
+Ganz oben auf der Startseite steht der **Lagebericht**: ein kurzes Video-Briefing im Stil eines Lageraums über die
+letzten 12 Stunden. Weltkarte mit Kamerafahrt zu jedem Ereignis, Stichpunkte, Symbolbild, Untertitel und Sprecherstimme.
+
+- `scripts/build-briefing.mjs` läuft nach jedem Ticker-Lauf, arbeitet aber nur, wenn eine Lagebericht-Uhrzeit erreicht ist
+  (`news/ticker-sources.json` → `briefing.slots`, deutsche Zeit: **05:30** und **21:00**). Grundlage sind nur die Meldungen
+  der letzten 12 Stunden aus `news/data/ticker.json`. Claude wählt 5 bis 7 Ereignisse, schreibt den Sprechertext und nennt
+  die Kartenposition. Ergebnis: `news/data/briefing.json` (aktueller und die letzten 6 Lageberichte). Kosten: ein KI-Aufruf
+  je Lagebericht, weniger als 1 Cent.
+- Das „Video“ spielt `news/briefing.js` im Browser ab (Karte: Natural Earth, gemeinfrei). Vorgelesen wird mit der
+  Sprachausgabe des Geräts, die Stimme lässt sich in den Einstellungen wählen. Ohne Ton läuft es mit Untertiteln.
+- Sofort neu erstellen: Actions → „Ticker aktualisieren“ → „Run workflow“ → Haken bei „Lagebericht-Video jetzt neu erstellen“.
+
 ## Fotos und Hintergrund
 
 Die KI nennt zu jeder Meldung ein passendes Thema (meist den Ort). Dazu holt der Server den Artikel der deutschen
@@ -67,5 +81,7 @@ Bundesregierung, die Gemeinde-Webseiten und der Lawinenlagebericht.
 ```bash
 npm ci --prefix scripts
 ANTHROPIC_API_KEY=… node scripts/build-ticker.mjs   # ohne Schlüssel: nur Überschriften
+BRIEFING_FORCE=1 node scripts/build-briefing.mjs   # Lagebericht sofort erzeugen
+node scripts/test-mock-briefing.mjs                 # Lagebericht mit simulierter KI testen (briefing.json danach nicht committen)
 npx serve news                                      # dann http://localhost:3000
 ```

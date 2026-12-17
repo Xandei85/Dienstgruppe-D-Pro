@@ -1,0 +1,270 @@
+{
+ "current": {
+  "key": "2026-12-17-morgen",
+  "slot": "morgen",
+  "label": "Morgen-Lagebericht",
+  "generated": "2026-12-17T05:39:27.542Z",
+  "from": "2026-12-16T17:39:27.542Z",
+  "to": "2026-12-17T05:39:27.542Z",
+  "hours": 12,
+  "ai": true,
+  "model": "claude-haiku-5-5",
+  "title": "Lage am Donnerstagmorgen",
+  "overall": "angespannt",
+  "intro": "Guten Morgen. Dies ist der Lagebericht für Donnerstag, 17. Dezember, 06:39 Uhr, für die letzten zwölf Stunden. Die wichtigsten Themen sind der Tod von UN-Soldaten in Syrien, Explosionen an Tankern in der Straße von Hormus und das Veto gegen ein Epstein-Gesetz.",
+  "outro": "Das war die Lage am Morgen. Wir melden uns mit den nächsten Entwicklungen.",
+  "segments": [
+   {
+    "region": "Naher Osten",
+    "place": "Golanhöhen, Südsyrien",
+    "lat": 33.1,
+    "lon": 35.8,
+    "zoom": 3,
+    "headline": "Vier UN-Blauhelmsoldaten in Südsyrien getötet",
+    "facts": [
+     "Vier nepalesische UN-Soldaten getötet",
+     "Israelische Armee: Versehentlicher Artillerie-Einschlag",
+     "Laut Wikipedia 15 weitere Blauhelme verletzt"
+    ],
+    "narration": "Im Süden Syriens sind nach Angaben der Vereinten Nationen vier nepalesische Blauhelmsoldaten ums Leben gekommen. Die israelische Armee spricht von einem versehentlichen Einschlag eigener Artilleriegranaten. Laut einer Wikipedia-Liste wurden außerdem 15 weitere Soldaten verletzt.",
+    "level": "hoch",
+    "time": "2026-12-17T04:43:02.000Z",
+    "tab": "welt",
+    "storyId": "6d128f6186b9",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg/500px-%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "erez ashkenazi"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/hyej11xez7g"
+     }
+    ]
+   },
+   {
+    "region": "Naher Osten",
+    "place": "Straße von Hormus",
+    "lat": 26.6,
+    "lon": 56.3,
+    "zoom": 3,
+    "headline": "Tanker nach Explosionen, Seeleute vermisst",
+    "facts": [
+     "Vier Tanker nach Explosionen gemeldet",
+     "Vier Seeleute vor Dschibuti vermisst",
+     "Huthi-Angriff laut Berichten als Ursache genannt"
+    ],
+    "narration": "In der Straße von Hormus sind nach iranischen Angaben vier Tanker nach Explosionen betroffen, vermutlich durch Seeminen. Vor der Küste Dschibutis werden nach dem Untergang eines Tankers vier Seeleute vermisst. Die Küstenwache koordiniert die Suche.",
+    "level": "hoch",
+    "time": "2026-12-16T12:00:00.000Z",
+    "tab": "welt",
+    "storyId": "ab8bc0065454",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/5xvref?update=5252207"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/5xvref?update=5252276"
+     },
+     {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "Washington",
+    "lat": 38.9,
+    "lon": -77,
+    "zoom": 2,
+    "headline": "Trump stoppt Epstein-Akten-Gesetz mit Veto",
+    "facts": [
+     "Veto gegen Gesetz zu Epstein-Akten",
+     "Veto wenige Minuten vor Fristende",
+     "Laut BBC News"
+    ],
+    "narration": "US-Präsident Donald Trump hat ein Gesetz zur Veröffentlichung weiterer Epstein-Akten per Veto gestoppt. Laut BBC ging das Veto nur wenige Minuten vor Ablauf einer Frist ein.",
+    "level": "mittel",
+    "time": "2026-12-17T05:07:15.000Z",
+    "tab": "welt",
+    "storyId": "8a1dff32a695",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "(top)Cezary p(bottom)MattWade"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Lateinamerika",
+    "place": "Havanna, Kuba",
+    "lat": 23.1,
+    "lon": -82.4,
+    "zoom": 2,
+    "headline": "Kuba begnadigt über 700 Gefangene",
+    "facts": [
+     "Regierung nennt mehr als 700 Begnadigungen",
+     "Auch politische Gefangene betroffen",
+     "Quellen widersprechen sich bei Freilassungen"
+    ],
+    "narration": "Die kubanische Regierung hat nach eigenen Angaben mehr als 700 Häftlinge begnadigt, darunter auch politische Gefangene. Die Quellen widersprechen sich, wie viele bereits tatsächlich freigelassen wurden.",
+    "level": "mittel",
+    "time": "2026-12-16T23:35:16.000Z",
+    "tab": "top",
+    "storyId": "034043e86898",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "London und Ukraine",
+    "lat": 51.5,
+    "lon": -0.1,
+    "zoom": 2,
+    "headline": "Giftangriffe auf ukrainische Soldaten gemeldet",
+    "facts": [
+     "Rund 60 ukrainische Soldaten betroffen",
+     "Verdächtige teils Kinder laut Polizei",
+     "Russland soll Mädchen angeworben haben"
+    ],
+    "narration": "Laut Polizei sollen rund 60 ukrainische Soldaten Opfer von Vergiftungen geworden sein. Unter den Verdächtigen befinden sich nach Angaben der Polizei mehrere Kinder. Weitere Einzelheiten zu Ort und Ablauf liegen bislang nicht vor.",
+    "level": "mittel",
+    "time": "2026-12-17T04:15:58.000Z",
+    "tab": "top",
+    "storyId": "1af5a271a2da",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Very_friendly_MPS_officers_in_London.jpg/500px-Very_friendly_MPS_officers_in_London.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Very_friendly_MPS_officers_in_London.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Octagon"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly447ve481o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Ostasien",
+    "place": "Seoul, Südkorea",
+    "lat": 37.5,
+    "lon": 126.9,
+    "zoom": 4,
+    "headline": "Asiana Airlines geht in Korean Air auf",
+    "facts": [
+     "Letzter Asiana-Flug absolviert",
+     "Fusion mit Korean Air vollzogen",
+     "Meldung laut Yonhap"
+    ],
+    "narration": "Die südkoreanische Fluggesellschaft Asiana Airlines ist nach ihrem letzten Flug mit Korean Air zusammengeschlossen worden. Weitere Details liegen laut Yonhap bislang nicht vor.",
+    "level": "niedrig",
+    "time": "2026-12-17T05:38:40.526Z",
+    "tab": "welt",
+    "storyId": "cdf17fb17664",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HL7791%40PEK_%2820241225141256%29.jpg/1280px-HL7791%40PEK_%2820241225141256%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:HL7791%40PEK_(20241225141256).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "N509FZ"
+    },
+    "sourceCount": 3,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
+      "name": "Yonhap",
+      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+     },
+     {
+      "name": "Korean Air Newsroom",
+      "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
+     },
+     {
+      "name": "NHK",
+      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+     }
+    ]
+   }
+  ],
+  "next": {
+   "label": "Abend-Lagebericht",
+   "at": "2026-12-17T20:00:00.000Z"
+  }
+ },
+ "archive": [],
+ "usage": {
+  "2026-12": {
+   "calls": 1,
+   "input": 7033,
+   "output": 1811
+  }
+ },
+ "generated": "2026-12-17T05:39:27.542Z",
+ "costThisMonth": {
+  "calls": 1,
+  "input": 7033,
+  "output": 1811,
+  "usd": 0.002
+ }
+}

@@ -1,5 +1,12 @@
 {
   "model": "claude-haiku-5-5",
+  "briefing": {
+    "hours": 12,
+    "slots": [
+      { "id": "morgen", "at": "05:30", "label": "Morgen-Lagebericht" },
+      { "id": "abend", "at": "21:00", "label": "Abend-Lagebericht" }
+    ]
+  },
   "sources": [
     {
       "id": "bbc",

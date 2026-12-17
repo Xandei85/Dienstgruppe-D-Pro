@@ -20,7 +20,7 @@ let loading = false;
 let lastError = "";
 let query = "";
 // Persönliche Einstellungen (nur auf diesem Gerät gespeichert)
-const settings = Object.assign({ start: "top", hidden: [], ticker: true, scale: 1, newMarks: true }, load$("ticker-settings", {}));
+const settings = Object.assign({ start: "top", hidden: [], ticker: true, scale: 1, newMarks: true, lage: true, voice: "" }, load$("ticker-settings", {}));
 const saveSettings = () => save$("ticker-settings", settings);
 // Merkliste: ganze Meldungen speichern, damit sie auch nach dem Verschwinden aus dem Ticker lesbar bleiben
 let bookmarks = load$("ticker-bm", []);
@@ -108,7 +108,9 @@ function render() {
   const main = $("#main");
   main.className = "wrap" + (tab === "top" ? " blv" : "");
   const [title, sub] = TITLES[tab];
-  const head = `<div class="secHead"><h1>${esc(title)}</h1><p>${esc(sub)}</p></div>`;
+  // Lagebericht-Video ganz oben auf der Startseite (und bei den Schlagzeilen)
+  const lage = settings.lage && window.Lage && (tab === "top" || tab === settings.start) ? `<div class="lageSlot">${Lage.cardHtml()}</div>` : "";
+  const head = lage + `<div class="secHead"><h1>${esc(title)}</h1><p>${esc(sub)}</p></div>`;
   if (tab === "webcams") { main.innerHTML = head + renderCams(); loadMountains(); renderFoot(); return; }
   if (tab === "einstellungen") { main.innerHTML = head + renderSettings(); $("#foot").innerHTML = ""; return; }
   if (tab === "merkliste") { main.innerHTML = head + renderBookmarks(); $("#foot").innerHTML = ""; return; }
@@ -185,6 +187,11 @@ function renderSettings() {
   return `<div class="settings">
     <div class="setGroup"><h3>Start</h3><label>Beim Öffnen zeigen: <select data-set="start">${tabOpts}</select></label></div>
     <div class="setGroup"><h3>Reiter anzeigen</h3>${TABS.map((t) => `<label><input type="checkbox" data-hide="${t}"${settings.hidden.includes(t) ? "" : " checked"}> ${TAB_NAMES[t]}</label>`).join("")}</div>
+    <div class="setGroup"><h3>Lagebericht</h3>
+      <label><input type="checkbox" data-set="lage"${settings.lage ? " checked" : ""}> Lagebericht-Video oben auf der Startseite</label>
+      ${voiceSelect()}
+      <p class="hint">Zweimal am Tag (morgens und abends) fasst der Server die letzten 12 Stunden als Video-Briefing zusammen. Vorgelesen wird mit der Stimme deines Geräts.</p>
+    </div>
     <div class="setGroup"><h3>Anzeige</h3>
       <label><input type="checkbox" data-set="ticker"${settings.ticker ? " checked" : ""}> Laufband mit den neuesten Schlagzeilen</label>
       <label><input type="checkbox" data-set="newMarks"${settings.newMarks ? " checked" : ""}> „Neu“ bei Meldungen seit dem letzten Besuch</label>
@@ -193,6 +200,12 @@ function renderSettings() {
     <div class="setGroup"><h3>Auf dem Handy installieren</h3><p class="hint">iPhone: in Safari auf „Teilen“ → „Zum Home-Bildschirm“. Android: im Chrome-Menü „App installieren“. Dann startet der Ticker wie eine eigene App.</p></div>
     <div class="setGroup"><h3>Merkliste</h3><p class="hint">${bookmarks.length} gespeicherte Artikel.</p>${bookmarks.length ? `<button class="btn" id="bmClear">Merkliste leeren</button>` : ""}</div>
   </div>`;
+}
+function voiceSelect() {
+  const vs = window.Lage?.voices() || [];
+  if (!vs.length) return "";
+  return `<label>Stimme: <select data-set="voice"><option value="">automatisch</option>${vs.map((v) => `<option value="${esc(v.name)}"${settings.voice === v.name ? " selected" : ""}>${esc(v.name)}</option>`).join("")}</select></label>
+    <button class="btn" id="voiceTest" type="button">Stimme testen</button>`;
 }
 function bindSettings() {
   document.querySelectorAll("[data-set]").forEach((el) => el.addEventListener("change", () => {
@@ -208,6 +221,14 @@ function bindSettings() {
   }));
   const c = $("#bmClear");
   if (c) c.onclick = () => { bookmarks = []; save$("ticker-bm", bookmarks); updateBmCount(); render(); bindSettings(); };
+  const vt = $("#voiceTest");
+  if (vt) vt.onclick = () => {
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance("Guten Morgen. Hier ist Ihr Lagebericht für die letzten zwölf Stunden.");
+    u.lang = "de-DE"; u.rate = 1.02; u.pitch = 0.95;
+    const v = (window.Lage?.voices() || []).find((x) => x.name === settings.voice); if (v) u.voice = v;
+    speechSynthesis.speak(u);
+  };
 }
 const applyScale = () => document.documentElement.style.setProperty("--reader", settings.scale || 1);
 
@@ -365,6 +386,7 @@ function renderTop() {
 // ---------------------------------------------------------------- Laden und Navigation
 async function load() {
   if (loading) return;
+  window.Lage?.load();
   loading = true; lastError = ""; renderTop();
   try {
     const r = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
@@ -394,6 +416,16 @@ function route() {
   const [t, i] = location.hash.replace(/^#/, "").split("/");
   const all = [...TABS, ...VIEWS];
   const fallback = all.includes(settings.start) ? settings.start : "top";
+  // Lagebericht-Video: legt sich über die aktuelle Seite
+  if (t === "lage" && window.Lage) {
+    if (!all.includes(tab)) tab = fallback;
+    closeReader(false);
+    if ($("#main").children.length === 0) render();
+    // noch kein Lagebericht auf dem Gerät (z. B. erster Aufruf über ein Lesezeichen): erst laden
+    if (!Lage.open(i)) Lage.load().then(() => { if (/^#lage/.test(location.hash) && !Lage.open(i)) location.hash = "#" + tab; });
+    return;
+  }
+  window.Lage?.close(false);
   const nt = all.includes(t) ? t : fallback;
   const changed = nt !== tab;
   tab = nt;
@@ -408,6 +440,7 @@ function route() {
   if (changed) window.scrollTo({ top: 0 });
 }
 
+if (window.Lage) { Lage.getData = () => data; Lage.backTab = () => tab; }
 // 1. sofort den letzten Stand zeigen …
 try { data = JSON.parse(localStorage.getItem(STORE) || "null"); } catch {}
 applyScale();
@@ -420,6 +453,7 @@ loadWeatherMini();
 window.addEventListener("hashchange", route);
 $("#reload").addEventListener("click", () => { load(); loadWeatherMini(); if (tab === "webcams") { mountainAt = 0; loadMountains(); } });
 document.addEventListener("keydown", (e) => {
+  if (window.Lage?.isOpen()) { if (e.key === "Escape") Lage.close(true); return; }
   if (e.key === "Escape") { if (!$("#lightbox").hidden) $("#lightbox").hidden = true; else closeReader(true); }
   if (e.key === "/" && !/input|select|textarea/i.test(document.activeElement?.tagName || "")) { e.preventDefault(); location.hash = "#suche"; }
 });

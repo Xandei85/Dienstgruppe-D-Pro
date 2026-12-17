@@ -148,7 +148,7 @@ async function askScript() {
   const material = pool.map((s) => `${s.ref} | Bereich ${s.tab} | ${new Date(s.time).toLocaleString("de-DE", { timeZone: TZ, dateStyle: "short", timeStyle: "short" })} | ${s.sourceCount || 1} Quelle(n): ${(s.sources || []).slice(0, 3).map((x) => x.name).join(", ")}\nÜberschrift: ${s.headline}\nText: ${[s.teaser, ...(s.paragraphs || [])].join(" ").slice(0, 1500)}`).join("\n\n");
   const user = `Jetzt: ${fmtDay(NOW)}, ${fmtTime(NOW)} Uhr (deutsche Zeit). Das ist der ${slot.label}.\nZeitraum: ${fmtTime(FROM)} bis ${fmtTime(NOW)} Uhr (letzte ${B.hours} Stunden).\n\nMeldungen:\n${material}`;
   const res = await client.messages.create({
-    model: MODEL, max_tokens: 6000, system: SYSTEM,
+    model: MODEL, max_tokens: 16000, system: SYSTEM,
     output_config: { effort: "low", format: { type: "json_schema", schema: schema({
       title: { type: "string" }, overall: { type: "string", enum: ["angespannt", "erhöht", "ruhig"] }, intro: { type: "string" }, outro: { type: "string" },
       segments: { type: "array", items: schema({

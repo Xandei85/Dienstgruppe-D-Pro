@@ -3,118 +3,202 @@
   "key": "2026-12-17-morgen",
   "slot": "morgen",
   "label": "Morgen-Lagebericht",
-  "generated": "2026-12-17T05:39:27.542Z",
-  "from": "2026-12-16T17:39:27.542Z",
-  "to": "2026-12-17T05:39:27.542Z",
+  "generated": "2026-12-17T14:58:07.565Z",
+  "from": "2026-12-17T02:58:07.565Z",
+  "to": "2026-12-17T14:58:07.565Z",
   "hours": 12,
-  "ai": true,
-  "model": "claude-haiku-5-5",
-  "title": "Lage am Donnerstagmorgen",
-  "overall": "angespannt",
-  "intro": "Guten Morgen. Dies ist der Lagebericht für Donnerstag, 17. Dezember, 06:39 Uhr, für die letzten zwölf Stunden. Die wichtigsten Themen sind der Tod von UN-Soldaten in Syrien, Explosionen an Tankern in der Straße von Hormus und das Veto gegen ein Epstein-Gesetz.",
-  "outro": "Das war die Lage am Morgen. Wir melden uns mit den nächsten Entwicklungen.",
+  "ai": false,
+  "model": null,
+  "title": "Lage der letzten 12 Stunden",
+  "overall": "erhöht",
+  "intro": "Guten Morgen. Hier ist der Morgen-Lagebericht für die Zeit von 03:58 bis 15:58 Uhr.",
+  "outro": "Das war die Lage. Einen guten Start in den Tag.",
   "segments": [
    {
-    "region": "Naher Osten",
-    "place": "Golanhöhen, Südsyrien",
-    "lat": 33.1,
-    "lon": 35.8,
-    "zoom": 3,
-    "headline": "Vier UN-Blauhelmsoldaten in Südsyrien getötet",
-    "facts": [
-     "Vier nepalesische UN-Soldaten getötet",
-     "Israelische Armee: Versehentlicher Artillerie-Einschlag",
-     "Laut Wikipedia 15 weitere Blauhelme verletzt"
-    ],
-    "narration": "Im Süden Syriens sind nach Angaben der Vereinten Nationen vier nepalesische Blauhelmsoldaten ums Leben gekommen. Die israelische Armee spricht von einem versehentlichen Einschlag eigener Artilleriegranaten. Laut einer Wikipedia-Liste wurden außerdem 15 weitere Soldaten verletzt.",
+    "region": "Wirtschaft",
+    "place": "",
+    "lat": null,
+    "lon": null,
+    "zoom": 1,
+    "headline": "Indien und EU unterzeichnen Freihandelsabkommen in Brüssel",
+    "facts": [],
+    "narration": "Indien und die Europäische Union haben in Brüssel ein Freihandelsabkommen unterzeichnet. Es folgt auf fast zwei Jahrzehnte Verhandlungen.",
     "level": "hoch",
-    "time": "2026-12-17T04:43:02.000Z",
+    "time": "2026-12-17T06:22:05.000Z",
     "tab": "welt",
-    "storyId": "6d128f6186b9",
+    "storyId": "93b6d584509b",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg/500px-%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D7%90%D7%A8%D7%96_%D7%90%D7%A9%D7%9B%D7%A0%D7%96%D7%99_%D7%91%D7%A8%D7%99%D7%9B%D7%AA_%D7%94%D7%9E%D7%A9%D7%95%D7%A9%D7%99%D7%9D3.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg/500px-Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_(cropped).jpg",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "erez ashkenazi"
+     "author": "Ank Kumar"
     },
     "sourceCount": 2,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
      },
      {
-      "name": "Ynet News",
-      "url": "https://www.ynetnews.com/article/hyej11xez7g"
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
      }
     ]
    },
    {
-    "region": "Naher Osten",
-    "place": "Straße von Hormus",
-    "lat": 26.6,
-    "lon": 56.3,
-    "zoom": 3,
-    "headline": "Tanker nach Explosionen, Seeleute vermisst",
-    "facts": [
-     "Vier Tanker nach Explosionen gemeldet",
-     "Vier Seeleute vor Dschibuti vermisst",
-     "Huthi-Angriff laut Berichten als Ursache genannt"
-    ],
-    "narration": "In der Straße von Hormus sind nach iranischen Angaben vier Tanker nach Explosionen betroffen, vermutlich durch Seeminen. Vor der Küste Dschibutis werden nach dem Untergang eines Tankers vier Seeleute vermisst. Die Küstenwache koordiniert die Suche.",
+    "region": "Politik",
+    "place": "",
+    "lat": null,
+    "lon": null,
+    "zoom": 1,
+    "headline": "Vizepräsidentin Sara Duterte abgesetzt",
+    "facts": [],
+    "narration": "Auf den Philippinen ist Vizepräsidentin Sara Duterte am Donnerstag laut mehreren Berichten ihres Amtes enthoben und dauerhaft von öffentlichen Ämtern ausgeschlossen worden. Die Entscheidung fiel im Amtsenthebungsverfahren vor dem Senat.",
     "level": "hoch",
-    "time": "2026-12-16T12:00:00.000Z",
-    "tab": "welt",
-    "storyId": "ab8bc0065454",
+    "time": "2026-12-17T12:42:13.000Z",
+    "tab": "top",
+    "storyId": "5e6ccafb60cb",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
+    },
+    "sourceCount": 5,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
+      "name": "AFP",
+      "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+     },
+     {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ]
+   },
+   {
+    "region": "Politik",
+    "place": "",
+    "lat": null,
+    "lon": null,
+    "zoom": 1,
+    "headline": "Tiktok soll 1,9 Milliarden Euro zahlen",
+    "facts": [],
+    "narration": "Die EU-Kommission hat Tiktok mit einer Strafe von 1,9 Milliarden Euro belegt und verlangt, suchtfördernde Funktionen abzustellen. Das Unternehmen widerspricht der Entscheidung und will Berufung einlegen.",
+    "level": "hoch",
+    "time": "2026-12-17T14:35:00.000Z",
+    "tab": "top",
+    "storyId": "e1d99e454c06",
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:(Ursula_von_der_Leyen)_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_(cropped).jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "European Parliament from EU"
     },
     "sourceCount": 2,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-top-1016-xml-mrss"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/5xvref?update=5252207"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/5xvref?update=5252276"
-     },
-     {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "region": "Europa",
-    "place": "Washington",
-    "lat": 38.9,
-    "lon": -77,
-    "zoom": 2,
-    "headline": "Trump stoppt Epstein-Akten-Gesetz mit Veto",
-    "facts": [
-     "Veto gegen Gesetz zu Epstein-Akten",
-     "Veto wenige Minuten vor Fristende",
-     "Laut BBC News"
-    ],
-    "narration": "US-Präsident Donald Trump hat ein Gesetz zur Veröffentlichung weiterer Epstein-Akten per Veto gestoppt. Laut BBC ging das Veto nur wenige Minuten vor Ablauf einer Frist ein.",
+    "region": "Unglück",
+    "place": "",
+    "lat": null,
+    "lon": null,
+    "zoom": 1,
+    "headline": "Kohlemine in Indien: Zahl der Toten steigt auf 33",
+    "facts": [],
+    "narration": "In der Chinakuri-Kohlemine in Asansol im indischen Bundesstaat West Bengal haben Rettungskräfte weitere 15 Leichen gefunden. Laut Wikipedia steigt die Zahl der Toten nach der Explosion am Sonntag damit auf 33.",
+    "level": "hoch",
+    "time": "2026-12-17T12:00:00.000Z",
+    "tab": "top",
+    "storyId": "63dff40a9dd7",
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Swarnadip"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+     }
+    ]
+   },
+   {
+    "region": "Politik",
+    "place": "",
+    "lat": null,
+    "lon": null,
+    "zoom": 1,
+    "headline": "EU beschließt 22. Sanktionspaket gegen Russland",
+    "facts": [],
+    "narration": "Die EU-Mitgliedstaaten haben das 22. Sanktionspaket gegen Russland angenommen, wie die Europäische Kommission am 17. Dezember 2026 mitteilte.",
     "level": "mittel",
-    "time": "2026-12-17T05:07:15.000Z",
+    "time": "2026-12-17T08:34:49.000Z",
     "tab": "welt",
-    "storyId": "8a1dff32a695",
+    "storyId": "aaaa61ff7d7d",
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:(Ursula_von_der_Leyen)_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_(cropped).jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "European Parliament from EU"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868"
+     }
+    ]
+   },
+   {
+    "region": "Politik",
+    "place": "",
+    "lat": null,
+    "lon": null,
+    "zoom": 1,
+    "headline": "Trump stoppt Epstein-Gesetz mit Veto",
+    "facts": [],
+    "narration": "US-Präsident Donald Trump hat ein Gesetz zur Veröffentlichung weiterer Epstein-Akten per Veto gestoppt. Laut BBC kam das Veto 20 Minuten, bevor das Gesetz in Kraft treten sollte, per Brief des Präsidenten.",
+    "level": "mittel",
+    "time": "2026-12-17T12:13:24.000Z",
+    "tab": "top",
+    "storyId": "b6f531459bef",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
@@ -122,127 +206,19 @@
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
      "author": "(top)Cezary p(bottom)MattWade"
     },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Lateinamerika",
-    "place": "Havanna, Kuba",
-    "lat": 23.1,
-    "lon": -82.4,
-    "zoom": 2,
-    "headline": "Kuba begnadigt über 700 Gefangene",
-    "facts": [
-     "Regierung nennt mehr als 700 Begnadigungen",
-     "Auch politische Gefangene betroffen",
-     "Quellen widersprechen sich bei Freilassungen"
-    ],
-    "narration": "Die kubanische Regierung hat nach eigenen Angaben mehr als 700 Häftlinge begnadigt, darunter auch politische Gefangene. Die Quellen widersprechen sich, wie viele bereits tatsächlich freigelassen wurden.",
-    "level": "mittel",
-    "time": "2026-12-16T23:35:16.000Z",
-    "tab": "top",
-    "storyId": "034043e86898",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Europa",
-    "place": "London und Ukraine",
-    "lat": 51.5,
-    "lon": -0.1,
-    "zoom": 2,
-    "headline": "Giftangriffe auf ukrainische Soldaten gemeldet",
-    "facts": [
-     "Rund 60 ukrainische Soldaten betroffen",
-     "Verdächtige teils Kinder laut Polizei",
-     "Russland soll Mädchen angeworben haben"
-    ],
-    "narration": "Laut Polizei sollen rund 60 ukrainische Soldaten Opfer von Vergiftungen geworden sein. Unter den Verdächtigen befinden sich nach Angaben der Polizei mehrere Kinder. Weitere Einzelheiten zu Ort und Ablauf liegen bislang nicht vor.",
-    "level": "mittel",
-    "time": "2026-12-17T04:15:58.000Z",
-    "tab": "top",
-    "storyId": "1af5a271a2da",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Very_friendly_MPS_officers_in_London.jpg/500px-Very_friendly_MPS_officers_in_London.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Very_friendly_MPS_officers_in_London.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Octagon"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly447ve481o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Ostasien",
-    "place": "Seoul, Südkorea",
-    "lat": 37.5,
-    "lon": 126.9,
-    "zoom": 4,
-    "headline": "Asiana Airlines geht in Korean Air auf",
-    "facts": [
-     "Letzter Asiana-Flug absolviert",
-     "Fusion mit Korean Air vollzogen",
-     "Meldung laut Yonhap"
-    ],
-    "narration": "Die südkoreanische Fluggesellschaft Asiana Airlines ist nach ihrem letzten Flug mit Korean Air zusammengeschlossen worden. Weitere Details liegen laut Yonhap bislang nicht vor.",
-    "level": "niedrig",
-    "time": "2026-12-17T05:38:40.526Z",
-    "tab": "welt",
-    "storyId": "cdf17fb17664",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HL7791%40PEK_%2820241225141256%29.jpg/1280px-HL7791%40PEK_%2820241225141256%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:HL7791%40PEK_(20241225141256).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "N509FZ"
-    },
     "sourceCount": 3,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
      },
      {
-      "name": "Yonhap",
-      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "Korean Air Newsroom",
-      "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
-     },
-     {
-      "name": "NHK",
-      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    }
@@ -251,21 +227,60 @@
    "label": "Abend-Lagebericht",
    "at": "2026-12-17T20:00:00.000Z"
   },
-  "audioTried": "2026-12-17T14:55:43.978Z"
+  "audio": {
+   "src": "data/audio/2026-12-17-morgen-mxroox8t.mp3",
+   "duration": 78.34,
+   "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+   "provider": "piper",
+   "scenes": [
+    {
+     "start": 0.4,
+     "end": 7.1
+    },
+    {
+     "start": 7.8,
+     "end": 14.97
+    },
+    {
+     "start": 15.67,
+     "end": 27.29
+    },
+    {
+     "start": 27.99,
+     "end": 38.58
+    },
+    {
+     "start": 39.28,
+     "end": 51.19
+    },
+    {
+     "start": 51.89,
+     "end": 62.37
+    },
+    {
+     "start": 63.07,
+     "end": 74.27
+    },
+    {
+     "start": 74.97,
+     "end": 77.64
+    }
+   ]
+  }
  },
  "archive": [],
  "usage": {
   "2026-12": {
-   "calls": 1,
-   "input": 7033,
-   "output": 1811
+   "calls": 2,
+   "input": 17663,
+   "output": 7811
   }
  },
- "generated": "2026-12-17T05:39:27.542Z",
+ "generated": "2026-12-17T14:58:07.565Z",
  "costThisMonth": {
-  "calls": 1,
-  "input": 7033,
-  "output": 1811,
-  "usd": 0.002
+  "calls": 2,
+  "input": 17663,
+  "output": 7811,
+  "usd": 0.006
  }
 }

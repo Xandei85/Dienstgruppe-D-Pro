@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:56:31.855Z",
+ "generated": "2026-12-17T14:57:14.685Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -534,12 +534,12 @@
    },
    {
     "id": "27d50e15fb1d",
-    "headline": "Selenskyj weist Trump-Aussage zurück",
-    "teaser": "Der ukrainische Präsident Selenskyj nennt eine Aussage von Trump, die Ukraine wolle keinen Friedensdeal, \"Unsinn\". Trump habe sich beim G20-Gipfel in Miami nach Ansicht Selenskyjs auf die Seite Russlands gestellt.",
+    "headline": "Selenskyj nennt Trump-Aussage zum Friedensdeal Unsinn",
+    "teaser": "Der ukrainische Präsident Selenskyj hat eine Aussage von Trump zurückgewiesen, wonach die Ukraine kein Friedensabkommen wolle; laut BBC News fielen die Äußerungen beim G20-Gipfel in Miami.",
     "paragraphs": [],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-17T14:56:31.855Z",
+    "aiAt": "2026-12-17T14:57:14.685Z",
     "time": "2026-12-17T14:55:05.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -556,16 +556,16 @@
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Government of Brazil - Planalto Palace"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
     },
     "background": {
-     "title": "G20",
-     "url": "https://de.wikipedia.org/wiki/G20",
-     "text": "Die G20 (Abkürzung für Gruppe der Zwanzig ) ist ein seit 1999 bestehender informeller Zusammenschluss aus 19 Staaten, der Europäischen Union und der Afrikanischen Union . Die G20 repräsentiert die wichtigsten Industrie- und Schwellenländer und dient vor allem als Forum für Probleme des internationalen Wirtschafts- und Finanzsystems , aber auch zur Koordination bei weiteren globalen Themen wie Klimapolitik , Frauenrechte , Bildungschancen , Migration und Terrorismus ."
+     "title": "Ukraine",
+     "url": "https://de.wikipedia.org/wiki/Ukraine",
+     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
     }
    },
    {
@@ -987,13 +987,11 @@
    {
     "id": "6fe784c79d36",
     "headline": "Südafrika kritisiert Nigeria und Kenia wegen Schweigens zum G20-Ausschluss",
-    "teaser": "Südafrika hat Nigeria und Kenia dafür kritisiert, dass sie sich nicht zum Ausschluss des Landes vom G20-Gipfel geäußert haben. Laut BBC News hatte Donald Trump Südafrika nicht zum jüngsten Gipfel eingeladen, nachdem er die Regierung in mehreren Punkten kritisiert hatte.",
-    "paragraphs": [
-     "Nach Angaben der BBC News hat Donald Trump Südafrika nicht zu dem zuletzt abgehaltenen G20-Gipfel eingeladen. Vorausgegangen seien Kritikpunkte Trumps an der südafrikanischen Regierung zu mehreren Themen."
-    ],
+    "teaser": "Südafrika hat Nigeria und Kenia dafür kritisiert, dass sie sich zum Ausschluss des Landes vom jüngsten G20-Gipfel nicht geäußert haben. Laut BBC News hatte Donald Trump Südafrika nach Kritik an der Regierung zu einer Reihe von Themen nicht zu dem Treffen eingeladen.",
+    "paragraphs": [],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-17T14:56:31.855Z",
+    "aiAt": "2026-12-17T14:57:14.685Z",
     "time": "2026-12-17T10:55:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1026,15 +1024,15 @@
   "bgl": [
    {
     "id": "490858df4a85",
-    "headline": "Deutscher Wetterdienst warnt vor Sturmböen in Berchtesgaden und Ramsau",
-    "teaser": "Der Deutsche Wetterdienst warnt für Berchtesgaden und Ramsau im Berchtesgadener Land vor kräftigen Böen aus südlicher Richtung. Die Warnungen gelten für den 18. Dezember 2026 und den folgenden Tag.",
+    "headline": "Deutscher Wetterdienst warnt vor Böen in Berchtesgaden und Ramsau",
+    "teaser": "Der Deutsche Wetterdienst warnt für Berchtesgaden und Ramsau im Berchtesgadener Land vor starken Böen aus südlicher Richtung. Die Warnungen gelten vom 18.12.2026 bis zum 19.12.2026.",
     "paragraphs": [
-     "Oberhalb von 1500 Metern sind nach Angaben des Deutschen Wetterdienstes Sturmböen mit Geschwindigkeiten zwischen 70 und 85 km/h zu erwarten. Gewarnt wird vor einzelnen herabstürzenden Ästen und umherfliegenden Gegenständen. Die Warnung gilt von 06:00 Uhr am 18. Dezember bis 03:00 Uhr am 19. Dezember 2026.",
-     "In Föhntälern sind laut einer weiteren Warnung des Wetterdienstes von 09:00 Uhr Windböen mit bis zu 60 km/h ebenfalls aus Süden möglich. Leichte Gegenstände könnten davonfliegen, weshalb empfohlen wird, lose Dinge wie Zelte und Abdeckungen zu befestigen. Diese Warnung ist bis 00:00 Uhr am 19. Dezember gültig."
+     "Laut einer ersten Warnung des Deutschen Wetterdienstes sind in Föhntälern Böen mit bis zu 60 km/h (Bft 7) aus Süden zu erwarten. Dabei können leichte Gegenstände durch die Luft geweht werden. Der Wetterdienst rät, Zelte und Abdeckungen zu befestigen und lose Gegenstände im Freien zu sichern. Die Warnung gilt vom 18.12.2026, 09:00 Uhr, bis zum 19.12.2026, 00:00 Uhr.",
+     "Eine aktualisierte Warnung des Deutschen Wetterdienstes nennt für Lagen oberhalb von 1500 Metern Sturmböen mit 70 bis 85 km/h (Bft 8 bis 9) aus südlicher Richtung. Als Gefahren werden herabstürzende Äste und umherfliegende Gegenstände genannt. Empfohlen wird, frei stehende Objekte wie Möbel und Leinwände zu sichern und im Freien auf herabfallende Äste zu achten. Diese Warnung gilt vom 18.12.2026, 06:00 Uhr, bis zum 19.12.2026, 03:00 Uhr."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-17T14:56:31.855Z",
+    "aiAt": "2026-12-17T14:57:14.685Z",
     "time": "2026-12-18T08:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1051,16 +1049,16 @@
     "importance": 7,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Ramsau_Kirche_mit_Wagendrischelhorn_2.jpg/500px-Ramsau_Kirche_mit_Wagendrischelhorn_2.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_Kirche_mit_Wagendrischelhorn_2.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Jörg Braukmann"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
     },
     "background": {
-     "title": "Ramsau bei Berchtesgaden",
-     "url": "https://de.wikipedia.org/wiki/Ramsau_bei_Berchtesgaden",
-     "text": "Ramsau bei Berchtesgaden (amtlich: Ramsau b.Berchtesgaden ) ist eine Gemeinde im oberbayerischen Landkreis Berchtesgadener Land . Die Ramsauer Pfarrkirche St. Sebastian und der Hintersee sind weltbekannte Motive der Landschaftsmalerei . Ramsau ist heilklimatischer Kurort und das erste Bergsteigerdorf Deutschlands. Der Nationalpark Berchtesgaden nimmt über 82 Prozent der Gemeindefläche ein."
+     "title": "Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
+     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
     }
    },
    {
@@ -1483,7 +1481,7 @@
    "tab": "welt",
    "ok": true,
    "count": 25,
-   "ms": 316,
+   "ms": 130,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1492,7 +1490,7 @@
    "tab": "welt",
    "ok": true,
    "count": 17,
-   "ms": 120,
+   "ms": 175,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1500,8 +1498,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18065,
+   "error": "HTTP 429",
+   "ms": 18435,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1510,7 +1508,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 450,
+   "ms": 534,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1519,7 +1517,7 @@
    "tab": "welt",
    "ok": true,
    "count": 6,
-   "ms": 1684,
+   "ms": 2583,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1528,7 +1526,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 7268,
+   "ms": 7092,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1537,7 +1535,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 9484,
+   "ms": 10180,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1546,7 +1544,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 3,
-   "ms": 2004,
+   "ms": 2246,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1555,7 +1553,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2278,
+   "ms": 2403,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1564,7 +1562,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2318,
+   "ms": 2081,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1573,7 +1571,7 @@
    "tab": "top",
    "ok": true,
    "count": 34,
-   "ms": 892,
+   "ms": 894,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1582,7 +1580,7 @@
    "tab": "top",
    "ok": true,
    "count": 18,
-   "ms": 3502,
+   "ms": 3582,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1591,7 +1589,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2038,
+   "ms": 1821,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1636,7 +1634,7 @@
  "costThisMonth": {
   "calls": 172,
   "input": 355245,
-  "output": 102779,
+  "output": 103165,
   "usd": 0.087
  }
 }

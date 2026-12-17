@@ -19,7 +19,7 @@
       "_provider": "auto = OpenAI (Secret OPENAI_API_KEY), sonst ElevenLabs (Secret ELEVENLABS_API_KEY), sonst kostenlose Piper-Stimme. Fest wählen: openai | elevenlabs | piper",
       "openaiVoice": "onyx",
       "piperVoice": "de_DE-thorsten-high",
-      "lengthScale": 0.86,
+      "lengthScale": 0.82,
       "keep": 3
     }
   },

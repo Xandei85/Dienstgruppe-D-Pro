@@ -27,7 +27,7 @@ const DEFAULTS = {
   elevenVoice: "", // Stimm-ID aus der ElevenLabs-Bibliothek; leer = Standardstimme unten
   // Piper (kostenlos)
   piperVoice: "de_DE-thorsten-high",
-  lengthScale: 0.86, // < 1 = schneller sprechen
+  lengthScale: 0.82, // < 1 = schneller sprechen
   sentenceSilence: 0.22,
   // Ausgabe
   gap: 0.7, // Sekunden Pause zwischen den Szenen

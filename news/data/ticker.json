@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T15:39:55.615Z",
+ "generated": "2026-12-17T18:51:47.247Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -7,6 +7,104 @@
  },
  "tabs": {
   "top": [
+   {
+    "id": "b6f531459bef",
+    "headline": "Kongress stellt sich gegen Trump-Veto im Epstein-Fall",
+    "teaser": "Das Repräsentantenhaus hat laut Wikipedia das Veto von Präsident Donald Trump gegen ein Gesetz zur Veröffentlichung weiterer Epstein-Akten überstimmt. Für eine Freigabe muss noch der Senat zustimmen.",
+    "paragraphs": [
+     "Die Deutsche Welle berichtet, dass der US-Kongress den Druck auf Trump erhöht. Käme auch im Senat eine Mehrheit gegen das Veto zustande, könnte die Regierung verpflichtet werden, weitere Akten im Zusammenhang mit Epstein zugänglich zu machen. Laut NPR war das Veto eingelegt worden, kurz bevor das Transparenzgesetz in Kraft getreten wäre.",
+     "Parallel dazu will Trump laut NPR, dass die USA in einer Klage der Autorin E. Jean Carroll als Beklagte an seine Stelle treten, weil er die umstrittenen Aussagen als Präsident gemacht habe. Der Oberste Gerichtshof wird sich nach Angaben von NPR mit einer Berufung des Justizministeriums befassen. Außerdem verteidigte Handelsminister Howard Lutnick laut BBC bei einer Anhörung im Senat sein Ministerium gegen den Vorwurf, den Schmuggel von Nvidia-KI-Chips nach China nicht gestoppt zu haben."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T18:36:14.000Z",
+    "dateOnly": false,
+    "sourceCount": 4,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c5dj118z222eo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
+      "name": "RTÉ",
+      "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "original image by NASA; crop by Ryan Kaldari"
+    },
+    "background": {
+     "title": "Vereinigte Staaten",
+     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
+     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
+    }
+   },
+   {
+    "id": "e1d99e454c06",
+    "headline": "EU verhängt Milliardenstrafe gegen TikTok",
+    "teaser": "Die EU-Kommission hat TikTok laut Berichten zu einer Strafe von 1,9 Milliarden Euro verurteilt. Der Konzern soll suchtfördernde Funktionen der App beseitigen.",
+    "paragraphs": [
+     "Nach Angaben der EU-Kommission habe der chinesische Eigentümer des Videonetzwerks Risiken rund um die sogenannten suchtfördernden Elemente der App nicht ausreichend angegangen. Laut Deutsche Welle muss TikTok diese Elemente tilgen. Legt das Unternehmen bis Mai keinen Aktionsplan vor, drohen laut derselben Quelle neue Zwangsgelder in Millionenhöhe pro Tag.",
+     "TikTok widerspricht der Entscheidung laut BBC News deutlich und kündigte an, dagegen Berufung einzulegen."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T17:40:54.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cmn4kk0d0wv8o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:(Ursula_von_der_Leyen)_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_(cropped).jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "European Parliament from EU"
+    },
+    "background": {
+     "title": "Europäische Kommission",
+     "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Kommission",
+     "text": "Die Europäische Kommission (abgekürzt EK , im offiziellen Schriftverkehr häufig KOM ), kurz EU-Kommission , ist ein supranationales Organ der Europäischen Union (EU). Im politischen System der EU nimmt sie vor allem Aufgaben der Exekutive wahr und entspricht damit der Regierung in staatlichen Systemen. Sie hat jedoch noch weitere Funktionen: So überwacht sie als „Hüterin der Verträge“ etwa die Einhaltung des Europarechts durch die EU-Mitgliedstaaten und kann gegebenenfalls Klage gegen einen EU-Staat beim Europäischen Gerichtshof erheben. Zudem hat sie, bis auf einige in den EU-Verträgen genannte Fälle, das alleinige Initiativrecht im EU-Gesetzgebungsverfahren ."
+    }
+   },
    {
     "id": "5e6ccafb60cb",
     "headline": "Vizepräsidentin Sara Duterte abgesetzt",
@@ -51,7 +149,7 @@
       "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
      }
     ],
-    "importance": 8,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
@@ -67,45 +165,39 @@
     }
    },
    {
-    "id": "e1d99e454c06",
-    "headline": "EU brummt TikTok Milliardenstrafe auf",
-    "teaser": "Die EU-Kommission hat TikTok zu einer Strafe von 1,9 Milliarden Euro verurteilt. Die Plattform soll zudem ihre süchtig machenden Funktionen abstellen.",
-    "paragraphs": [
-     "Laut EU-Kommission muss das Netzwerk seine suchtfördernden Elemente entfernen. Wird bis Mai kein Aktionsplan vorgelegt, drohen laut Deutsche Welle weitere Zwangsgelder im Millionenbereich, und zwar pro Tag. TikTok lehnt die Entscheidung nach Angaben der BBC klar ab und will Berufung einlegen."
-    ],
-    "category": "Wirtschaft",
+    "id": "b7b868498811",
+    "headline": "Zwei Männer in London verurteilt: Iran-Mordplan",
+    "teaser": "Im Vereinigten Königreich wurden zwei Männer verurteilt, weil sie laut BBC die iranischen Revolutionsgarden in Großbritannien unterstützt haben sollen. Die Quelle berichtet zudem über einen durch den Geheimdienst MI5 gestoppten mutmaßlichen Mordplan.",
+    "paragraphs": [],
+    "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-17T15:39:55.615Z",
-    "time": "2026-12-17T14:35:00.000Z",
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T18:28:09.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:(Ursula_von_der_Leyen)_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_(cropped).jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "European Parliament from EU"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/London_by_Sentinel-2.jpg/500px-London_by_Sentinel-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:London_by_Sentinel-2.jpg",
+     "license": "CC BY-SA 3.0 igo",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+     "author": "Copernicus Sentinel-2, ESA"
     },
     "background": {
-     "title": "Europäische Kommission",
-     "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Kommission",
-     "text": "Die Europäische Kommission (abgekürzt EK , im offiziellen Schriftverkehr häufig KOM ), kurz EU-Kommission , ist ein supranationales Organ der Europäischen Union (EU). Im politischen System der EU nimmt sie vor allem Aufgaben der Exekutive wahr und entspricht damit der Regierung in staatlichen Systemen. Sie hat jedoch noch weitere Funktionen: So überwacht sie als „Hüterin der Verträge“ etwa die Einhaltung des Europarechts durch die EU-Mitgliedstaaten und kann gegebenenfalls Klage gegen einen EU-Staat beim Europäischen Gerichtshof erheben. Zudem hat sie, bis auf einige in den EU-Verträgen genannte Fälle, das alleinige Initiativrecht im EU-Gesetzgebungsverfahren ."
+     "title": "London",
+     "url": "https://de.wikipedia.org/wiki/London",
+     "text": "London (deutsche Aussprache [ .mw-parser-output .IPA a{text-decoration:none} ˈlɔndɔn ] oder gelegentlich [ ˈlɔndən ], englische Aussprache [ ˈlʌndən ]) ist zugleich die Hauptstadt des Vereinigten Königreichs und Englands . Die Stadt liegt an der Themse im Südosten Englands. Das heutige Verwaltungsgebiet mit 33 Stadtbezirken entstand 1965 durch die Gründung von Greater London . Dort lebten 2022 rund 8,9 Millionen Menschen, davon rund 3,4 Millionen in den 13 Stadtbezirken Inner Londons . In der gesamten Metropolregion London lebten 2019 knapp 14,4 Millionen Einwohner."
     }
    },
    {
@@ -132,7 +224,7 @@
      }
     ],
     "importance": 7,
-    "breaking": true,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Family_photo_G20_Italy_2021.jpg/1280px-Family_photo_G20_Italy_2021.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Family_photo_G20_Italy_2021.jpg",
@@ -147,51 +239,144 @@
     }
    },
    {
-    "id": "b6f531459bef",
-    "headline": "Trump legt Veto gegen Epstein-Gesetz ein!",
-    "teaser": "US-Präsident Trump hat ein Gesetz zur Freigabe weiterer Epstein-Akten mit einem Veto gestoppt. Laut BBC wurde das Schreiben des Präsidenten kurz vor dem geplanten Inkrafttreten im Repräsentantenhaus verlesen.",
-    "paragraphs": [
-     "Das Veto kam laut NPR nur kurz bevor die Transparenz-Vorlage am Mittwoch in Kraft treten sollte. Nach Angaben der BBC wurde die Ankündigung 20 Minuten vorher in einem Brief des Präsidenten übermittelt. Im Kongress ringen Abgeordnete weiter darum, die Veröffentlichung weiterer Dokumente zu Epstein durchzusetzen, dem verstorbenen, verurteilten Sexualstraftäter.",
-     "Die Deutsche Welle erinnert daran, dass Trump einst mit Epstein bekannt und befreundet war und sich später von ihm abwandte. Zudem nimmt der Supreme Court laut NPR eine Berufung des US-Justizministeriums im Fall E. Jean Carroll an. Trump will laut NPR erreichen, dass die USA an seiner Stelle als Beklagte eintreten, weil er die Aussagen als Präsident gemacht habe."
-    ],
-    "category": "Politik",
+    "id": "ddf947dbc38b",
+    "headline": "Nigeria: Landesweiter Stromausfall nach Netzzusammenbruch",
+    "teaser": "In Nigeria ist es laut BBC News landesweit zu Stromausfällen gekommen, nachdem das Stromnetz zusammengebrochen ist.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-17T15:39:55.615Z",
-    "time": "2026-12-17T12:13:24.000Z",
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T17:46:04.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
-     },
-     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
-     },
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Nigeria",
+     "url": "https://de.wikipedia.org/wiki/Nigeria",
+     "text": "Nigeria [ .mw-parser-output .IPA a{text-decoration:none} niˈgeːʁi̯a ] (amtlich englisch Federal Republic of Nigeria [ naɪ̯ˈdʒɪ(ə)ɹɪ̯ə ], Bundesrepublik Nigeria , veraltet Nigerien ) ist ein Bundesstaat in Westafrika . Es ist mit etwa 230 Millionen Einwohnern (2024) mit Abstand das bevölkerungsreichste Land Afrikas und weltweit das Land mit der sechstgrößten Bevölkerung . Im Zeitraum von 1989 bis 2019 hat sich die Bevölkerungszahl des Landes verdoppelt; weiterhin steigt diese stark."
+    }
+   },
+   {
+    "id": "7c27273cbfbd",
+    "headline": "EU pumpt 12,7 Milliarden in die Verteidigung",
+    "teaser": "Die EU-Kommission hat eine vorläufige Verteilung von 12,7 Milliarden Euro für die Verteidigung angekündigt. Zugleich haben die EU-Staaten das 22. Sanktionspaket gegen Russland beschlossen.",
+    "paragraphs": [
+     "Laut Europäischer Kommission wurde die vorläufige Verteilung der Mittel aus der zweiten Runde des EU-Instruments SAFE festgelegt. Das Geld soll den Mitgliedstaaten helfen, die Verteidigungsfähigkeit der Union auszubauen, Lücken bei wichtigen Fähigkeiten zu schließen und Rüstungsgüter gemeinsam zu beschaffen.",
+     "Die Kommission begrüßt außerdem, dass die Mitgliedstaaten das 22. Sanktionspaket gegen Russland verabschiedet haben. Laut den begleitenden Fragen und Antworten gehören nun auch Häfen und Flughäfen in Russland zu den betroffenen Einrichtungen, um die Kriegswirtschaft des Landes weiter einzuschränken."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T14:35:50.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2877"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "(top)Cezary p(bottom)MattWade"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
     },
     "background": {
-     "title": "Weißes Haus",
-     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fes_Haus",
-     "text": "Das Weiße Haus ( englisch White House ) in Washington, D.C. ist Amts- und offizieller Regierungssitz des Präsidenten der Vereinigten Staaten von Amerika. Als Metonym ist es namensgebend für den Mitarbeiterstab des US-Präsidenten, das Executive Office of the President of the United States , ebenfalls meist als „Weißes Haus“ bezeichnet. Mitunter ist auch die ganze US-Regierung gemeint, vergleichbar den Begriffen 10 Downing Street , dem Ballhausplatz oder historisch der Wilhelmstraße ."
+     "title": "Europäische Union",
+     "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
+     "text": "Die Europäische Union , kurz EU , ist ein Staatenverbund aus 27 Staaten , davon 26 in Europa und mit Zypern einem geographisch in Asien liegenden Land. Zur EU gehören geographisch zudem einige Überseegebiete außerhalb des Kontinents. Sie hat insgesamt etwa 450 Millionen Einwohner . Die verbreitetsten Sprachen in der EU sind Deutsch und Französisch unter den Muttersprachen und Englisch als Zweit- oder Fremdsprache."
     }
+   },
+   {
+    "id": "cfad64388236",
+    "headline": "Burnham stellt 10-Jahres-Plan für Großbritannien vor",
+    "teaser": "Der britische Premierminister Andy Burnham hat einen 10-Jahres-Plan vorgestellt, der laut BBC Ankündigungen zu Wohnungsbau, Verkehr und Wasser umfasst. Die BBC berichtet am 17.12.2026 darüber.",
+    "paragraphs": [
+     "Nach Angaben der BBC soll der Plan eine klare Richtung für das Vereinigte Königreich vorgeben. Genannt werden unter anderem Ankündigungen zu Wohnen, Verkehr und Wasser.",
+     "Laut BBC Verify hat die Regierung dargelegt, wie sie einen Teil des Plans finanzieren will. Bei anderen Punkten bleiben nach Einschätzung des Senders große Lücken offen."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T17:26:57.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kreuzschnabel"
+    },
+    "background": {
+     "title": "Vereinigtes Königreich",
+     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
+     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
+    }
+   },
+   {
+    "id": "951eb91807bd",
+    "headline": "Zinsen bleiben bei 4 Prozent – Februar-Erhöhung möglich",
+    "teaser": "Die Notenbank hat den Leitzins laut BBC News bei 4 Prozent belassen. Eine Zinserhöhung im Februar bleibt nach Angaben des Senders möglich.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-17T15:39:55.615Z",
+    "time": "2026-12-17T15:34:08.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "background": null
    },
    {
     "id": "75ae7338ca13",
@@ -203,7 +388,7 @@
     "category": "Politik",
     "ai": true,
     "aiAt": "2026-12-17T15:39:55.615Z",
-    "time": "2026-12-17T13:27:38.000Z",
+    "time": "2026-12-17T15:55:52.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -216,7 +401,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 6,
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2010-08_Ramallah_40.jpg/500px-2010-08_Ramallah_40.jpg",
@@ -229,6 +414,118 @@
      "title": "Westjordanland",
      "url": "https://de.wikipedia.org/wiki/Westjordanland",
      "text": "Das Westjordanland ( arabisch الضفة الغربية , DMG aḍ-Ḍaffa al-Ġarbiyya, aḍ-Ḍiffa al-Ġarbiyya , hebräisch .mw-parser-output .Hebr{font-size:115%} הגדה המערבית .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} haGada haMa'arawit ) oder die West Bank (englisch) erhielt seinen Namen durch seine Lage westlich des Jordans . Es ist das größere der beiden palästinensischen Gebiete (das andere ist der Gazastreifen ), die den De-Facto- Staat Palästina bilden."
+    }
+   },
+   {
+    "id": "1c5d4dd36732",
+    "headline": "Trump unter Druck: Neuer Ärger in den eigenen Reihen",
+    "teaser": "Laut BBC News gibt es erneut scharfe Kritik aus den Reihen der Republikaner an US-Präsident Trump im Zusammenhang mit der Epstein-Affäre.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T18:26:09.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "background": {
+     "title": "Donald Trump",
+     "url": "https://de.wikipedia.org/wiki/Donald_Trump",
+     "text": "Donald John Trump [ .mw-parser-output .IPA a{text-decoration:none} ˈdɑn.əld dʒɑn tɹɐmp ] (* 14. Juni 1946 in Queens , New York City ) ist ein US-amerikanischer Politiker der Republikanischen Partei . Er war von 2017 bis 2021 der 45. und ist seit dem 20. Januar 2025 der 47. Präsident der Vereinigten Staaten . Außerdem ist er Unternehmer und ehemaliger Showmaster . Er gilt als einer der umstrittensten Politiker der US-Geschichte und ist der erste Präsident, gegen den zwei Amtsenthebungsverfahren angestrengt wurden und der sich nach seiner ersten Präsidentschaft mit mehreren Strafprozessen konfrontiert sieht – unter anderem wegen Verschwörung gegen die USA. Er ist der erste strafrechtlich …"
+    }
+   },
+   {
+    "id": "aac624d93527",
+    "headline": "Fünf Länder erhalten erstes Geld aus UN-Klimafonds",
+    "teaser": "Armenien, Elfenbeinküste, Jamaika, Somalia und Vanuatu sind die ersten Staaten, die Gelder aus dem UN-Fonds für Klimaschäden erhalten. Laut BBC News wurden sie aus 119 Ländern ausgewählt.",
+    "paragraphs": [
+     "Der UN-Fonds für Verluste und Schäden durch die Klimakrise hat die Staaten bestimmt, die als Erste Unterstützung bekommen. Nach Angaben der BBC News kamen die Länder aus einer Auswahl von 119 Staaten."
+    ],
+    "category": "Umwelt",
+    "ai": true,
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T16:38:34.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg/500px-United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Neptuul"
+    },
+    "background": {
+     "title": "Vereinte Nationen",
+     "url": "https://de.wikipedia.org/wiki/Vereinte_Nationen",
+     "text": "Die Vereinten Nationen (kurz VN ; englisch U nited N ations , kurz UN ; auch Organisation der Vereinten Nationen ( OVN ) oder UNO (von englisch U nited N ations O rganization ); französisch O rganisation des N ations u nies , kurz ONU ) sind ein zwischenstaatlicher Zusammenschluss von 193 Staaten und als globale internationale Organisation ein uneingeschränkt anerkanntes Völkerrechtssubjekt ."
+    }
+   },
+   {
+    "id": "03b2216b9ba7",
+    "headline": "USA: Bevölkerung wächst so langsam wie nie",
+    "teaser": "Laut neuen Daten des US-Zensusbüros wächst die Bevölkerung der USA so langsam wie seit Beginn der Erhebungen nicht mehr. Mehr Menschen verlassen das Land, als hinzukommen.",
+    "paragraphs": [
+     "Der Zeitraum der Auswertung umfasst zwölf Monate, in denen Präsident Trump ein hartes Vorgehen gegen die Einwanderung umgesetzt hat, so die Angaben der BBC. Als Quelle nennt der Bericht die aktuellen Daten des US Census Bureau."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T16:27:47.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnn299rddo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "original image by NASA; crop by Ryan Kaldari"
+    },
+    "background": {
+     "title": "Vereinigte Staaten",
+     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
+     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
     }
    },
    {
@@ -254,7 +551,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Djibouti_relief_location_map.jpg/960px-Djibouti_relief_location_map.jpg",
@@ -267,149 +564,6 @@
      "title": "Dschibuti",
      "url": "https://de.wikipedia.org/wiki/Dschibuti",
      "text": "Dschibuti [ .mw-parser-output .IPA a{text-decoration:none} dʒiˈbuːti ] ( arabisch جيبوتي , DMG Ǧībūtī , französisch Djibouti , Somali Jabuuti , Afar Gabuuti ) ist eine Republik in Ostafrika an der Meerenge Bab al-Mandab . Sie grenzt im Norden an Eritrea , im Westen und im Süden an Äthiopien und im Südosten an Somalia bzw. das international nicht anerkannte Somaliland sowie im Osten an den Golf von Aden und das Rote Meer . Der Jemen liegt wenige Kilometer entfernt auf der anderen Seite des Roten Meeres. Mit einer Fläche von 23.200 km² ist der Staat etwa so groß wie Mecklenburg-Vorpommern ."
-    }
-   },
-   {
-    "id": "951eb91807bd",
-    "headline": "Zinsen bleiben bei 4 Prozent – Februar-Erhöhung möglich",
-    "teaser": "Die Notenbank hat den Leitzins laut BBC News bei 4 Prozent belassen. Eine Zinserhöhung im Februar bleibt nach Angaben des Senders möglich.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-17T15:39:55.615Z",
-    "time": "2026-12-17T15:34:08.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "061ca202098b",
-    "headline": "Piloten vor tödlichem Learjet-Absturz in Florida gewarnt",
-    "teaser": "Vor dem tödlichen Absturz eines Learjets in Florida waren die Piloten laut BBC News vor schlechtem Wetter gewarnt worden.",
-    "paragraphs": [
-     "Einem neuen Bericht zufolge sank das Flugzeug Sekunden vor dem Absturz mit mehr als 50.000 Fuß pro Minute rapide ab, wie BBC News meldet. Weitere Angaben zu Ursache oder Ablauf enthält die Quelle nicht."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-17T15:39:55.615Z",
-    "time": "2026-12-17T13:52:29.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Gator_and_Python_retouched.jpg/500px-Gator_and_Python_retouched.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gator_and_Python_retouched.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Lori Oberhofer, National Park Service"
-    },
-    "background": {
-     "title": "Florida",
-     "url": "https://de.wikipedia.org/wiki/Florida",
-     "text": "Florida (Aussprache amerikanisches Englisch .mw-parser-output .IPA a{text-decoration:none} [ ˈflɔːɹɪdə ] , auch [ ˈflɑːɹɪdə ], spanisch [ floˈɾiða ]) ist ein Bundesstaat im äußersten Südosten der Vereinigten Staaten von Amerika . Er ist bekannt als Sunshine State , der Sonnenscheinstaat . Er grenzt im Westen an den Golf von Mexiko , im Nordwesten an Alabama , im Norden an Georgia , im Osten an den Atlantischen Ozean und im Süden an die Meerenge von Florida und Kuba . Etwa zwei Drittel Floridas befinden sich auf einer Halbinsel zwischen dem Golf von Mexiko und dem Atlantischen Ozean, während der Festlandteil den Florida-Panhandle bildet."
-    }
-   },
-   {
-    "id": "63dff40a9dd7",
-    "headline": "Kohlemine in Indien: Zahl der Toten steigt auf 33",
-    "teaser": "In der Chinakuri-Kohlemine in Asansol im indischen Bundesstaat West Bengal haben Rettungskräfte weitere 15 Leichen gefunden. Laut Wikipedia steigt die Zahl der Toten nach der Explosion am Sonntag damit auf 33.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-17T13:48:59.306Z",
-    "time": "2026-12-17T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "author": "Swarnadip"
-    },
-    "background": {
-     "title": "Asansol",
-     "url": "https://de.wikipedia.org/wiki/Asansol",
-     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
-    }
-   },
-   {
-    "id": "cfad64388236",
-    "headline": "Burnham stellt 10-Jahres-Plan vor: Lords sollen weg",
-    "teaser": "Der britische Premierminister Burnham hat einen Plan mit Vorhaben für die nächsten zehn Jahre vorgestellt. Laut BBC News geht es unter anderem um Wohnen, Verkehr und Wasser.",
-    "paragraphs": [
-     "Nach Angaben der BBC kündigt der Plan Maßnahmen zu Wohnungsbau, Verkehr und Wasserwirtschaft an. Die Regierung will die genannten Ziele laut Plan innerhalb von zehn Jahren erreichen.",
-     "Besonders aufgefallen ist laut BBC das Versprechen, das Oberhaus abzuschaffen. Zur Frage, wie Befugnisse von Westminster übertragen werden sollen, gibt es nach BBC-Angaben aber nur wenige Details. Eine BBC-Analyse beschreibt den Auftritt als eine Art persönliches Grundsatzprogramm."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-17T15:39:55.615Z",
-    "time": "2026-12-17T14:49:02.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm4gnnk650xgo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Houses_of_Parliament_in_2022_%28cropped%29.jpg/1280px-Houses_of_Parliament_in_2022_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Houses_of_Parliament_in_2022_(cropped).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Terry Ott from Washington, DC Metro Area, United States of America"
-    },
-    "background": {
-     "title": "Palace of Westminster",
-     "url": "https://de.wikipedia.org/wiki/Palace_of_Westminster",
-     "text": "Der Westminster-Palast ( englisch Palace of Westminster ) ist der Sitz des britischen Parlaments in London . Der monumentale , zwischen 1840 und 1870 überwiegend im neugotischen Stil errichtete Gebäudekomplex wird auch als Houses of Parliament bezeichnet. Der Palast befindet sich in der City of Westminster am Parliament Square in unmittelbarer Nähe zu den Regierungsgebäuden in Whitehall . Er wurde gemeinsam mit der Westminster Abbey und der St Margaret’s Church von der UNESCO zum Weltkulturerbe erklärt. Seine ältesten erhaltenen Teile sind die Westminster Hall aus dem Jahr 1097 sowie der Jewel Tower , der etwa 1365 erbaut wurde. Ursprünglich diente er als Residenz der englischen Könige, …"
     }
    },
    {
@@ -458,162 +612,6 @@
      "title": "Asiana Airlines",
      "url": "https://de.wikipedia.org/wiki/Asiana_Airlines",
      "text": "Asiana Airlines ( koreanisch 아시아나 항공 ) war eine südkoreanische Fluggesellschaft mit Sitz in Seoul und Basis auf dem nahegelegenen Flughafen Incheon . Sie war Mitglied der Luftfahrtallianz Star Alliance , bevor sie am 17. Dezember 2026 in Korean Air aufging."
-    }
-   },
-   {
-    "id": "8b6b8760b2ad",
-    "headline": "Kuba will über 700 Gefangene freilassen",
-    "teaser": "Kuba hat laut NPR zugesagt, mehr als 700 Gefangene freizulassen. Die Entscheidung fällt unter wachsendem Druck aus den USA.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-17T13:48:59.306Z",
-    "time": "2026-12-17T09:21:11.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "4bcb001d5424",
-    "headline": "Poundland gerettet: Last-Minute-Deal sichert Zehntausende Jobs",
-    "teaser": "Die britische Billigkette Poundland ist in letzter Minute vor dem Aus bewahrt worden. Laut BBC News sichert ein Deal mehr als 10.000 Arbeitsplätze.",
-    "paragraphs": [
-     "Nach Angaben der BBC betrifft die Rettung rund 600 Filialen der Discountkette in Großbritannien und Irland. Dem Bericht zufolge gab es zuvor wochenlang Unsicherheit über die Zukunft des Unternehmens.",
-     "Laut Wikipedia hat der Geschäftsmann Mohmed Salim Ismail Patel aus Blackburn die Kette von Gordon Brothers gekauft. Patel ist Mitgründer der Immobiliengruppe Adhan. Die Schließung aller Filialen und der Verlust von rund 10.500 Stellen sind damit abgewendet, heißt es in dem Eintrag, der sich auf die BBC beruft."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-17T15:39:55.615Z",
-    "time": "2026-12-17T14:04:59.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
-    },
-    "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
-    }
-   },
-   {
-    "id": "7c27273cbfbd",
-    "headline": "EU beschließt 22. Sanktionspaket gegen Russland",
-    "teaser": "Die EU-Staaten haben das 22. Sanktionspaket gegen Russland beschlossen, wie die Europäische Kommission in Brüssel mitteilte.",
-    "paragraphs": [
-     "Die Europäische Kommission begrüßt die Annahme des Pakets durch die Mitgliedstaaten. Laut Kommission enthält es unter anderem Maßnahmen im Energiebereich.",
-     "Dazu gehört, dass auch Häfen und Flughäfen in Russland auf einer Liste erfasst wurden. Ziel ist es nach Angaben der Kommission, Russlands Fähigkeit einzuschränken, seine Kriegswirtschaft aufrechtzuerhalten."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-17T13:48:59.306Z",
-    "time": "2026-12-17T08:34:49.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:(Ursula_von_der_Leyen)_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_(cropped).jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "European Parliament from EU"
-    },
-    "background": {
-     "title": "Europäische Kommission",
-     "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Kommission",
-     "text": "Die Europäische Kommission (abgekürzt EK , im offiziellen Schriftverkehr häufig KOM ), kurz EU-Kommission , ist ein supranationales Organ der Europäischen Union (EU). Im politischen System der EU nimmt sie vor allem Aufgaben der Exekutive wahr und entspricht damit der Regierung in staatlichen Systemen. Sie hat jedoch noch weitere Funktionen: So überwacht sie als „Hüterin der Verträge“ etwa die Einhaltung des Europarechts durch die EU-Mitgliedstaaten und kann gegebenenfalls Klage gegen einen EU-Staat beim Europäischen Gerichtshof erheben. Zudem hat sie, bis auf einige in den EU-Verträgen genannte Fälle, das alleinige Initiativrecht im EU-Gesetzgebungsverfahren ."
-    }
-   },
-   {
-    "id": "7befc474e948",
-    "headline": "EU sucht Dialog mit Sahel-Staaten, Lager uneins",
-    "teaser": "Nach etlichen Jahren diplomatischer Reibung will Brüssel das Gespräch mit dem Staatenbund AES in der Sahelzone wieder aufnehmen.",
-    "paragraphs": [
-     "Wie die Deutsche Welle berichtet, sind die Meinungen zu diesem Vorstoß geteilt. Der Sender hat dazu eine Analyse veröffentlicht, deren Inhalt über die Kurzmeldung hinaus in der vorliegenden Quelle nicht weiter ausgeführt ist."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-17T13:48:59.306Z",
-    "time": "2026-12-17T11:26:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/eu-und-aes-neuer-anlauf-für-diplomatie/a-80228772?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sahel_orthographic_map.jpg/1280px-Sahel_orthographic_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sahel_orthographic_map.jpg",
-     "license": "CC BY-SA 3.0 de",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "author": "Flockedereisbaer"
-    },
-    "background": {
-     "title": "Sahelzone",
-     "url": "https://de.wikipedia.org/wiki/Sahelzone",
-     "text": "Die Sahelzone (der Sahel ) in Afrika ist die in Ost-West-Richtung langgestreckte semiaride Übergangszone zwischen der Wüste Sahara im Norden und der Trockensavanne im Süden. Bis auf einen kleinen Teil in Ostafrika liegt der Sahel in der Großlandschaft Sudan , die auch die Feuchtsavanne umfasst."
     }
    }
   ],
@@ -720,39 +718,49 @@
     }
    },
    {
-    "id": "97e1128e8da1",
-    "headline": "Selenskyj weist Trump-Aussage über fehlenden Friedenswillen zurück",
-    "teaser": "Der ukrainische Präsident Selenskyj hat die Behauptung von US-Präsident Trump, die Ukraine wolle kein Friedensabkommen, als Unsinn bezeichnet. Laut BBC News warf er Trump vor, bei dessen Bemerkungen auf dem G20-Gipfel in Miami die Seite Russlands zu ergreifen.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "id": "8e28f09e64fd",
+    "headline": "US-Repräsentantenhaus stimmt über Trumps Veto zu Epstein-Akten ab",
+    "teaser": "Das US-Repräsentantenhaus befasst sich laut Wikipedia mit der Aufhebung eines Vetos von Präsident Donald Trump gegen die Freigabe weiterer Epstein-Akten.",
+    "paragraphs": [
+     "Nach Angaben von BBC News hatte Trump sein Veto per Brief kurz vor dem geplanten Inkrafttreten des Gesetzes am Mittwoch angekündigt, und zwar etwa 20 Minuten davor. Laut BBC News wurde das Veto anschließend im Repräsentantenhaus verlesen, was in einem Video dokumentiert ist. Wikipedia meldet, dass das Repräsentantenhaus nun über die Aufhebung dieses Vetos abstimmt."
+    ],
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-17T15:39:55.615Z",
-    "time": "2026-12-17T14:55:05.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
+      "name": "RTÉ",
+      "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
+     },
+     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Spoilt.exile_24.11.2013_%2811189664925%29.jpg/500px-Spoilt.exile_24.11.2013_%2811189664925%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Spoilt.exile_24.11.2013_(11189664925).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "spoilt.exile from Kiev, Ukraine"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
     },
     "background": {
-     "title": "Russisch-Ukrainischer Krieg",
-     "url": "https://de.wikipedia.org/wiki/Russisch-Ukrainischer_Krieg",
-     "text": "Der Russisch-Ukrainische Krieg (bis Februar 2022 hauptsächlich als Russisch-Ukrainischer Konflikt , allgemein als Ukrainekrise , Ukrainekrieg oder Russlands Krieg gegen die Ukraine bezeichnet) begann Ende Februar 2014 in Form eines regionalen bewaffneten Konflikts auf der ukrainischen Halbinsel Krim . Im Anschluss an die völkerrechtswidrige Annexion der Krim folgten weitere Eskalationen durch Russland insbesondere mit dem Aufbau prorussischer bewaffneter Milizen im ostukrainischen Donbass , die dort gemeinsam mit regulären russischen Truppen gegen die ukrainischen Streitkräfte und Freiwilligenmilizen kämpften. Die mit internationaler Hilfe zustande gekommenen Minsker Abkommen von September …"
+     "title": "Kapitol der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Kapitol_der_Vereinigten_Staaten",
+     "text": "Das Kapitol der Vereinigten Staaten ( englisch United States Capitol ) ist der Sitz des US-Kongresses , der Legislative (Parlament zur Gesetzgebung) der Vereinigten Staaten von Amerika , in Washington, D.C. In ihm finden Sitzungen des Senats (Senate) und des Repräsentantenhauses (House of Representatives) statt. Neben den Sitzungsräumen der beiden Parlamentskammern beherbergt das klassizistische Bauwerk zahlreiche Kunstwerke zur Geschichte der USA. Es ist mit drei bis fünf Millionen Besuchern im Jahr eines der populärsten Tourismusziele des Landes."
     }
    },
    {
@@ -803,51 +811,41 @@
     }
    },
    {
-    "id": "f7b7b3b3add5",
-    "headline": "Asiana Airlines fusioniert nach letztem Flug mit Korean Air",
-    "teaser": "Die südkoreanische Fluggesellschaft Asiana Airlines ist mit Korean Air zusammengeschlossen worden, nachdem sie ihren letzten Flug absolviert hat.",
-    "paragraphs": [],
+    "id": "e54f05ec180f",
+    "headline": "Nigeria: Landesweiter Stromausfall nach Zusammenbruch des Stromnetzes",
+    "teaser": "In Nigeria ist das Stromnetz innerhalb von zwei Tagen zweimal zusammengebrochen, wodurch es landesweit zu Stromausfällen kam. Das berichtet die BBC.",
+    "paragraphs": [
+     "Nach Angaben der BBC haben sich die Zusammenbrüche des Netzes an zwei aufeinanderfolgenden Tagen ereignet. Sie werfen laut dem Bericht ein Licht auf seit Langem bestehende Probleme im Stromsektor des Landes."
+    ],
     "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-17T13:48:59.306Z",
-    "time": "2026-12-17T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
+    "aiAt": "2026-12-17T18:51:47.247Z",
+    "time": "2026-12-17T17:46:04.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     },
-     {
-      "name": "Yonhap",
-      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
-     },
-     {
-      "name": "Korean Air Newsroom",
-      "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
-     },
-     {
-      "name": "NHK",
-      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HL7791%40PEK_%2820241225141256%29.jpg/1280px-HL7791%40PEK_%2820241225141256%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:HL7791%40PEK_(20241225141256).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "N509FZ"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
     },
     "background": {
-     "title": "Asiana Airlines",
-     "url": "https://de.wikipedia.org/wiki/Asiana_Airlines",
-     "text": "Asiana Airlines ( koreanisch 아시아나 항공 ) war eine südkoreanische Fluggesellschaft mit Sitz in Seoul und Basis auf dem nahegelegenen Flughafen Incheon . Sie war Mitglied der Luftfahrtallianz Star Alliance , bevor sie am 17. Dezember 2026 in Korean Air aufging."
+     "title": "Nigeria",
+     "url": "https://de.wikipedia.org/wiki/Nigeria",
+     "text": "Nigeria [ .mw-parser-output .IPA a{text-decoration:none} niˈgeːʁi̯a ] (amtlich englisch Federal Republic of Nigeria [ naɪ̯ˈdʒɪ(ə)ɹɪ̯ə ], Bundesrepublik Nigeria , veraltet Nigerien ) ist ein Bundesstaat in Westafrika . Es ist mit etwa 230 Millionen Einwohnern (2024) mit Abstand das bevölkerungsreichste Land Afrikas und weltweit das Land mit der sechstgrößten Bevölkerung . Im Zeitraum von 1989 bis 2019 hat sich die Bevölkerungszahl des Landes verdoppelt; weiterhin steigt diese stark."
     }
    },
    {
@@ -887,6 +885,42 @@
     }
    },
    {
+    "id": "97e1128e8da1",
+    "headline": "Selenskyj weist Trump-Aussage über fehlenden Friedenswillen zurück",
+    "teaser": "Der ukrainische Präsident Selenskyj hat die Behauptung von US-Präsident Trump, die Ukraine wolle kein Friedensabkommen, als Unsinn bezeichnet. Laut BBC News warf er Trump vor, bei dessen Bemerkungen auf dem G20-Gipfel in Miami die Seite Russlands zu ergreifen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-17T15:39:55.615Z",
+    "time": "2026-12-17T14:55:05.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Spoilt.exile_24.11.2013_%2811189664925%29.jpg/500px-Spoilt.exile_24.11.2013_%2811189664925%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Spoilt.exile_24.11.2013_(11189664925).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "spoilt.exile from Kiev, Ukraine"
+    },
+    "background": {
+     "title": "Russisch-Ukrainischer Krieg",
+     "url": "https://de.wikipedia.org/wiki/Russisch-Ukrainischer_Krieg",
+     "text": "Der Russisch-Ukrainische Krieg (bis Februar 2022 hauptsächlich als Russisch-Ukrainischer Konflikt , allgemein als Ukrainekrise , Ukrainekrieg oder Russlands Krieg gegen die Ukraine bezeichnet) begann Ende Februar 2014 in Form eines regionalen bewaffneten Konflikts auf der ukrainischen Halbinsel Krim . Im Anschluss an die völkerrechtswidrige Annexion der Krim folgten weitere Eskalationen durch Russland insbesondere mit dem Aufbau prorussischer bewaffneter Milizen im ostukrainischen Donbass , die dort gemeinsam mit regulären russischen Truppen gegen die ukrainischen Streitkräfte und Freiwilligenmilizen kämpften. Die mit internationaler Hilfe zustande gekommenen Minsker Abkommen von September …"
+    }
+   },
+   {
     "id": "76f6085ec191",
     "headline": "Kritik an Plänen für 3.000 neue Siedlerwohnungen in Israel",
     "teaser": "Die neue israelische Regierung steht in der Kritik, weil sie Pläne für 3.000 Wohnungen in Siedlungen vorantreibt. Kritik kommt von Palästinensern und israelischen Friedensgruppen.",
@@ -897,7 +931,7 @@
     "category": "Politik",
     "ai": true,
     "aiAt": "2026-12-17T15:39:55.615Z",
-    "time": "2026-12-17T13:27:38.000Z",
+    "time": "2026-12-17T15:55:52.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -910,7 +944,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sea_of_Galilee_2008.JPG/500px-Sea_of_Galilee_2008.JPG",
@@ -926,77 +960,51 @@
     }
    },
    {
-    "id": "8e28f09e64fd",
-    "headline": "US-Kongress ringt um Epstein-Akten – Trump legt Veto gegen Gesetz ein",
-    "teaser": "Im US-Kongress wird um die Freigabe weiterer Dokumente zum verstorbenen, verurteilten Sexualstraftäter Epstein gerungen. Laut BBC News hat Präsident Trump kurz vor dem geplanten Inkrafttreten eines entsprechenden Gesetzes sein Veto eingelegt.",
-    "paragraphs": [
-     "Nach Angaben von BBC News kündigte Trump das Veto 20 Minuten vor dem geplanten Inkrafttreten des Gesetzes am Mittwoch in einem Schreiben an. Das Schreiben wurde dem Repräsentantenhaus vorgelesen. Die Abgeordneten versuchen weiterhin, die Veröffentlichung weiterer Unterlagen im Zusammenhang mit Epstein zu erzwingen."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-17T15:39:55.615Z",
-    "time": "2026-12-17T10:59:20.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "original image by NASA; crop by Ryan Kaldari"
-    },
-    "background": {
-     "title": "Vereinigte Staaten",
-     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
-     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
-    }
-   },
-   {
-    "id": "a788dd6c611e",
-    "headline": "Landesweiter Stromausfall in Nigeria nach Zusammenbruch des Stromnetzes",
-    "teaser": "In Nigeria ist es nach dem Zusammenbruch des Stromnetzes zu einem landesweiten Stromausfall gekommen.",
+    "id": "f7b7b3b3add5",
+    "headline": "Asiana Airlines fusioniert nach letztem Flug mit Korean Air",
+    "teaser": "Die südkoreanische Fluggesellschaft Asiana Airlines ist mit Korean Air zusammengeschlossen worden, nachdem sie ihren letzten Flug absolviert hat.",
     "paragraphs": [],
     "category": "Wirtschaft",
     "ai": true,
     "aiAt": "2026-12-17T13:48:59.306Z",
-    "time": "2026-12-17T09:33:39.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "time": "2026-12-17T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
+      "name": "Yonhap",
+      "url": "https://m-en.yna.co.kr/view/AEN20261216002551320"
+     },
+     {
+      "name": "Korean Air Newsroom",
+      "url": "https://news.koreanair.com/2026년-12월-17일-통합-대한항공-출범-대한민국-항공산업/"
+     },
+     {
+      "name": "NHK",
+      "url": "https://www3.nhk.or.jp/nhkworld/news/20261217de92778/"
      }
     ],
-    "importance": 5,
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/HL7791%40PEK_%2820241225141256%29.jpg/1280px-HL7791%40PEK_%2820241225141256%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:HL7791%40PEK_(20241225141256).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "N509FZ"
     },
     "background": {
-     "title": "Nigeria",
-     "url": "https://de.wikipedia.org/wiki/Nigeria",
-     "text": "Nigeria [ .mw-parser-output .IPA a{text-decoration:none} niˈgeːʁi̯a ] (amtlich englisch Federal Republic of Nigeria [ naɪ̯ˈdʒɪ(ə)ɹɪ̯ə ], Bundesrepublik Nigeria , veraltet Nigerien ) ist ein Bundesstaat in Westafrika . Es ist mit etwa 230 Millionen Einwohnern (2024) mit Abstand das bevölkerungsreichste Land Afrikas und weltweit das Land mit der sechstgrößten Bevölkerung . Im Zeitraum von 1989 bis 2019 hat sich die Bevölkerungszahl des Landes verdoppelt; weiterhin steigt diese stark."
+     "title": "Asiana Airlines",
+     "url": "https://de.wikipedia.org/wiki/Asiana_Airlines",
+     "text": "Asiana Airlines ( koreanisch 아시아나 항공 ) war eine südkoreanische Fluggesellschaft mit Sitz in Seoul und Basis auf dem nahegelegenen Flughafen Incheon . Sie war Mitglied der Luftfahrtallianz Star Alliance , bevor sie am 17. Dezember 2026 in Korean Air aufging."
     }
    },
    {
@@ -1500,7 +1508,7 @@
    "tab": "welt",
    "ok": true,
    "count": 26,
-   "ms": 353,
+   "ms": 271,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1508,8 +1516,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 18,
-   "ms": 483,
+   "count": 20,
+   "ms": 551,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1517,8 +1525,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18519,
+   "error": "HTTP 429",
+   "ms": 20237,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1527,7 +1535,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 785,
+   "ms": 757,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1535,8 +1543,8 @@
    "name": "Bayerische Staatsregierung",
    "tab": "welt",
    "ok": true,
-   "count": 7,
-   "ms": 2620,
+   "count": 6,
+   "ms": 1624,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1545,7 +1553,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 17310,
+   "ms": 19208,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1554,7 +1562,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 11335,
+   "ms": 10997,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1563,7 +1571,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 3,
-   "ms": 2160,
+   "ms": 2057,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1572,7 +1580,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2639,
+   "ms": 2404,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1581,7 +1589,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2286,
+   "ms": 3266,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1589,8 +1597,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 35,
-   "ms": 999,
+   "count": 39,
+   "ms": 830,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1599,7 +1607,7 @@
    "tab": "top",
    "ok": true,
    "count": 18,
-   "ms": 1462,
+   "ms": 1308,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1608,7 +1616,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1883,
+   "ms": 1110,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1651,9 +1659,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 174,
-  "input": 359965,
-  "output": 105767,
-  "usd": 0.089
+  "calls": 189,
+  "input": 393275,
+  "output": 115927,
+  "usd": 0.097
  }
 }

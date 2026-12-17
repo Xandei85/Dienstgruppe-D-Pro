@@ -8,10 +8,11 @@
 //
 // Ergebnis: news/data/briefing.json  (aktueller Lagebericht + die letzten davor)
 // Sofort neu erzeugen (zum Testen): BRIEFING_FORCE=1 node scripts/build-briefing.mjs
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, mkdir, readdir, unlink, appendFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import Anthropic from "@anthropic-ai/sdk";
+import { synthesize } from "./tts.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const cfg = JSON.parse(await readFile(join(root, "news/ticker-sources.json"), "utf8"));
@@ -65,8 +66,45 @@ const fmtDay = (t) => new Date(t).toLocaleDateString("de-DE", { timeZone: TZ, we
 let state = { current: null, archive: [], usage: {} };
 try { state = Object.assign(state, JSON.parse(await readFile(OUT, "utf8"))); } catch {}
 const slot = currentSlot();
-if (!slot) { log("Lagebericht: keine Uhrzeit eingestellt."); process.exit(0); }
-if (!FORCE && state.current?.key === slot.key) { log(`Lagebericht ${slot.key} gibt es schon – nichts zu tun.`); process.exit(0); }
+if (!slot) { log("Lagebericht: keine Uhrzeit eingestellt."); if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, "due=0\n"); process.exit(0); }
+const T = Object.assign({ enabled: true, keep: 3 }, B.tts || {});
+// Bestehender Lagebericht ohne Sprecherdatei (z. B. direkt nach dem Umstieg): nur die Stimme nachliefern, kein neuer KI-Aufruf.
+// Schlägt das fehl, frühestens nach 6 Stunden erneut versuchen.
+const needsAudio = !FORCE && T.enabled !== false && state.current?.key === slot.key && !state.current.audio && !(Date.now() - Date.parse(state.current.audioTried || 0) < 6 * HOUR);
+const due = FORCE || state.current?.key !== slot.key || needsAudio;
+// --check: nur melden, ob ein Lagebericht fällig ist (für GitHub Actions, damit die Stimme nur dann installiert wird)
+if (process.argv.includes("--check")) {
+  log(`Lagebericht ${slot.key}: ${due ? "fällig" : "gibt es schon"}`);
+  if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `due=${due ? 1 : 0}\n`);
+  process.exit(0);
+}
+if (!due) { log(`Lagebericht ${slot.key} gibt es schon – nichts zu tun.`); process.exit(0); }
+const AUDIO_DIR = join(root, "news/data/audio");
+async function voice(b) {
+  if (T.enabled === false) return;
+  try {
+    await mkdir(AUDIO_DIR, { recursive: true });
+    const name = `${b.key}-${NOW.toString(36)}.mp3`;
+    const res = await synthesize([{ text: b.intro }, ...b.segments.map((s) => ({ text: s.narration })), { text: b.outro }], join(AUDIO_DIR, name), T);
+    if (res) b.audio = { src: `data/audio/${name}`, duration: res.duration, voice: res.voice, provider: res.provider, scenes: res.scenes };
+  } catch (e) { log("Sprecherdatei fehlgeschlagen:", e.message); }
+}
+async function cleanupAudio() {
+  try {
+    const keepList = [state.current, ...(state.archive || [])].slice(0, Math.max(1, T.keep | 0));
+    const keepFiles = new Set(keepList.map((b) => b?.audio?.src?.split("/").pop()).filter(Boolean));
+    for (const b of state.archive || []) if (b.audio && !keepFiles.has(b.audio.src.split("/").pop())) delete b.audio;
+    for (const f of await readdir(AUDIO_DIR).catch(() => [])) if (f.endsWith(".mp3") && !keepFiles.has(f)) await unlink(join(AUDIO_DIR, f));
+  } catch (e) { log("Aufräumen:", e.message); }
+}
+if (needsAudio) {
+  await voice(state.current);
+  if (!state.current.audio) state.current.audioTried = new Date(NOW).toISOString();
+  await cleanupAudio();
+  await writeFile(OUT, JSON.stringify(state, null, 1));
+  log(`Lagebericht ${slot.key}: Stimme nachgeliefert – ${state.current.audio?.voice || "fehlgeschlagen"}.`);
+  process.exit(0);
+}
 
 let ticker;
 try { ticker = JSON.parse(await readFile(TICKER, "utf8")); } catch { log("Lagebericht: news/data/ticker.json fehlt – übersprungen."); process.exit(0); }
@@ -94,16 +132,17 @@ const client = API_KEY ? new Anthropic({ apiKey: API_KEY, maxRetries: 3, timeout
 const schema = (props, required = Object.keys(props)) => ({ type: "object", properties: props, required, additionalProperties: false });
 const month = new Date(NOW).toISOString().slice(0, 7);
 
-const SYSTEM = `Du bist der Lageoffizier eines persönlichen Lagezentrums und schreibst das Drehbuch für ein kurzes Lagebericht-Video auf Deutsch – im Stil eines morgendlichen Briefings im Lageraum einer Regierung: ruhig, präzise, sachlich, in kurzen gesprochenen Sätzen.
+const SYSTEM = `Du bist Chef vom Dienst und Sprecher eines persönlichen Lagezentrums und schreibst das Drehbuch für ein kurzes Lagebericht-Video auf Deutsch – im Stil eines morgendlichen Briefings im Lageraum einer Regierung, gesprochen von einem professionellen Nachrichtensprecher.
 Regeln:
 1. Verwende ausschließlich Fakten aus den gelieferten Meldungen. Nichts ergänzen, nichts vermuten, nichts dramatisieren, keine Wertungen über Personen. Ist etwas nur von einer Quelle gemeldet, sag das („laut BBC“, „nach ersten Angaben“).
 2. Wähle die 5 bis 7 wichtigsten, voneinander verschiedenen Ereignisse aus (gleiche Ereignisse aus mehreren Meldungen zusammenfassen, Nummern in refs). Wichtig = Menschenleben, Sicherheit, internationale Politik, Wirtschaft, viele Betroffene. Ordne sie nach Bedeutung.
 3. Gibt es Meldungen aus dem Berchtesgadener Land (Bereich bgl oder polizei), nimm die wichtigste davon als letztes Ereignis mit region "Heimat" auf – aber nur, wenn sie für Anwohner relevant ist (z. B. Unwetter, Sperrungen, Unfälle).
-4. Für jedes Ereignis: region (z. B. „Naher Osten“, „Europa“, „Ostasien“, „Heimat“), place (der konkrete Ort), lat/lon (ungefähre Koordinaten dieses Ortes in Dezimalgrad), zoom (1 = Kontinent, 2 = Land, 3 = Region, 4 = Stadt), headline (höchstens 55 Zeichen), facts (2 bis 3 Stichpunkte, je höchstens 45 Zeichen, nur Fakten aus den Meldungen), narration (Sprechertext, 2 bis 4 kurze Sätze, gut vorlesbar: Zahlen in Ziffern, keine Abkürzungen, keine Klammern), level ("hoch", "mittel" oder "niedrig" je nach Tragweite).
-5. intro: Begrüßung und Überblick in 2 bis 3 Sätzen (Tageszeit beachten: morgens „Guten Morgen“, abends „Guten Abend“), nennt den Zeitraum und die wichtigsten Themen in einem Satz.
-6. outro: 1 bis 2 Sätze Schluss („Das war die Lage …“), abends mit einem ruhigen Gruß zur Nacht.
-7. title: Lage in höchstens 6 Wörtern. overall: Gesamteinschätzung "angespannt", "erhöht" oder "ruhig".
-8. Keine wörtlichen Zitate, keine Hinweise auf diese Regeln, keine Erwähnung, dass du eine KI bist.`;
+4. Für jedes Ereignis: region (z. B. „Naher Osten“, „Europa“, „Ostasien“, „Heimat“), place (der konkrete Ort), lat/lon (ungefähre Koordinaten dieses Ortes in Dezimalgrad), zoom (1 = Kontinent, 2 = Land, 3 = Region, 4 = Stadt), headline (höchstens 55 Zeichen), facts (2 bis 3 Stichpunkte, je höchstens 45 Zeichen, nur Fakten aus den Meldungen), level ("hoch", "mittel" oder "niedrig" je nach Tragweite).
+5. narration ist der Sprechertext, der von einer hochwertigen Sprachsynthese vorgelesen wird. Schreib ihn wie für das Fernsehen: 3 bis 5 flüssige, gut verbundene Sätze, abwechslungsreiche Satzanfänge, natürliche Überleitungen zum vorigen Thema („Weiter nach Ostasien.“, „Auch in Europa …“), Ort und Kernaussage im ersten Satz. Gesprochene Sprache: keine Klammern, keine Abkürzungen, keine Aufzählungszeichen, keine Schachtelsätze. Zahlen in Ziffern, Prozent als Wort „Prozent“.
+6. intro: Begrüßung und Überblick in 2 bis 3 Sätzen (Tageszeit beachten: morgens „Guten Morgen“, abends „Guten Abend“), nennt den Zeitraum und die wichtigsten Themen in einem Satz.
+7. outro: 1 bis 2 Sätze Schluss („Das war die Lage …“), abends mit einem ruhigen Gruß zur Nacht.
+8. title: Lage in höchstens 6 Wörtern. overall: Gesamteinschätzung "angespannt", "erhöht" oder "ruhig".
+9. Keine wörtlichen Zitate, keine Hinweise auf diese Regeln, keine Erwähnung, dass du eine KI bist.`;
 
 async function askScript() {
   const material = pool.map((s) => `${s.ref} | Bereich ${s.tab} | ${new Date(s.time).toLocaleString("de-DE", { timeZone: TZ, dateStyle: "short", timeStyle: "short" })} | ${s.sourceCount || 1} Quelle(n): ${(s.sources || []).slice(0, 3).map((x) => x.name).join(", ")}\nÜberschrift: ${s.headline}\nText: ${[s.teaser, ...(s.paragraphs || [])].join(" ").slice(0, 1500)}`).join("\n\n");
@@ -168,7 +207,7 @@ for (const g of script.segments || []) {
     region: clip(g.region, 30), place: clip(g.place, 40),
     lat: okPos ? +g.lat.toFixed(2) : null, lon: okPos ? +g.lon.toFixed(2) : null, zoom: Math.max(1, Math.min(4, g.zoom | 0 || 2)),
     headline: clip(g.headline || main.headline, 70), facts: (g.facts || []).map((f) => clip(f, 60)).filter(Boolean).slice(0, 3),
-    narration: clip(g.narration, 700), level: ["hoch", "mittel", "niedrig"].includes(g.level) ? g.level : "mittel",
+    narration: clip(g.narration, 900), level: ["hoch", "mittel", "niedrig"].includes(g.level) ? g.level : "mittel",
     time: main.time, tab: main.tab, storyId: main.id, image: main.image || refs.find((s) => s.image)?.image || null,
     sourceCount: Math.max(...refs.map((s) => s.sourceCount || 1)), sources: sources.slice(0, 5),
   });
@@ -188,6 +227,9 @@ if (!segments.length) {
   briefing.outro = "Das war die Lage.";
 }
 
+// ---------------------------------------------------------------- Sprecherstimme (MP3 mit Zeitmarken)
+await voice(briefing);
+
 if (state.current && state.current.key !== briefing.key) state.archive = [state.current, ...(state.archive || [])].slice(0, 6);
 state.archive = (state.archive || []).filter((b) => b.key !== briefing.key);
 state.current = briefing;
@@ -195,5 +237,6 @@ state.generated = briefing.generated;
 for (const k of Object.keys(state.usage)) if (k < new Date(NOW - 90 * 24 * HOUR).toISOString().slice(0, 7)) delete state.usage[k];
 const u = state.usage[month] || { calls: 0, input: 0, output: 0 };
 state.costThisMonth = { ...u, usd: +(u.input / 1e6 * 0.10 + u.output / 1e6 * 0.50).toFixed(3) };
+await cleanupAudio(); // alte Sprecherdateien: nur die neuesten behalten, ältere Berichte liest das Gerät vor
 await writeFile(OUT, JSON.stringify(state, null, 1));
-log(`Lagebericht ${briefing.key} geschrieben: ${segments.length} Ereignisse, ${ai ? "mit KI (" + MODEL + ")" : "ohne KI"}.`);
+log(`Lagebericht ${briefing.key} geschrieben: ${segments.length} Ereignisse, ${ai ? "mit KI (" + MODEL + ")" : "ohne KI"}, Stimme: ${briefing.audio?.voice || "Gerät"}.`);

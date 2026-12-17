@@ -1,6 +1,7 @@
 // Lagebericht-Video: spielt das Drehbuch aus data/briefing.json als animiertes Briefing ab –
 // Weltkarte im Stil eines Lageraums, Kamerafahrt zu jedem Ereignis, Stichpunkte, Symbolbild,
-// Untertitel und Sprecherstimme (Sprachausgabe des Geräts, kostenlos und ohne Server).
+// Untertitel und Sprecherstimme. Die Stimme ist eine fertige MP3-Datei, die der Server mit einer neuronalen
+// Sprachsynthese erzeugt (data/audio/…, Zeitmarken je Szene in briefing.json → audio). Fehlt sie, liest das Gerät vor.
 // Das Drehbuch schreibt der Server zweimal am Tag (scripts/build-briefing.mjs).
 "use strict";
 (() => {
@@ -23,7 +24,7 @@
   const LEVEL = { hoch: ["HOCH", "#ff5a52"], mittel: ["MITTEL", "#ffb547"], niedrig: ["NIEDRIG", "#4fd6a5"] };
   const OVERALL = { angespannt: "#ff5a52", "erhöht": "#ffb547", ruhig: "#4fd6a5" };
   const words = (s) => String(s || "").split(/\s+/).filter(Boolean).length;
-  const minutes = (b) => Math.max(1, Math.round(([b.intro, b.outro, ...b.segments.map((s) => s.narration)].reduce((n, t) => n + words(t), 0) / 2.4 + b.segments.length * 3 + 6) / 60));
+  const minutes = (b) => b.audio?.duration ? Math.max(1, Math.round(b.audio.duration / 60)) : Math.max(1, Math.round(([b.intro, b.outro, ...b.segments.map((s) => s.narration)].reduce((n, t) => n + words(t), 0) / 2.4 + b.segments.length * 3 + 6) / 60));
   const find = (key) => (!key || state?.current?.key === key ? state?.current : (state?.archive || []).find((b) => b.key === key)) || null;
   const coordTxt = (lat, lon) => `${Math.abs(lat).toFixed(2)}° ${lat >= 0 ? "N" : "S"}  ${Math.abs(lon).toFixed(2)}° ${lon >= 0 ? "O" : "W"}`;
 
@@ -116,6 +117,8 @@
   // ---------------------------------------------------------------- Abspieler
   let el = null, b = null, scenes = [], si = 0, li = 0, playing = false, started = false, muted = load$("lage-muted", false);
   let token = 0, timer = null, watchdog = null;
+  // Sprecherdatei vom Server (bevorzugt) – steuert Szenen und Untertitel über die Abspielzeit
+  let au = null, useAudio = false;
   const cam = { x: 500, y: 230, w: 1000 }, from = { ...cam }, to = { ...cam };
   let camT0 = 0, camDur = 1, raf = 0, box = { w: 1, h: 1 }, lastFrame = 0;
 
@@ -167,7 +170,7 @@
     $("#lgPlay", el).onclick = () => (playing ? pause() : play());
     $("#lgPrev", el).onclick = () => go(li > 0 && si > 0 ? si : si - 1);
     $("#lgNext", el).onclick = () => go(si + 1);
-    $("#lgMute", el).onclick = () => { muted = !muted; save$("lage-muted", muted); if (muted) audioOff(); else if (playing) audioOn(); updateCtl(); if (playing) { stopLine(); speakLine(); } };
+    $("#lgMute", el).onclick = () => { muted = !muted; save$("lage-muted", muted); if (muted) audioOff(); else if (playing) audioOn(); updateCtl(); if (useAudio) { au.muted = muted; return; } if (playing) { stopLine(); speakLine(); } };
     $("#lgImg", el).onerror = () => { $("#lgFeed", el).hidden = true; };
     $("#lgProg", el).onclick = (e) => { const r = e.currentTarget.getBoundingClientRect(); go(Math.floor(((e.clientX - r.left) / r.width) * scenes.length)); };
     el.addEventListener("keydown", (e) => {
@@ -190,6 +193,7 @@
     scenes = [{ kind: "intro", text: b.intro }, ...b.segments.map((s, k) => ({ kind: "seg", s, k, text: s.narration })), { kind: "outro", text: b.outro }];
     scenes.forEach((sc) => (sc.lines = splitSentences(sc.text)));
     si = 0; li = 0; started = false;
+    setupAudio();
     el.hidden = false;
     document.body.classList.add("noScroll");
     document.title = b.label + " – Watzmann-Ticker";
@@ -209,7 +213,7 @@
         <h2>${esc(b.title || "Lage")}</h2>
         <p>Was in den letzten ${esc(b.hours || 12)} Stunden passiert ist · ${b.segments.length} Ereignisse · ca. ${minutes(b)} Min.</p>
         <div class="lgEndBtns"><button class="lgGo" id="lgGo"><svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>Briefing starten</button><button class="lgGo ghost" id="lgSilent">Ohne Ton, mit Untertiteln</button></div>
-        <p class="lgHint">${canSpeak ? "Ton einschalten – der Lagebericht wird vorgelesen." : "Dieses Gerät kann nicht vorlesen – der Lagebericht läuft mit Untertiteln."}</p>
+        <p class="lgHint">${useAudio ? `Ton einschalten – gesprochen von einer KI-Sprecherstimme.` : canSpeak ? "Ton einschalten – der Lagebericht wird vorgelesen." : "Dieses Gerät kann nicht vorlesen – der Lagebericht läuft mit Untertiteln."}</p>
       </div>`;
     $("#lgGo", el).onclick = () => { if (muted) { muted = false; save$("lage-muted", false); } play(); };
     $("#lgSilent", el).onclick = () => { muted = true; save$("lage-muted", true); play(); };
@@ -241,11 +245,61 @@
     playing = true;
     if (!muted) audioOn();
     updateCtl();
+    if (useAudio) {
+      au.muted = muted;
+      const sc = scenes[si];
+      if (sc?.t && (au.currentTime < sc.t.start - 0.3 || au.currentTime > sc.t.end + 1)) au.currentTime = sc.t.start;
+      au.play().catch(() => { useAudio = false; speakLine(); }); // Datei nicht abspielbar → Gerätestimme
+      return;
+    }
     speakLine();
   }
-  function pause() { playing = false; stopLine(); audioOff(); updateCtl(); }
+  function pause() { playing = false; if (au) au.pause(); stopLine(); audioOff(); updateCtl(); }
+
+  // ---- Sprecherdatei
+  function setupAudio() {
+    if (au) { au.pause(); au.removeAttribute("src"); au.load(); }
+    const a = b.audio;
+    useAudio = !!(a && a.src && /^data\/audio\/[\w.-]+\.mp3$/.test(a.src) && a.scenes?.length === scenes.length);
+    if (!useAudio) return;
+    scenes.forEach((sc, k) => {
+      sc.t = a.scenes[k];
+      // Untertitel: Zeit der Szene nach Länge der Sätze aufteilen
+      const total = sc.lines.reduce((n, l) => n + l.length + 12, 0) || 1;
+      let acc = sc.t.start;
+      sc.lineAt = sc.lines.map((l) => { const st = acc; acc += ((l.length + 12) / total) * (sc.t.end - sc.t.start); return st; });
+    });
+    au ||= new Audio();
+    au.preload = "auto";
+    au.src = a.src;
+    au.ontimeupdate = onTime;
+    au.onended = () => { if (playing) finish(); };
+    au.onerror = () => { if (!useAudio) return; useAudio = false; if (playing) { stopLine(); speakLine(); } };
+    if ("mediaSession" in navigator) {
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({ title: b.title || b.label, artist: b.label + " · Watzmann-Ticker", album: "Lagebericht" });
+        navigator.mediaSession.setActionHandler("play", () => play());
+        navigator.mediaSession.setActionHandler("pause", () => pause());
+        navigator.mediaSession.setActionHandler("nexttrack", () => go(si + 1));
+        navigator.mediaSession.setActionHandler("previoustrack", () => go(si - 1));
+      } catch {}
+    }
+  }
+  function onTime() {
+    if (!useAudio || !playing) return;
+    const t = au.currentTime;
+    let n = 0;
+    for (let k = 0; k < scenes.length; k++) if (t >= scenes[k].t.start - 0.35) n = k;
+    if (n !== si) { si = n; li = -1; showScene(si, true); }
+    const sc = scenes[si];
+    let l = 0;
+    for (let k = 0; k < sc.lineAt.length; k++) if (t >= sc.lineAt[k]) l = k;
+    if (l !== li) { li = l; $("#lgSub", el).innerHTML = sc.lines[li] ? `<span>${esc(sc.lines[li])}</span>` : ""; }
+    const bars = el.querySelectorAll("#lgProg b");
+    bars.forEach((x, k) => { const s2 = scenes[k].t; x.style.width = k < si ? "100%" : k > si ? "0%" : Math.max(0, Math.min(100, ((t - s2.start) / Math.max(0.1, s2.end - s2.start)) * 100)).toFixed(1) + "%"; });
+  }
   function stopLine() { token++; clearTimeout(timer); clearTimeout(watchdog); if (canSpeak) speechSynthesis.cancel(); }
-  function stopAll() { playing = false; stopLine(); audioOff(); }
+  function stopAll() { playing = false; if (au) au.pause(); stopLine(); audioOff(); }
   function go(n) {
     if (!b) return;
     n = Math.max(0, Math.min(scenes.length - 1, n));
@@ -253,6 +307,7 @@
     if (!started) { started = true; $("#lgStart", el).hidden = true; }
     si = n; li = 0;
     showScene(si, true);
+    if (useAudio) { au.currentTime = scenes[si].t.start; li = -1; if (playing) au.play().catch(() => {}); else updateCtl(); return; }
     if (playing) speakLine(); else updateCtl();
   }
   function speakLine() {
@@ -268,7 +323,7 @@
     const done = () => { if (my !== token) return; clearTimeout(watchdog); li++; timer = setTimeout(() => my === token && speakLine(), 250); };
     if (muted || !canSpeak) { timer = setTimeout(done, est); return; }
     const u = new SpeechSynthesisUtterance(line);
-    u.lang = "de-DE"; u.rate = 1.02; u.pitch = 0.95;
+    u.lang = "de-DE"; u.rate = 1.12; u.pitch = 1;
     const v = pickVoice(); if (v) u.voice = v;
     u.onend = done;
     u.onerror = (e) => { if (e.error === "interrupted" || e.error === "canceled") return; done(); };
@@ -291,7 +346,7 @@
     $("#lgStart", el).innerHTML = `<div class="lgStartIn"><div class="lgStartKick">ENDE DES LAGEBERICHTS</div><h2>${esc(b.title || "")}</h2>
       ${b.next ? `<p>Nächster Lagebericht: ${esc(b.next.label)}, ${esc(dayShort(b.next.at))} ${esc(hm(b.next.at))} Uhr</p>` : ""}
       <div class="lgEndBtns"><button class="lgGo" id="lgAgain"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Nochmal</button><button class="lgGo ghost" id="lgDone">Zur Startseite</button></div></div>`;
-    $("#lgAgain", el).onclick = () => { started = false; si = 0; li = 0; showScene(0, true); play(); };
+    $("#lgAgain", el).onclick = () => { started = false; si = 0; li = 0; if (useAudio) au.currentTime = 0; showScene(0, true); play(); };
     $("#lgDone", el).onclick = () => close(true);
     setCam(worldView(), 2200);
   }
@@ -304,6 +359,7 @@
     $("#lgCount", el).textContent = scenes[si]?.kind === "seg" ? `${String(scenes[si].k + 1).padStart(2, "0")} / ${String(b.segments.length).padStart(2, "0")}` : scenes[si]?.kind === "intro" ? "LAGE" : "ENDE";
   }
   function progress() {
+    if (useAudio && playing) return;
     const bars = el.querySelectorAll("#lgProg b");
     bars.forEach((x, k) => { const sc = scenes[k]; x.style.width = k < si ? "100%" : k > si ? "0%" : Math.round(((li + 0.5) / Math.max(1, sc.lines.length)) * 100) + "%"; });
   }
@@ -332,7 +388,7 @@
       panel.innerHTML = `<div class="pKick">ABSCHLUSS</div><h1 class="pTitle">Ende des Lageberichts</h1>
         <p class="pText">${esc(b.outro)}</p>
         ${b.next ? `<div class="pMeta"><span>NÄCHSTER LAGEBERICHT ${esc(hm(b.next.at))} UHR</span></div>` : ""}
-        <p class="pSmall">${b.ai ? `Drehbuch und Sprechertext mit KI (${esc(b.model || "Claude")}) ausschließlich aus den Meldungen des Tickers erstellt. Fehler sind möglich – im Zweifel gilt die Originalquelle.` : "Zusammengestellt aus den Meldungen des Tickers."} Karte: Natural Earth. Fotos: Wikimedia Commons, Symbolbilder.</p>`;
+        <p class="pSmall">${b.ai ? `Drehbuch und Sprechertext mit KI (${esc(b.model || "Claude")}) ausschließlich aus den Meldungen des Tickers erstellt. Fehler sind möglich – im Zweifel gilt die Originalquelle.` : "Zusammengestellt aus den Meldungen des Tickers."} ${b.audio?.voice ? ` Stimme: ${esc(b.audio.voice)}.` : ""} Karte: Natural Earth. Fotos: Wikimedia Commons, Symbolbilder.</p>`;
       $("#lgTag", el).innerHTML = `<b>ENDE</b>`;
       setCam(worldView(), 2000);
     } else {

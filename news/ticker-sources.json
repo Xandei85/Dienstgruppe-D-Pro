@@ -3,9 +3,35 @@
   "briefing": {
     "hours": 12,
     "slots": [
-      { "id": "morgen", "at": "05:30", "label": "Morgen-Lagebericht" },
-      { "id": "abend", "at": "21:00", "label": "Abend-Lagebericht" }
-    ]
+      {
+        "id": "morgen",
+        "at": "05:30",
+        "label": "Morgen-Lagebericht"
+      },
+      {
+        "id": "abend",
+        "at": "21:00",
+        "label": "Abend-Lagebericht"
+      }
+    ],
+    "tts": {
+      "provider": "auto",
+      "_provider": "auto = OpenAI (Secret OPENAI_API_KEY), sonst ElevenLabs (Secret ELEVENLABS_API_KEY), sonst kostenlose Piper-Stimme. Fest wählen: openai | elevenlabs | piper",
+      "openaiVoice": "onyx",
+      "piperVoice": "de_DE-thorsten-high",
+      "lengthScale": 0.86,
+      "keep": 3
+    }
+  },
+  "wetter": {
+    "model": "claude-sonnet-5-5",
+    "at": "05:15",
+    "place": {
+      "name": "Berchtesgaden",
+      "lat": 47.6303,
+      "lon": 13.0013,
+      "elev": 572
+    }
   },
   "sources": [
     {
@@ -189,8 +215,20 @@
     }
   ],
   "places": "(Berchtesgaden(?!er)|Sch(ö|oe)nau|K(ö|oe)nigs+ee|Ramsau|Marktschellenberg|Bischofswiesen|Jenner|Watzmann|Ro(ß|ss)feld|Obersalzberg|Kehlstein|Hintersee|Untersberg|Stangga(ß|ss)|Loipl|Wimbachklamm|Hochkalter|Scharitzkehl|Ettenberg)",
-  "webcamSearch": "berchtesgaden|jenner|k(ö|oe)nigs+ee|watzmann|untersberg|kehlstein|obersalzberg|predigtstuhl|ramsau|hintersee|rossfeld|ro(ß|ss)feld|funtensee|hochkalter|reichenhall|bischofswiesen|sch(ö|oe)nau|marktschellenberg|lattengebirge|hochstaufen|lindenhof",
+  "webcamSearch": "berchtesgaden|jenner|k(ö|oe)nigs+ee|watzmann|untersberg|kehlstein|obersalzberg|predigtstuhl|hintersee|rossfeld|ro(ß|ss)feld|funtensee|hochkalter|reichenhall|bischofswiesen|loipl|sch(ö|oe)nau|marktschellenberg|lattengebirge|hochstaufen",
   "webcams": [
+    {
+      "name": "Ramsau – Malerwinkel mit Kirche",
+      "img": "https://www.ramsau.de/webcam/ramsau-kirche.jpg",
+      "page": "https://www.ramsau.de/de/webcam-malerwinkel.html",
+      "credit": "Ramsau Tourismus (ramsau.de)"
+    },
+    {
+      "name": "Ramsau – Hintersee",
+      "img": "https://www.ramsau.de/webcam/hintersee_p.jpg",
+      "page": "https://www.ramsau.de/de/webcam-luitpoldweg.html",
+      "credit": "Ramsau Tourismus (ramsau.de)"
+    },
     {
       "name": "Jenner Süd",
       "id": "jenner-sued"
@@ -208,13 +246,16 @@
       "id": "funtenseetauern"
     },
     {
-      "name": "Ramsau",
-      "id": "hotel-lindenhof"
+      "name": "Bischofswiesen – Vorderloiplsau",
+      "id": "vorderloiplsau"
     },
     {
       "name": "Hochstaufen / Bad Reichenhall",
       "id": "hochstaufen"
     }
   ],
-  "webcamLicense": "Bilder von foto-webcam.eu, direkt von dort geladen; Rechte bei den jeweiligen Kamerabetreibern"
+  "webcamLicense": "Bilder direkt von foto-webcam.eu und ramsau.de geladen; Rechte bei den jeweiligen Kamerabetreibern",
+  "webcamExclude": [
+    "hotel-lindenhof"
+  ]
 }

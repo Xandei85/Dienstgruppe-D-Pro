@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T05:38:40.526Z",
+ "generated": "2026-12-17T05:48:49.542Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -18,7 +18,7 @@
     "category": "Wirtschaft",
     "ai": true,
     "aiAt": "2026-12-17T00:38:48.722Z",
-    "time": "2026-12-17T05:38:40.526Z",
+    "time": "2026-12-17T05:48:49.542Z",
     "dateOnly": true,
     "sourceCount": 3,
     "singleSource": false,
@@ -98,49 +98,6 @@
     }
    },
    {
-    "id": "034043e86898",
-    "headline": "Kuba begnadigt über 700 Gefangene",
-    "teaser": "Die kubanische Regierung hat nach eigenen Angaben mehr als 700 Häftlinge begnadigt, darunter auch politische Gefangene. Die Quellen berichten von einem Schritt, der zeitlich vor Weihnachten erfolgt.",
-    "paragraphs": [
-     "NPR berichtet, die Begnadigung erfolge inmitten zunehmenden politischen Drucks aus den USA und militärischer Drohungen. BBC News schreibt dagegen, laut Angaben der Regierung in Havanna sollten mehr als 700 Gefangene freikommen, während oppositionelle Medien bislang nur wenige Freilassungen bestätigt hätten.",
-     "Die Quellen widersprechen sich damit bei der Zahl der bereits tatsächlich Freigelassenen: Während NPR von einer erfolgten Begnadigung von über 700 Personen spricht, nennt BBC News lediglich einzelne bisher gemeldete Freilassungen, darunter einige politische Gefangene."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-17T00:38:48.722Z",
-    "time": "2026-12-16T23:35:16.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
     "id": "339bc42150e3",
     "headline": "Trump stoppt Epstein-Akten-Gesetz mit Veto",
     "teaser": "US-Präsident Trump hat ein Gesetz gestoppt, das weitere Akten zum verstorbenen Sexualstraftäter Jeffrey Epstein zur Veröffentlichung verpflichtet hätte, und das kurz vor Fristende.",
@@ -174,6 +131,44 @@
      "title": "Weißes Haus",
      "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fes_Haus",
      "text": "Das Weiße Haus ( englisch White House ) in Washington, D.C. ist Amts- und offizieller Regierungssitz des Präsidenten der Vereinigten Staaten von Amerika. Als Metonym ist es namensgebend für den Mitarbeiterstab des US-Präsidenten, das Executive Office of the President of the United States , ebenfalls meist als „Weißes Haus“ bezeichnet. Mitunter ist auch die ganze US-Regierung gemeint, vergleichbar den Begriffen 10 Downing Street , dem Ballhausplatz oder historisch der Wilhelmstraße ."
+    }
+   },
+   {
+    "id": "034043e86898",
+    "headline": "Kuba begnadigt über 700 Gefangene",
+    "teaser": "Die kubanische Regierung hat nach Angaben von NPR mehr als 700 Häftlinge begnadigt, darunter politische Gefangene.",
+    "paragraphs": [
+     "Der Schritt erfolgt laut NPR in einer Phase wachsenden politischen Drucks aus den USA. Auch militärische Drohungen aus Washington werden in diesem Zusammenhang genannt."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T05:48:49.542Z",
+    "time": "2026-12-16T23:35:16.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
     }
    },
    {
@@ -361,6 +356,42 @@
     }
    },
    {
+    "id": "f89827fc7f82",
+    "headline": "Selenskyj: Trump stellt sich auf Russlands Seite",
+    "teaser": "Der ukrainische Präsident Selenskyj wirft Trump vor, sich bei dem G20-Gipfel in Miami auf die Seite Russlands zu stellen.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-17T05:48:49.542Z",
+    "time": "2026-12-17T05:13:55.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Miami_collage_20110330.jpg/960px-Miami_collage_20110330.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Miami_collage_20110330.jpg",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Averette"
+    },
+    "background": {
+     "title": "Miami",
+     "url": "https://de.wikipedia.org/wiki/Miami",
+     "text": "Miami [ .mw-parser-output .IPA a{text-decoration:none} maɪˈæmɪ ] (City of Miami) ist eine Stadt und der Verwaltungssitz des Miami-Dade County im US-Bundesstaat Florida mit 543.297 Einwohnern (Stand: 2025). Das Stadtgebiet hat eine Größe von 143,1 km². Die Stadt ist Teil der Metropolregion Miami mit etwa 6,1 Millionen Einwohnern. Der Name „Miami“ kommt von dem indianischen Wort Mayaimi („großes Wasser“), mit dem der Lake Mayaimi (heute Lake Okeechobee ) und der dort lebende Indianerstamm Mayaimi bezeichnet wurde. Die Stadt liegt an der Mündung des Miami River in die Biscayne Bay , die ein Teil des Atlantischen Ozeans ist. Nach Jacksonville ist Miami die zweitgrößte Stadt Floridas. Die …"
+    }
+   },
+   {
     "id": "87fc2425a286",
     "headline": "Zinsentscheidung steht auf der Kippe",
     "teaser": "Vor der Entscheidung am Donnerstag ist offen, ob die Zinsen steigen. Laut BBC News erwarten die meisten Analysten eine Erhöhung von 4 auf 4,25 Prozent.",
@@ -511,44 +542,6 @@
     "breaking": false,
     "image": null,
     "background": null
-   },
-   {
-    "id": "26d2552821d8",
-    "headline": "Trump-Regierung lockert Waffenregel in US-Nationalparks",
-    "teaser": "Die Trump-Regierung hat laut BBC eine Änderung beschlossen, die Waffen in Einrichtungen der US-Nationalparks zulässt.",
-    "paragraphs": [
-     "Besucher dürfen allerdings weiterhin keine Schusswaffe benutzen oder abfeuern, solange das nicht ausdrücklich gesetzlich erlaubt ist."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-17T02:20:44.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cx5y113gpl2eo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/People_watching_Beehive_Geyser_erupt_with_Lion_Geyser_in_the_background_%28eee40dc2-32d1-451b-8db2-5546df8fce3c%29.jpg/1280px-People_watching_Beehive_Geyser_erupt_with_Lion_Geyser_in_the_background_%28eee40dc2-32d1-451b-8db2-5546df8fce3c%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:People_watching_Beehive_Geyser_erupt_with_Lion_Geyser_in_the_background_(eee40dc2-32d1-451b-8db2-5546df8fce3c).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "English: Jacob W. Frank"
-    },
-    "background": {
-     "title": "Yellowstone-Nationalpark",
-     "url": "https://de.wikipedia.org/wiki/Yellowstone-Nationalpark",
-     "text": "Der Yellowstone-Nationalpark ist ein Nationalpark in den Vereinigten Staaten . Er wurde am 1. März 1872 gegründet und ist damit der älteste Nationalpark der Welt. Er liegt zum überwiegenden Teil im Bundesstaat Wyoming und ist das Herz des Größeren Yellowstone-Ökosystems . Namensgeber ist der größte Fluss im Park, der Yellowstone River ."
-    }
    }
   ],
   "welt": [
@@ -844,7 +837,7 @@
     "category": "Wirtschaft",
     "ai": true,
     "aiAt": "2026-12-17T05:00:33.844Z",
-    "time": "2026-12-17T05:38:40.526Z",
+    "time": "2026-12-17T05:48:49.542Z",
     "dateOnly": true,
     "sourceCount": 3,
     "singleSource": false,
@@ -1330,7 +1323,7 @@
    "tab": "welt",
    "ok": true,
    "count": 28,
-   "ms": 127,
+   "ms": 231,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1339,7 +1332,7 @@
    "tab": "welt",
    "ok": true,
    "count": 14,
-   "ms": 314,
+   "ms": 197,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1347,8 +1340,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "HTTP 429",
-   "ms": 20001,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18009,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1357,7 +1350,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 368,
+   "ms": 684,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1366,7 +1359,7 @@
    "tab": "welt",
    "ok": true,
    "count": 6,
-   "ms": 911,
+   "ms": 1780,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1375,7 +1368,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 16480,
+   "ms": 7209,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1384,7 +1377,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 6916,
+   "ms": 9848,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1393,7 +1386,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 2,
-   "ms": 1367,
+   "ms": 1903,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1402,7 +1395,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 1537,
+   "ms": 2192,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1411,7 +1404,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1227,
+   "ms": 1903,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1420,7 +1413,7 @@
    "tab": "top",
    "ok": true,
    "count": 35,
-   "ms": 455,
+   "ms": 587,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1429,7 +1422,7 @@
    "tab": "top",
    "ok": true,
    "count": 11,
-   "ms": 656,
+   "ms": 761,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1438,7 +1431,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 682,
+   "ms": 1091,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1481,9 +1474,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 122,
-  "input": 251113,
-  "output": 69222,
-  "usd": 0.06
+  "calls": 124,
+  "input": 254828,
+  "output": 70721,
+  "usd": 0.061
  }
 }

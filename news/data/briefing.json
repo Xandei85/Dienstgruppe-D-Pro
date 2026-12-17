@@ -3,26 +3,74 @@
   "key": "2026-12-17-morgen",
   "slot": "morgen",
   "label": "Morgen-Lagebericht",
-  "generated": "2026-12-17T14:58:07.565Z",
-  "from": "2026-12-17T02:58:07.565Z",
-  "to": "2026-12-17T14:58:07.565Z",
+  "generated": "2026-12-17T15:01:11.305Z",
+  "from": "2026-12-17T03:01:11.305Z",
+  "to": "2026-12-17T15:01:11.305Z",
   "hours": 12,
-  "ai": false,
-  "model": null,
-  "title": "Lage der letzten 12 Stunden",
+  "ai": true,
+  "model": "claude-haiku-5-5",
+  "title": "Lage am Donnerstagnachmittag im Überblick",
   "overall": "erhöht",
-  "intro": "Guten Morgen. Hier ist der Morgen-Lagebericht für die Zeit von 03:58 bis 15:58 Uhr.",
-  "outro": "Das war die Lage. Einen guten Start in den Tag.",
+  "intro": "Guten Tag, willkommen zum Lagebericht für Donnerstag, den 17. Dezember, um 16:01 Uhr. Er umfasst die vergangenen zwölf Stunden und berichtet über ein Schiffsunglück vor Dschibuti, eine Kohlemine in Indien, die Absetzung der philippinischen Vizepräsidentin und ein neues Handelsabkommen zwischen Indien und der EU.",
+  "outro": "Das war die Lage am Donnerstagnachmittag. Wir melden uns mit dem nächsten Lagebericht zurück.",
   "segments": [
    {
-    "region": "Wirtschaft",
-    "place": "",
-    "lat": null,
-    "lon": null,
-    "zoom": 1,
-    "headline": "Indien und EU unterzeichnen Freihandelsabkommen in Brüssel",
-    "facts": [],
-    "narration": "Indien und die Europäische Union haben in Brüssel ein Freihandelsabkommen unterzeichnet. Es folgt auf fast zwei Jahrzehnte Verhandlungen.",
+    "region": "Ostafrika",
+    "place": "Dschibuti",
+    "lat": 11.59,
+    "lon": 43.15,
+    "zoom": 3,
+    "headline": "Tanker vor Dschibuti in Brand, Seeleute vermisst",
+    "facts": [
+     "Tanker Lilac nach Angaben der Behörden in Brand",
+     "Sieben Besatzungsmitglieder laut einer Quelle vermisst",
+     "Küstenwache koordiniert die Suche"
+    ],
+    "narration": "Vor der Küste Dschibutis ist ein Tanker in Brand geraten. Nach Angaben der Behörden gelten sieben Besatzungsmitglieder als vermisst, eine andere Quelle nennt vier. Die Ursache des Feuers ist noch unbekannt, die Küstenwache koordiniert die Rettungsarbeiten.",
+    "level": "hoch",
+    "time": "2026-12-17T14:42:20.000Z",
+    "tab": "welt",
+    "storyId": "d79d19ddc316",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Djibouti_relief_location_map.jpg/960px-Djibouti_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Djibouti_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
+    },
+    "sourceCount": 3,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/5xvref?update=5252276"
+     },
+     {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
+     }
+    ]
+   },
+   {
+    "region": "Asien",
+    "place": "Chinakuri-Kohlemine, Asansol",
+    "lat": 23.68,
+    "lon": 86.98,
+    "zoom": 4,
+    "headline": "Kohlemine in Indien: Zahl der Toten steigt auf 33",
+    "facts": [
+     "Explosion am Sonntag in der Chinakuri-Mine",
+     "15 weitere Leichen gefunden",
+     "Zahl der Toten laut Wikipedia 33"
+    ],
+    "narration": "Weiter nach Indien. In der Chinakuri-Kohlemine im Bundesstaat West Bengal steigt die Zahl der Todesopfer nach einer Explosion am Sonntag auf 33. Rettungskräfte haben weitere 15 Leichen gefunden.",
     "level": "hoch",
     "time": "2026-12-17T06:22:05.000Z",
     "tab": "welt",
@@ -34,7 +82,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
      "author": "Ank Kumar"
     },
-    "sourceCount": 2,
+    "sourceCount": 3,
     "sources": [
      {
       "name": "BBC News",
@@ -47,18 +95,30 @@
      {
       "name": "AFP via France 24",
       "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
+      "name": "AFP",
+      "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
      }
     ]
    },
    {
-    "region": "Politik",
-    "place": "",
-    "lat": null,
-    "lon": null,
-    "zoom": 1,
-    "headline": "Vizepräsidentin Sara Duterte abgesetzt",
-    "facts": [],
-    "narration": "Auf den Philippinen ist Vizepräsidentin Sara Duterte am Donnerstag laut mehreren Berichten ihres Amtes enthoben und dauerhaft von öffentlichen Ämtern ausgeschlossen worden. Die Entscheidung fiel im Amtsenthebungsverfahren vor dem Senat.",
+    "region": "Asien",
+    "place": "Manila",
+    "lat": 14.6,
+    "lon": 120.98,
+    "zoom": 4,
+    "headline": "Sara Duterte als Vizepräsidentin abgesetzt",
+    "facts": [
+     "Senat verurteilte Duterte im Amtsenthebungsverfahren",
+     "Dauerhaftes Verbot für öffentliche Ämter",
+     "Gründe in den Quellen unterschiedlich"
+    ],
+    "narration": "Auf den Philippinen wurde Vizepräsidentin Sara Duterte vom Senat im Amtsenthebungsverfahren ihres Amtes enthoben. Sie darf laut Urteil dauerhaft kein öffentliches Amt mehr bekleiden. Die Quellen nennen unterschiedliche Gründe für den Schuldspruch.",
     "level": "hoch",
     "time": "2026-12-17T12:42:13.000Z",
     "tab": "top",
@@ -95,78 +155,58 @@
     ]
    },
    {
-    "region": "Politik",
-    "place": "",
-    "lat": null,
-    "lon": null,
-    "zoom": 1,
-    "headline": "Tiktok soll 1,9 Milliarden Euro zahlen",
-    "facts": [],
-    "narration": "Die EU-Kommission hat Tiktok mit einer Strafe von 1,9 Milliarden Euro belegt und verlangt, suchtfördernde Funktionen abzustellen. Das Unternehmen widerspricht der Entscheidung und will Berufung einlegen.",
-    "level": "hoch",
-    "time": "2026-12-17T14:35:00.000Z",
-    "tab": "top",
-    "storyId": "e1d99e454c06",
+    "region": "Europa",
+    "place": "Brüssel",
+    "lat": 50.85,
+    "lon": 4.35,
+    "zoom": 4,
+    "headline": "Indien und EU unterzeichnen Freihandelsabkommen",
+    "facts": [
+     "Abkommen nach fast zwei Jahrzehnten Verhandlungen",
+     "Unterzeichnung in Brüssel",
+     "Datum laut Quellen nicht eindeutig"
+    ],
+    "narration": "Auch in Europa gibt es eine wichtige Nachricht aus Brüssel. Indien und die Europäische Union haben dort ein Freihandelsabkommen unterzeichnet. Es folgt auf fast zwei Jahrzehnte Verhandlungen und soll Märkte öffnen.",
+    "level": "mittel",
+    "time": "2026-12-17T06:22:05.000Z",
+    "tab": "welt",
+    "storyId": "93b6d584509b",
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:(Ursula_von_der_Leyen)_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_(cropped).jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "European Parliament from EU"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg/500px-Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Ank Kumar"
     },
     "sourceCount": 2,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Unglück",
-    "place": "",
-    "lat": null,
-    "lon": null,
-    "zoom": 1,
-    "headline": "Kohlemine in Indien: Zahl der Toten steigt auf 33",
-    "facts": [],
-    "narration": "In der Chinakuri-Kohlemine in Asansol im indischen Bundesstaat West Bengal haben Rettungskräfte weitere 15 Leichen gefunden. Laut Wikipedia steigt die Zahl der Toten nach der Explosion am Sonntag damit auf 33.",
-    "level": "hoch",
-    "time": "2026-12-17T12:00:00.000Z",
-    "tab": "top",
-    "storyId": "63dff40a9dd7",
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "author": "Swarnadip"
-    },
-    "sourceCount": 1,
-    "sources": [
+      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+     },
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261216-eu-india-formally-sign-mother-of-all-trade-deals"
      }
     ]
    },
    {
-    "region": "Politik",
-    "place": "",
-    "lat": null,
-    "lon": null,
-    "zoom": 1,
+    "region": "Europa",
+    "place": "Brüssel",
+    "lat": 50.85,
+    "lon": 4.35,
+    "zoom": 4,
     "headline": "EU beschließt 22. Sanktionspaket gegen Russland",
-    "facts": [],
-    "narration": "Die EU-Mitgliedstaaten haben das 22. Sanktionspaket gegen Russland angenommen, wie die Europäische Kommission am 17. Dezember 2026 mitteilte.",
+    "facts": [
+     "Mitgliedstaaten nehmen Sanktionspaket an",
+     "Maßnahmen im Energiebereich enthalten",
+     "Auch Häfen und Flughäfen in Russland gelistet"
+    ],
+    "narration": "Die Mitgliedstaaten der Europäischen Union haben das 22. Sanktionspaket gegen Russland angenommen. Laut Europäischer Kommission enthält es Maßnahmen im Energiebereich. Ziel ist es, die Fähigkeit einzuschränken, die Kriegswirtschaft aufrechtzuerhalten.",
     "level": "mittel",
     "time": "2026-12-17T08:34:49.000Z",
     "tab": "welt",
@@ -187,38 +227,70 @@
     ]
    },
    {
-    "region": "Politik",
-    "place": "",
-    "lat": null,
-    "lon": null,
-    "zoom": 1,
-    "headline": "Trump stoppt Epstein-Gesetz mit Veto",
-    "facts": [],
-    "narration": "US-Präsident Donald Trump hat ein Gesetz zur Veröffentlichung weiterer Epstein-Akten per Veto gestoppt. Laut BBC kam das Veto 20 Minuten, bevor das Gesetz in Kraft treten sollte, per Brief des Präsidenten.",
+    "region": "Europa",
+    "place": "Brüssel",
+    "lat": 50.85,
+    "lon": 4.35,
+    "zoom": 4,
+    "headline": "TikTok soll 1,9 Milliarden Euro Strafe zahlen",
+    "facts": [
+     "Strafe von 1,9 Milliarden Euro verhängt",
+     "Suchtfördernde Funktionen sollen abgestellt werden",
+     "TikTok kündigt Berufung an"
+    ],
+    "narration": "Ebenfalls in Europa wurde die Videoplattform TikTok zu einer Geldstrafe von 1,9 Milliarden Euro verurteilt. Zudem soll das Unternehmen suchtfördernde Funktionen abschalten. TikTok widerspricht der Entscheidung und kündigt an, Berufung einzulegen.",
     "level": "mittel",
-    "time": "2026-12-17T12:13:24.000Z",
-    "tab": "top",
-    "storyId": "b6f531459bef",
+    "time": "2026-12-17T14:03:48.000Z",
+    "tab": "welt",
+    "storyId": "6b609841588b",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "(top)Cezary p(bottom)MattWade"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:(Ursula_von_der_Leyen)_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_(cropped).jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "European Parliament from EU"
     },
-    "sourceCount": 3,
+    "sourceCount": 2,
     "sources": [
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
-     },
-     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769?maca=de-rss-de-top-1016-xml-mrss"
+      "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ]
+   },
+   {
+    "region": "Heimat",
+    "place": "Berchtesgaden und Ramsau",
+    "lat": 47.63,
+    "lon": 13,
+    "zoom": 4,
+    "headline": "Sturmwarnung für Berchtesgaden und Ramsau",
+    "facts": [
+     "Starke Böen aus Süden angekündigt",
+     "Oberhalb 1500 Meter Sturmböen bis Bft 9",
+     "Herabfallende Äste möglich"
+    ],
+    "narration": "Aus dem Berchtesgadener Land warnt der Deutsche Wetterdienst vor starken Böen für Berchtesgaden und Ramsau. Laut aktualisierter Warnung sind oberhalb von 1500 Metern Sturmböen mit 70 bis 85 Kilometern pro Stunde zu erwarten. Der Wetterdienst rät, lose Gegenstände zu sichern und im Freien auf herabfallende Äste zu achten.",
+    "level": "mittel",
+    "time": "2026-12-18T08:00:00.000Z",
+    "tab": "bgl",
+    "storyId": "490858df4a85",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
     ]
    }
@@ -228,42 +300,46 @@
    "at": "2026-12-17T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-17-morgen-mxroox8t.mp3",
-   "duration": 78.34,
+   "src": "data/audio/2026-12-17-morgen-mxrosv0p.mp3",
+   "duration": 122.276,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 7.1
+     "end": 16.84
     },
     {
-     "start": 7.8,
-     "end": 14.97
+     "start": 17.54,
+     "end": 30.25
     },
     {
-     "start": 15.67,
-     "end": 27.29
+     "start": 30.95,
+     "end": 42.37
     },
     {
-     "start": 27.99,
-     "end": 38.58
+     "start": 43.07,
+     "end": 55.86
     },
     {
-     "start": 39.28,
-     "end": 51.19
+     "start": 56.56,
+     "end": 67.85
     },
     {
-     "start": 51.89,
-     "end": 62.37
+     "start": 68.55,
+     "end": 82.72
     },
     {
-     "start": 63.07,
-     "end": 74.27
+     "start": 83.42,
+     "end": 96.94
     },
     {
-     "start": 74.97,
-     "end": 77.64
+     "start": 97.64,
+     "end": 116.73
+    },
+    {
+     "start": 117.43,
+     "end": 121.58
     }
    ]
   }
@@ -271,16 +347,16 @@
  "archive": [],
  "usage": {
   "2026-12": {
-   "calls": 2,
-   "input": 17663,
-   "output": 7811
+   "calls": 3,
+   "input": 28293,
+   "output": 11109
   }
  },
- "generated": "2026-12-17T14:58:07.565Z",
+ "generated": "2026-12-17T15:01:11.305Z",
  "costThisMonth": {
-  "calls": 2,
-  "input": 17663,
-  "output": 7811,
-  "usd": 0.006
+  "calls": 3,
+  "input": 28293,
+  "output": 11109,
+  "usd": 0.008
  }
 }

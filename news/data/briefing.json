@@ -1,246 +1,210 @@
 {
  "current": {
-  "key": "2026-12-18-morgen",
-  "slot": "morgen",
-  "label": "Morgen-Lagebericht",
-  "generated": "2026-12-18T07:54:43.123Z",
-  "from": "2026-12-17T19:54:43.123Z",
-  "to": "2026-12-18T07:54:43.123Z",
+  "key": "2026-12-18-abend",
+  "slot": "abend",
+  "label": "Abend-Lagebericht",
+  "generated": "2026-12-18T23:09:05.588Z",
+  "from": "2026-12-18T11:09:05.588Z",
+  "to": "2026-12-18T23:09:05.588Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Freitagmorgen im Überblick",
+  "title": "Lage am Abend: Unglücke und Urteile",
   "overall": "angespannt",
-  "intro": "Guten Morgen, willkommen zum Lagebericht für Freitag, den 18. Dezember, 08:54 Uhr. Wir blicken auf die letzten zwölf Stunden und sprechen über Politik in den USA und auf den Philippinen, über Sicherheit, Technologie und Wirtschaft sowie über eine Wetterwarnung aus dem Berchtesgadener Land.",
-  "outro": "Das war die Lage am Freitagmorgen. Wir melden uns mit dem nächsten Bericht zurück.",
+  "intro": "Guten Abend. Hier ist der Lagebericht für Samstag, den 19. Dezember, für den Zeitraum von 12:09 bis 00:09 Uhr. Im Mittelpunkt stehen ein Grubenunglück in Indien, ein Bootsunglück vor Lampedusa, ein Angriff auf eine Brücke zur Krim und ein Urteil in den USA.",
+  "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
   "segments": [
    {
-    "region": "Ostasien",
-    "place": "Manila, Philippinen",
-    "lat": 14.6,
-    "lon": 120.98,
-    "zoom": 2,
-    "headline": "Philippinen: Duterte als Vizepräsidentin abgesetzt",
-    "facts": [
-     "Senat verurteilt Sara Duterte im Amtsenthebungsverfahren",
-     "15 Stimmen dafür, vier dagegen, ein Enthalt",
-     "Dauerhafter Ausschluss von öffentlichen Ämtern"
-    ],
-    "narration": "Den Auftakt macht Ostasien. Auf den Philippinen hat der Senat die Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren verurteilt und damit aus ihrem Amt entfernt. Nach Angaben von Wikipedia stimmten 15 Senatoren für eine Verurteilung, vier dagegen, ein Senator enthielt sich. Duterte erklärte laut BBC, das Urteil zu akzeptieren. Laut BBC schließt es auch eine Kandidatur für die Präsidentschaftswahl 2028 aus.",
-    "level": "hoch",
-    "time": "2026-12-18T07:05:36.000Z",
-    "tab": "welt",
-    "storyId": "c11d161d83d4",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Carport"
-    },
-    "sourceCount": 3,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     },
-     {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
-     },
-     {
-      "name": "Rappler",
-      "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
-     }
-    ]
-   },
-   {
-    "region": "Nordamerika",
-    "place": "Washington, USA",
-    "lat": 38.91,
-    "lon": -77.04,
+    "region": "Südasien",
+    "place": "Kulti bei Asansol, Indien",
+    "lat": 23.68,
+    "lon": 86.98,
     "zoom": 4,
-    "headline": "Kongress überstimmt Trump-Veto zu Epstein-Akten",
+    "headline": "Kohlemine in Indien: Zahl der Toten steigt auf 42",
     "facts": [
-     "Kongress überstimmt Veto gegen Epstein-Akten-Gesetz",
-     "Trump erklärt, er habe nichts zu verbergen",
-     "Laut Wikipedia seltene Zurückweisung des Präsidenten"
+     "42 Tote laut Berichten",
+     "Explosion in einer Kohlemine bei Asansol",
+     "Rettungskräfte fanden weitere Leichen"
     ],
-    "narration": "Weiter in die Vereinigten Staaten. Der Kongress hat ein Veto von Präsident Donald Trump gegen das Gesetz zu den Epstein-Akten überstimmt. Danach erklärte Trump, er habe nichts zu verbergen. Trump hatte sein Veto mit dem Schutz der Privatsphäre von Opfern begründet. Nach Angaben von Wikipedia gilt die Überstimmung als seltene Zurückweisung eines Präsidenten.",
+    "narration": "Im indischen Bundesstaat West Bengal ist die Zahl der Toten nach einer Explosion in einer Kohlemine bei Asansol laut Berichten auf 42 gestiegen. Rettungskräfte haben im Bergwerk weitere Leichen gefunden. Die Angaben stammen von Al Jazeera und aus Wikipedia.",
     "level": "hoch",
-    "time": "2026-12-18T05:44:39.000Z",
+    "time": "2026-12-18T12:00:00.000Z",
     "tab": "welt",
-    "storyId": "8e28f09e64fd",
+    "storyId": "ff6dda013bf9",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Swarnadip"
     },
-    "sourceCount": 3,
+    "sourceCount": 1,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
-     },
-     {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
      },
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
      }
     ]
    },
    {
-    "region": "Weltweit",
-    "place": "Internationale Kryptobörsen",
-    "lat": 1.35,
-    "lon": 103.82,
-    "zoom": 1,
-    "headline": "Krypto-Diebstähle erreichen neuen Rekord",
+    "region": "Europa",
+    "place": "Lampedusa, Italien",
+    "lat": 35.5,
+    "lon": 12.61,
+    "zoom": 4,
+    "headline": "Boot prallt auf Felsen: Mindestens 15 Migranten tot",
     "facts": [
-     "Diebstähle über 9 Milliarden Dollar",
-     "Großteil im Zusammenhang mit Binance-Raub",
-     "Raub an Binance: 6,3 Milliarden Dollar"
+     "Mindestens 15 Tote, darunter sieben Kinder",
+     "49 Menschen aus Afrika an Bord",
+     "32 Menschen gerettet"
     ],
-    "narration": "Auch in der Wirtschaft gibt es einen Rekord. Laut Forschern haben Kryptodiebstähle die Marke von 9 Milliarden Dollar überschritten. Ein großer Teil davon steht laut BBC News im Zusammenhang mit einem beispiellosen Raub von 6,3 Milliarden Dollar an der Börse Binance.",
+    "narration": "Vor der italienischen Insel Lampedusa sind nach dem Aufprall eines Schlauchboots an Felsen mindestens 15 Migranten ums Leben gekommen, darunter sieben Kinder. Laut Wikipedia unter Berufung auf Reuters waren 49 Menschen aus Afrika an Bord, die von Libyen aus aufgebrochen waren. Nach Angaben der BBC wurden 32 Menschen gerettet, bei den Vermissten gibt es unterschiedliche Angaben.",
+    "level": "hoch",
+    "time": "2026-12-18T16:24:32.000Z",
+    "tab": "welt",
+    "storyId": "69ec6db80304",
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lampedusa_island.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lampedusa_island.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Luca Siragusa"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
+     }
+    ]
+   },
+   {
+    "region": "Osteuropa",
+    "place": "Kertsch, Brücke zur Krim",
+    "lat": 45.36,
+    "lon": 36.55,
+    "zoom": 4,
+    "headline": "Brücke zur Krim laut Russland angegriffen",
+    "facts": [
+     "Angriff laut russischen Angaben",
+     "Zugverkehr vorübergehend eingestellt",
+     "Meldung bislang von der BBC belegt"
+    ],
+    "narration": "Nach russischen Angaben hat die Ukraine eine Brücke zur Krim angegriffen. Der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt. Die Meldung stammt bislang von der BBC.",
     "level": "mittel",
-    "time": "2026-12-18T02:13:28.000Z",
+    "time": "2026-12-18T21:45:15.000Z",
+    "tab": "welt",
+    "storyId": "2aef6363fdf1",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "Росавтодор"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "Berlin, Breitscheidplatz",
+    "lat": 52.51,
+    "lon": 13.38,
+    "zoom": 4,
+    "headline": "Zehn Jahre nach dem Berliner Weihnachtsmarkt-Anschlag",
+    "facts": [
+     "13 Tote, 67 Verletzte",
+     "Gestohlener Lastwagen als Tatwaffe",
+     "Als Täter wird ein Islamist genannt"
+    ],
+    "narration": "Vor zehn Jahren wurde der Weihnachtsmarkt auf dem Berliner Breitscheidplatz Ort eines Anschlags. Dabei kamen 13 Menschen ums Leben, 67 wurden verletzt. Als Tatwaffe diente ein gestohlener Lastwagen, als Täter wird ein Islamist genannt. Laut Deutscher Welle sind die Folgen bis heute spürbar.",
+    "level": "mittel",
+    "time": "2026-12-18T20:51:00.000Z",
     "tab": "top",
-    "storyId": "f4b13c7d3406",
-    "image": null,
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Australien",
-    "place": "Bondi, Sydney",
-    "lat": -33.89,
-    "lon": 151.28,
-    "zoom": 4,
-    "headline": "Untersuchung: Anti-Terror-Mittel hätten nicht geholfen",
-    "facts": [
-     "Kommission zum Antisemitismus veröffentlicht Ergebnis",
-     "Anschlag im Dezember des Vorjahres",
-     "Zwei Bewaffnete töteten 15 Menschen"
-    ],
-    "narration": "Nach Australien. Eine Untersuchungskommission zum Antisemitismus kommt laut BBC News zu dem Ergebnis, dass zusätzliche Mittel zur Terrorabwehr den Anschlag von Bondi nicht hätten verhindern können. Bei dem Angriff im Dezember des Vorjahres hatten zwei Bewaffnete 15 Menschen bei einem jüdischen Fest getötet.",
-    "level": "hoch",
-    "time": "2026-12-18T05:18:13.000Z",
-    "tab": "welt",
-    "storyId": "82fe214085c1",
+    "storyId": "65fbc108aa97",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bondi_beach.jpg/1280px-Bondi_beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Bondi_beach.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Hullie at Dutch Wikipedia"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Charlottenburg_Blick_zum_Bikini-Haus.jpg/1280px-Charlottenburg_Blick_zum_Bikini-Haus.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Charlottenburg_Blick_zum_Bikini-Haus.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Fridolin freudenfett"
     },
     "sourceCount": 1,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Afrika",
-    "place": "Nigeria",
-    "lat": 9.08,
-    "lon": 8.68,
-    "zoom": 2,
-    "headline": "Überlebende schildern Gewalt bei Angriffen",
-    "facts": [
-     "Gemeinde-Angriffe in Nigeria",
-     "Konflikt um Land und Weiderechte",
-     "Schilderungen laut BBC News"
-    ],
-    "narration": "In Afrika berichten Überlebende laut BBC News von den Schrecken der jüngsten Angriffe zwischen Dorfgemeinschaften in Nigeria. Die Angriffe reihen sich in einen lange schwelenden Konflikt um Land, Weiderechte, Landwirtschaft und Viehdiebstahl ein.",
-    "level": "mittel",
-    "time": "2026-12-18T00:17:57.000Z",
-    "tab": "welt",
-    "storyId": "b0c854322180",
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    },
    {
     "region": "Nordamerika",
-    "place": "New York, USA",
-    "lat": 40.71,
-    "lon": -74.01,
-    "zoom": 4,
-    "headline": "Freilassung nach tödlichem U-Bahn-Angriff",
+    "place": "USA",
+    "lat": 39.8,
+    "lon": -98.6,
+    "zoom": 2,
+    "headline": "Mangione zu mehr als 35 Jahren Haft verurteilt",
     "facts": [
-     "Gericht ordnet Freilassung einer 15-Jährigen an",
-     "Drei Jugendliche werden beschuldigt",
-     "Chinesischer Koch starb nach Angriff"
+     "Über 35 Jahre Bundesgefängnis",
+     "Mord an Brian Thompson im Jahr 2024",
+     "Entschuldigung laut BBC News"
     ],
-    "narration": "Aus New York berichtet die BBC News über den tödlichen Angriff in einer U-Bahn. Ein Gericht hat die Freilassung eines 15-jährigen Mädchens angeordnet, das zu drei Jugendlichen gehört, denen die Tat zur Last gelegt wird. Ein chinesischer Koch war bei dem Angriff so schwer geschlagen worden, dass er starb.",
+    "narration": "In den USA ist Luigi Mangione zu mehr als 35 Jahren Bundesgefängnis verurteilt worden. Das Urteil betrifft den Mord an Brian Thompson, dem Chef von UnitedHealthcare, im Jahr 2024. Laut BBC News entschuldigte sich Mangione ausführlich, während Angehörige ihr Leid schilderten. Weitere Anklagen des Bundesstaats New York bleiben bestehen.",
     "level": "mittel",
-    "time": "2026-12-18T01:30:09.000Z",
+    "time": "2026-12-18T22:41:40.000Z",
     "tab": "welt",
-    "storyId": "9c5693906476",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/NYC_Montage_2014_4_-_Jleon.jpg/960px-NYC_Montage_2014_4_-_Jleon.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:NYC_Montage_2014_4_-_Jleon.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Jleon"
-    },
-    "sourceCount": 1,
+    "storyId": "121f9571a673",
+    "image": null,
+    "sourceCount": 2,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
      }
     ]
    },
    {
     "region": "Heimat",
-    "place": "Berchtesgaden",
+    "place": "Berchtesgaden, Bad Reichenhall, …",
     "lat": 47.63,
     "lon": 13,
-    "zoom": 4,
-    "headline": "Windböen und vereinzelt Glätte im Berchtesgadener Land",
+    "zoom": 3,
+    "headline": "Wetterwarnungen im Berchtesgadener Land",
     "facts": [
-     "Windböen bis 60 km/h in Föhntälern",
-     "Warnung bis Samstag, 00:00 Uhr",
-     "Glätte bis 10:00 Uhr in mehreren Orten"
+     "Glätte durch leichten Frost bis minus 2 Grad",
+     "Sturmböen bis 100 Kilometer pro Stunde",
+     "Warnung vor herabstürzenden Ästen"
     ],
-    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden und Ramsau vor Windböen aus südlicher Richtung mit bis zu 60 km/h. Zusätzlich besteht laut einer weiteren Warnung vereinzelt Glättegefahr in Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau bis 10:00 Uhr. Autofahrer und Fußgänger sollten ihr Verhalten entsprechend anpassen.",
+    "narration": "Aus dem Berchtesgadener Land warnt der Deutsche Wetterdienst für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau vor leichtem Frost und vereinzelter Glätte. Oberhalb von 1500 Metern sind Sturmböen bis 85 Kilometer pro Stunde zu erwarten, in exponierten Lagen bis 100 Kilometer pro Stunde. Vor herabstürzenden Ästen wird gewarnt, die Sturmwarnung gilt bis zum 20. Dezember, 15:00 Uhr.",
     "level": "mittel",
-    "time": "2026-12-18T08:00:00.000Z",
+    "time": "2026-12-18T17:00:00.000Z",
     "tab": "bgl",
-    "storyId": "40a686dd8b30",
+    "storyId": "db019ab9165f",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
@@ -258,55 +222,358 @@
    }
   ],
   "next": {
-   "label": "Abend-Lagebericht",
-   "at": "2026-12-18T20:00:00.000Z"
+   "label": "Morgen-Lagebericht",
+   "at": "2026-12-19T04:30:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-18-morgen-mxsp09pv.mp3",
-   "duration": 142.462,
+   "src": "data/audio/2026-12-18-abend-mxtlo5v8.mp3",
+   "duration": 126.684,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 15.93
+     "end": 15.81
     },
     {
-     "start": 16.63,
-     "end": 40.47
+     "start": 16.51,
+     "end": 30.18
     },
     {
-     "start": 41.17,
-     "end": 59.34
+     "start": 30.88,
+     "end": 51.54
     },
     {
-     "start": 60.04,
-     "end": 73.66
+     "start": 52.24,
+     "end": 61.53
     },
     {
-     "start": 74.36,
-     "end": 89.19
+     "start": 62.23,
+     "end": 77.4
     },
     {
-     "start": 89.89,
-     "end": 101.87
+     "start": 78.1,
+     "end": 98.34
     },
     {
-     "start": 102.57,
-     "end": 117.14
+     "start": 99.04,
+     "end": 122.39
     },
     {
-     "start": 117.84,
-     "end": 137.33
-    },
-    {
-     "start": 138.03,
-     "end": 141.76
+     "start": 123.09,
+     "end": 125.98
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-18-morgen",
+   "slot": "morgen",
+   "label": "Morgen-Lagebericht",
+   "generated": "2026-12-18T07:54:43.123Z",
+   "from": "2026-12-17T19:54:43.123Z",
+   "to": "2026-12-18T07:54:43.123Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Freitagmorgen im Überblick",
+   "overall": "angespannt",
+   "intro": "Guten Morgen, willkommen zum Lagebericht für Freitag, den 18. Dezember, 08:54 Uhr. Wir blicken auf die letzten zwölf Stunden und sprechen über Politik in den USA und auf den Philippinen, über Sicherheit, Technologie und Wirtschaft sowie über eine Wetterwarnung aus dem Berchtesgadener Land.",
+   "outro": "Das war die Lage am Freitagmorgen. Wir melden uns mit dem nächsten Bericht zurück.",
+   "segments": [
+    {
+     "region": "Ostasien",
+     "place": "Manila, Philippinen",
+     "lat": 14.6,
+     "lon": 120.98,
+     "zoom": 2,
+     "headline": "Philippinen: Duterte als Vizepräsidentin abgesetzt",
+     "facts": [
+      "Senat verurteilt Sara Duterte im Amtsenthebungsverfahren",
+      "15 Stimmen dafür, vier dagegen, ein Enthalt",
+      "Dauerhafter Ausschluss von öffentlichen Ämtern"
+     ],
+     "narration": "Den Auftakt macht Ostasien. Auf den Philippinen hat der Senat die Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren verurteilt und damit aus ihrem Amt entfernt. Nach Angaben von Wikipedia stimmten 15 Senatoren für eine Verurteilung, vier dagegen, ein Senator enthielt sich. Duterte erklärte laut BBC, das Urteil zu akzeptieren. Laut BBC schließt es auch eine Kandidatur für die Präsidentschaftswahl 2028 aus.",
+     "level": "hoch",
+     "time": "2026-12-18T07:05:36.000Z",
+     "tab": "welt",
+     "storyId": "c11d161d83d4",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Carport"
+     },
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+      },
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+      },
+      {
+       "name": "Rappler",
+       "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+      }
+     ]
+    },
+    {
+     "region": "Nordamerika",
+     "place": "Washington, USA",
+     "lat": 38.91,
+     "lon": -77.04,
+     "zoom": 4,
+     "headline": "Kongress überstimmt Trump-Veto zu Epstein-Akten",
+     "facts": [
+      "Kongress überstimmt Veto gegen Epstein-Akten-Gesetz",
+      "Trump erklärt, er habe nichts zu verbergen",
+      "Laut Wikipedia seltene Zurückweisung des Präsidenten"
+     ],
+     "narration": "Weiter in die Vereinigten Staaten. Der Kongress hat ein Veto von Präsident Donald Trump gegen das Gesetz zu den Epstein-Akten überstimmt. Danach erklärte Trump, er habe nichts zu verbergen. Trump hatte sein Veto mit dem Schutz der Privatsphäre von Opfern begründet. Nach Angaben von Wikipedia gilt die Überstimmung als seltene Zurückweisung eines Präsidenten.",
+     "level": "hoch",
+     "time": "2026-12-18T05:44:39.000Z",
+     "tab": "welt",
+     "storyId": "8e28f09e64fd",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+     },
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Weltweit",
+     "place": "Internationale Kryptobörsen",
+     "lat": 1.35,
+     "lon": 103.82,
+     "zoom": 1,
+     "headline": "Krypto-Diebstähle erreichen neuen Rekord",
+     "facts": [
+      "Diebstähle über 9 Milliarden Dollar",
+      "Großteil im Zusammenhang mit Binance-Raub",
+      "Raub an Binance: 6,3 Milliarden Dollar"
+     ],
+     "narration": "Auch in der Wirtschaft gibt es einen Rekord. Laut Forschern haben Kryptodiebstähle die Marke von 9 Milliarden Dollar überschritten. Ein großer Teil davon steht laut BBC News im Zusammenhang mit einem beispiellosen Raub von 6,3 Milliarden Dollar an der Börse Binance.",
+     "level": "mittel",
+     "time": "2026-12-18T02:13:28.000Z",
+     "tab": "top",
+     "storyId": "f4b13c7d3406",
+     "image": null,
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Australien",
+     "place": "Bondi, Sydney",
+     "lat": -33.89,
+     "lon": 151.28,
+     "zoom": 4,
+     "headline": "Untersuchung: Anti-Terror-Mittel hätten nicht geholfen",
+     "facts": [
+      "Kommission zum Antisemitismus veröffentlicht Ergebnis",
+      "Anschlag im Dezember des Vorjahres",
+      "Zwei Bewaffnete töteten 15 Menschen"
+     ],
+     "narration": "Nach Australien. Eine Untersuchungskommission zum Antisemitismus kommt laut BBC News zu dem Ergebnis, dass zusätzliche Mittel zur Terrorabwehr den Anschlag von Bondi nicht hätten verhindern können. Bei dem Angriff im Dezember des Vorjahres hatten zwei Bewaffnete 15 Menschen bei einem jüdischen Fest getötet.",
+     "level": "hoch",
+     "time": "2026-12-18T05:18:13.000Z",
+     "tab": "welt",
+     "storyId": "82fe214085c1",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bondi_beach.jpg/1280px-Bondi_beach.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bondi_beach.jpg",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "author": "Hullie at Dutch Wikipedia"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Afrika",
+     "place": "Nigeria",
+     "lat": 9.08,
+     "lon": 8.68,
+     "zoom": 2,
+     "headline": "Überlebende schildern Gewalt bei Angriffen",
+     "facts": [
+      "Gemeinde-Angriffe in Nigeria",
+      "Konflikt um Land und Weiderechte",
+      "Schilderungen laut BBC News"
+     ],
+     "narration": "In Afrika berichten Überlebende laut BBC News von den Schrecken der jüngsten Angriffe zwischen Dorfgemeinschaften in Nigeria. Die Angriffe reihen sich in einen lange schwelenden Konflikt um Land, Weiderechte, Landwirtschaft und Viehdiebstahl ein.",
+     "level": "mittel",
+     "time": "2026-12-18T00:17:57.000Z",
+     "tab": "welt",
+     "storyId": "b0c854322180",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Uwe Dedering"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Nordamerika",
+     "place": "New York, USA",
+     "lat": 40.71,
+     "lon": -74.01,
+     "zoom": 4,
+     "headline": "Freilassung nach tödlichem U-Bahn-Angriff",
+     "facts": [
+      "Gericht ordnet Freilassung einer 15-Jährigen an",
+      "Drei Jugendliche werden beschuldigt",
+      "Chinesischer Koch starb nach Angriff"
+     ],
+     "narration": "Aus New York berichtet die BBC News über den tödlichen Angriff in einer U-Bahn. Ein Gericht hat die Freilassung eines 15-jährigen Mädchens angeordnet, das zu drei Jugendlichen gehört, denen die Tat zur Last gelegt wird. Ein chinesischer Koch war bei dem Angriff so schwer geschlagen worden, dass er starb.",
+     "level": "mittel",
+     "time": "2026-12-18T01:30:09.000Z",
+     "tab": "welt",
+     "storyId": "9c5693906476",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/NYC_Montage_2014_4_-_Jleon.jpg/960px-NYC_Montage_2014_4_-_Jleon.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:NYC_Montage_2014_4_-_Jleon.jpg",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "author": "Jleon"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgaden",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 4,
+     "headline": "Windböen und vereinzelt Glätte im Berchtesgadener Land",
+     "facts": [
+      "Windböen bis 60 km/h in Föhntälern",
+      "Warnung bis Samstag, 00:00 Uhr",
+      "Glätte bis 10:00 Uhr in mehreren Orten"
+     ],
+     "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden und Ramsau vor Windböen aus südlicher Richtung mit bis zu 60 km/h. Zusätzlich besteht laut einer weiteren Warnung vereinzelt Glättegefahr in Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau bis 10:00 Uhr. Autofahrer und Fußgänger sollten ihr Verhalten entsprechend anpassen.",
+     "level": "mittel",
+     "time": "2026-12-18T08:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "40a686dd8b30",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Abend-Lagebericht",
+    "at": "2026-12-18T20:00:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-18-morgen-mxsp09pv.mp3",
+    "duration": 142.462,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 15.93
+     },
+     {
+      "start": 16.63,
+      "end": 40.47
+     },
+     {
+      "start": 41.17,
+      "end": 59.34
+     },
+     {
+      "start": 60.04,
+      "end": 73.66
+     },
+     {
+      "start": 74.36,
+      "end": 89.19
+     },
+     {
+      "start": 89.89,
+      "end": 101.87
+     },
+     {
+      "start": 102.57,
+      "end": 117.14
+     },
+     {
+      "start": 117.84,
+      "end": 137.33
+     },
+     {
+      "start": 138.03,
+      "end": 141.76
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-17-abend",
    "slot": "abend",
@@ -955,65 +1222,21 @@
    "next": {
     "label": "Abend-Lagebericht",
     "at": "2026-12-17T20:00:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-17-morgen-mxrosv0p.mp3",
-    "duration": 122.276,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 16.84
-     },
-     {
-      "start": 17.54,
-      "end": 30.25
-     },
-     {
-      "start": 30.95,
-      "end": 42.37
-     },
-     {
-      "start": 43.07,
-      "end": 55.86
-     },
-     {
-      "start": 56.56,
-      "end": 67.85
-     },
-     {
-      "start": 68.55,
-      "end": 82.72
-     },
-     {
-      "start": 83.42,
-      "end": 96.94
-     },
-     {
-      "start": 97.64,
-      "end": 116.73
-     },
-     {
-      "start": 117.43,
-      "end": 121.58
-     }
-    ]
    }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 5,
-   "input": 45920,
-   "output": 20746
+   "calls": 6,
+   "input": 53537,
+   "output": 25969
   }
  },
- "generated": "2026-12-18T07:54:43.123Z",
+ "generated": "2026-12-18T23:09:05.588Z",
  "costThisMonth": {
-  "calls": 5,
-  "input": 45920,
-  "output": 20746,
-  "usd": 0.015
+  "calls": 6,
+  "input": 53537,
+  "output": 25969,
+  "usd": 0.018
  }
 }

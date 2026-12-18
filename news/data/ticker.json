@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T19:33:53.997Z",
+ "generated": "2026-12-18T23:07:05.254Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,17 +8,17 @@
  "tabs": {
   "top": [
    {
-    "id": "0e2f9b30838a",
-    "headline": "Neuer Angriff auf Krim-Brücke gemeldet",
-    "teaser": "Russland meldet einen erneuten Angriff auf die Brücke zur Halbinsel Krim, der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt.",
+    "id": "aa2d227f7b87",
+    "headline": "35 Jahre Haft für Mangione nach Mord an Konzernchef",
+    "teaser": "In den USA ist Luigi Mangione zu mehr als 35 Jahren Haft verurteilt worden. Das Urteil betrifft den Mord an Brian Thompson, dem Chef des Krankenversicherers UnitedHealthcare, im Jahr 2024.",
     "paragraphs": [
-     "Nach Angaben des von Moskau eingesetzten Gouverneurs Sergej Aksjonow wurde die Brücke erneut angegriffen. Der Verkehr zur Krim sei deshalb vorübergehend unterbrochen worden.",
-     "Die britische BBC berichtet unter Berufung auf das russische Verkehrsministerium, dass auch der Zugverkehr zeitweise ausgesetzt wurde. Wie stark die Brücke beschädigt ist, bleibt laut BBC unklar."
+     "Nach einem emotionalen Verhandlungstag fiel das Urteil. Laut BBC News schilderten Angehörige von Thompson vor Gericht, wie schwer der Verlust für sie ist. Mangione entschuldigte sich ausführlich für die gezielte Tat.",
+     "Wie die Wikipedia unter Berufung auf Reuters berichtet, wird die Strafe in einem US-Bundesgefängnis verbüßt. Wegen der Verfolgung und Tötung Thompsons bleibt Mangione außerdem weiteren Anklagen des Bundesstaats New York ausgesetzt, die im Zusammenhang mit den Schüssen erhoben wurden."
     ],
-    "category": "Konflikte",
+    "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T18:22:59.000Z",
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T22:41:40.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -28,15 +28,45 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
      }
     ],
     "importance": 6,
     "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "0e2f9b30838a",
+    "headline": "Brücke zur Krim laut Russland angegriffen",
+    "teaser": "Nach russischen Angaben hat die Ukraine eine Brücke zur Krim getroffen. Der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T21:45:15.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": true,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
@@ -48,6 +78,45 @@
      "title": "Krim-Brücke",
      "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
      "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
+    }
+   },
+   {
+    "id": "65fbc108aa97",
+    "headline": "Zehn Jahre nach dem Berliner Weihnachtsmarkt-Anschlag",
+    "teaser": "Vor zehn Jahren wurde auf dem Breitscheidplatz in Berlin ein Weihnachtsmarkt zum Ort eines Anschlags. Dabei kamen 13 Menschen ums Leben.",
+    "paragraphs": [
+     "Als Tatwaffe diente ein gestohlener Lastwagen. 67 Menschen wurden verletzt. Als Täter wird ein Islamist genannt.",
+     "Nach Angaben der Deutschen Welle sind die Folgen des Anschlags bis heute spürbar."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T20:51:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Charlottenburg_Blick_zum_Bikini-Haus.jpg/1280px-Charlottenburg_Blick_zum_Bikini-Haus.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Charlottenburg_Blick_zum_Bikini-Haus.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Fridolin freudenfett"
+    },
+    "background": {
+     "title": "Breitscheidplatz",
+     "url": "https://de.wikipedia.org/wiki/Breitscheidplatz",
+     "text": "Der Breitscheidplatz liegt im Berliner Ortsteil Charlottenburg ( Bezirk Charlottenburg-Wilmersdorf ) zwischen Kurfürstendamm , Budapester Straße und Tauentzienstraße . Er ist ein zentraler Platz in der City West . Nicht zuletzt durch die als Mahnmal erhaltene Kriegsruine der Kaiser-Wilhelm-Gedächtniskirche gehört er zu den bekanntesten Plätzen Berlins."
     }
    },
    {
@@ -97,17 +166,17 @@
     }
    },
    {
-    "id": "8cb233960d7c",
-    "headline": "Burnham will das Oberhaus abschaffen",
-    "teaser": "Der britische Premierminister Andy Burnham plant, das nicht gewählte House of Lords durch einen gewählten Senat zu ersetzen. Die Pläne stoßen auf Widerstand, unter anderem bei den Konservativen.",
+    "id": "3b8484a9f15e",
+    "headline": "Zwölf Länder wollen AfD-Verbot prüfen lassen",
+    "teaser": "Der Bundesrat hat sich mehrheitlich dafür ausgesprochen, ein mögliches AfD-Verbot prüfen zu lassen. Zwölf der 16 Landesregierungen stimmten dafür, eine Arbeitsgruppe von Bund und Ländern einzurichten.",
     "paragraphs": [
-     "Laut NPR will Burnham das rund 700 Jahre alte Oberhaus des Parlaments abschaffen und durch eine gewählte Kammer mit dem Namen „Senate of the Nations and Regions“ ersetzen. Die Quelle nennt Burnham dabei ausdrücklich als Premierminister.",
-     "Der Regierungschef sagte laut BBC, seine Vorschläge würden das ganze Land besser repräsentieren; Großbritannien dürfe kein „Museumsstaat“ sein. Die Konservativen bezeichnen die Pläne dagegen als Ablenkung. Laut BBC-Kommentator Chris Mason steht Burnham vor großen Hürden, um die Reform durchzusetzen, unter anderem einem Streit mit dem Palast."
+     "Die Arbeitsgruppe soll klären, ob ein Verbot der Partei nach dem Grundgesetz möglich wäre. Die AfD wird in Teilen als rechtsextrem eingestuft.",
+     "Die Entscheidung fiel am Donnerstag, meldeten Deutsche Welle und BBC News übereinstimmend."
     ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T16:36:56.000Z",
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T15:51:58.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -117,36 +186,200 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/C%C3%A1mara_Alta_de_Prusia%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_49-51_HDR.jpg/960px-C%C3%A1mara_Alta_de_Prusia%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_49-51_HDR.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:C%C3%A1mara_Alta_de_Prusia%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_49-51_HDR.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "background": {
+     "title": "Bundesrat (Deutschland)",
+     "url": "https://de.wikipedia.org/wiki/Bundesrat_(Deutschland)",
+     "text": "Der Bundesrat (Abkürzung BR ) ist ein Verfassungsorgan der Bundesrepublik Deutschland . Jedes Land ist durch Mitglieder seiner Landesregierung im Bundesrat vertreten, nach Bevölkerung zwischen 3 und 6 Personen, insgesamt 69 Personen. Er ist keine zweite Kammer des Parlaments, die gleichberechtigt über Gesetze entscheidet, wie z. B. in den USA oder der Schweiz . Nach Art. 50 GG gibt es Gesetze, denen der Bundesrat zustimmen muss , bei anderen darf er Einspruch erheben, der Bundestag kann jedoch überstimmen. Verordnungen der Regierung , die Bundesländer betreffen, darf er zustimmen oder sie ablehnen. EU-Institutionen darf der Bundesrat direkt kontaktieren, bei EU-Entscheidungen darf der …"
+    }
+   },
+   {
+    "id": "4f30f54cfa66",
+    "headline": "UN-Truppen ziehen sich aus dem Libanon zurück",
+    "teaser": "Der UN-Sicherheitsrat hat eine Resolution beschlossen, die den Abzug der Friedenstruppe im Libanon über das kommende Jahr staffelt. Laut BBC News darf die Mission nach Ende ihres Mandats einige Aktivitäten fortsetzen.",
+    "paragraphs": [
+     "Die BBC News nennt in ihrer Meldung keine weiteren Einzelheiten zum genauen Zeitplan des Abzugs oder dazu, welche Aktivitäten die Mission nach Ablauf des Mandats fortführen darf."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T19:57:35.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Houses_of_Parliament_in_2022_%28cropped%29.jpg/1280px-Houses_of_Parliament_in_2022_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Houses_of_Parliament_in_2022_(cropped).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Terry Ott from Washington, DC Metro Area, United States of America"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beirut%2C_Central_District%2C_Nejmeh_Square.jpg/500px-Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Heinz Hövel"
     },
     "background": {
-     "title": "Palace of Westminster",
-     "url": "https://de.wikipedia.org/wiki/Palace_of_Westminster",
-     "text": "Der Westminster-Palast ( englisch Palace of Westminster ) ist der Sitz des britischen Parlaments in London . Der monumentale , zwischen 1840 und 1870 überwiegend im neugotischen Stil errichtete Gebäudekomplex wird auch als Houses of Parliament bezeichnet. Der Palast befindet sich in der City of Westminster am Parliament Square in unmittelbarer Nähe zu den Regierungsgebäuden in Whitehall . Er wurde gemeinsam mit der Westminster Abbey und der St Margaret’s Church von der UNESCO zum Weltkulturerbe erklärt. Seine ältesten erhaltenen Teile sind die Westminster Hall aus dem Jahr 1097 sowie der Jewel Tower , der etwa 1365 erbaut wurde. Ursprünglich diente er als Residenz der englischen Könige, …"
+     "title": "Libanon",
+     "url": "https://de.wikipedia.org/wiki/Libanon",
+     "text": "Libanon ([ .mw-parser-output .IPA a{text-decoration:none} ˈliːbanɔn ] oder der Libanon , amtlich: Libanesische Republik ; arabisch الجمهورية اللبنانية ) ist ein Staat in Vorderasien am Mittelmeer . Er grenzt im Norden und Osten an Syrien und im Süden entlang der Blauen Linie an Israel . Im Westen wird er vom Mittelmeer begrenzt. Der Libanon wird zum Maschrek und zur Levante gerechnet. In ihm lebten 2022 etwa 5,5 Millionen Menschen, knapp die Hälfte davon in der Hauptstadtregion Beirut . Die beiden nächstgrößten Städte sind Tripoli im Norden und Sidon im Süden."
     }
    },
    {
+    "id": "a13afd66d6a1",
+    "headline": "Chile: Lange Haftstrafen für Brandstifter nach tödlichen Feuern",
+    "teaser": "In Chile sind sieben Angeklagte zu Haftstrafen zwischen 20 und 38 Jahren verurteilt worden. Sie hatten Brände gelegt, bei denen 2024 insgesamt 138 Menschen starben.",
+    "paragraphs": [
+     "Unter den Verurteilten sind Feuerwehrleute und Forstarbeiter, wie die BBC berichtet. Die Strafen fallen je nach Angeklagtem unterschiedlich hoch aus, bewegen sich aber alle im Bereich von zwanzig bis achtunddreißig Jahren."
+    ],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T21:18:24.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Glaciar_Grey%2C_Torres_del_Paine.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Glaciar_Grey%2C_Torres_del_Paine.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "welsh boy from London, U.K."
+    },
+    "background": {
+     "title": "Chile",
+     "url": "https://de.wikipedia.org/wiki/Chile",
+     "text": "Chile (deutsche Aussprache [ .mw-parser-output .IPA a{text-decoration:none} ˈtʃiːlə ] oder [ ˈçiːle ]; spanisch [ ˈt͜ʃiˑle ]; anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT Chile.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ), amtlich República de Chile ( deutsch Republik Chile ), ist ein Staat im Südwesten Südamerikas , der den westlichen Rand des Südkegels (Cono Sur) des Kontinents bildet. Chile erstreckt sich in Nord-Süd-Richtung zwischen den Breitengraden 17° 30′ S und 56° 0′ S. Somit beträgt die Nord-Süd-Ausdehnung rund 4200 Kilometer. In west-östlicher Richtung liegt Chile zwischen dem 76. und dem 64. westlichen …"
+    }
+   },
+   {
+    "id": "4b748660dfb3",
+    "headline": "Grooming-Banden in Rotherham: Neue Aussagen vor Untersuchung",
+    "teaser": "Jayne Senior, die bei der Aufdeckung sexueller Ausbeutung von Kindern in Rotherham half, sagt vor einer nationalen Untersuchung aus. Dabei wurde berichtet, dass Grooming-Banden ihre Opfer in eine ausweglose Lage gebracht hätten.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T22:46:45.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rotherham_town_centre%2C_May_2010.jpg/1280px-Rotherham_town_centre%2C_May_2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rotherham_town_centre%2C_May_2010.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Ben Sutherland"
+    },
+    "background": {
+     "title": "Rotherham",
+     "url": "https://de.wikipedia.org/wiki/Rotherham",
+     "text": "Rotherham .mw-parser-output .IPA a{text-decoration:none} [ ɹɒðəɹəm ] ist eine Stadt in der Grafschaft ( county ) South Yorkshire , Mittelengland . Sie ist der Verwaltungssitz des Metropolitan Borough of Rotherham . In der Stadt lebten, Stand 2024, 71.535 Einwohner, im Metropolitan Borough of Rotherham, Stand 2021, 265.800 Menschen."
+    }
+   },
+   {
+    "id": "53884331fd10",
+    "headline": "Trumps Veto gekippt: Was nun mit den Epstein-Files passiert",
+    "teaser": "",
+    "paragraphs": [],
+    "category": "",
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-18T15:48:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "9f43551426b7",
+    "headline": "Russell glänzt: Bath feiert Rekordsieg in Newcastle",
+    "teaser": "Finn Russell erzielt zwei Versuche und trifft alle seine Erhöhungen, als Bath die Newcastle Red Bulls auswärts klar besiegt und damit einen Rekordsieg in der Fremde feiert.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T22:27:36.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
     "id": "bd60cc790062",
-    "headline": "Hacker-Welle erfasst Dienste und Weltmarken",
-    "teaser": "Laut BBC News hat es in den vergangenen zwei Monaten eine regelrechte Explosion bei Hackerangriffen gegeben, die Dienste und große Marken gleichermaßen treffen.",
+    "headline": "Cyberangriffe explodieren – Hacker treffen Dienste und Marken",
+    "teaser": "Laut BBC News hat die Zahl der Hackerangriffe in den letzten zwei Monaten stark zugenommen. Betroffen seien sowohl Dienste als auch große Marken.",
     "paragraphs": [],
     "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
+    "aiAt": "2026-12-18T23:07:05.254Z",
     "time": "2026-12-18T16:25:48.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -162,17 +395,43 @@
     ],
     "importance": 5,
     "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "e9d3639f3fd4",
+    "headline": "Van Gerwen weiter, Wright raus",
+    "teaser": "Bei der PDC-Darts-WM hat Michael van Gerwen die nächste Runde erreicht, während der zweimalige Weltmeister Peter Wright ausschied. Das berichtet die BBC.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T21:14:45.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Bending.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Bending.jpg",
-     "license": "CC BY-SA 2.5",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-     "author": "Holotone / Holotone at en.wikipedia"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dartscheibe_f%C3%BCr_Steeldarts.jpg/1280px-Dartscheibe_f%C3%BCr_Steeldarts.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dartscheibe_f%C3%BCr_Steeldarts.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Oldtreesman22"
     },
     "background": {
-     "title": "Hacker",
-     "url": "https://de.wikipedia.org/wiki/Hacker",
-     "text": "Hacker (auch ausgesprochen .mw-parser-output .IPA a{text-decoration:none} ​ / ⁠ ˈhɛkɐ ⁠ / ​ ) ist in der Technik ein Anglizismus mit mehreren Bedeutungen. In seiner ursprünglichen Verwendung bezieht sich der Begriff auf Tüftler im Kontext einer verspielten, selbstbezogenen Hingabe im Umgang mit Technik und einem besonderen Sinn für Kreativität und Originalität ( englisch hack value ). Alltagssprachlich und besonders in den Medien ist der Begriff meist negativ konnotiert und wird häufig als Synonym verwendet für jemanden, der illegal in Rechnersysteme eindringt."
+     "title": "Darts",
+     "url": "https://de.wikipedia.org/wiki/Darts",
+     "text": "Darts , auch Dart ( süddeutsch Spicken/Spicker/Spickern ), ist ein Wurf- und Präzisionssport sowie ein Geschicklichkeitsspiel , bei dem mit Pfeilen (den Darts ) auf eine runde Dartscheibe geworfen wird."
     }
    },
    {
@@ -186,7 +445,7 @@
     "category": "Unglück",
     "ai": true,
     "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T19:25:35.000Z",
+    "time": "2026-12-18T21:12:38.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -199,7 +458,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 3,
+    "importance": 2,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg/500px-University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg",
@@ -212,42 +471,6 @@
      "title": "Glasgow",
      "url": "https://de.wikipedia.org/wiki/Glasgow",
      "text": "Glasgow [ .mw-parser-output .IPA a{text-decoration:none} ˈɡlazgəʊ oder ˈglɑːzgəʊ ] ( Scots : Glesga , schottisch-gälisch : Glaschu [ ˈkl̪ˠas̪əxu ]; amtlich City of Glasgow ; Glaswegian = Adjektiv, Einwohner) ist mit über 635.640 Einwohnern vor Edinburgh die größte Stadt Schottlands und nach London und Birmingham die drittgrößte Stadt des Vereinigten Königreichs . Sie ist eine der 32 Council Areas Schottlands und liegt am Fluss Clyde . Im späten 19. und frühen 20. Jahrhundert hatte Glasgow mehr als eine Million Einwohner; 2017 lebten in der Greater Glasgow and Clyde Area 1.169.110 Personen."
-    }
-   },
-   {
-    "id": "4cd98dd2d34c",
-    "headline": "Zwölf deutsche Länder für Prüfung eines AfD-Verbots",
-    "teaser": "Zwölf der 16 deutschen Bundesländer unterstützen laut BBC News eine Kommission, die klären soll, ob ein Verbot der AfD verfassungsrechtlich möglich wäre.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T15:51:58.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Identit%C3%A4re_Bewegung_Banner_AfD_Demo.jpg/500px-Identit%C3%A4re_Bewegung_Banner_AfD_Demo.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Identit%C3%A4re_Bewegung_Banner_AfD_Demo.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Metropolico.org"
-    },
-    "background": {
-     "title": "Alternative für Deutschland",
-     "url": "https://de.wikipedia.org/wiki/Alternative_f%C3%BCr_Deutschland",
-     "text": "Die Alternative für Deutschland ( AfD ) ist eine rechtsextreme und rechtspopulistische , völkisch-nationalistisch ausgerichtete politische Partei in Deutschland . Sie wurde 2013 gegründet, zog bei der Europawahl 2014 in das Europäische Parlament , später in alle deutschen Landesparlamente und bei der Bundestagswahl 2017 mit der drittstärksten Fraktion in den 19. Deutschen Bundestag ein. Seit der Bundestagswahl 2025 stellt sie die zweitstärkste Fraktion. Zu einer Regierungsbeteiligung auf Bundesebene kam es bisher nicht. Auf Landesebene stellt die AfD seit Dezember 2026 in Sachsen-Anhalt den Ministerpräsidenten ."
     }
    },
    {
@@ -289,286 +512,14 @@
     }
    },
    {
-    "id": "3b8484a9f15e",
-    "headline": "Bundesrat will AfD-Verbotsprüfung per Arbeitsgruppe",
-    "teaser": "Zwölf der 16 Landesregierungen haben im Bundesrat dafür gestimmt, eine Arbeitsgruppe von Bund und Ländern einzurichten, die den Umgang mit der AfD prüfen soll. Das berichten die Deutsche Welle und die BBC.",
-    "paragraphs": [
-     "Ziel der Arbeitsgruppe ist es laut Deutsche Welle, den Umgang mit der Partei, die in Teilen als rechtsextrem gilt, prüfen zu lassen. Nach Angaben der BBC geht es dabei konkret darum, ob ein Verbot der AfD mit der Verfassung vereinbar wäre."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
-    "time": "2026-12-18T15:48:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/C%C3%A1mara_Alta_de_Prusia%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_49-51_HDR.jpg/960px-C%C3%A1mara_Alta_de_Prusia%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_49-51_HDR.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:C%C3%A1mara_Alta_de_Prusia%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_49-51_HDR.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "background": {
-     "title": "Bundesrat (Deutschland)",
-     "url": "https://de.wikipedia.org/wiki/Bundesrat_(Deutschland)",
-     "text": "Der Bundesrat (Abkürzung BR ) ist ein Verfassungsorgan der Bundesrepublik Deutschland . Jedes Land ist durch Mitglieder seiner Landesregierung im Bundesrat vertreten, nach Bevölkerung zwischen 3 und 6 Personen, insgesamt 69 Personen. Er ist keine zweite Kammer des Parlaments, die gleichberechtigt über Gesetze entscheidet, wie z. B. in den USA oder der Schweiz . Nach Art. 50 GG gibt es Gesetze, denen der Bundesrat zustimmen muss , bei anderen darf er Einspruch erheben, der Bundestag kann jedoch überstimmen. Verordnungen der Regierung , die Bundesländer betreffen, darf er zustimmen oder sie ablehnen. EU-Institutionen darf der Bundesrat direkt kontaktieren, bei EU-Entscheidungen darf der …"
-    }
-   },
-   {
-    "id": "9e203fb7d038",
-    "headline": "Bondi-Anschlag: Zusätzliche Anti-Terror-Kräfte hätten nicht gereicht",
-    "teaser": "Eine königliche Untersuchungskommission in Australien sagt, zusätzliche Anti-Terror-Ressourcen hätten den Anschlag am Bondi Beach in Sydney nicht verhindern können. Nach Angaben der Deutschen Welle bleiben Juden im Land weiterhin in Gefahr.",
-    "paragraphs": [
-     "Ende vergangenen Jahres erschossen zwei Angreifer bei einem jüdischen Fest am Bondi Beach in Sydney laut BBC 15 Menschen. Die Kommission war nach dem Anschlag eingesetzt worden und hat sich laut Deutscher Welle mit dem Antisemitismus in Australien beschäftigt. Ihr Ergebnis: Mehr Anti-Terror-Personal oder -Mittel hätten die Tat nicht verhindert."
-    ],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T11:17:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/juden-in-australien-fortbestehend-in-gefahr/a-80261115?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bondi_beach.jpg/1280px-Bondi_beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Bondi_beach.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Hullie at Dutch Wikipedia"
-    },
-    "background": {
-     "title": "Bondi Beach",
-     "url": "https://de.wikipedia.org/wiki/Bondi_Beach",
-     "text": "Bondi Beach ['bɒndaɪ] gehört zur australischen Metropole Sydney , ist einer der berühmtesten Strände Australiens und einer der bekanntesten Surfspots der Welt. Er liegt etwa sieben Kilometer östlich des Stadtzentrums. Außerdem ist es der Name des umliegenden Stadtteils im Waverley Council , in dem 11.513 Einwohner leben."
-    }
-   },
-   {
-    "id": "3c7bac51786c",
-    "headline": "Fiennes-Ehefrau verliert vorläufig Vollmacht",
-    "teaser": "Die Vollmacht der Ehefrau des britischen Forschers Sir Ranulph Fiennes ist ausgesetzt worden. Grund sind Bedenken um sein Wohlergehen, wie die BBC meldet.",
-    "paragraphs": [
-     "Laut BBC hatten Angehörige Sorgen um das Wohl des 82-jährigen britischen Entdeckers geäußert. Daraufhin wurde die Vollmacht seiner Ehefrau ausgesetzt. Weitere Details nennt die Quelle in der verfügbaren Meldung nicht."
-    ],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T19:08:09.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
-    },
-    "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
-    }
-   },
-   {
-    "id": "474789f9f9b4",
-    "headline": "EU und Großbritannien einigen sich auf Fangquoten für 2027",
-    "teaser": "Die EU und das Vereinigte Königreich haben sich auf Fangmöglichkeiten für Fischer der EU im Jahr 2027 verständigt. Laut EU-Kommission haben diese einen geschätzten Wert von über 1,55 Milliarden Euro.",
-    "paragraphs": [
-     "Nach Angaben der EU-Kommission umfasst die Vereinbarung rund 337.248 Tonnen, auf die die Flotte der Union zugreifen kann. Den Wert beziffert die Behörde auf Grundlage der Großhandelspreise in der EU auf mehr als 1,55 Milliarden Euro.",
-     "Die Einigung wurde am 18. Dezember bekannt gegeben. In einer zweiten Mitteilung der Kommission vom selben Tag heißt es außerdem, dass Kommissionspräsidentin von der Leyen und Ratspräsident Costa den indischen Premierminister Modi am 16. Dezember in Brüssel empfingen; dort soll die Unterzeichnung eines historischen Freihandelsabkommens zwischen der EU und Indien gefeiert worden sein."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T14:01:51.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2885"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg/500px-Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts%2C_Brussels%2C_Belgium_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Ank Kumar"
-    },
-    "background": {
-     "title": "Brüssel",
-     "url": "https://de.wikipedia.org/wiki/Br%C3%BCssel",
-     "text": "Brüssel ( französisch Bruxelles \"}}\"> Bruxelles \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fr-Bruxelles.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Bruxelles [ .mw-parser-output .IPA a{text-decoration:none} bryˈsɛl ] , manchmal auch [ bryˈksɛl ], niederländisch Brussel \"}}\"> Brussel \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Nl-Brussel.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Brussel [ brɵsəɫ ] ) bezeichnet entweder die Gemeinde Stadt Brüssel ( französisch Ville de Bruxelles , niederländisch Stad Brussel ), das zusammenhängende Stadtgebiet der Region Brüssel-Hauptstadt ( französisch Région de Bruxelles-Capitale , …"
-    }
-   },
-   {
-    "id": "3c08e4768fab",
-    "headline": "Kohlemine in Indien: Zahl der Toten steigt auf 42",
-    "teaser": "In einer Kohlemine im indischen Asansol im Bundesstaat West Bengal sind sechs weitere Leichen gefunden worden. Die Zahl der Todesopfer der Explosion am Sonntag steigt damit auf 42.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
-    "time": "2026-12-18T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "author": "Swarnadip"
-    },
-    "background": {
-     "title": "Asansol",
-     "url": "https://de.wikipedia.org/wiki/Asansol",
-     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
-    }
-   },
-   {
-    "id": "b58ef6d0ae10",
-    "headline": "Coates schlägt Wright: Debütant sorgt für Sensation",
-    "teaser": "Der 20-jährige Debütant Henry Coates hat beim PDC-Weltmeisterschaftsturnier den zweifachen Titelträger Peter Wright besiegt.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T18:26:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dartscheibe_f%C3%BCr_Steeldarts.jpg/1280px-Dartscheibe_f%C3%BCr_Steeldarts.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dartscheibe_f%C3%BCr_Steeldarts.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Oldtreesman22"
-    },
-    "background": {
-     "title": "Darts",
-     "url": "https://de.wikipedia.org/wiki/Darts",
-     "text": "Darts , auch Dart ( süddeutsch Spicken/Spicker/Spickern ), ist ein Wurf- und Präzisionssport sowie ein Geschicklichkeitsspiel , bei dem mit Pfeilen (den Darts ) auf eine runde Dartscheibe geworfen wird."
-    }
-   },
-   {
-    "id": "4a833ac09afd",
-    "headline": "Netflix sichert sich WM-Rechte für 2030 und 2034",
-    "teaser": "Der Streamingdienst Netflix hat laut BBC Sport einen Deal über 3,1 Milliarden Pfund für die Männer-Weltmeisterschaften 2030 und 2034 in den USA abgeschlossen.",
-    "paragraphs": [
-     "Laut BBC Sport geht es um die Übertragungsrechte für beide Turniere, die in den Vereinigten Staaten stattfinden sollen. Die Summe beläuft sich nach Angaben des Senders auf 3,1 Milliarden Pfund.",
-     "Der Beitrag der BBC beleuchtet das Geschäft und fragt, was es bedeutet. Weitere Details nennt die Quelle in der vorliegenden Meldung nicht."
-    ],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T18:24:59.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Camp_Nou_aerial_%28cropped%29.jpg/960px-Camp_Nou_aerial_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Camp_Nou_aerial_(cropped).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Oh-Barcelona.com from Barcelona, Spain"
-    },
-    "background": {
-     "title": "Fußball-Weltmeisterschaft 2030",
-     "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2030",
-     "text": "Die Endrunde der 24. Fußball-Weltmeisterschaft (offiziell 2030 FIFA World Cup ) soll im Jahr 2030 ausgetragen werden. Erstmals wird eine Weltmeisterschaft (WM) auf drei Kontinenten – Afrika , Europa und Amerika – stattfinden, wobei Marokko , Portugal und Spanien als Hauptgastgeber fungieren. Drei weitere Spiele sollen anlässlich des 100-jährigen Jubiläums der Fußball-WM in Südamerika stattfinden: das Jubiläumsspiel in Uruguay , als Gastgeber und Gewinner der ersten WM 1930 , und je eines in Argentinien , als Finalist der WM 1930, und in Paraguay , als Sitz des südamerikanischen Verbandes CONMEBOL . Eine endgültige Bestätigung der Austragungsorte erfolgte am 11. Dezember 2024 gemeinsam mit …"
-    }
-   },
-   {
-    "id": "d3544aa1a966",
-    "headline": "Zwei Afghanen wegen Zugangriffs auf 14-Jährige verurteilt",
-    "teaser": "Zwei Männer aus Afghanistan sind wegen eines sexuellen Angriffs auf ein 14 Jahre altes Mädchen in einem Zug ins Gefängnis gekommen. Ihnen droht die Abschiebung.",
+    "id": "5a169b9e3e68",
+    "headline": "Rihanna schildert Schüsse auf ihr Haus in Beverly Hills",
+    "teaser": "In neu veröffentlichten Gerichtsunterlagen beschreibt die Sängerin laut BBC, wie sie bei Schüssen auf ihr Anwesen in Beverly Hills zu Boden ging und sich kriechend fortbewegte.",
     "paragraphs": [],
     "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T18:04:32.000Z",
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T20:23:54.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -578,13 +529,23 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Beverly_Hills_Sign_P4060227.jpg/960px-Beverly_Hills_Sign_P4060227.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beverly_Hills_Sign_P4060227.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Alexander Migl"
+    },
+    "background": {
+     "title": "Beverly Hills",
+     "url": "https://de.wikipedia.org/wiki/Beverly_Hills",
+     "text": "Beverly Hills ist eine Stadt im westlichen Teil des Los Angeles County im US-amerikanischen Bundesstaat Kalifornien . Das U.S. Census Bureau hat bei der Volkszählung 2020 eine Einwohnerzahl von 32.701 ermittelt."
+    }
    }
   ],
   "welt": [
@@ -636,95 +597,19 @@
     }
    },
    {
-    "id": "ff6dda013bf9",
-    "headline": "Kohlemine in Kulti bei Asansol: Zahl der Toten steigt auf 42",
-    "teaser": "Im westindischen Bundesstaat West Bengal sind nach einer Explosion in einer Kohlemine bei Asansol laut Berichten inzwischen 42 Menschen tot. Rettungskräfte haben weitere Leichen im Bergwerk gefunden.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
-    "time": "2026-12-18T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "author": "Swarnadip"
-    },
-    "background": {
-     "title": "Asansol",
-     "url": "https://de.wikipedia.org/wiki/Asansol",
-     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
-    }
-   },
-   {
-    "id": "2aef6363fdf1",
-    "headline": "Russland meldet Angriff auf Brücke zur Krim",
-    "teaser": "Nach russischen Angaben hat die Ukraine eine Brücke zur Krim angegriffen. Der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T18:22:59.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "Росавтодор"
-    },
-    "background": {
-     "title": "Krim-Brücke",
-     "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
-     "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
-    }
-   },
-   {
-    "id": "c11d161d83d4",
-    "headline": "Philippinen: Senat verurteilt Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren",
-    "teaser": "Der philippinische Senat hat Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren schuldig gesprochen und ihres Amtes enthoben. Sie akzeptiert das Urteil nach Angaben der BBC.",
+    "id": "121f9571a673",
+    "headline": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+    "teaser": "Der Angeklagte im Fall um die Tötung des Krankenversicherungschefs Brian Thompson ist in den USA zu über 35 Jahren Bundesgefängnis verurteilt worden. Die Strafe wurde am 18. Dezember 2026 verkündet.",
     "paragraphs": [
-     "Nach Angaben von Wikipedia stimmten 15 Senatoren für eine Verurteilung, vier dagegen, einer enthielt sich. Begründet wurde das Urteil mit Verrat am öffentlichen Vertrauen und einem schuldhaften Verstoß gegen die Verfassung.",
-     "Laut BBC ist Duterte, die als Favoritin für die Präsidentschaftswahl 2028 gilt, durch das Urteil auch von einer Kandidatur ausgeschlossen. Das Urteil sieht zudem ein dauerhaftes Verbot vor, öffentliche Ämter zu bekleiden."
+     "Laut BBC News folgte das Urteil auf einen emotionalen Verhandlungstag, an dem die Familie von Brian Thompson ihr Leid schilderte und Mangione sich ausführlich entschuldigte. Nach Angaben von Wikipedia geht es um Nachstellung und Mord an dem Chef von UnitedHealthcare, der im Jahr 2024 getötet wurde.",
+     "Wikipedia zufolge bleibt Mangione weiteren Anklagen des Bundesstaates New York im Zusammenhang mit den Schüssen unterworfen. Als zitierte Quelle nennt die Wikipedia-Seite die Nachrichtenagentur Reuters."
     ],
-    "category": "Politik",
+    "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
-    "time": "2026-12-18T07:05:36.000Z",
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T22:41:40.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
+    "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -732,34 +617,24 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
      },
      {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
-     },
-     {
-      "name": "Rappler",
-      "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Carport"
-    },
+    "image": null,
     "background": {
-     "title": "Philippinen",
-     "url": "https://de.wikipedia.org/wiki/Philippinen",
-     "text": "Die Philippinen ([ .mw-parser-output .IPA a{text-decoration:none} filɪˈpiːnən ], amtlich Republik der Philippinen , Filipino Republika ng Pilipinas [ ˌpɪlɪˈpinɐs ], englisch Republic of the Philippines , spanisch República de Filipinas ) sind ein Staat und Archipel mit 7641 Inseln im westlichen Pazifischen Ozean und gehören zu Südostasien . Sie bilden den fünftgrößten Inselstaat der Welt nach Fläche. Mit rund 110 Millionen Einwohnern sind die Philippinen der vierzehntgrößte Staat der Welt. Die Bevölkerung besteht aus dutzenden verschiedenen Ethnien und Kulturen."
+     "title": "UnitedHealth",
+     "url": "https://de.wikipedia.org/wiki/UnitedHealth",
+     "text": "UnitedHealth ist ein US-amerikanischer börsennotierter Versicherungskonzern mit Firmensitz in Minnetonka , Minnesota . Das Unternehmen ist im Aktienindex S&P 500 gelistet und wurde im Oktober 2012 anstelle von Kraft Foods in den Dow Jones Industrial Average Index aufgenommen. Mit einem Umsatz von 324,2 Mrd. US-Dollar, bei einem Gewinn von 28,4 Mrd. US-Dollar, steht UnitedHealth laut den Forbes Global 2000 auf Platz 15 der weltgrößten Unternehmen (Stand: Jahr 2023). Laut den Fortune 500 gehört es zu den fünf umsatzstärksten Unternehmen der Vereinigten Staaten (Stand: Jahr 2022). Das Unternehmen kam Mitte 2022 auf eine Marktkapitalisierung von 504 Mrd. USD."
     }
    },
    {
@@ -783,7 +658,7 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
      }
     ],
-    "importance": 6,
+    "importance": 8,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
@@ -799,14 +674,14 @@
     }
    },
    {
-    "id": "b21bfa47dc56",
-    "headline": "Acht Tote bei Überschwemmungen in Tansanias Großstadt",
-    "teaser": "In Tansania sind nach Überschwemmungen in der größten Stadt des Landes acht Menschen ums Leben gekommen. Wetterdienste warnen laut BBC News vor weiteren Regenfällen in den kommenden Tagen.",
+    "id": "2aef6363fdf1",
+    "headline": "Russland meldet Angriff auf Brücke zur Krim",
+    "teaser": "Nach russischen Angaben hat die Ukraine eine Brücke zur Krim angegriffen. Der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt.",
     "paragraphs": [],
-    "category": "Wetter",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
-    "time": "2026-12-18T12:34:50.000Z",
+    "aiAt": "2026-12-18T19:33:53.997Z",
+    "time": "2026-12-18T21:45:15.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -816,49 +691,67 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dar_es_Salaam_before_dusk.jpg/1280px-Dar_es_Salaam_before_dusk.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dar_es_Salaam_before_dusk.jpg",
-     "license": "GFDL 1.2",
-     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-     "author": "Muhammad Mahdi Karim"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "Росавтодор"
     },
     "background": {
-     "title": "Daressalam",
-     "url": "https://de.wikipedia.org/wiki/Daressalam",
-     "text": "Daressalam ( Swahili und englisch Dar es Salaam ; von arabisch دار السلام Dār as-Salām ‚Haus des Friedens‘ ), umgangssprachlich oft nur kurz Dar oder DSM , ist die größte Stadt sowie wirtschaftliches und kulturelles Zentrum Tansanias . Daressalam war bis 1974 Hauptstadt und ist bis heute Regierungssitz sowie lutherischer und römisch-katholischer Bischofssitz . Mehrere Universitäten sind in Daressalam ansässig, des Weiteren befindet sich hier der größte Hafen des Landes."
+     "title": "Krim-Brücke",
+     "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
+     "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
     }
    },
    {
-    "id": "be7fb7c7a1fc",
-    "headline": "Starker Anstieg von Cyberangriffen in den vergangenen zwei Monaten",
-    "teaser": "Laut BBC News hat die Zahl der Hackerangriffe in den letzten zwei Monaten stark zugenommen, betroffen sind Dienste und große Marken gleichermaßen.",
+    "id": "8e28f09e64fd",
+    "headline": "US-Kongress überstimmt Trump-Veto zum Epstein-Akten-Gesetz",
+    "teaser": "Der US-Kongress hat ein Veto von Präsident Donald Trump gegen den Epstein Files Transparency Act II überstimmt. Dies meldet die Wikipedia unter Berufung auf BBC News und The Guardian.",
     "paragraphs": [],
-    "category": "Wirtschaft",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
-    "time": "2026-12-18T16:25:48.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-17T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
      }
     ],
-    "importance": 4,
+    "importance": 8,
     "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "background": {
+     "title": "Kapitol der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Kapitol_der_Vereinigten_Staaten",
+     "text": "Das Kapitol der Vereinigten Staaten ( englisch United States Capitol ) ist der Sitz des US-Kongresses , der Legislative (Parlament zur Gesetzgebung) der Vereinigten Staaten von Amerika , in Washington, D.C. In ihm finden Sitzungen des Senats (Senate) und des Repräsentantenhauses (House of Representatives) statt. Neben den Sitzungsräumen der beiden Parlamentskammern beherbergt das klassizistische Bauwerk zahlreiche Kunstwerke zur Geschichte der USA. Es ist mit drei bis fünf Millionen Besuchern im Jahr eines der populärsten Tourismusziele des Landes."
+    }
    },
    {
     "id": "3f91fd6cddc1",
@@ -885,7 +778,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
      }
     ],
-    "importance": 8,
+    "importance": 9,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
@@ -901,18 +794,102 @@
     }
    },
    {
-    "id": "8e28f09e64fd",
-    "headline": "US-Kongress überstimmt Trumps Veto gegen Epstein-Akten-Gesetz",
-    "teaser": "Der US-Kongress hat das Veto von Präsident Donald Trump gegen das Gesetz zur Transparenz der Epstein-Akten überstimmt. Trump hatte sein Veto nur kurz vor dem geplanten Inkrafttreten des Gesetzes angekündigt.",
+    "id": "ff6dda013bf9",
+    "headline": "Kohlemine in Kulti bei Asansol: Zahl der Toten steigt auf 42",
+    "teaser": "Im westindischen Bundesstaat West Bengal sind nach einer Explosion in einer Kohlemine bei Asansol laut Berichten inzwischen 42 Menschen tot. Rettungskräfte haben weitere Leichen im Bergwerk gefunden.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-18T14:45:56.295Z",
+    "time": "2026-12-18T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Swarnadip"
+    },
+    "background": {
+     "title": "Asansol",
+     "url": "https://de.wikipedia.org/wiki/Asansol",
+     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
+    }
+   },
+   {
+    "id": "f24e9eb3f670",
+    "headline": "Senat in Manila setzt Vizepräsidentin Sara Duterte ab",
+    "teaser": "Der philippinische Senat hat Vizepräsidentin Sara Duterte in einem Amtsenthebungsverfahren schuldig gesprochen und aus ihrem Amt entfernt. Ihr wurde zudem dauerhaft untersagt, ein öffentliches Amt zu bekleiden.",
     "paragraphs": [
-     "Laut BBC News wurde das Veto in einem Schreiben des Präsidenten etwa 20 Minuten vor dem geplanten Inkrafttreten des Gesetzes am Mittwoch bekanntgegeben, und im Repräsentantenhaus wurde das Schreiben verlesen. Nach Angaben von Wikipedia (Current events) stimmte der Kongress anschließend für die Überstimmung des Vetos."
+     "Laut der Wikipedia-Übersicht zum Weltgeschehen stimmten 15 Senatoren für einen Schuldspruch, vier dagegen, einer enthielt sich. Die Verurteilung begründete die Kammer mit Verrat am öffentlichen Vertrauen und einem schuldhaften Verstoß gegen die Verfassung. Als Quellen nennt der Eintrag die Nachrichtenagenturen AFP und die Plattform Rappler."
     ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
+    "aiAt": "2026-12-18T23:07:05.254Z",
     "time": "2026-12-17T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 3,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+     },
+     {
+      "name": "AFP",
+      "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+     },
+     {
+      "name": "Rappler",
+      "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
+    },
+    "background": {
+     "title": "Philippinen",
+     "url": "https://de.wikipedia.org/wiki/Philippinen",
+     "text": "Die Philippinen ([ .mw-parser-output .IPA a{text-decoration:none} filɪˈpiːnən ], amtlich Republik der Philippinen , Filipino Republika ng Pilipinas [ ˌpɪlɪˈpinɐs ], englisch Republic of the Philippines , spanisch República de Filipinas ) sind ein Staat und Archipel mit 7641 Inseln im westlichen Pazifischen Ozean und gehören zu Südostasien . Sie bilden den fünftgrößten Inselstaat der Welt nach Fläche. Mit rund 110 Millionen Einwohnern sind die Philippinen der vierzehntgrößte Staat der Welt. Die Bevölkerung besteht aus dutzenden verschiedenen Ethnien und Kulturen."
+    }
+   },
+   {
+    "id": "60fe49a05fb9",
+    "headline": "Burnham schlägt elektive Senatskammer anstelle des Oberhauses vor",
+    "teaser": "Der britische Premierminister Andy Burnham hat laut Wikipedia-Eintrag zu aktuellen Ereignissen einen Vorschlag vorgelegt, das seit rund 700 Jahren nicht gewählte House of Lords durch einen gewählten Senat zu ersetzen.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-17T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -924,27 +901,37 @@
      },
      {
       "name": "BBC News",
-      "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+      "url": "https://www.bbc.com/news/articles/c50mddrpy3j4o"
      },
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
+      "name": "CNN",
+      "url": "https://www.cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Houses_of_Parliament_in_2022_%28cropped%29.jpg/1280px-Houses_of_Parliament_in_2022_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Houses_of_Parliament_in_2022_(cropped).jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Terry Ott from Washington, DC Metro Area, United States of America"
+    },
+    "background": {
+     "title": "Palace of Westminster",
+     "url": "https://de.wikipedia.org/wiki/Palace_of_Westminster",
+     "text": "Der Westminster-Palast ( englisch Palace of Westminster ) ist der Sitz des britischen Parlaments in London . Der monumentale , zwischen 1840 und 1870 überwiegend im neugotischen Stil errichtete Gebäudekomplex wird auch als Houses of Parliament bezeichnet. Der Palast befindet sich in der City of Westminster am Parliament Square in unmittelbarer Nähe zu den Regierungsgebäuden in Whitehall . Er wurde gemeinsam mit der Westminster Abbey und der St Margaret’s Church von der UNESCO zum Weltkulturerbe erklärt. Seine ältesten erhaltenen Teile sind die Westminster Hall aus dem Jahr 1097 sowie der Jewel Tower , der etwa 1365 erbaut wurde. Ursprünglich diente er als Residenz der englischen Könige, …"
+    }
    },
    {
-    "id": "09ab3ff639d7",
-    "headline": "Zwölf deutsche Länder unterstützen Prüfung eines möglichen AfD-Verbots",
-    "teaser": "Zwölf der 16 Bundesländer haben sich dafür ausgesprochen, prüfen zu lassen, ob ein Verbot der AfD verfassungsrechtlich möglich wäre.",
+    "id": "80fcaa5e0056",
+    "headline": "Republikaner im US-Kongress gehen zunehmend auf Distanz zu Trump",
+    "teaser": "Laut einer Analyse der BBC haben Republikaner im US-Kongress ihre bisherige Loyalität zu Präsident Trump spürbar aufgegeben. Der Kongress könnte ab dem kommenden Monat deutlich widerspenstiger auftreten.",
     "paragraphs": [],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T15:51:58.000Z",
+    "aiAt": "2026-12-18T23:07:05.254Z",
+    "time": "2026-12-18T02:38:57.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -954,23 +941,13 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 3,
+    "importance": 5,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Identit%C3%A4re_Bewegung_Banner_AfD_Demo.jpg/500px-Identit%C3%A4re_Bewegung_Banner_AfD_Demo.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Identit%C3%A4re_Bewegung_Banner_AfD_Demo.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Metropolico.org"
-    },
-    "background": {
-     "title": "Alternative für Deutschland",
-     "url": "https://de.wikipedia.org/wiki/Alternative_f%C3%BCr_Deutschland",
-     "text": "Die Alternative für Deutschland ( AfD ) ist eine rechtsextreme und rechtspopulistische , völkisch-nationalistisch ausgerichtete politische Partei in Deutschland . Sie wurde 2013 gegründet, zog bei der Europawahl 2014 in das Europäische Parlament , später in alle deutschen Landesparlamente und bei der Bundestagswahl 2017 mit der drittstärksten Fraktion in den 19. Deutschen Bundestag ein. Seit der Bundestagswahl 2025 stellt sie die zweitstärkste Fraktion. Zu einer Regierungsbeteiligung auf Bundesebene kam es bisher nicht. Auf Landesebene stellt die AfD seit Dezember 2026 in Sachsen-Anhalt den Ministerpräsidenten ."
-    }
+    "image": null,
+    "background": null
    }
   ],
   "bgl": [
@@ -1391,8 +1368,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 21,
-   "ms": 268,
+   "count": 22,
+   "ms": 327,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1400,8 +1377,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 23,
-   "ms": 193,
+   "count": 24,
+   "ms": 452,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1410,7 +1387,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18008,
+   "ms": 18060,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1419,7 +1396,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 526,
+   "ms": 1261,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1428,7 +1405,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 1823,
+   "ms": 1975,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1437,7 +1414,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18043,
+   "ms": 16856,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1446,7 +1423,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 9985,
+   "ms": 10433,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1455,7 +1432,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 4,
-   "ms": 2114,
+   "ms": 2372,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1464,7 +1441,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2420,
+   "ms": 2726,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1473,7 +1450,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2104,
+   "ms": 2507,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1482,7 +1459,7 @@
    "tab": "top",
    "ok": true,
    "count": 33,
-   "ms": 909,
+   "ms": 1027,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1490,8 +1467,8 @@
    "name": "Deutsche Welle",
    "tab": "top",
    "ok": true,
-   "count": 20,
-   "ms": 3998,
+   "count": 19,
+   "ms": 3710,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1500,7 +1477,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1836,
+   "ms": 2118,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1543,9 +1520,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 298,
-  "input": 615035,
-  "output": 173529,
-  "usd": 0.148
+  "calls": 318,
+  "input": 655133,
+  "output": 185625,
+  "usd": 0.158
  }
 }

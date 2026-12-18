@@ -1,115 +1,39 @@
 {
  "current": {
-  "key": "2026-12-17-abend",
-  "slot": "abend",
-  "label": "Abend-Lagebericht",
-  "generated": "2026-12-17T22:43:29.763Z",
-  "from": "2026-12-17T10:43:29.763Z",
-  "to": "2026-12-17T22:43:29.763Z",
+  "key": "2026-12-18-morgen",
+  "slot": "morgen",
+  "label": "Morgen-Lagebericht",
+  "generated": "2026-12-18T07:54:43.123Z",
+  "from": "2026-12-17T19:54:43.123Z",
+  "to": "2026-12-18T07:54:43.123Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Abend: Unglücke und Politik",
-  "overall": "erhöht",
-  "intro": "Guten Abend. Hier ist Ihr Lagebericht am Donnerstag, dem 17. Dezember, für die Zeit von 11:43 bis 23:43 Uhr. Im Mittelpunkt stehen ein Grubenunglück im indischen Asansol, ein Erdrutsch in Peru und politische Entscheidungen in den USA und auf den Philippinen.",
-  "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+  "title": "Lage am Freitagmorgen im Überblick",
+  "overall": "angespannt",
+  "intro": "Guten Morgen, willkommen zum Lagebericht für Freitag, den 18. Dezember, 08:54 Uhr. Wir blicken auf die letzten zwölf Stunden und sprechen über Politik in den USA und auf den Philippinen, über Sicherheit, Technologie und Wirtschaft sowie über eine Wetterwarnung aus dem Berchtesgadener Land.",
+  "outro": "Das war die Lage am Freitagmorgen. Wir melden uns mit dem nächsten Bericht zurück.",
   "segments": [
    {
-    "region": "Südasien",
-    "place": "Asansol, Westbengalen",
-    "lat": 23.68,
-    "lon": 86.95,
-    "zoom": 4,
-    "headline": "Asansol: Zahl der Toten nach Minenexplosion auf 33",
+    "region": "Ostasien",
+    "place": "Manila, Philippinen",
+    "lat": 14.6,
+    "lon": 120.98,
+    "zoom": 2,
+    "headline": "Philippinen: Duterte als Vizepräsidentin abgesetzt",
     "facts": [
-     "Rettungskräfte fanden 15 weitere Leichen",
-     "Explosion am Sonntag in einer Kohlemine",
-     "Angaben vom 17. Dezember 2026"
+     "Senat verurteilt Sara Duterte im Amtsenthebungsverfahren",
+     "15 Stimmen dafür, vier dagegen, ein Enthalt",
+     "Dauerhafter Ausschluss von öffentlichen Ämtern"
     ],
-    "narration": "Wir beginnen in Südasien. Nach einer Explosion in einer Kohlemine im indischen Asansol in Westbengalen steigt die Zahl der Toten auf 33. Rettungskräfte haben dort 15 weitere Leichen gefunden. Die Explosion hatte sich am Sonntag ereignet.",
+    "narration": "Den Auftakt macht Ostasien. Auf den Philippinen hat der Senat die Vizepräsidentin Sara Duterte im Amtsenthebungsverfahren verurteilt und damit aus ihrem Amt entfernt. Nach Angaben von Wikipedia stimmten 15 Senatoren für eine Verurteilung, vier dagegen, ein Senator enthielt sich. Duterte erklärte laut BBC, das Urteil zu akzeptieren. Laut BBC schließt es auch eine Kandidatur für die Präsidentschaftswahl 2028 aus.",
     "level": "hoch",
-    "time": "2026-12-17T12:00:00.000Z",
+    "time": "2026-12-18T07:05:36.000Z",
     "tab": "welt",
-    "storyId": "ff6dda013bf9",
+    "storyId": "c11d161d83d4",
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "author": "Swarnadip"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
-     }
-    ]
-   },
-   {
-    "region": "Südamerika",
-    "place": "Region Huancavelica, Peru",
-    "lat": -12.79,
-    "lon": -74.98,
-    "zoom": 3,
-    "headline": "Erdrutsch in Peru: Mindestens 13 Tote",
-    "facts": [
-     "Mindestens 13 Menschen getötet",
-     "Zwölf weitere Menschen verletzt",
-     "Häuser unter Schlammmasse verschüttet"
-    ],
-    "narration": "Weiter nach Südamerika. In den peruanischen Anden sind nach einem Erdrutsch mindestens 13 Menschen ums Leben gekommen. Nach Angaben des nationalen Instituts für Zivilschutz wurden zwölf weitere verletzt. Laut BBC wurden Häuser von einer dreistöckigen Schlamm- und Geröllmasse verschüttet. Als Ursache nennt der Sender außergewöhnlich starke Niederschläge, die mit El Niño in Verbindung gebracht werden.",
-    "level": "hoch",
-    "time": "2026-12-17T20:51:07.000Z",
-    "tab": "welt",
-    "storyId": "94a11c23451a",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Panor%C3%A1mica_de_Huancavelica.jpg/1280px-Panor%C3%A1mica_de_Huancavelica.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Huancavelica.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "David Alexis from Lima, Peru"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-     },
-     {
-      "name": "Internazionale",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region"
-     }
-    ]
-   },
-   {
-    "region": "Ostafrika",
-    "place": "Küste vor Dschibuti",
-    "lat": 12.6,
-    "lon": 43.2,
-    "zoom": 3,
-    "headline": "Tanker vor Dschibuti in Brand: Seeleute vermisst",
-    "facts": [
-     "Sieben Seeleute laut Behörden vermisst",
-     "Brandursache laut Behörden unbekannt",
-     "Eine Quelle nennt vier Vermisste"
-    ],
-    "narration": "Weiter an die Küste Ostafrikas. Vor Dschibuti ist ein Tanker in Brand geraten, sieben Besatzungsmitglieder gelten als vermisst. Die Ursache des Feuers ist nach Angaben der Behörden noch unbekannt. Laut britischer Schifffahrtsbehörde soll der Tanker Lilac von einem Projektil getroffen worden sein. Eine andere Quelle nennt dagegen vier Vermisste und einen Angriff, der den Huthi zugeschrieben wird.",
-    "level": "hoch",
-    "time": "2026-12-17T14:42:20.000Z",
-    "tab": "welt",
-    "storyId": "d79d19ddc316",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Djibouti_relief_location_map.jpg/960px-Djibouti_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Djibouti_relief_location_map.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
      "author": "Carport"
@@ -118,48 +42,8 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
      },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/5xvref?update=5252276"
-     },
-     {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
-     }
-    ]
-   },
-   {
-    "region": "Südostasien",
-    "place": "Philippinen",
-    "lat": 12.88,
-    "lon": 121.77,
-    "zoom": 2,
-    "headline": "Philippinen: Vizepräsidentin Sara Duterte abgesetzt",
-    "facts": [
-     "Senat sprach Duterte schuldig",
-     "Kein öffentliches Amt mehr erlaubt",
-     "Gründe laut Quellen unterschiedlich"
-    ],
-    "narration": "Nach Südostasien. Auf den Philippinen ist Vizepräsidentin Sara Duterte per Amtsenthebungsverfahren aus ihrem Amt entfernt worden. Der Senat sprach die 48-Jährige schuldig, sie darf künftig kein öffentliches Amt mehr bekleiden. Die Quellen nennen unterschiedliche Gründe. Wikipedia verweist auf Vertrauensbruch, die BBC auf nicht erklärbares Vermögen.",
-    "level": "mittel",
-    "time": "2026-12-17T12:00:00.000Z",
-    "tab": "welt",
-    "storyId": "14f2e0107911",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Carport"
-    },
-    "sourceCount": 4,
-    "sources": [
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
@@ -171,32 +55,24 @@
      {
       "name": "Rappler",
       "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "region": "Nordamerika",
-    "place": "Washington",
-    "lat": 38.9,
+    "place": "Washington, USA",
+    "lat": 38.91,
     "lon": -77.04,
     "zoom": 4,
-    "headline": "Epstein-Gesetz tritt trotz Trump-Veto in Kraft",
+    "headline": "Kongress überstimmt Trump-Veto zu Epstein-Akten",
     "facts": [
-     "Kongress überstimmte Trumps Veto",
-     "Repräsentantenhaus und Senat stimmten zu",
-     "Veto nur 20 Minuten vor Inkrafttreten"
+     "Kongress überstimmt Veto gegen Epstein-Akten-Gesetz",
+     "Trump erklärt, er habe nichts zu verbergen",
+     "Laut Wikipedia seltene Zurückweisung des Präsidenten"
     ],
-    "narration": "Weiter in die USA. Das Gesetz zu den Epstein-Akten ist trotz des Vetos von Präsident Trump in Kraft getreten. Nach Angaben von Wikipedia stimmten sowohl das Repräsentantenhaus als auch der Senat für die Überstimmung. Laut BBC wurde das Veto nur 20 Minuten vor dem geplanten Inkrafttreten per Brief verkündet. Trump hatte unter anderem die Privatsphäre der Opfer als gefährdet genannt.",
-    "level": "mittel",
-    "time": "2026-12-17T22:21:37.000Z",
+    "narration": "Weiter in die Vereinigten Staaten. Der Kongress hat ein Veto von Präsident Donald Trump gegen das Gesetz zu den Epstein-Akten überstimmt. Danach erklärte Trump, er habe nichts zu verbergen. Trump hatte sein Veto mit dem Schutz der Privatsphäre von Opfern begründet. Nach Angaben von Wikipedia gilt die Überstimmung als seltene Zurückweisung eines Präsidenten.",
+    "level": "hoch",
+    "time": "2026-12-18T05:44:39.000Z",
     "tab": "welt",
     "storyId": "8e28f09e64fd",
     "image": {
@@ -217,72 +93,154 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
      },
      {
-      "name": "RTÉ",
-      "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills"
      },
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "region": "Europa",
-    "place": "Brüssel",
-    "lat": 50.85,
-    "lon": 4.35,
-    "zoom": 4,
-    "headline": "EU-Rekordstrafe: 1,9 Milliarden Euro für Tiktok",
+    "region": "Weltweit",
+    "place": "Internationale Kryptobörsen",
+    "lat": 1.35,
+    "lon": 103.82,
+    "zoom": 1,
+    "headline": "Krypto-Diebstähle erreichen neuen Rekord",
     "facts": [
-     "Vorwurf: suchtfördernde Funktionen der App",
-     "Tiktok will Entscheidung anfechten",
-     "Drohende Zwangsgelder ohne Aktionsplan"
+     "Diebstähle über 9 Milliarden Dollar",
+     "Großteil im Zusammenhang mit Binance-Raub",
+     "Raub an Binance: 6,3 Milliarden Dollar"
     ],
-    "narration": "Nach Europa. Die EU-Kommission hat Tiktok mit einer Rekordstrafe von 1,9 Milliarden Euro belegt. Der Vorwurf lautet, suchtfördernde Funktionen der App seien nicht ausreichend angegangen worden. Laut EU-Kommission soll das Netzwerk unter anderem unendliches Scrollen und automatisch startende Videos entfernen. Tiktok kündigte an, die Entscheidung zurückzuweisen und Berufung einzulegen.",
+    "narration": "Auch in der Wirtschaft gibt es einen Rekord. Laut Forschern haben Kryptodiebstähle die Marke von 9 Milliarden Dollar überschritten. Ein großer Teil davon steht laut BBC News im Zusammenhang mit einem beispiellosen Raub von 6,3 Milliarden Dollar an der Börse Binance.",
     "level": "mittel",
-    "time": "2026-12-17T22:09:22.000Z",
+    "time": "2026-12-18T02:13:28.000Z",
     "tab": "top",
-    "storyId": "e1d99e454c06",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "sourceCount": 3,
+    "storyId": "f4b13c7d3406",
+    "image": null,
+    "sourceCount": 1,
     "sources": [
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
-     },
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Australien",
+    "place": "Bondi, Sydney",
+    "lat": -33.89,
+    "lon": 151.28,
+    "zoom": 4,
+    "headline": "Untersuchung: Anti-Terror-Mittel hätten nicht geholfen",
+    "facts": [
+     "Kommission zum Antisemitismus veröffentlicht Ergebnis",
+     "Anschlag im Dezember des Vorjahres",
+     "Zwei Bewaffnete töteten 15 Menschen"
+    ],
+    "narration": "Nach Australien. Eine Untersuchungskommission zum Antisemitismus kommt laut BBC News zu dem Ergebnis, dass zusätzliche Mittel zur Terrorabwehr den Anschlag von Bondi nicht hätten verhindern können. Bei dem Angriff im Dezember des Vorjahres hatten zwei Bewaffnete 15 Menschen bei einem jüdischen Fest getötet.",
+    "level": "hoch",
+    "time": "2026-12-18T05:18:13.000Z",
+    "tab": "welt",
+    "storyId": "82fe214085c1",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bondi_beach.jpg/1280px-Bondi_beach.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bondi_beach.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Hullie at Dutch Wikipedia"
+    },
+    "sourceCount": 1,
+    "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmn4kk0d0wv8o?at_medium=RSS&at_campaign=rss"
-     },
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Afrika",
+    "place": "Nigeria",
+    "lat": 9.08,
+    "lon": 8.68,
+    "zoom": 2,
+    "headline": "Überlebende schildern Gewalt bei Angriffen",
+    "facts": [
+     "Gemeinde-Angriffe in Nigeria",
+     "Konflikt um Land und Weiderechte",
+     "Schilderungen laut BBC News"
+    ],
+    "narration": "In Afrika berichten Überlebende laut BBC News von den Schrecken der jüngsten Angriffe zwischen Dorfgemeinschaften in Nigeria. Die Angriffe reihen sich in einen lange schwelenden Konflikt um Land, Weiderechte, Landwirtschaft und Viehdiebstahl ein.",
+    "level": "mittel",
+    "time": "2026-12-18T00:17:57.000Z",
+    "tab": "welt",
+    "storyId": "b0c854322180",
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "sourceCount": 1,
+    "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Nordamerika",
+    "place": "New York, USA",
+    "lat": 40.71,
+    "lon": -74.01,
+    "zoom": 4,
+    "headline": "Freilassung nach tödlichem U-Bahn-Angriff",
+    "facts": [
+     "Gericht ordnet Freilassung einer 15-Jährigen an",
+     "Drei Jugendliche werden beschuldigt",
+     "Chinesischer Koch starb nach Angriff"
+    ],
+    "narration": "Aus New York berichtet die BBC News über den tödlichen Angriff in einer U-Bahn. Ein Gericht hat die Freilassung eines 15-jährigen Mädchens angeordnet, das zu drei Jugendlichen gehört, denen die Tat zur Last gelegt wird. Ein chinesischer Koch war bei dem Angriff so schwer geschlagen worden, dass er starb.",
+    "level": "mittel",
+    "time": "2026-12-18T01:30:09.000Z",
+    "tab": "welt",
+    "storyId": "9c5693906476",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/NYC_Montage_2014_4_-_Jleon.jpg/960px-NYC_Montage_2014_4_-_Jleon.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:NYC_Montage_2014_4_-_Jleon.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Jleon"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "region": "Heimat",
-    "place": "Berchtesgaden und Ramsau",
+    "place": "Berchtesgaden",
     "lat": 47.63,
     "lon": 13,
     "zoom": 4,
-    "headline": "Sturmböen-Warnung für Berchtesgaden und Ramsau",
+    "headline": "Windböen und vereinzelt Glätte im Berchtesgadener Land",
     "facts": [
-     "Gültig vom 18.12. bis 19.12. Nacht",
-     "Föhn-Windböen bis 60 km/h aus Süden",
-     "Sturmböen 70 bis 85 km/h über 1500 m"
+     "Windböen bis 60 km/h in Föhntälern",
+     "Warnung bis Samstag, 00:00 Uhr",
+     "Glätte bis 10:00 Uhr in mehreren Orten"
     ],
-    "narration": "Zum Schluss in die Heimat. Für Berchtesgaden und Ramsau hat der Deutsche Wetterdienst Warnungen vor Windböen und Sturmböen herausgegeben. Die Warnungen gelten vom 18. Dezember, 9:00 Uhr, bis in die Nacht zum 19. Dezember. In den Föhntälern sind Böen bis 60 Kilometer pro Stunde aus Süden zu erwarten. Gewarnt wird vor umherfliegenden leichten Gegenständen.",
+    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden und Ramsau vor Windböen aus südlicher Richtung mit bis zu 60 km/h. Zusätzlich besteht laut einer weiteren Warnung vereinzelt Glättegefahr in Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau bis 10:00 Uhr. Autofahrer und Fußgänger sollten ihr Verhalten entsprechend anpassen.",
     "level": "mittel",
     "time": "2026-12-18T08:00:00.000Z",
     "tab": "bgl",
-    "storyId": "490858df4a85",
+    "storyId": "40a686dd8b30",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
@@ -300,55 +258,404 @@
    }
   ],
   "next": {
-   "label": "Morgen-Lagebericht",
-   "at": "2026-12-18T04:30:00.000Z"
+   "label": "Abend-Lagebericht",
+   "at": "2026-12-18T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-17-abend-mxs5be5f.mp3",
-   "duration": 159.629,
+   "src": "data/audio/2026-12-18-morgen-mxsp09pv.mp3",
+   "duration": 142.462,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 16.7
+     "end": 15.93
     },
     {
-     "start": 17.4,
-     "end": 30.5
+     "start": 16.63,
+     "end": 40.47
     },
     {
-     "start": 31.2,
-     "end": 51.34
+     "start": 41.17,
+     "end": 59.34
     },
     {
-     "start": 52.05,
-     "end": 71.44
+     "start": 60.04,
+     "end": 73.66
     },
     {
-     "start": 72.14,
-     "end": 91.26
+     "start": 74.36,
+     "end": 89.19
     },
     {
-     "start": 91.96,
-     "end": 112.65
+     "start": 89.89,
+     "end": 101.87
     },
     {
-     "start": 113.35,
-     "end": 134.11
+     "start": 102.57,
+     "end": 117.14
     },
     {
-     "start": 134.81,
-     "end": 155.36
+     "start": 117.84,
+     "end": 137.33
     },
     {
-     "start": 156.06,
-     "end": 158.93
+     "start": 138.03,
+     "end": 141.76
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-17-abend",
+   "slot": "abend",
+   "label": "Abend-Lagebericht",
+   "generated": "2026-12-17T22:43:29.763Z",
+   "from": "2026-12-17T10:43:29.763Z",
+   "to": "2026-12-17T22:43:29.763Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Abend: Unglücke und Politik",
+   "overall": "erhöht",
+   "intro": "Guten Abend. Hier ist Ihr Lagebericht am Donnerstag, dem 17. Dezember, für die Zeit von 11:43 bis 23:43 Uhr. Im Mittelpunkt stehen ein Grubenunglück im indischen Asansol, ein Erdrutsch in Peru und politische Entscheidungen in den USA und auf den Philippinen.",
+   "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+   "segments": [
+    {
+     "region": "Südasien",
+     "place": "Asansol, Westbengalen",
+     "lat": 23.68,
+     "lon": 86.95,
+     "zoom": 4,
+     "headline": "Asansol: Zahl der Toten nach Minenexplosion auf 33",
+     "facts": [
+      "Rettungskräfte fanden 15 weitere Leichen",
+      "Explosion am Sonntag in einer Kohlemine",
+      "Angaben vom 17. Dezember 2026"
+     ],
+     "narration": "Wir beginnen in Südasien. Nach einer Explosion in einer Kohlemine im indischen Asansol in Westbengalen steigt die Zahl der Toten auf 33. Rettungskräfte haben dort 15 weitere Leichen gefunden. Die Explosion hatte sich am Sonntag ereignet.",
+     "level": "hoch",
+     "time": "2026-12-17T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "ff6dda013bf9",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Swarnadip"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
+      }
+     ]
+    },
+    {
+     "region": "Südamerika",
+     "place": "Region Huancavelica, Peru",
+     "lat": -12.79,
+     "lon": -74.98,
+     "zoom": 3,
+     "headline": "Erdrutsch in Peru: Mindestens 13 Tote",
+     "facts": [
+      "Mindestens 13 Menschen getötet",
+      "Zwölf weitere Menschen verletzt",
+      "Häuser unter Schlammmasse verschüttet"
+     ],
+     "narration": "Weiter nach Südamerika. In den peruanischen Anden sind nach einem Erdrutsch mindestens 13 Menschen ums Leben gekommen. Nach Angaben des nationalen Instituts für Zivilschutz wurden zwölf weitere verletzt. Laut BBC wurden Häuser von einer dreistöckigen Schlamm- und Geröllmasse verschüttet. Als Ursache nennt der Sender außergewöhnlich starke Niederschläge, die mit El Niño in Verbindung gebracht werden.",
+     "level": "hoch",
+     "time": "2026-12-17T20:51:07.000Z",
+     "tab": "welt",
+     "storyId": "94a11c23451a",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Panor%C3%A1mica_de_Huancavelica.jpg/1280px-Panor%C3%A1mica_de_Huancavelica.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Huancavelica.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "David Alexis from Lima, Peru"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+      },
+      {
+       "name": "Internazionale",
+       "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region"
+      }
+     ]
+    },
+    {
+     "region": "Ostafrika",
+     "place": "Küste vor Dschibuti",
+     "lat": 12.6,
+     "lon": 43.2,
+     "zoom": 3,
+     "headline": "Tanker vor Dschibuti in Brand: Seeleute vermisst",
+     "facts": [
+      "Sieben Seeleute laut Behörden vermisst",
+      "Brandursache laut Behörden unbekannt",
+      "Eine Quelle nennt vier Vermisste"
+     ],
+     "narration": "Weiter an die Küste Ostafrikas. Vor Dschibuti ist ein Tanker in Brand geraten, sieben Besatzungsmitglieder gelten als vermisst. Die Ursache des Feuers ist nach Angaben der Behörden noch unbekannt. Laut britischer Schifffahrtsbehörde soll der Tanker Lilac von einem Projektil getroffen worden sein. Eine andere Quelle nennt dagegen vier Vermisste und einen Angriff, der den Huthi zugeschrieben wird.",
+     "level": "hoch",
+     "time": "2026-12-17T14:42:20.000Z",
+     "tab": "welt",
+     "storyId": "d79d19ddc316",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Djibouti_relief_location_map.jpg/960px-Djibouti_relief_location_map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Djibouti_relief_location_map.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Carport"
+     },
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/5xvref?update=5252276"
+      },
+      {
+       "name": "Arab News",
+       "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
+      }
+     ]
+    },
+    {
+     "region": "Südostasien",
+     "place": "Philippinen",
+     "lat": 12.88,
+     "lon": 121.77,
+     "zoom": 2,
+     "headline": "Philippinen: Vizepräsidentin Sara Duterte abgesetzt",
+     "facts": [
+      "Senat sprach Duterte schuldig",
+      "Kein öffentliches Amt mehr erlaubt",
+      "Gründe laut Quellen unterschiedlich"
+     ],
+     "narration": "Nach Südostasien. Auf den Philippinen ist Vizepräsidentin Sara Duterte per Amtsenthebungsverfahren aus ihrem Amt entfernt worden. Der Senat sprach die 48-Jährige schuldig, sie darf künftig kein öffentliches Amt mehr bekleiden. Die Quellen nennen unterschiedliche Gründe. Wikipedia verweist auf Vertrauensbruch, die BBC auf nicht erklärbares Vermögen.",
+     "level": "mittel",
+     "time": "2026-12-17T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "14f2e0107911",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Carport"
+     },
+     "sourceCount": 4,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+      },
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
+      },
+      {
+       "name": "Rappler",
+       "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Nordamerika",
+     "place": "Washington",
+     "lat": 38.9,
+     "lon": -77.04,
+     "zoom": 4,
+     "headline": "Epstein-Gesetz tritt trotz Trump-Veto in Kraft",
+     "facts": [
+      "Kongress überstimmte Trumps Veto",
+      "Repräsentantenhaus und Senat stimmten zu",
+      "Veto nur 20 Minuten vor Inkrafttreten"
+     ],
+     "narration": "Weiter in die USA. Das Gesetz zu den Epstein-Akten ist trotz des Vetos von Präsident Trump in Kraft getreten. Nach Angaben von Wikipedia stimmten sowohl das Repräsentantenhaus als auch der Senat für die Überstimmung. Laut BBC wurde das Veto nur 20 Minuten vor dem geplanten Inkrafttreten per Brief verkündet. Trump hatte unter anderem die Privatsphäre der Opfer als gefährdet genannt.",
+     "level": "mittel",
+     "time": "2026-12-17T22:21:37.000Z",
+     "tab": "welt",
+     "storyId": "8e28f09e64fd",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+     },
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
+      },
+      {
+       "name": "RTÉ",
+       "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Brüssel",
+     "lat": 50.85,
+     "lon": 4.35,
+     "zoom": 4,
+     "headline": "EU-Rekordstrafe: 1,9 Milliarden Euro für Tiktok",
+     "facts": [
+      "Vorwurf: suchtfördernde Funktionen der App",
+      "Tiktok will Entscheidung anfechten",
+      "Drohende Zwangsgelder ohne Aktionsplan"
+     ],
+     "narration": "Nach Europa. Die EU-Kommission hat Tiktok mit einer Rekordstrafe von 1,9 Milliarden Euro belegt. Der Vorwurf lautet, suchtfördernde Funktionen der App seien nicht ausreichend angegangen worden. Laut EU-Kommission soll das Netzwerk unter anderem unendliches Scrollen und automatisch startende Videos entfernen. Tiktok kündigte an, die Entscheidung zurückzuweisen und Berufung einzulegen.",
+     "level": "mittel",
+     "time": "2026-12-17T22:09:22.000Z",
+     "tab": "top",
+     "storyId": "e1d99e454c06",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+     },
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/videos/cmn4kk0d0wv8o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-top-1016-xml-mrss"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgaden und Ramsau",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 4,
+     "headline": "Sturmböen-Warnung für Berchtesgaden und Ramsau",
+     "facts": [
+      "Gültig vom 18.12. bis 19.12. Nacht",
+      "Föhn-Windböen bis 60 km/h aus Süden",
+      "Sturmböen 70 bis 85 km/h über 1500 m"
+     ],
+     "narration": "Zum Schluss in die Heimat. Für Berchtesgaden und Ramsau hat der Deutsche Wetterdienst Warnungen vor Windböen und Sturmböen herausgegeben. Die Warnungen gelten vom 18. Dezember, 9:00 Uhr, bis in die Nacht zum 19. Dezember. In den Föhntälern sind Böen bis 60 Kilometer pro Stunde aus Süden zu erwarten. Gewarnt wird vor umherfliegenden leichten Gegenständen.",
+     "level": "mittel",
+     "time": "2026-12-18T08:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "490858df4a85",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Morgen-Lagebericht",
+    "at": "2026-12-18T04:30:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-17-abend-mxs5be5f.mp3",
+    "duration": 159.629,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 16.7
+     },
+     {
+      "start": 17.4,
+      "end": 30.5
+     },
+     {
+      "start": 31.2,
+      "end": 51.34
+     },
+     {
+      "start": 52.05,
+      "end": 71.44
+     },
+     {
+      "start": 72.14,
+      "end": 91.26
+     },
+     {
+      "start": 91.96,
+      "end": 112.65
+     },
+     {
+      "start": 113.35,
+      "end": 134.11
+     },
+     {
+      "start": 134.81,
+      "end": 155.36
+     },
+     {
+      "start": 156.06,
+      "end": 158.93
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-17-morgen",
    "slot": "morgen",
@@ -697,16 +1004,16 @@
  ],
  "usage": {
   "2026-12": {
-   "calls": 4,
-   "input": 38765,
-   "output": 18199
+   "calls": 5,
+   "input": 45920,
+   "output": 20746
   }
  },
- "generated": "2026-12-17T22:43:29.763Z",
+ "generated": "2026-12-18T07:54:43.123Z",
  "costThisMonth": {
-  "calls": 4,
-  "input": 38765,
-  "output": 18199,
-  "usd": 0.013
+  "calls": 5,
+  "input": 45920,
+  "output": 20746,
+  "usd": 0.015
  }
 }

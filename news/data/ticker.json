@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T02:13:26.408Z",
+ "generated": "2026-12-19T08:00:52.972Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,6 +8,42 @@
  "tabs": {
   "top": [
    {
+    "id": "86435f3d30d3",
+    "headline": "USA wollen tausende Somalier abschieben",
+    "teaser": "Die US-Regierung prüft laut BBC die Abschiebung von Tausenden somalischen Flüchtlingen. Das US-Außenministerium begründet dies mit einer angeblich anhaltenden Terrorgefahr.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T07:27:23.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg/500px-Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg",
+     "license": "CC BY-SA 3.0 igo",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+     "author": "Copernicus Sentinel-2, ESA"
+    },
+    "background": {
+     "title": "Washington, D.C.",
+     "url": "https://de.wikipedia.org/wiki/Washington%2C_D.C.",
+     "text": "Washington, D.C. .mw-parser-output .IPA a{text-decoration:none} [ ˈwɑʃɪŋtən ˈdiː ˌsiː ] oder District of Columbia ist Bundesdistrikt , Regierungssitz und seit 1800 die Hauptstadt der Vereinigten Staaten . Der Distrikt grenzt an die Bundesstaaten Virginia und Maryland , ist aber selbst kein Bundesstaat und keinem zugehörig. Er ist vielmehr dem Kongress der Vereinigten Staaten direkt unterstellt. Trotz Namensgleichheit mit dem Bundesstaat Washington an der Westküste der Vereinigten Staaten wird Washington, D.C. im deutschen Sprachraum meist nur Washington genannt."
+    }
+   },
+   {
     "id": "0e2f9b30838a",
     "headline": "Brücke zur Krim laut Russland angegriffen",
     "teaser": "Nach russischen Angaben hat die Ukraine eine Brücke zur Krim getroffen. Der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt.",
@@ -15,7 +51,7 @@
     "category": "Konflikte",
     "ai": true,
     "aiAt": "2026-12-18T23:07:05.254Z",
-    "time": "2026-12-18T21:45:15.000Z",
+    "time": "2026-12-19T05:13:33.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -28,7 +64,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
@@ -44,50 +80,16 @@
     }
    },
    {
-    "id": "fc997b3a0191",
-    "headline": "Italien: Junge Friedensaktivisten stellen sich gegen Aufrüstung",
-    "teaser": "In Italien wehrt sich eine neue Generation von Friedensaktivisten gegen die Aufrüstung in Europa. Sie erklären, nicht kämpfen zu wollen, und rufen junge Männer dazu auf, den Kriegsdienst zu verweigern.",
-    "paragraphs": [],
+    "id": "704be8f33819",
+    "headline": "Japan erhöht Verteidigungsausgaben deutlich",
+    "teaser": "Japan hat laut BBC News einen deutlichen Anstieg der Verteidigungsausgaben beschlossen, begründet mit einem starken Krisengefühl.",
+    "paragraphs": [
+     "Laut dem Plan, auf den sich die BBC News beruft, bezeichnet Tokio China als die größte strategische Herausforderung des Landes. Peking wirft Japan daraufhin vor, den regionalen Frieden zu gefährden."
+    ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-18T23:51:57.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Social_War_AR_Syd_621.1.jpg/500px-Social_War_AR_Syd_621.1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Social_War_AR_Syd_621.1.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "CNG"
-    },
-    "background": {
-     "title": "Italien",
-     "url": "https://de.wikipedia.org/wiki/Italien",
-     "text": "Italien ( italienisch Italia \"}}\"> Italia \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"It-Italia.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Italia [ .mw-parser-output .IPA a{text-decoration:none} iˈtaːlja ] ), amtlich Italienische Republik (italienisch Repubblica Italiana [ reˈpubblika itaˈljaːna ]), ist ein Staat in Südeuropa . Mit knapp 59 Millionen Einwohnern ist es das viertbevölkerungsreichste vollständig zu Europa zählende Land . Die Hauptstadt und bevölkerungsreichste Stadt ist Rom und das Wirtschafts- und Finanzzentrum ist Mailand ."
-    }
-   },
-   {
-    "id": "4b748660dfb3",
-    "headline": "Grooming-Banden in Rotherham: Neue Aussagen vor Untersuchung",
-    "teaser": "Jayne Senior, die bei der Aufdeckung sexueller Ausbeutung von Kindern in Rotherham half, sagt vor einer nationalen Untersuchung aus. Dabei wurde berichtet, dass Grooming-Banden ihre Opfer in eine ausweglose Lage gebracht hätten.",
-    "paragraphs": [],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-18T23:07:05.254Z",
-    "time": "2026-12-18T22:46:45.000Z",
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T03:10:23.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -97,23 +99,295 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Alexrk2"
+    },
+    "background": {
+     "title": "Japan",
+     "url": "https://de.wikipedia.org/wiki/Japan",
+     "text": "Japan (amtlicher deutscher Name; japanisch 日本 , ausgesprochen als Nihon oder Nippon ; anhören \"}},\"i\":0}}]}\"> anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ja-nippon nihonkoku.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist ein 14.125 Inseln umfassender ostasiatischer Staat, angrenzend an den Pazifik , der indirekt im Norden und Nordwesten an Russland , im Westen an Nord- und Südkorea und im Südwesten an Taiwan und China grenzt. Er ist von der Fläche her der viertgrößte und von der Bevölkerung her der zweitgrößte Inselstaat der Welt. De-facto -Hauptstadt und größte urbane Siedlung ist das als politische Einheit im Zweiten …"
+    }
+   },
+   {
+    "id": "bc613bc507b4",
+    "headline": "Fidschi verlängert Katastrophenzustand wegen Dürre",
+    "teaser": "Fidschi hat den Katastrophenzustand verlängert, weil eine durch El Niño verschärfte Dürre das Land schwer trifft.",
+    "paragraphs": [],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T04:47:47.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Rotherham_town_centre%2C_May_2010.jpg/1280px-Rotherham_town_centre%2C_May_2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Rotherham_town_centre%2C_May_2010.jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Ben Sutherland"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg/500px-Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Redigobius_bikolanus(Yaizu%2CShizuoka%2CJapan%2C2007).jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Seotaro"
     },
     "background": {
-     "title": "Rotherham",
-     "url": "https://de.wikipedia.org/wiki/Rotherham",
-     "text": "Rotherham .mw-parser-output .IPA a{text-decoration:none} [ ɹɒðəɹəm ] ist eine Stadt in der Grafschaft ( county ) South Yorkshire , Mittelengland . Sie ist der Verwaltungssitz des Metropolitan Borough of Rotherham . In der Stadt lebten, Stand 2024, 71.535 Einwohner, im Metropolitan Borough of Rotherham, Stand 2021, 265.800 Menschen."
+     "title": "Fidschi",
+     "url": "https://de.wikipedia.org/wiki/Fidschi",
+     "text": "Fidschi , offiziell Republik Fidschi (auf Fidschi : Viti bzw. Matanitu ko Viti ; englisch Fiji bzw. Republic of Fiji ), ist ein Inselstaat im Südpazifik nördlich von Neuseeland und östlich von Australien . Fidschi ist mit knapp einer Million Einwohner der bevölkerungsreichste Staat Ozeaniens nach Australien und Neuseeland. Mehr als drei Viertel der Einwohner leben auf der Hauptinsel Viti Levu ."
     }
+   },
+   {
+    "id": "f7a61fd07db1",
+    "headline": "Sorge vor Antisemitismus wächst",
+    "teaser": "Beim Jüdischen Gemeindetag in Berlin wächst die Sorge vor Antisemitismus, so die Deutsche Welle.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T05:14:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/jüdischer-gemeindetag-in-berlin-sorge-vor-antisemitismus-wächst/a-80262390?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Nr_2_Berlin_Panorama_von_der_Siegess%C3%A4ule_2021.jpg/960px-Nr_2_Berlin_Panorama_von_der_Siegess%C3%A4ule_2021.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nr_2_Berlin_Panorama_von_der_Siegess%C3%A4ule_2021.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Lear 21"
+    },
+    "background": {
+     "title": "Berlin",
+     "url": "https://de.wikipedia.org/wiki/Berlin",
+     "text": "Berlin ( .mw-parser-output .IPA a{text-decoration:none} [ bɛr'li:n ] ) ist die Hauptstadt und ein Land der Bundesrepublik Deutschland . Die Großstadt ist mit rund 3,7 Millionen Einwohnern die bevölkerungsreichste und mit 891 Quadratkilometern die flächengrößte Gemeinde Deutschlands sowie die bevölkerungsreichste Stadt der Europäischen Union . In der Agglomeration Berlin leben mehr als 4,7 Millionen Menschen und in der Metropolregion Berlin-Brandenburg mehr als 6,2 Millionen. Der Stadtstaat besteht aus zwölf Bezirken . Neben den Flüssen Spree , Havel und Dahme befinden sich im Stadtgebiet kleinere Fließgewässer sowie zahlreiche Seen und Wälder."
+    }
+   },
+   {
+    "id": "7cd752cc0651",
+    "headline": "Manchester City: Fernandez oder Cherki im Mittelfeld?",
+    "teaser": "BBC Sport vergleicht die unterschiedlichen Spielprofile der Mittelfeldspieler Enzo Fernandez und Rayan Cherki bei Manchester City.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T07:39:44.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/A6-EYE_%2814077630048%29.jpg/500px-A6-EYE_%2814077630048%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A6-EYE_(14077630048).jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Gerard van der Schaaf"
+    },
+    "background": {
+     "title": "Manchester City",
+     "url": "https://de.wikipedia.org/wiki/Manchester_City",
+     "text": "Manchester City (offiziell Manchester City Football Club ) – auch bekannt als The Citizens , Skyblues , ManCity oder einfach nur City – ist ein Fußballverein aus Manchester . Nach der Gründung im Jahr 1880 als West Gorton Saint Marks spielte der Verein ab 1887 unter dem Namen Ardwick A.F.C. und zog anschließend in die Hyde Road um, bevor 1894 der endgültige Name Manchester City F.C. entstand. Mit zehn englischen Meisterschaften , acht FA-Cup -Siegen, neun Ligapokal -Triumphen sowie jeweils einem Gewinn des Europapokals der Pokalsieger und der UEFA Champions League zählt Manchester City zu den erfolgreichsten Fußballvereinen in England. Er spielt in der Premier League und hat den Großteil …"
+    }
+   },
+   {
+    "id": "043dcca6fa82",
+    "headline": "Epstein-Akten: Weg zur Veröffentlichung ungewiss",
+    "teaser": "Die Veröffentlichung neuer Epstein-Akten könnte sich laut Rechtsexperten verzögern, obwohl ein neues Gesetz gilt.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T03:33:24.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "original image by NASA; crop by Ryan Kaldari"
+    },
+    "background": {
+     "title": "Vereinigte Staaten",
+     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
+     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
+    }
+   },
+   {
+    "id": "4273bd616eeb",
+    "headline": "Letzte Churchill-Spionin: Sie schmuggelte Geheimnisse an den Nazis vorbei",
+    "teaser": "Die 103-jährige Paola Del Din, eine der letzten lebenden weiblichen Spioninnen Churchills, berichtet der BBC, wie sie Geheimnisse an den Nazis vorbeischmuggelte. Sie befürchtet, dass die Lehren des Zweiten Weltkriegs in Vergessenheit geraten.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T05:57:02.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/ee/WW2_collage.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:WW2_collage.jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": "несколько авторов; подробнее в описании исходных файлов. Обработал Полиционер."
+    },
+    "background": {
+     "title": "Zweiter Weltkrieg",
+     "url": "https://de.wikipedia.org/wiki/Zweiter_Weltkrieg",
+     "text": "Als Zweiter Weltkrieg ( 1. September 1939 – 2. September 1945 ) wird der zweite global geführte Krieg sämtlicher Großmächte im 20. Jahrhundert bezeichnet. Über 60 Staaten waren direkt oder indirekt beteiligt, mehr als 110 Millionen Menschen trugen Waffen. Schätzungen zufolge wurden über 65 Millionen Menschen getötet."
+    }
+   },
+   {
+    "id": "91fe6e573335",
+    "headline": "Müller schießt Vancouver zum ersten MLS-Cup-Titel",
+    "teaser": "Thomas Müller hilft den Vancouver Whitecaps mit einem 1:0 gegen die New England Revolution zum ersten MLS-Cup-Sieg der Klubgeschichte.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T07:34:41.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Vancouver Whitecaps",
+     "url": "https://de.wikipedia.org/wiki/Vancouver_Whitecaps",
+     "text": "Der Vancouver Whitecaps Football Club , kurz Vancouver Whitecaps FC und meist als Vancouver Whitecaps bezeichnet, ist ein Franchise der Profifußball - Liga Major League Soccer (MLS) aus Vancouver , Kanada ."
+    }
+   },
+   {
+    "id": "8e5bf9ac9d7c",
+    "headline": "Regierung plant Umbau im Oberhaus – Royals im Fokus",
+    "teaser": "Laut BBC News stehen in den britischen Zeitungen am Samstag die Pläne der Regierung für das House of Lords sowie die Royals im Mittelpunkt.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-19T02:13:26.408Z",
+    "time": "2026-12-19T05:20:25.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/PalaceOfWestminsterAtNight.jpg/960px-PalaceOfWestminsterAtNight.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:PalaceOfWestminsterAtNight.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Photograph © Andrew Dunn, Website: http://www.andrewdunnphoto.com/"
+    },
+    "background": {
+     "title": "House of Lords",
+     "url": "https://de.wikipedia.org/wiki/House_of_Lords",
+     "text": "Das House of Lords (englisch, auch House of Peers; deutsch „Herrenhaus“ ) ist das Oberhaus des britischen Parlaments . Während es einst die mächtigste Parlamentskammer war und auch judikative Aufgaben besaß, hat es heute insbesondere eine beratende Funktion und kann Gesetze lediglich aufschieben, jedoch nicht mehr verhindern."
+    }
+   },
+   {
+    "id": "dbee1957bd2e",
+    "headline": "Fiennes-Familie atmet auf nach Gerichtsentscheid",
+    "teaser": "Die Schwägerin des Forschers Sir Ranulph Fiennes spricht laut BBC News von einer enormen Erleichterung nach einem Gerichtsurteil zur Vollmacht. Das Urteil nährt die Hoffnung der Familie, ihn besuchen zu können.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T04:28:08.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
    },
    {
     "id": "aa2d227f7b87",
@@ -154,106 +428,6 @@
     }
    },
    {
-    "id": "4f30f54cfa66",
-    "headline": "UN-Truppen ziehen sich aus dem Libanon zurück",
-    "teaser": "Der UN-Sicherheitsrat hat eine Resolution beschlossen, die den Abzug der Friedenstruppe im Libanon über das kommende Jahr staffelt. Laut BBC News darf die Mission nach Ende ihres Mandats einige Aktivitäten fortsetzen.",
-    "paragraphs": [
-     "Die BBC News nennt in ihrer Meldung keine weiteren Einzelheiten zum genauen Zeitplan des Abzugs oder dazu, welche Aktivitäten die Mission nach Ablauf des Mandats fortführen darf."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-18T23:07:05.254Z",
-    "time": "2026-12-18T19:57:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beirut%2C_Central_District%2C_Nejmeh_Square.jpg/500px-Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Heinz Hövel"
-    },
-    "background": {
-     "title": "Libanon",
-     "url": "https://de.wikipedia.org/wiki/Libanon",
-     "text": "Libanon ([ .mw-parser-output .IPA a{text-decoration:none} ˈliːbanɔn ] oder der Libanon , amtlich: Libanesische Republik ; arabisch الجمهورية اللبنانية ) ist ein Staat in Vorderasien am Mittelmeer . Er grenzt im Norden und Osten an Syrien und im Süden entlang der Blauen Linie an Israel . Im Westen wird er vom Mittelmeer begrenzt. Der Libanon wird zum Maschrek und zur Levante gerechnet. In ihm lebten 2022 etwa 5,5 Millionen Menschen, knapp die Hälfte davon in der Hauptstadtregion Beirut . Die beiden nächstgrößten Städte sind Tripoli im Norden und Sidon im Süden."
-    }
-   },
-   {
-    "id": "6727da486628",
-    "headline": "Krebspatienten in Kenia: Hohe Kosten belasten viele",
-    "teaser": "Laut BBC News tragen Krebspatienten in Kenia eine große finanzielle Last. Eine Vereinbarung über günstigere Medikamente soll manchen helfen, Experten halten sie aber für nicht ausreichend.",
-    "paragraphs": [],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-19T00:28:59.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kenya_relief_location_map.jpg/960px-Kenya_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kenya_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "background": {
-     "title": "Kenia",
-     "url": "https://de.wikipedia.org/wiki/Kenia",
-     "text": "Kenia ([ .mw-parser-output .IPA a{text-decoration:none} ˈkʰeːni̯a ]; Swahili , englisch Kenya [ ˈkʰɛnjə, ˈkʰiːnjə ]; offiziell Republik Kenia ) ist ein Staat in Ostafrika . Die Hauptstadt und größte Stadt des Landes ist Nairobi , die zweite Millionenstadt ist Mombasa . Nach Nigeria und Südafrika besitzt Kenia 2020 die drittgrößte Wirtschaft in Subsahara-Afrika und die größte in Südost- und Zentralafrika. Kenia erlangte im Dezember 1963 die Unabhängigkeit von Großbritannien. Nach der Verabschiedung einer neuen Verfassung im August 2010 ist Kenia in 47 halbautonome Gebietskörperschaften , sogenannte Counties , unterteilt, in denen jeweils ein gewählter Gouverneur regiert."
-    }
-   },
-   {
-    "id": "488410b7783d",
-    "headline": "Tulum: Der Tourismus-Boom ist geplatzt",
-    "teaser": "Laut BBC News ist der Luxus-Tourismus im mexikanischen Tulum eingebrochen. Die Quelle nennt nur die Überschrift und einen Kurztext.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-19T01:58:10.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
     "id": "65fbc108aa97",
     "headline": "Zehn Jahre nach dem Berliner Weihnachtsmarkt-Anschlag",
     "teaser": "Vor zehn Jahren wurde auf dem Breitscheidplatz in Berlin ein Weihnachtsmarkt zum Ort eines Anschlags. Dabei kamen 13 Menschen ums Leben.",
@@ -277,7 +451,7 @@
       "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Charlottenburg_Blick_zum_Bikini-Haus.jpg/1280px-Charlottenburg_Blick_zum_Bikini-Haus.jpg",
@@ -293,40 +467,14 @@
     }
    },
    {
-    "id": "eeb8533580ab",
-    "headline": "Eltern fordern: Junge Männer sollen aufeinander achten",
-    "teaser": "Die Eltern des jungen Briten James Corlett, der nach einem Abend in einer Stadt gestorben ist, rufen dazu auf, aufeinander zu achten. Das berichtet die BBC.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-19T01:46:42.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "8e5bf9ac9d7c",
-    "headline": "Regierung plant Umbau im Oberhaus – Royals im Fokus",
-    "teaser": "Laut BBC News stehen in den britischen Zeitungen am Samstag die Pläne der Regierung für das House of Lords sowie die Royals im Mittelpunkt.",
+    "id": "fc997b3a0191",
+    "headline": "Italien: Junge Friedensaktivisten stellen sich gegen Aufrüstung",
+    "teaser": "In Italien wehrt sich eine neue Generation von Friedensaktivisten gegen die Aufrüstung in Europa. Sie erklären, nicht kämpfen zu wollen, und rufen junge Männer dazu auf, den Kriegsdienst zu verweigern.",
     "paragraphs": [],
     "category": "Politik",
     "ai": true,
     "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-19T01:28:59.000Z",
+    "time": "2026-12-18T23:51:57.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -335,187 +483,36 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/PalaceOfWestminsterAtNight.jpg/960px-PalaceOfWestminsterAtNight.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:PalaceOfWestminsterAtNight.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Photograph © Andrew Dunn, Website: http://www.andrewdunnphoto.com/"
-    },
-    "background": {
-     "title": "House of Lords",
-     "url": "https://de.wikipedia.org/wiki/House_of_Lords",
-     "text": "Das House of Lords (englisch, auch House of Peers; deutsch „Herrenhaus“ ) ist das Oberhaus des britischen Parlaments . Während es einst die mächtigste Parlamentskammer war und auch judikative Aufgaben besaß, hat es heute insbesondere eine beratende Funktion und kann Gesetze lediglich aufschieben, jedoch nicht mehr verhindern."
-    }
-   },
-   {
-    "id": "9eacdfa08d83",
-    "headline": "Designer macht Mode aus Kinderarbeit-Werkzeugen",
-    "teaser": "Der Modedesigner Abbas Mandegar zeigt Kleidung aus Werkzeugen, mit denen er als Kind arbeiten musste.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-19T01:13:58.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Magdalena_Frackowiak.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Magdalena_Frackowiak.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Simon Ackerman"
-    },
-    "background": {
-     "title": "Paris Fashion Week",
-     "url": "https://de.wikipedia.org/wiki/Paris_Fashion_Week",
-     "text": "Die Paris Fashion Week ( französisch Semaine de la mode de Paris ) ist eine zweimal im Jahr in Paris stattfindende Modewoche , die besonders im Bereich der Damenmode bedeutend ist. Gemeinsam mit den Modewochen in New York , London und Mailand wird sie zu den vier wichtigsten Modewochen der Welt gezählt, den sogenannten „großen Vier“."
-    }
-   },
-   {
-    "id": "0b2820c9ef7c",
-    "headline": "Wer darf Weihnachten bestimmen? Paare erzählen",
-    "teaser": "Die BBC fragt Paare, wie sie die Feiertage verbringen, wenn es um Weihnachten bei den Familien geht. Dabei geht es um abwechselnde Besuche bis hin zu getrennten Wegen.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-19T01:09:04.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Fra_Bartolomeo_-_Holy_Family_-_BStGS_WAF_191.jpg/1280px-Fra_Bartolomeo_-_Holy_Family_-_BStGS_WAF_191.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Fra_Bartolomeo_-_Holy_Family_-_BStGS_WAF_191.jpg",
-     "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "background": {
-     "title": "Weihnachten",
-     "url": "https://de.wikipedia.org/wiki/Weihnachten",
-     "text": "Weihnachten , auch Weihnacht , Christfest oder Heiliger Christ genannt, ist im Christentum das Fest der Geburt Jesu Christi . Festtag ist der 25. Dezember, der Christtag , auch Hochfest der Geburt des Herrn (lateinisch Sollemnitas Nativitatis Domini oder In Nativitate Domini ), dessen Feierlichkeiten am Vorabend, dem Heiligen Abend (auch Heiligabend, Heilige Nacht, Christnacht, Weihnachtsabend), beginnen. Der 25. Dezember ist in vielen Staaten ein gesetzlicher Feiertag . In Deutschland , Österreich , den Niederlanden , Teilen der Schweiz und vielen anderen europäischen Ländern kommt im Kirchenjahr als zweiter Weihnachtsfeiertag der 26. Dezember hinzu, der auch als Stephanstag begangen wird. …"
-    }
-   },
-   {
-    "id": "3b8484a9f15e",
-    "headline": "Zwölf Länder wollen AfD-Verbot prüfen lassen",
-    "teaser": "Der Bundesrat hat sich mehrheitlich dafür ausgesprochen, ein mögliches AfD-Verbot prüfen zu lassen. Zwölf der 16 Landesregierungen stimmten dafür, eine Arbeitsgruppe von Bund und Ländern einzurichten.",
-    "paragraphs": [
-     "Die Arbeitsgruppe soll klären, ob ein Verbot der Partei nach dem Grundgesetz möglich wäre. Die AfD wird in Teilen als rechtsextrem eingestuft.",
-     "Die Entscheidung fiel am Donnerstag, meldeten Deutsche Welle und BBC News übereinstimmend."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-18T23:07:05.254Z",
-    "time": "2026-12-18T15:51:58.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/C%C3%A1mara_Alta_de_Prusia%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_49-51_HDR.jpg/960px-C%C3%A1mara_Alta_de_Prusia%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_49-51_HDR.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:C%C3%A1mara_Alta_de_Prusia%2C_Berl%C3%ADn%2C_Alemania%2C_2016-04-22%2C_DD_49-51_HDR.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "background": {
-     "title": "Bundesrat (Deutschland)",
-     "url": "https://de.wikipedia.org/wiki/Bundesrat_(Deutschland)",
-     "text": "Der Bundesrat (Abkürzung BR ) ist ein Verfassungsorgan der Bundesrepublik Deutschland . Jedes Land ist durch Mitglieder seiner Landesregierung im Bundesrat vertreten, nach Bevölkerung zwischen 3 und 6 Personen, insgesamt 69 Personen. Er ist keine zweite Kammer des Parlaments, die gleichberechtigt über Gesetze entscheidet, wie z. B. in den USA oder der Schweiz . Nach Art. 50 GG gibt es Gesetze, denen der Bundesrat zustimmen muss , bei anderen darf er Einspruch erheben, der Bundestag kann jedoch überstimmen. Verordnungen der Regierung , die Bundesländer betreffen, darf er zustimmen oder sie ablehnen. EU-Institutionen darf der Bundesrat direkt kontaktieren, bei EU-Entscheidungen darf der …"
-    }
-   },
-   {
-    "id": "a13afd66d6a1",
-    "headline": "Chile: Lange Haftstrafen für Brandstifter nach tödlichen Feuern",
-    "teaser": "In Chile sind sieben Angeklagte zu Haftstrafen zwischen 20 und 38 Jahren verurteilt worden. Sie hatten Brände gelegt, bei denen 2024 insgesamt 138 Menschen starben.",
-    "paragraphs": [
-     "Unter den Verurteilten sind Feuerwehrleute und Forstarbeiter, wie die BBC berichtet. Die Strafen fallen je nach Angeklagtem unterschiedlich hoch aus, bewegen sich aber alle im Bereich von zwanzig bis achtunddreißig Jahren."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-18T23:07:05.254Z",
-    "time": "2026-12-18T21:18:24.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm"
      }
     ],
     "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Glaciar_Grey%2C_Torres_del_Paine.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Glaciar_Grey%2C_Torres_del_Paine.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "welsh boy from London, U.K."
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Social_War_AR_Syd_621.1.jpg/500px-Social_War_AR_Syd_621.1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Social_War_AR_Syd_621.1.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "CNG"
     },
     "background": {
-     "title": "Chile",
-     "url": "https://de.wikipedia.org/wiki/Chile",
-     "text": "Chile (deutsche Aussprache [ .mw-parser-output .IPA a{text-decoration:none} ˈtʃiːlə ] oder [ ˈçiːle ]; spanisch [ ˈt͜ʃiˑle ]; anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT Chile.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ), amtlich República de Chile ( deutsch Republik Chile ), ist ein Staat im Südwesten Südamerikas , der den westlichen Rand des Südkegels (Cono Sur) des Kontinents bildet. Chile erstreckt sich in Nord-Süd-Richtung zwischen den Breitengraden 17° 30′ S und 56° 0′ S. Somit beträgt die Nord-Süd-Ausdehnung rund 4200 Kilometer. In west-östlicher Richtung liegt Chile zwischen dem 76. und dem 64. westlichen …"
+     "title": "Italien",
+     "url": "https://de.wikipedia.org/wiki/Italien",
+     "text": "Italien ( italienisch Italia \"}}\"> Italia \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"It-Italia.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Italia [ .mw-parser-output .IPA a{text-decoration:none} iˈtaːlja ] ), amtlich Italienische Republik (italienisch Repubblica Italiana [ reˈpubblika itaˈljaːna ]), ist ein Staat in Südeuropa . Mit knapp 59 Millionen Einwohnern ist es das viertbevölkerungsreichste vollständig zu Europa zählende Land . Die Hauptstadt und bevölkerungsreichste Stadt ist Rom und das Wirtschafts- und Finanzzentrum ist Mailand ."
     }
    },
    {
-    "id": "a6e347b3c808",
-    "headline": "Rihanna schildert Schüsse auf ihr Haus in LA in neuer Aussage",
-    "teaser": "Laut BBC News schildert Rihanna in neu veröffentlichten Gerichtsunterlagen, wie sie bei Schüssen auf ihr Haus in Los Angeles auf den Boden kroch, und die Unterlagen nennen mögliche Motive der Verdächtigen sowie Vorwürfe, sie habe ChatGPT zur Planung genutzt.",
-    "paragraphs": [],
-    "category": "Justiz",
+    "id": "cc6047f5fda4",
+    "headline": "Cambridge-Kanzler weist Vorwürfe gegen sich zurück",
+    "teaser": "Der Kanzler der Universität Cambridge, Lord Chris Smith, bestreitet Fehlverhalten gegenüber Studierenden, nachdem die Hochschule ihn untersucht hat.",
+    "paragraphs": [
+     "Die Universität teilt mit, sie habe den Labour-Politiker im Oberhaus wegen unangemessener Beziehungen zwischen Personal und Studierenden untersucht. Smith selbst weist laut BBC News die Vorwürfe zurück und bestreitet jegliches Fehlverhalten."
+    ],
+    "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-19T00:33:50.000Z",
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T03:02:12.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -525,22 +522,22 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Los_Angeles_with_Mount_Baldy.jpg/960px-Los_Angeles_with_Mount_Baldy.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Los_Angeles_with_Mount_Baldy.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Alek Leckszas"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ClareCollegeAndKingsChapel.jpg/500px-ClareCollegeAndKingsChapel.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:ClareCollegeAndKingsChapel.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Christian Richardt"
     },
     "background": {
-     "title": "Los Angeles",
-     "url": "https://de.wikipedia.org/wiki/Los_Angeles",
-     "text": "Los Angeles [ .mw-parser-output .IPA a{text-decoration:none} [ lɔs ˈændʒələs ] ] (aus spanisch Los Ángeles [ losˈaŋxeles ], deutsch ‚ Die Engel ‘ ), offiziell City of Los Angeles , häufig L.A. abgekürzt, ist die größte Stadt im US-Bundesstaat Kalifornien . Sie liegt am Pazifischen Ozean und am Los Angeles River ."
+     "title": "University of Cambridge",
+     "url": "https://de.wikipedia.org/wiki/University_of_Cambridge",
+     "text": "Die University of Cambridge ( deutsch Universität Cambridge ) im Vereinigten Königreich wurde im Jahr 1209 gegründet. Die Universität ist gesetzlich verfasst als Körperschaft , besteht aus 31 Colleges und hat daher einen föderativen Charakter. Das offizielle Gründungsdatum des ersten Colleges, Peterhouse , war 1284."
     }
    }
   ],
@@ -593,53 +590,6 @@
     }
    },
    {
-    "id": "69ec6db80304",
-    "headline": "Bei Lampedusa stirbt Schlauchboot mit Migranten an Felsen – 15 Tote",
-    "teaser": "Vor der italienischen Insel Lampedusa sind nach dem Aufprall eines Schlauchboots an Felsen mindestens 15 Migranten ums Leben gekommen. Unter den Toten sind sieben Kinder.",
-    "paragraphs": [
-     "Das Boot war laut Berichten mit 49 Menschen aus Afrika unterwegs, die von Libyen aus aufgebrochen waren. Nach Angaben der BBC wurden 32 Menschen gerettet, mehrere weitere gelten noch als vermisst.",
-     "Laut Wikipedia, unter Berufung auf Reuters, sind unter den Geretteten vier Personen, die im Krankenhaus behandelt werden müssen. Zwei Menschen werden weiterhin vermisst."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T16:24:32.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lampedusa_island.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Lampedusa_island.jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Luca Siragusa"
-    },
-    "background": {
-     "title": "Lampedusa",
-     "url": "https://de.wikipedia.org/wiki/Lampedusa",
-     "text": "Lampedusa ( sizilianisch Lampidusa [ lambɪˈɾuːsa ]) ist die größte der Pelagischen Inseln im Mittelmeer zwischen Sizilien und Tunesien . Die Insel gehört zu Italien , und hier innerhalb der Autonomen Region Sizilien zur Gemeinde Lampedusa e Linosa im Freien Gemeindekonsortium Agrigent ."
-    }
-   },
-   {
     "id": "2aef6363fdf1",
     "headline": "Russland meldet Angriff auf Brücke zur Krim",
     "teaser": "Nach russischen Angaben hat die Ukraine eine Brücke zur Krim angegriffen. Der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt.",
@@ -647,7 +597,7 @@
     "category": "Konflikte",
     "ai": true,
     "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-18T21:45:15.000Z",
+    "time": "2026-12-19T05:13:33.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -673,6 +623,44 @@
      "title": "Krim-Brücke",
      "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
      "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
+    }
+   },
+   {
+    "id": "cad255400df2",
+    "headline": "Japan beschließt deutlich höhere Verteidigungsausgaben",
+    "teaser": "Japan hat einen Plan zur deutlichen Erhöhung seiner Verteidigungsausgaben gebilligt, wie die BBC berichtet. Die Regierung begründet den Schritt mit einem starken Krisengefühl.",
+    "paragraphs": [
+     "Laut BBC bezeichnet der Plan China als die größte strategische Herausforderung für Japan. Daraufhin wirft Peking Tokio vor, den regionalen Frieden zu gefährden."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T03:10:23.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Alexrk2"
+    },
+    "background": {
+     "title": "Japan",
+     "url": "https://de.wikipedia.org/wiki/Japan",
+     "text": "Japan (amtlicher deutscher Name; japanisch 日本 , ausgesprochen als Nihon oder Nippon ; anhören \"}},\"i\":0}}]}\"> anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ja-nippon nihonkoku.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist ein 14.125 Inseln umfassender ostasiatischer Staat, angrenzend an den Pazifik , der indirekt im Norden und Nordwesten an Russland , im Westen an Nord- und Südkorea und im Südwesten an Taiwan und China grenzt. Er ist von der Fläche her der viertgrößte und von der Bevölkerung her der zweitgrößte Inselstaat der Welt. De-facto -Hauptstadt und größte urbane Siedlung ist das als politische Einheit im Zweiten …"
     }
    },
    {
@@ -723,14 +711,14 @@
     }
    },
    {
-    "id": "a271f0828dbb",
-    "headline": "EU und Indien unterzeichnen Freihandelsabkommen",
-    "teaser": "In Brüssel haben EU-Spitzen laut Europäischer Kommission das Freihandelsabkommen mit Indien unterschrieben.",
+    "id": "6231d9f15ea0",
+    "headline": "Fidschi verlängert Katastrophenzustand wegen Dürre",
+    "teaser": "Die Regierung von Fidschi hat den Katastrophenzustand verlängert, da eine durch El Niño verstärkte Dürre die Lage verschärft. Betroffen sind auch die Wasservorräte.",
     "paragraphs": [],
-    "category": "Wirtschaft",
+    "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
-    "time": "2026-12-18T09:59:05.000Z",
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T04:47:47.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -739,23 +727,59 @@
     "warning": false,
     "sources": [
      {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg/500px-Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Redigobius_bikolanus(Yaizu%2CShizuoka%2CJapan%2C2007).jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Seotaro"
     },
     "background": {
-     "title": "Europäische Union",
-     "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
-     "text": "Die Europäische Union , kurz EU , ist ein Staatenverbund aus 27 Staaten , davon 26 in Europa und mit Zypern einem geographisch in Asien liegenden Land. Zur EU gehören geographisch zudem einige Überseegebiete außerhalb des Kontinents. Sie hat insgesamt etwa 450 Millionen Einwohner . Die verbreitetsten Sprachen in der EU sind Deutsch und Französisch unter den Muttersprachen und Englisch als Zweit- oder Fremdsprache."
+     "title": "Fidschi",
+     "url": "https://de.wikipedia.org/wiki/Fidschi",
+     "text": "Fidschi , offiziell Republik Fidschi (auf Fidschi : Viti bzw. Matanitu ko Viti ; englisch Fiji bzw. Republic of Fiji ), ist ein Inselstaat im Südpazifik nördlich von Neuseeland und östlich von Australien . Fidschi ist mit knapp einer Million Einwohner der bevölkerungsreichste Staat Ozeaniens nach Australien und Neuseeland. Mehr als drei Viertel der Einwohner leben auf der Hauptinsel Viti Levu ."
+    }
+   },
+   {
+    "id": "0da5915d42d1",
+    "headline": "Veröffentlichung neuer Epstein-Akten bleibt rechtlich ungewiss",
+    "teaser": "Laut Rechtsexperten, die von der BBC zitiert werden, könnte die Veröffentlichung neuer Epstein-Dokumente trotz eines neuen Gesetzes ins Stocken geraten. Die Trump-Regierung hat laut Bericht mit einem Rechtsstreit über das neue Gesetz gedroht.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-19T08:00:52.972Z",
+    "time": "2026-12-19T03:33:24.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "original image by NASA; crop by Ryan Kaldari"
+    },
+    "background": {
+     "title": "Vereinigte Staaten",
+     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
+     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
     }
    },
    {
@@ -789,53 +813,15 @@
     "background": null
    },
    {
-    "id": "ff6dda013bf9",
-    "headline": "Kohlemine in Asansol: Zahl der Toten steigt auf 42",
-    "teaser": "Im westindischen Bundesstaat West Bengal hat die Zahl der Todesopfer nach einer Explosion in einer Kohlemine bei Asansol auf 42 zugenommen.",
-    "paragraphs": [],
+    "id": "69ec6db80304",
+    "headline": "Bootsunglück vor Lampedusa: 15 Menschen tot, zwei gelten als vermisst",
+    "teaser": "Vor der italienischen Insel Lampedusa ist ein Boot mit 49 afrikanischen Migranten aus Libyen auf Felsen aufgelaufen. Laut Wikipedia-Eintrag zum Tagesgeschehen kamen dabei 15 Menschen ums Leben, darunter sieben Kinder.",
+    "paragraphs": [
+     "Nach den vorliegenden Angaben haben 32 Menschen das Unglück überlebt, vier von ihnen müssen im Krankenhaus behandelt werden. Zwei Personen gelten weiterhin als vermisst. Als Quelle wird in dem Eintrag die Nachrichtenagentur Reuters genannt."
+    ],
     "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-18T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "author": "Swarnadip"
-    },
-    "background": {
-     "title": "Asansol",
-     "url": "https://de.wikipedia.org/wiki/Asansol",
-     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
-    }
-   },
-   {
-    "id": "190807b6033d",
-    "headline": "Vier Tote und neun Verletzte bei Schüssen nahe einer Moschee im Iran",
-    "teaser": "Im iranischen Kreis Zirkuh sind laut einer Überschrift der Wikipedia-Liste aktueller Ereignisse vier Menschen getötet und neun weitere verletzt worden. Der Täter soll festgenommen worden sein.",
-    "paragraphs": [],
-    "category": "Polizei",
-    "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
+    "aiAt": "2026-12-19T08:00:52.972Z",
     "time": "2026-12-18T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -850,13 +836,59 @@
      },
      {
       "name": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/iran-investigates-shooting-that-killed-four-friday-prayers-2026-12-18/"
+      "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
      }
     ],
     "importance": 6,
     "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lampedusa_island.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lampedusa_island.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Luca Siragusa"
+    },
+    "background": {
+     "title": "Lampedusa",
+     "url": "https://de.wikipedia.org/wiki/Lampedusa",
+     "text": "Lampedusa ( sizilianisch Lampidusa [ lambɪˈɾuːsa ]) ist die größte der Pelagischen Inseln im Mittelmeer zwischen Sizilien und Tunesien . Die Insel gehört zu Italien , und hier innerhalb der Autonomen Region Sizilien zur Gemeinde Lampedusa e Linosa im Freien Gemeindekonsortium Agrigent ."
+    }
+   },
+   {
+    "id": "a271f0828dbb",
+    "headline": "EU und Indien unterzeichnen Freihandelsabkommen",
+    "teaser": "In Brüssel haben EU-Spitzen laut Europäischer Kommission das Freihandelsabkommen mit Indien unterschrieben.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-18T14:45:56.295Z",
+    "time": "2026-12-18T09:59:05.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "background": {
+     "title": "Europäische Union",
+     "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
+     "text": "Die Europäische Union , kurz EU , ist ein Staatenverbund aus 27 Staaten , davon 26 in Europa und mit Zypern einem geographisch in Asien liegenden Land. Zur EU gehören geographisch zudem einige Überseegebiete außerhalb des Kontinents. Sie hat insgesamt etwa 450 Millionen Einwohner . Die verbreitetsten Sprachen in der EU sind Deutsch und Französisch unter den Muttersprachen und Englisch als Zweit- oder Fremdsprache."
+    }
    },
    {
     "id": "09ab3ff639d7",
@@ -892,42 +924,6 @@
      "title": "Alternative für Deutschland",
      "url": "https://de.wikipedia.org/wiki/Alternative_f%C3%BCr_Deutschland",
      "text": "Die Alternative für Deutschland ( AfD ) ist eine rechtsextreme und rechtspopulistische , völkisch-nationalistisch ausgerichtete politische Partei in Deutschland . Sie wurde 2013 gegründet, zog bei der Europawahl 2014 in das Europäische Parlament , später in alle deutschen Landesparlamente und bei der Bundestagswahl 2017 mit der drittstärksten Fraktion in den 19. Deutschen Bundestag ein. Seit der Bundestagswahl 2025 stellt sie die zweitstärkste Fraktion. Zu einer Regierungsbeteiligung auf Bundesebene kam es bisher nicht. Auf Landesebene stellt die AfD seit Dezember 2026 in Sachsen-Anhalt den Ministerpräsidenten ."
-    }
-   },
-   {
-    "id": "a01ae153b275",
-    "headline": "Krebspatienten in Kenia: Günstigere Medikamente reichen Experten nicht aus",
-    "teaser": "Ein Abkommen über günstigere Krebsmedikamente soll einigen Patienten in Kenia helfen, doch Experten halten es laut BBC News nicht für ausreichend.",
-    "paragraphs": [],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-19T00:28:59.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kenya_relief_location_map.jpg/960px-Kenya_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kenya_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "background": {
-     "title": "Kenia",
-     "url": "https://de.wikipedia.org/wiki/Kenia",
-     "text": "Kenia ([ .mw-parser-output .IPA a{text-decoration:none} ˈkʰeːni̯a ]; Swahili , englisch Kenya [ ˈkʰɛnjə, ˈkʰiːnjə ]; offiziell Republik Kenia ) ist ein Staat in Ostafrika . Die Hauptstadt und größte Stadt des Landes ist Nairobi , die zweite Millionenstadt ist Mombasa . Nach Nigeria und Südafrika besitzt Kenia 2020 die drittgrößte Wirtschaft in Subsahara-Afrika und die größte in Südost- und Zentralafrika. Kenia erlangte im Dezember 1963 die Unabhängigkeit von Großbritannien. Nach der Verabschiedung einer neuen Verfassung im August 2010 ist Kenia in 47 halbautonome Gebietskörperschaften , sogenannte Counties , unterteilt, in denen jeweils ein gewählter Gouverneur regiert."
     }
    }
   ],
@@ -1350,7 +1346,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 224,
+   "ms": 87,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1358,8 +1354,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 7,
-   "ms": 258,
+   "count": 9,
+   "ms": 95,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1367,8 +1363,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "HTTP 429",
-   "ms": 19789,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18495,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1377,7 +1373,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 659,
+   "ms": 369,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1386,7 +1382,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 3901,
+   "ms": 877,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1395,7 +1391,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18854,
+   "ms": 18009,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1403,8 +1399,8 @@
    "name": "Nationalpark Berchtesgaden",
    "tab": "bgl",
    "ok": true,
-   "count": 6,
-   "ms": 32705,
+   "count": 8,
+   "ms": 7169,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1413,7 +1409,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 4,
-   "ms": 3892,
+   "ms": 1346,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1422,7 +1418,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4547,
+   "ms": 1594,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1431,7 +1427,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 4322,
+   "ms": 1179,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1439,8 +1435,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 33,
-   "ms": 1472,
+   "count": 24,
+   "ms": 524,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1449,7 +1445,7 @@
    "tab": "top",
    "ok": true,
    "count": 19,
-   "ms": 3920,
+   "ms": 656,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1458,7 +1454,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 3711,
+   "ms": 725,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1501,9 +1497,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 335,
-  "input": 687541,
-  "output": 192650,
-  "usd": 0.165
+  "calls": 351,
+  "input": 717266,
+  "output": 197965,
+  "usd": 0.171
  }
 }

@@ -1,110 +1,34 @@
 {
  "current": {
-  "key": "2026-12-18-abend",
-  "slot": "abend",
-  "label": "Abend-Lagebericht",
-  "generated": "2026-12-18T23:09:05.588Z",
-  "from": "2026-12-18T11:09:05.588Z",
-  "to": "2026-12-18T23:09:05.588Z",
+  "key": "2026-12-19-morgen",
+  "slot": "morgen",
+  "label": "Morgen-Lagebericht",
+  "generated": "2026-12-19T08:02:39.500Z",
+  "from": "2026-12-18T20:02:39.500Z",
+  "to": "2026-12-19T08:02:39.500Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Abend: Unglücke und Urteile",
-  "overall": "angespannt",
-  "intro": "Guten Abend. Hier ist der Lagebericht für Samstag, den 19. Dezember, für den Zeitraum von 12:09 bis 00:09 Uhr. Im Mittelpunkt stehen ein Grubenunglück in Indien, ein Bootsunglück vor Lampedusa, ein Angriff auf eine Brücke zur Krim und ein Urteil in den USA.",
-  "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+  "title": "Lage am Samstagmorgen: Krim, Japan und mehr",
+  "overall": "erhöht",
+  "intro": "Guten Morgen. Hier ist der Lagebericht für Samstag, den 19. Dezember, um 09:02 Uhr. Wir blicken auf die letzten zwölf Stunden, von 21:02 bis 09:02 Uhr, und auf die Themen Krieg auf der Krim, Verteidigung in Japan, ein Urteil in New York und eine Dürre in Fidschi.",
+  "outro": "Das war die Lage für diesen Morgen. Wir wünschen Ihnen einen guten Start in das Wochenende.",
   "segments": [
    {
-    "region": "Südasien",
-    "place": "Kulti bei Asansol, Indien",
-    "lat": 23.68,
-    "lon": 86.98,
-    "zoom": 4,
-    "headline": "Kohlemine in Indien: Zahl der Toten steigt auf 42",
-    "facts": [
-     "42 Tote laut Berichten",
-     "Explosion in einer Kohlemine bei Asansol",
-     "Rettungskräfte fanden weitere Leichen"
-    ],
-    "narration": "Im indischen Bundesstaat West Bengal ist die Zahl der Toten nach einer Explosion in einer Kohlemine bei Asansol laut Berichten auf 42 gestiegen. Rettungskräfte haben im Bergwerk weitere Leichen gefunden. Die Angaben stammen von Al Jazeera und aus Wikipedia.",
-    "level": "hoch",
-    "time": "2026-12-18T12:00:00.000Z",
-    "tab": "welt",
-    "storyId": "ff6dda013bf9",
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "author": "Swarnadip"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
-     }
-    ]
-   },
-   {
     "region": "Europa",
-    "place": "Lampedusa, Italien",
-    "lat": 35.5,
-    "lon": 12.61,
-    "zoom": 4,
-    "headline": "Boot prallt auf Felsen: Mindestens 15 Migranten tot",
-    "facts": [
-     "Mindestens 15 Tote, darunter sieben Kinder",
-     "49 Menschen aus Afrika an Bord",
-     "32 Menschen gerettet"
-    ],
-    "narration": "Vor der italienischen Insel Lampedusa sind nach dem Aufprall eines Schlauchboots an Felsen mindestens 15 Migranten ums Leben gekommen, darunter sieben Kinder. Laut Wikipedia unter Berufung auf Reuters waren 49 Menschen aus Afrika an Bord, die von Libyen aus aufgebrochen waren. Nach Angaben der BBC wurden 32 Menschen gerettet, bei den Vermissten gibt es unterschiedliche Angaben.",
-    "level": "hoch",
-    "time": "2026-12-18T16:24:32.000Z",
-    "tab": "welt",
-    "storyId": "69ec6db80304",
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lampedusa_island.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Lampedusa_island.jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Luca Siragusa"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
-     }
-    ]
-   },
-   {
-    "region": "Osteuropa",
-    "place": "Kertsch, Brücke zur Krim",
-    "lat": 45.36,
-    "lon": 36.55,
-    "zoom": 4,
+    "place": "Krim",
+    "lat": 45,
+    "lon": 34.1,
+    "zoom": 3,
     "headline": "Brücke zur Krim laut Russland angegriffen",
     "facts": [
      "Angriff laut russischen Angaben",
-     "Zugverkehr vorübergehend eingestellt",
-     "Meldung bislang von der BBC belegt"
+     "Ukraine soll verantwortlich sein",
+     "Zugverkehr vorübergehend eingestellt"
     ],
-    "narration": "Nach russischen Angaben hat die Ukraine eine Brücke zur Krim angegriffen. Der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt. Die Meldung stammt bislang von der BBC.",
-    "level": "mittel",
-    "time": "2026-12-18T21:45:15.000Z",
+    "narration": "Auf der Krim gibt es nach russischen Angaben einen Angriff auf eine Brücke zur Halbinsel. Die Ukraine soll dafür verantwortlich sein. Laut dem russischen Verkehrsministerium wurde der Zugverkehr vorübergehend eingestellt. Die Angaben stammen bislang nur von russischer Seite.",
+    "level": "hoch",
+    "time": "2026-12-19T05:13:33.000Z",
     "tab": "welt",
     "storyId": "2aef6363fdf1",
     "image": {
@@ -123,18 +47,154 @@
     ]
    },
    {
+    "region": "Ostasien",
+    "place": "Japan",
+    "lat": 36.2,
+    "lon": 138.25,
+    "zoom": 2,
+    "headline": "Japan beschließt deutlich höhere Verteidigungsausgaben",
+    "facts": [
+     "Plan zur deutlichen Ausgabenerhöhung gebilligt",
+     "Begründung: starkes Krisengefühl",
+     "Peking wirft Tokio Gefährdung vor"
+    ],
+    "narration": "Weiter nach Ostasien. Japan hat einen Plan gebilligt, der die Verteidigungsausgaben deutlich erhöht. Die Regierung begründet den Schritt mit einem starken Krisengefühl. Laut dem Plan, auf den sich die BBC beruft, ist China die größte strategische Herausforderung für Japan. Peking wirft Tokio daraufhin vor, den regionalen Frieden zu gefährden.",
+    "level": "hoch",
+    "time": "2026-12-19T03:10:23.000Z",
+    "tab": "welt",
+    "storyId": "cad255400df2",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Alexrk2"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Nordamerika",
+    "place": "New York",
+    "lat": 40.71,
+    "lon": -74,
+    "zoom": 4,
+    "headline": "Mangione zu mehr als 35 Jahren Haft verurteilt",
+    "facts": [
+     "Verurteilung wegen Tötung von Brian Thompson",
+     "Mangione hatte die Tat eingeräumt",
+     "Anklagepunkte des Bundesstaates bleiben"
+    ],
+    "narration": "In den Vereinigten Staaten ist Luigi Mangione zu mehr als 35 Jahren Haft verurteilt worden. Das Gericht in New York sprach das Urteil wegen der Tötung von Brian Thompson aus. Mangione hatte die Tat zuvor eingeräumt und sich ausführlich entschuldigt. Laut Berichten bleiben Anklagepunkte des Bundesstaates New York bestehen.",
+    "level": "mittel",
+    "time": "2026-12-19T00:16:22.000Z",
+    "tab": "welt",
+    "storyId": "121f9571a673",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/NYC_Montage_2014_4_-_Jleon.jpg/960px-NYC_Montage_2014_4_-_Jleon.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:NYC_Montage_2014_4_-_Jleon.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Jleon"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
+     }
+    ]
+   },
+   {
+    "region": "Nordamerika",
+    "place": "USA",
+    "lat": 39.8,
+    "lon": -98.6,
+    "zoom": 2,
+    "headline": "USA prüfen Abschiebung tausender Somalier",
+    "facts": [
+     "Prüfung laut BBC",
+     "Mehrere tausend somalische Flüchtlinge betroffen",
+     "Begründung: angeblich anhaltende Terrorgefahr"
+    ],
+    "narration": "Auch in den USA gibt es eine Entscheidung mit Folgen für viele Menschen. Die US-Regierung prüft laut BBC die Abschiebung von Tausenden somalischen Flüchtlingen. Das Außenministerium begründet dies mit einer angeblich anhaltenden Terrorgefahr.",
+    "level": "mittel",
+    "time": "2026-12-19T07:27:23.000Z",
+    "tab": "top",
+    "storyId": "86435f3d30d3",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg/500px-Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg",
+     "license": "CC BY-SA 3.0 igo",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+     "author": "Copernicus Sentinel-2, ESA"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Pazifik",
+    "place": "Fidschi",
+    "lat": -17.7,
+    "lon": 178,
+    "zoom": 2,
+    "headline": "Fidschi verlängert Katastrophenzustand wegen Dürre",
+    "facts": [
+     "Katastrophenzustand wird verlängert",
+     "Ursache: durch El Niño verstärkte Dürre",
+     "Wasservorräte sind betroffen"
+    ],
+    "narration": "Im Pazifik verlängert Fidschi den Katastrophenzustand. Grund ist eine Dürre, die durch El Niño verstärkt wurde. Betroffen sind auch die Wasservorräte des Inselstaates.",
+    "level": "mittel",
+    "time": "2026-12-19T04:47:47.000Z",
+    "tab": "welt",
+    "storyId": "6231d9f15ea0",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg/500px-Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Redigobius_bikolanus(Yaizu%2CShizuoka%2CJapan%2C2007).jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Seotaro"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "region": "Europa",
-    "place": "Berlin, Breitscheidplatz",
+    "place": "Berlin",
     "lat": 52.51,
     "lon": 13.38,
     "zoom": 4,
     "headline": "Zehn Jahre nach dem Berliner Weihnachtsmarkt-Anschlag",
     "facts": [
-     "13 Tote, 67 Verletzte",
-     "Gestohlener Lastwagen als Tatwaffe",
-     "Als Täter wird ein Islamist genannt"
+     "Anschlag am Breitscheidplatz vor zehn Jahren",
+     "13 Menschen kamen ums Leben",
+     "67 Menschen wurden verletzt"
     ],
-    "narration": "Vor zehn Jahren wurde der Weihnachtsmarkt auf dem Berliner Breitscheidplatz Ort eines Anschlags. Dabei kamen 13 Menschen ums Leben, 67 wurden verletzt. Als Tatwaffe diente ein gestohlener Lastwagen, als Täter wird ein Islamist genannt. Laut Deutscher Welle sind die Folgen bis heute spürbar.",
+    "narration": "In Europa erinnert Deutschland an den Anschlag auf dem Weihnachtsmarkt am Berliner Breitscheidplatz, der sich vor zehn Jahren ereignete. Dabei kamen 13 Menschen ums Leben, 67 wurden verletzt. Als Täter wird ein Islamist genannt. Nach Angaben der Deutschen Welle sind die Folgen bis heute spürbar.",
     "level": "mittel",
     "time": "2026-12-18T20:51:00.000Z",
     "tab": "top",
@@ -155,52 +215,18 @@
     ]
    },
    {
-    "region": "Nordamerika",
-    "place": "USA",
-    "lat": 39.8,
-    "lon": -98.6,
-    "zoom": 2,
-    "headline": "Mangione zu mehr als 35 Jahren Haft verurteilt",
-    "facts": [
-     "Über 35 Jahre Bundesgefängnis",
-     "Mord an Brian Thompson im Jahr 2024",
-     "Entschuldigung laut BBC News"
-    ],
-    "narration": "In den USA ist Luigi Mangione zu mehr als 35 Jahren Bundesgefängnis verurteilt worden. Das Urteil betrifft den Mord an Brian Thompson, dem Chef von UnitedHealthcare, im Jahr 2024. Laut BBC News entschuldigte sich Mangione ausführlich, während Angehörige ihr Leid schilderten. Weitere Anklagen des Bundesstaats New York bleiben bestehen.",
-    "level": "mittel",
-    "time": "2026-12-18T22:41:40.000Z",
-    "tab": "welt",
-    "storyId": "121f9571a673",
-    "image": null,
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
-     }
-    ]
-   },
-   {
     "region": "Heimat",
-    "place": "Berchtesgaden, Bad Reichenhall, …",
+    "place": "Berchtesgaden",
     "lat": 47.63,
     "lon": 13,
-    "zoom": 3,
-    "headline": "Wetterwarnungen im Berchtesgadener Land",
+    "zoom": 4,
+    "headline": "Wetterwarnung: Frost, Glätte und Sturmböen",
     "facts": [
-     "Glätte durch leichten Frost bis minus 2 Grad",
-     "Sturmböen bis 100 Kilometer pro Stunde",
-     "Warnung vor herabstürzenden Ästen"
+     "Leichter Frost bis minus 2 Grad",
+     "Vereinzelt Glätte, bis 10:00 Uhr",
+     "Sturmböen über 1500 Metern Höhe"
     ],
-    "narration": "Aus dem Berchtesgadener Land warnt der Deutsche Wetterdienst für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau vor leichtem Frost und vereinzelter Glätte. Oberhalb von 1500 Metern sind Sturmböen bis 85 Kilometer pro Stunde zu erwarten, in exponierten Lagen bis 100 Kilometer pro Stunde. Vor herabstürzenden Ästen wird gewarnt, die Sturmwarnung gilt bis zum 20. Dezember, 15:00 Uhr.",
+    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau vor leichtem Frost und vereinzelter Glätte. Die Warnung gilt bis 10:00 Uhr. Oberhalb von 1500 Metern sind Sturmböen bis 85 Kilometer pro Stunde angekündigt, vor herabstürzenden Ästen wird gewarnt.",
     "level": "mittel",
     "time": "2026-12-18T17:00:00.000Z",
     "tab": "bgl",
@@ -222,51 +248,322 @@
    }
   ],
   "next": {
-   "label": "Morgen-Lagebericht",
-   "at": "2026-12-19T04:30:00.000Z"
+   "label": "Abend-Lagebericht",
+   "at": "2026-12-19T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-18-abend-mxtlo5v8.mp3",
-   "duration": 126.684,
+   "src": "data/audio/2026-12-19-morgen-mxu4qbyk.mp3",
+   "duration": 128.668,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 15.81
+     "end": 16.7
     },
     {
-     "start": 16.51,
-     "end": 30.18
+     "start": 17.4,
+     "end": 30.84
     },
     {
-     "start": 30.88,
-     "end": 51.54
+     "start": 31.54,
+     "end": 48.46
     },
     {
-     "start": 52.24,
-     "end": 61.53
+     "start": 49.16,
+     "end": 66.12
     },
     {
-     "start": 62.23,
-     "end": 77.4
+     "start": 66.82,
+     "end": 78.89
     },
     {
-     "start": 78.1,
-     "end": 98.34
+     "start": 79.59,
+     "end": 88.11
     },
     {
-     "start": 99.04,
-     "end": 122.39
+     "start": 88.81,
+     "end": 104.44
     },
     {
-     "start": 123.09,
-     "end": 125.98
+     "start": 105.14,
+     "end": 123.38
+    },
+    {
+     "start": 124.08,
+     "end": 127.97
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-18-abend",
+   "slot": "abend",
+   "label": "Abend-Lagebericht",
+   "generated": "2026-12-18T23:09:05.588Z",
+   "from": "2026-12-18T11:09:05.588Z",
+   "to": "2026-12-18T23:09:05.588Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Abend: Unglücke und Urteile",
+   "overall": "angespannt",
+   "intro": "Guten Abend. Hier ist der Lagebericht für Samstag, den 19. Dezember, für den Zeitraum von 12:09 bis 00:09 Uhr. Im Mittelpunkt stehen ein Grubenunglück in Indien, ein Bootsunglück vor Lampedusa, ein Angriff auf eine Brücke zur Krim und ein Urteil in den USA.",
+   "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+   "segments": [
+    {
+     "region": "Südasien",
+     "place": "Kulti bei Asansol, Indien",
+     "lat": 23.68,
+     "lon": 86.98,
+     "zoom": 4,
+     "headline": "Kohlemine in Indien: Zahl der Toten steigt auf 42",
+     "facts": [
+      "42 Tote laut Berichten",
+      "Explosion in einer Kohlemine bei Asansol",
+      "Rettungskräfte fanden weitere Leichen"
+     ],
+     "narration": "Im indischen Bundesstaat West Bengal ist die Zahl der Toten nach einer Explosion in einer Kohlemine bei Asansol laut Berichten auf 42 gestiegen. Rettungskräfte haben im Bergwerk weitere Leichen gefunden. Die Angaben stammen von Al Jazeera und aus Wikipedia.",
+     "level": "hoch",
+     "time": "2026-12-18T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "ff6dda013bf9",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Swarnadip"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Lampedusa, Italien",
+     "lat": 35.5,
+     "lon": 12.61,
+     "zoom": 4,
+     "headline": "Boot prallt auf Felsen: Mindestens 15 Migranten tot",
+     "facts": [
+      "Mindestens 15 Tote, darunter sieben Kinder",
+      "49 Menschen aus Afrika an Bord",
+      "32 Menschen gerettet"
+     ],
+     "narration": "Vor der italienischen Insel Lampedusa sind nach dem Aufprall eines Schlauchboots an Felsen mindestens 15 Migranten ums Leben gekommen, darunter sieben Kinder. Laut Wikipedia unter Berufung auf Reuters waren 49 Menschen aus Afrika an Bord, die von Libyen aus aufgebrochen waren. Nach Angaben der BBC wurden 32 Menschen gerettet, bei den Vermissten gibt es unterschiedliche Angaben.",
+     "level": "hoch",
+     "time": "2026-12-18T16:24:32.000Z",
+     "tab": "welt",
+     "storyId": "69ec6db80304",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lampedusa_island.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lampedusa_island.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "Luca Siragusa"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
+      }
+     ]
+    },
+    {
+     "region": "Osteuropa",
+     "place": "Kertsch, Brücke zur Krim",
+     "lat": 45.36,
+     "lon": 36.55,
+     "zoom": 4,
+     "headline": "Brücke zur Krim laut Russland angegriffen",
+     "facts": [
+      "Angriff laut russischen Angaben",
+      "Zugverkehr vorübergehend eingestellt",
+      "Meldung bislang von der BBC belegt"
+     ],
+     "narration": "Nach russischen Angaben hat die Ukraine eine Brücke zur Krim angegriffen. Der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt. Die Meldung stammt bislang von der BBC.",
+     "level": "mittel",
+     "time": "2026-12-18T21:45:15.000Z",
+     "tab": "welt",
+     "storyId": "2aef6363fdf1",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Росавтодор"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Berlin, Breitscheidplatz",
+     "lat": 52.51,
+     "lon": 13.38,
+     "zoom": 4,
+     "headline": "Zehn Jahre nach dem Berliner Weihnachtsmarkt-Anschlag",
+     "facts": [
+      "13 Tote, 67 Verletzte",
+      "Gestohlener Lastwagen als Tatwaffe",
+      "Als Täter wird ein Islamist genannt"
+     ],
+     "narration": "Vor zehn Jahren wurde der Weihnachtsmarkt auf dem Berliner Breitscheidplatz Ort eines Anschlags. Dabei kamen 13 Menschen ums Leben, 67 wurden verletzt. Als Tatwaffe diente ein gestohlener Lastwagen, als Täter wird ein Islamist genannt. Laut Deutscher Welle sind die Folgen bis heute spürbar.",
+     "level": "mittel",
+     "time": "2026-12-18T20:51:00.000Z",
+     "tab": "top",
+     "storyId": "65fbc108aa97",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Charlottenburg_Blick_zum_Bikini-Haus.jpg/1280px-Charlottenburg_Blick_zum_Bikini-Haus.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Charlottenburg_Blick_zum_Bikini-Haus.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Fridolin freudenfett"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-top-1016-xml-mrss"
+      }
+     ]
+    },
+    {
+     "region": "Nordamerika",
+     "place": "USA",
+     "lat": 39.8,
+     "lon": -98.6,
+     "zoom": 2,
+     "headline": "Mangione zu mehr als 35 Jahren Haft verurteilt",
+     "facts": [
+      "Über 35 Jahre Bundesgefängnis",
+      "Mord an Brian Thompson im Jahr 2024",
+      "Entschuldigung laut BBC News"
+     ],
+     "narration": "In den USA ist Luigi Mangione zu mehr als 35 Jahren Bundesgefängnis verurteilt worden. Das Urteil betrifft den Mord an Brian Thompson, dem Chef von UnitedHealthcare, im Jahr 2024. Laut BBC News entschuldigte sich Mangione ausführlich, während Angehörige ihr Leid schilderten. Weitere Anklagen des Bundesstaats New York bleiben bestehen.",
+     "level": "mittel",
+     "time": "2026-12-18T22:41:40.000Z",
+     "tab": "welt",
+     "storyId": "121f9571a673",
+     "image": null,
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgaden, Bad Reichenhall, …",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 3,
+     "headline": "Wetterwarnungen im Berchtesgadener Land",
+     "facts": [
+      "Glätte durch leichten Frost bis minus 2 Grad",
+      "Sturmböen bis 100 Kilometer pro Stunde",
+      "Warnung vor herabstürzenden Ästen"
+     ],
+     "narration": "Aus dem Berchtesgadener Land warnt der Deutsche Wetterdienst für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau vor leichtem Frost und vereinzelter Glätte. Oberhalb von 1500 Metern sind Sturmböen bis 85 Kilometer pro Stunde zu erwarten, in exponierten Lagen bis 100 Kilometer pro Stunde. Vor herabstürzenden Ästen wird gewarnt, die Sturmwarnung gilt bis zum 20. Dezember, 15:00 Uhr.",
+     "level": "mittel",
+     "time": "2026-12-18T17:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "db019ab9165f",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Morgen-Lagebericht",
+    "at": "2026-12-19T04:30:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-18-abend-mxtlo5v8.mp3",
+    "duration": 126.684,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 15.81
+     },
+     {
+      "start": 16.51,
+      "end": 30.18
+     },
+     {
+      "start": 30.88,
+      "end": 51.54
+     },
+     {
+      "start": 52.24,
+      "end": 61.53
+     },
+     {
+      "start": 62.23,
+      "end": 77.4
+     },
+     {
+      "start": 78.1,
+      "end": 98.34
+     },
+     {
+      "start": 99.04,
+      "end": 122.39
+     },
+     {
+      "start": 123.09,
+      "end": 125.98
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-18-morgen",
    "slot": "morgen",
@@ -877,50 +1174,6 @@
    "next": {
     "label": "Morgen-Lagebericht",
     "at": "2026-12-18T04:30:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-17-abend-mxs5be5f.mp3",
-    "duration": 159.629,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 16.7
-     },
-     {
-      "start": 17.4,
-      "end": 30.5
-     },
-     {
-      "start": 31.2,
-      "end": 51.34
-     },
-     {
-      "start": 52.05,
-      "end": 71.44
-     },
-     {
-      "start": 72.14,
-      "end": 91.26
-     },
-     {
-      "start": 91.96,
-      "end": 112.65
-     },
-     {
-      "start": 113.35,
-      "end": 134.11
-     },
-     {
-      "start": 134.81,
-      "end": 155.36
-     },
-     {
-      "start": 156.06,
-      "end": 158.93
-     }
-    ]
    }
   },
   {
@@ -1227,16 +1480,16 @@
  ],
  "usage": {
   "2026-12": {
-   "calls": 6,
-   "input": 53537,
-   "output": 25969
+   "calls": 7,
+   "input": 59770,
+   "output": 29933
   }
  },
- "generated": "2026-12-18T23:09:05.588Z",
+ "generated": "2026-12-19T08:02:39.500Z",
  "costThisMonth": {
-  "calls": 6,
-  "input": 53537,
-  "output": 25969,
-  "usd": 0.018
+  "calls": 7,
+  "input": 59770,
+  "output": 29933,
+  "usd": 0.021
  }
 }

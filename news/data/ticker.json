@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T18:30:01.545Z",
+ "generated": "2026-12-19T21:38:23.978Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -7,6 +7,49 @@
  },
  "tabs": {
   "top": [
+   {
+    "id": "e9797c9e4433",
+    "headline": "USA verkaufen Waffen für Milliarden an Israel",
+    "teaser": "Die US-Regierung will Waffen im Wert von Milliarden verkaufen, unter anderem an Israel. Eine demokratische US-Senatorin lehnt den Deal ab.",
+    "paragraphs": [
+     "Laut BBC News will das US-Außenministerium Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen. Die Überschrift des Artikels nennt dagegen 6 Milliarden Dollar für Israel, diese Zahlen passen nicht zusammen. Nach Angaben der Deutschen Welle geht es um einen Waffenverkauf im Milliarden-Wert an Israel.",
+     "Eine demokratische US-Senatorin lehnt den Deal nach Berichten der Deutschen Welle entschieden ab und sieht das Parlament übergangen. Sie fordert, dass Israel die Waffenruhe im Gazastreifen uneingeschränkt einhält."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-19T21:38:23.978Z",
+    "time": "2026-12-19T19:12:38.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg/500px-Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg",
+     "license": "CC BY-SA 3.0 igo",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+     "author": "Copernicus Sentinel-2, ESA"
+    },
+    "background": {
+     "title": "Washington, D.C.",
+     "url": "https://de.wikipedia.org/wiki/Washington%2C_D.C.",
+     "text": "Washington, D.C. .mw-parser-output .IPA a{text-decoration:none} [ ˈwɑʃɪŋtən ˈdiː ˌsiː ] oder District of Columbia ist Bundesdistrikt , Regierungssitz und seit 1800 die Hauptstadt der Vereinigten Staaten . Der Distrikt grenzt an die Bundesstaaten Virginia und Maryland , ist aber selbst kein Bundesstaat und keinem zugehörig. Er ist vielmehr dem Kongress der Vereinigten Staaten direkt unterstellt. Trotz Namensgleichheit mit dem Bundesstaat Washington an der Westküste der Vereinigten Staaten wird Washington, D.C. im deutschen Sprachraum meist nur Washington genannt."
+    }
+   },
    {
     "id": "3148d8f04fa9",
     "headline": "Russland soll drei Frachter angegriffen haben",
@@ -34,8 +77,8 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887"
      }
     ],
-    "importance": 8,
-    "breaking": true,
+    "importance": 7,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/1280px-Black_Sea_Nasa_May_25_2004.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Black_Sea_Nasa_May_25_2004.jpg",
@@ -86,16 +129,14 @@
     }
    },
    {
-    "id": "971ff3bb518c",
-    "headline": "Steinmeier zieht harte Bilanz zehn Jahre nach Breitscheidplatz",
-    "teaser": "Bundespräsident Steinmeier zieht zehn Jahre nach dem Berliner Anschlag auf dem Breitscheidplatz eine kritische Bilanz. Beim Gedenken kündigte er an, dort wo der Staat Fehler gemacht hat, diese korrigieren zu wollen.",
-    "paragraphs": [
-     "Laut Deutsche Welle sprach Steinmeier bei der Gedenkveranstaltung an den Anschlag, der sich vor zehn Jahren ereignete. Wo der Staat Lücken gelassen habe, müsse er diese schließen, so der Bundespräsident nach Angaben des Senders. Das Portal hatte die Rede mit der Aussage überschrieben, der Staat habe versagt."
-    ],
-    "category": "Politik",
+    "id": "accd96105fcb",
+    "headline": "Kupfermine in Chile muss nach Austritt stoppen",
+    "teaser": "In Chile hat die Umweltaufsicht die Kupfermine Anglo American angewiesen, den Betrieb für zehn Tage einzustellen. Das Unternehmen soll nach einem Austritt von Stoffen den Betrieb ruhen lassen.",
+    "paragraphs": [],
+    "category": "Umwelt",
     "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T18:05:00.000Z",
+    "aiAt": "2026-12-19T21:38:23.978Z",
+    "time": "2026-12-19T19:07:20.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -104,23 +145,61 @@
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Charlottenburg_Blick_zum_Bikini-Haus.jpg/1280px-Charlottenburg_Blick_zum_Bikini-Haus.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Charlottenburg_Blick_zum_Bikini-Haus.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Fridolin freudenfett"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Glaciar_Grey%2C_Torres_del_Paine.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Glaciar_Grey%2C_Torres_del_Paine.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "welsh boy from London, U.K."
     },
     "background": {
-     "title": "Breitscheidplatz",
-     "url": "https://de.wikipedia.org/wiki/Breitscheidplatz",
-     "text": "Der Breitscheidplatz liegt im Berliner Ortsteil Charlottenburg ( Bezirk Charlottenburg-Wilmersdorf ) zwischen Kurfürstendamm , Budapester Straße und Tauentzienstraße . Er ist ein zentraler Platz in der City West . Nicht zuletzt durch die als Mahnmal erhaltene Kriegsruine der Kaiser-Wilhelm-Gedächtniskirche gehört er zu den bekanntesten Plätzen Berlins."
+     "title": "Chile",
+     "url": "https://de.wikipedia.org/wiki/Chile",
+     "text": "Chile (deutsche Aussprache [ .mw-parser-output .IPA a{text-decoration:none} ˈtʃiːlə ] oder [ ˈçiːle ]; spanisch [ ˈt͜ʃiˑle ]; anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT Chile.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ), amtlich República de Chile ( deutsch Republik Chile ), ist ein Staat im Südwesten Südamerikas , der den westlichen Rand des Südkegels (Cono Sur) des Kontinents bildet. Chile erstreckt sich in Nord-Süd-Richtung zwischen den Breitengraden 17° 30′ S und 56° 0′ S. Somit beträgt die Nord-Süd-Ausdehnung rund 4200 Kilometer. In west-östlicher Richtung liegt Chile zwischen dem 76. und dem 64. westlichen …"
+    }
+   },
+   {
+    "id": "721190740ee4",
+    "headline": "Melania Trump weist Epstein-Vorwürfe als unwahr zurück",
+    "teaser": "First Lady Melania Trump hat die Behauptungen des republikanischen Trump-Kritikers Thomas Massie zu den Epstein-Akten zurückgewiesen. Die Vorwürfe betreffen laut BBC mutmaßlich peinliche Informationen über sie.",
+    "paragraphs": [
+     "Massie hatte Donald Trump vorgeworfen, die Veröffentlichung von Dateien im Zusammenhang mit Jeffrey Epstein zu bremsen, weil darin unangenehme Angaben über dessen Ehefrau enthalten seien. Nach Angaben der BBC wies Melania Trump diese Darstellung entschieden als falsch zurück."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-19T21:38:23.978Z",
+    "time": "2026-12-19T20:38:17.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "original image by NASA; crop by Ryan Kaldari"
+    },
+    "background": {
+     "title": "Vereinigte Staaten",
+     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
+     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
     }
    },
    {
@@ -162,14 +241,16 @@
     }
    },
    {
-    "id": "6caf75b3b018",
-    "headline": "Trump droht Südkorea mit Truppenabzug",
-    "teaser": "US-Präsident Trump droht Südkorea laut Deutsche Welle mit einem Abzug amerikanischer Truppen. Hintergrund ist ein Handelsstreit, in dem Trump nun das wichtige Verbündete ins Visier nimmt.",
-    "paragraphs": [],
+    "id": "971ff3bb518c",
+    "headline": "Steinmeier zieht harte Bilanz zehn Jahre nach Breitscheidplatz",
+    "teaser": "Bundespräsident Steinmeier zieht zehn Jahre nach dem Berliner Anschlag auf dem Breitscheidplatz eine kritische Bilanz. Beim Gedenken kündigte er an, dort wo der Staat Fehler gemacht hat, diese korrigieren zu wollen.",
+    "paragraphs": [
+     "Laut Deutsche Welle sprach Steinmeier bei der Gedenkveranstaltung an den Anschlag, der sich vor zehn Jahren ereignete. Wo der Staat Lücken gelassen habe, müsse er diese schließen, so der Bundespräsident nach Angaben des Senders. Das Portal hatte die Rede mit der Aussage überschrieben, der Staat habe versagt."
+    ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-19T14:12:40.497Z",
-    "time": "2026-12-19T11:11:00.000Z",
+    "aiAt": "2026-12-19T18:30:01.545Z",
+    "time": "2026-12-19T18:05:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -179,33 +260,33 @@
     "sources": [
      {
       "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-top-1016-xml-mrss"
+      "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
-    "importance": 7,
+    "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Satellite_image_of_South_Korea_in_January_2004.jpg/500px-Satellite_image_of_South_Korea_in_January_2004.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_South_Korea_in_January_2004.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Charlottenburg_Blick_zum_Bikini-Haus.jpg/1280px-Charlottenburg_Blick_zum_Bikini-Haus.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Charlottenburg_Blick_zum_Bikini-Haus.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Fridolin freudenfett"
     },
     "background": {
-     "title": "Südkorea",
-     "url": "https://de.wikipedia.org/wiki/S%C3%BCdkorea",
-     "text": "Die Republik Korea ( koreanisch : 대한민국 ‚ Großkoreanische Republik ‘ , Hanja : 大韓民國 , IPA [ .mw-parser-output .IPA a{text-decoration:none} ˈtɛ̝ːɦa̠nminɡuk̚ ], revidierte Romanisierung : Daehan Minguk , McCune-Reischauer : Taehan Min’guk ), auf deutsch meist Südkorea genannt, ist ein demokratischer Staat in Ostasien . Sie nimmt seit der Teilung Koreas 1945 den südlichen Teil der Koreanischen Halbinsel ein. Das einzige Nachbarland ist das nördlich gelegene Nordkorea ; im Westen grenzt sie an das Gelbe Meer , im Süden an das Ostchinesische Meer und im Osten an das Japanische Meer . Die Republik Korea erkennt Nordkorea nicht an. Die Verfassung stellt klar, dass ihre Souveränität über gesamt …"
+     "title": "Breitscheidplatz",
+     "url": "https://de.wikipedia.org/wiki/Breitscheidplatz",
+     "text": "Der Breitscheidplatz liegt im Berliner Ortsteil Charlottenburg ( Bezirk Charlottenburg-Wilmersdorf ) zwischen Kurfürstendamm , Budapester Straße und Tauentzienstraße . Er ist ein zentraler Platz in der City West . Nicht zuletzt durch die als Mahnmal erhaltene Kriegsruine der Kaiser-Wilhelm-Gedächtniskirche gehört er zu den bekanntesten Plätzen Berlins."
     }
    },
    {
-    "id": "a72a56125702",
-    "headline": "Glasgow: Schwerer Fahrgeschäft-Unfall, Carnival abgesagt",
-    "teaser": "Beim Irn-Bru Carnival in Glasgow ist eine 44-jährige Frau bei einem Unfall an einem Fahrgeschäft lebensgefährlich verletzt worden. Das Volksfest wurde daraufhin abgesagt.",
+    "id": "e0ab55f5a597",
+    "headline": "Rotherham entlässt Trainer Alex Bruce nach fünf Monaten",
+    "teaser": "Der englische Drittligist Rotherham United hat Trainer Alex Bruce entlassen. Nach Angaben der BBC übernimmt Sportdirektor Steve McClaren vorübergehend das Traineramt.",
     "paragraphs": [],
-    "category": "Unglück",
+    "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T17:16:57.000Z",
+    "aiAt": "2026-12-19T21:38:23.978Z",
+    "time": "2026-12-19T20:35:02.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -215,22 +296,16 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 3,
+    "importance": 2,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg/500px-University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Diliff"
-    },
+    "image": null,
     "background": {
-     "title": "Glasgow",
-     "url": "https://de.wikipedia.org/wiki/Glasgow",
-     "text": "Glasgow [ .mw-parser-output .IPA a{text-decoration:none} ˈɡlazgəʊ oder ˈglɑːzgəʊ ] ( Scots : Glesga , schottisch-gälisch : Glaschu [ ˈkl̪ˠas̪əxu ]; amtlich City of Glasgow ; Glaswegian = Adjektiv, Einwohner) ist mit über 635.640 Einwohnern vor Edinburgh die größte Stadt Schottlands und nach London und Birmingham die drittgrößte Stadt des Vereinigten Königreichs . Sie ist eine der 32 Council Areas Schottlands und liegt am Fluss Clyde . Im späten 19. und frühen 20. Jahrhundert hatte Glasgow mehr als eine Million Einwohner; 2017 lebten in der Greater Glasgow and Clyde Area 1.169.110 Personen."
+     "title": "Rotherham United",
+     "url": "https://de.wikipedia.org/wiki/Rotherham_United",
+     "text": "Rotherham United (offiziell: Rotherham United Football Club ), auch bekannt als Merry Millers oder The Millers , ist ein englischer Fußballverein aus Rotherham in der Grafschaft South Yorkshire . Der Verein, der seine Heimbegegnungen im New York Stadium austrägt, spielt in der EFL League Two , der vierthöchsten englischen Spielklasse."
     }
    },
    {
@@ -274,44 +349,6 @@
     }
    },
    {
-    "id": "e9797c9e4433",
-    "headline": "Milliarden-Waffendeal: USA liefern Israel Rüstung",
-    "teaser": "Die USA wollen Israel Waffen im Milliardenwert verkaufen. Eine demokratische US-Senatorin lehnt den Deal ab und sieht das Parlament übergangen.",
-    "paragraphs": [
-     "Laut Deutsche Welle verlangt die Senatorin von Israel, die Waffenruhe im Gazastreifen strikt einzuhalten. Aus ihrer Sicht hätte der Kongress bei der Entscheidung stärker eingebunden werden müssen. Weitere Details zum Umfang des Geschäfts nennt die Quelle nicht."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-19T14:12:40.497Z",
-    "time": "2026-12-19T11:57:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "original image by NASA; crop by Ryan Kaldari"
-    },
-    "background": {
-     "title": "Vereinigte Staaten",
-     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
-     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
-    }
-   },
-   {
     "id": "e36a3de7b453",
     "headline": "Afrikas Opposition gerät immer stärker unter Druck",
     "teaser": "Oppositionelle in Afrika werden laut Deutsche Welle durch Festnahmewellen zunehmend ausgebremst, ihre politischen Aktivitäten werden eingeschränkt.",
@@ -348,14 +385,14 @@
     }
    },
    {
-    "id": "ac4fc12c7f25",
-    "headline": "Brook nach unschöner Entlassung verteidigt",
-    "teaser": "Emilio Gay stellt sich hinter Harry Brook, nachdem der England-Vizekapitän am dritten Tag des ersten Tests gegen Südafrika in Johannesburg auf unschöne Weise ausscheidet.",
+    "id": "6caf75b3b018",
+    "headline": "Trump droht Südkorea mit Truppenabzug",
+    "teaser": "US-Präsident Trump droht Südkorea laut Deutsche Welle mit einem Abzug amerikanischer Truppen. Hintergrund ist ein Handelsstreit, in dem Trump nun das wichtige Verbündete ins Visier nimmt.",
     "paragraphs": [],
-    "category": "Sport",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T18:09:04.000Z",
+    "aiAt": "2026-12-19T14:12:40.497Z",
+    "time": "2026-12-19T11:11:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -364,36 +401,34 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
-    "importance": 2,
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Joburg_top.jpg/500px-Joburg_top.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Joburg_top.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "de:user:Zakysan and the only one ☝️ of their life is that he is not a good 😊 an"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Satellite_image_of_South_Korea_in_January_2004.jpg/500px-Satellite_image_of_South_Korea_in_January_2004.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_South_Korea_in_January_2004.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
     },
     "background": {
-     "title": "Johannesburg",
-     "url": "https://de.wikipedia.org/wiki/Johannesburg",
-     "text": "Johannesburg , auch iGoli/eGoli ( isiZulu für ‚Ort des Goldes‘) oder iRhawutini ( isiXhosa ), umgangssprachlich oft Joburg oder Jozi , ist die Hauptstadt der Provinz Gauteng in Südafrika ."
+     "title": "Südkorea",
+     "url": "https://de.wikipedia.org/wiki/S%C3%BCdkorea",
+     "text": "Die Republik Korea ( koreanisch : 대한민국 ‚ Großkoreanische Republik ‘ , Hanja : 大韓民國 , IPA [ .mw-parser-output .IPA a{text-decoration:none} ˈtɛ̝ːɦa̠nminɡuk̚ ], revidierte Romanisierung : Daehan Minguk , McCune-Reischauer : Taehan Min’guk ), auf deutsch meist Südkorea genannt, ist ein demokratischer Staat in Ostasien . Sie nimmt seit der Teilung Koreas 1945 den südlichen Teil der Koreanischen Halbinsel ein. Das einzige Nachbarland ist das nördlich gelegene Nordkorea ; im Westen grenzt sie an das Gelbe Meer , im Süden an das Ostchinesische Meer und im Osten an das Japanische Meer . Die Republik Korea erkennt Nordkorea nicht an. Die Verfassung stellt klar, dass ihre Souveränität über gesamt …"
     }
    },
    {
-    "id": "4b4093111110",
-    "headline": "Newcastle die beste Auswärtsmannschaft der Premier League",
-    "teaser": "Newcastle United ist laut BBC das beste Auswärtsteam der Premier League. Die Mannschaft unter Jaissle wird zunehmend stärker, auch wenn das letzte Heimspiel im St James' Park verloren ging.",
-    "paragraphs": [
-     "Nach BBC-Angaben gehört Newcastle derzeit zu den stärksten Auswärtsteams der englischen Premier League. Im letzten Spiel im heimischen St James' Park unterlag die Mannschaft im Derby gegen Sunderland. Die mitgereisten Fans der Magpies hatten auswärts dennoch viel Grund zum Feiern."
-    ],
-    "category": "Sport",
+    "id": "a72a56125702",
+    "headline": "Glasgow: Schwerer Fahrgeschäft-Unfall, Carnival abgesagt",
+    "teaser": "Beim Irn-Bru Carnival in Glasgow ist eine 44-jährige Frau bei einem Unfall an einem Fahrgeschäft lebensgefährlich verletzt worden. Das Volksfest wurde daraufhin abgesagt.",
+    "paragraphs": [],
+    "category": "Unglück",
     "ai": true,
     "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T17:35:14.000Z",
+    "time": "2026-12-19T17:16:57.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -403,23 +438,49 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Newcastle_st-james-park_stadium.jpg/1280px-Newcastle_st-james-park_stadium.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Newcastle_st-james-park_stadium.jpg",
-     "license": "CC BY-SA 3.0 de",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "author": "Arne Müseler"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg/500px-University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Diliff"
     },
     "background": {
-     "title": "St. James’ Park",
-     "url": "https://de.wikipedia.org/wiki/St._James%E2%80%99_Park",
-     "text": "Der St. James’ Park ist ein Fußballstadion in der englischen Stadt Newcastle upon Tyne , Vereinigtes Königreich . Es ist die Heimspielstätte des Fußballclubs Newcastle United . Es ist das älteste (1892) und größte Fußballstadion in North East England . Die Anlage fasst 52.729 Zuschauer, die auf überdachten Sitzplatzrängen Platz finden."
+     "title": "Glasgow",
+     "url": "https://de.wikipedia.org/wiki/Glasgow",
+     "text": "Glasgow [ .mw-parser-output .IPA a{text-decoration:none} ˈɡlazgəʊ oder ˈglɑːzgəʊ ] ( Scots : Glesga , schottisch-gälisch : Glaschu [ ˈkl̪ˠas̪əxu ]; amtlich City of Glasgow ; Glaswegian = Adjektiv, Einwohner) ist mit über 635.640 Einwohnern vor Edinburgh die größte Stadt Schottlands und nach London und Birmingham die drittgrößte Stadt des Vereinigten Königreichs . Sie ist eine der 32 Council Areas Schottlands und liegt am Fluss Clyde . Im späten 19. und frühen 20. Jahrhundert hatte Glasgow mehr als eine Million Einwohner; 2017 lebten in der Greater Glasgow and Clyde Area 1.169.110 Personen."
     }
+   },
+   {
+    "id": "76e351a908da",
+    "headline": "Donnarumma patzt erneut – Fragen um City-Keeper",
+    "teaser": "Bei Manchester City sorgt Torwart Gianluigi Donnarumma wieder für Kopfschütteln, nachdem ihm ein grober Fehler unterlaufen ist. Laut BBC News reagierten die Zuschauer im Etihad Stadium am Samstag mit Fassungslosigkeit.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-19T21:38:23.978Z",
+    "time": "2026-12-19T18:46:10.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": null,
+    "background": null
    },
    {
     "id": "cc6047f5fda4",
@@ -460,50 +521,14 @@
     }
    },
    {
-    "id": "1f1e38461a6b",
-    "headline": "Witwen verlieren Besitz – auch in Kenia",
-    "teaser": "Laut NPR verlieren Frauen in vielen Ländern, darunter Kenia, nach dem Tod ihres Mannes oft ihren Besitz, und eine Kampagne will die Rechte dieser Witwen schützen.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T11:58:09.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kenya_relief_location_map.jpg/960px-Kenya_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kenya_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "background": {
-     "title": "Kenia",
-     "url": "https://de.wikipedia.org/wiki/Kenia",
-     "text": "Kenia ([ .mw-parser-output .IPA a{text-decoration:none} ˈkʰeːni̯a ]; Swahili , englisch Kenya [ ˈkʰɛnjə, ˈkʰiːnjə ]; offiziell Republik Kenia ) ist ein Staat in Ostafrika . Die Hauptstadt und größte Stadt des Landes ist Nairobi , die zweite Millionenstadt ist Mombasa . Nach Nigeria und Südafrika besitzt Kenia 2020 die drittgrößte Wirtschaft in Subsahara-Afrika und die größte in Südost- und Zentralafrika. Kenia erlangte im Dezember 1963 die Unabhängigkeit von Großbritannien. Nach der Verabschiedung einer neuen Verfassung im August 2010 ist Kenia in 47 halbautonome Gebietskörperschaften , sogenannte Counties , unterteilt, in denen jeweils ein gewählter Gouverneur regiert."
-    }
-   },
-   {
-    "id": "a7f6555ccf92",
-    "headline": "Greaves bleibt als letzte Frau bei der Darts-WM",
-    "teaser": "Beau Greaves ist die einzige verbliebene Frau bei der PDC-Darts-Weltmeisterschaft, nachdem Dave Chisnall Lisa Ashton besiegt hat.",
+    "id": "ac4fc12c7f25",
+    "headline": "Brook nach unschöner Entlassung verteidigt",
+    "teaser": "Emilio Gay stellt sich hinter Harry Brook, nachdem der England-Vizekapitän am dritten Tag des ersten Tests gegen Südafrika in Johannesburg auf unschöne Weise ausscheidet.",
     "paragraphs": [],
     "category": "Sport",
     "ai": true,
     "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T16:55:25.000Z",
+    "time": "2026-12-19T18:09:04.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -513,67 +538,42 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 1,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/PDC_Semis_%2824140188636%29.jpg/1280px-PDC_Semis_%2824140188636%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:PDC_Semis_(24140188636).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "dom fellowes from UK"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Joburg_top.jpg/500px-Joburg_top.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Joburg_top.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "de:user:Zakysan and the only one ☝️ of their life is that he is not a good 😊 an"
     },
     "background": {
-     "title": "PDC World Darts Championship",
-     "url": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship",
-     "text": "Die PDC World Darts Championship , auch bekannt unter dem Sponsorennamen Paddy Power World Darts Championship , ist eine der Weltmeisterschaften im Darts , welche von der Professional Darts Corporation (PDC) organisiert wird. Sie ist eine der beiden World Professional Darts Championships , die jährlich stattfinden."
+     "title": "Johannesburg",
+     "url": "https://de.wikipedia.org/wiki/Johannesburg",
+     "text": "Johannesburg , auch iGoli/eGoli ( isiZulu für ‚Ort des Goldes‘) oder iRhawutini ( isiXhosa ), umgangssprachlich oft Joburg oder Jozi , ist die Hauptstadt der Provinz Gauteng in Südafrika ."
     }
-   },
-   {
-    "id": "9f86842fb4ef",
-    "headline": "West-End-Star: Hotelpersonal wollte in ihr Zimmer",
-    "teaser": "Laut BBC News berichtet die West-End-Darstellerin Kerry Ellis, dass während ihres Schlafs versucht wurde, sich Zugang zu ihrem Hotelzimmer zu verschaffen, und sie zeigt sich nach eigenen Angaben verunsichert.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T13:45:40.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
    }
   ],
   "welt": [
    {
     "id": "ad7a8e57daf2",
-    "headline": "Rumänien wirft Russland Angriffe auf drei Frachtschiffe vor",
-    "teaser": "Rumänien beschuldigt Russland, drei Handelsschiffe in den Gewässern des Nato-Landes angegriffen zu haben. Auch die EU-Kommission verurteilt die Angriffe scharf.",
+    "headline": "Angriffe auf drei Handelsschiffe im Schwarzen Meer vor Rumänien",
+    "teaser": "Vor der rumänischen Küste bei Sulina sind drei Handelsschiffe im Schwarzen Meer angegriffen worden, eines davon steht in Flammen und der Kapitän wird vermisst. Rumänien macht Russland für die Attacken verantwortlich, während eine Quelle die Urheber noch als unbekannt angibt.",
     "paragraphs": [
-     "Laut BBC News wirft Bukarest Moskau vor, drei Frachtschiffe in rumänischen Hoheitsgewässern attackiert zu haben. Die Europäische Kommission spricht nach eigenen Angaben von Angriffen auf drei Handelsschiffe im Schwarzen Meer und sieht darin eine Bedrohung der Schifffahrtsfreiheit und der europäischen Sicherheit. Die Besorgnis über russische Schritte gegen Länder, die die Ukraine unterstützen, wächst laut BBC News in ganz Europa."
+     "Nach Angaben aus dem Wikipedia-Eintrag zu aktuellen Ereignissen griffen unbekannte Drohnen drei Handelsschiffe an, eines davon brannte danach, und der Kapitän dieses Schiffs gilt weiterhin als vermisst. Die Schiffe waren aus der Türkei gekommen und hatten Häfen an der Donau als Ziel.",
+     "Die BBC berichtet, Rumänien werfe Russland vor, die drei Handelsschiffe in den Gewässern des Nato-Landes angegriffen zu haben. Auch die Europäische Kommission verurteilt laut ihrer Erklärung die Angriffe auf drei Handelsschiffe in rumänischen Hoheitsgewässern scharf und sieht darin eine Gefahr für die Freiheit der Schifffahrt und die europäische Sicherheit. Widersprüchlich bleibt damit, dass Wikipedia die Urheber offenlässt, während BBC und EU-Kommission Russland benennen."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
+    "aiAt": "2026-12-19T21:38:23.978Z",
     "time": "2026-12-19T17:22:40.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
+    "sourceCount": 3,
     "singleSource": false,
-    "contradiction": false,
+    "contradiction": true,
     "headlineOnly": false,
     "warning": false,
     "sources": [
@@ -584,21 +584,59 @@
      {
       "name": "Europäische Kommission",
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
      }
     ],
-    "importance": 8,
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Sulina",
+     "url": "https://de.wikipedia.org/wiki/Sulina",
+     "text": "Sulina ist die einzige Stadt innerhalb des rumänischen Teils des Donaudeltas an der Mündung des Sulinaarms ins Schwarze Meer ."
+    }
+   },
+   {
+    "id": "29a4e0be7522",
+    "headline": "US-Plan: Waffenverkäufe im Wert von 7,8 Milliarden Dollar an vier Verbündete",
+    "teaser": "Das US-Außenministerium will nach Angaben der BBC Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen. Die Meldung stammt von 19.12.2026, 20:12 Uhr.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-19T21:38:23.978Z",
+    "time": "2026-12-19T19:12:38.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/1280px-Black_Sea_Nasa_May_25_2004.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Black_Sea_Nasa_May_25_2004.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/United_States_Department_of_State_headquarters.jpg/500px-United_States_Department_of_State_headquarters.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_State_headquarters.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "AgnosticPreachersKid"
     },
     "background": {
-     "title": "Schwarzes Meer",
-     "url": "https://de.wikipedia.org/wiki/Schwarzes_Meer",
-     "text": "Das Schwarze Meer ist ein zwischen Südosteuropa , Osteuropa und Vorderasien gelegenes Binnenmeer , das über den Bosporus und die Dardanellen mit dem östlichen Mittelmeer verbunden ist. Es ist bis 2212 m tief und hat (ohne das Asowsche Meer ) eine Fläche von etwa 436.400 km². Das Volumen des Schwarzen Meeres beträgt 547.000 km³. Die durchschnittliche Wassertiefe beträgt 1253 Meter."
+     "title": "Außenministerium der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Au%C3%9Fenministerium_der_Vereinigten_Staaten",
+     "text": "Das Außenministerium der Vereinigten Staaten ( United States Department of State oder auch State Department ) ist für die Außenpolitik der Vereinigten Staaten zuständig. Es existiert seit dem 27. Juli 1789 und hat seinen Sitz in Washington, D.C. , 2201 C Street NW."
     }
    },
    {
@@ -638,91 +676,6 @@
     }
    },
    {
-    "id": "cad255400df2",
-    "headline": "Japan beschließt deutlich höhere Verteidigungsausgaben",
-    "teaser": "Japan hat einen Plan zur deutlichen Erhöhung seiner Verteidigungsausgaben gebilligt, wie die BBC berichtet. Die Regierung begründet den Schritt mit einem starken Krisengefühl.",
-    "paragraphs": [
-     "Laut BBC bezeichnet der Plan China als die größte strategische Herausforderung für Japan. Daraufhin wirft Peking Tokio vor, den regionalen Frieden zu gefährden."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-19T08:00:52.972Z",
-    "time": "2026-12-19T03:10:23.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Alexrk2"
-    },
-    "background": {
-     "title": "Japan",
-     "url": "https://de.wikipedia.org/wiki/Japan",
-     "text": "Japan (amtlicher deutscher Name; japanisch 日本 , ausgesprochen als Nihon oder Nippon ; anhören \"}},\"i\":0}}]}\"> anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ja-nippon nihonkoku.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist ein 14.125 Inseln umfassender ostasiatischer Staat, angrenzend an den Pazifik , der indirekt im Norden und Nordwesten an Russland , im Westen an Nord- und Südkorea und im Südwesten an Taiwan und China grenzt. Er ist von der Fläche her der viertgrößte und von der Bevölkerung her der zweitgrößte Inselstaat der Welt. De-facto -Hauptstadt und größte urbane Siedlung ist das als politische Einheit im Zweiten …"
-    }
-   },
-   {
-    "id": "0222716cb310",
-    "headline": "UN-Sicherheitsrat beschließt schrittweisen Abzug der Friedenstruppe aus dem Libanon",
-    "teaser": "Der UN-Sicherheitsrat hat einen Plan gebilligt, nach dem sich die UN-Interimstruppe UNIFIL im Libanon im Laufe des Jahres 2027 schrittweise zurückzieht. Laut BBC News und Wikipedia darf die Mission einige Aufgaben auch nach Ende ihres Mandats fortsetzen.",
-    "paragraphs": [
-     "Nach Angaben von BBC News hat der Sicherheitsrat der Vereinten Nationen eine Resolution verabschiedet, die es der Friedensmission im Libanon erlaubt, auch nach dem Auslaufen des Mandats weiterhin bestimmte Tätigkeiten auszuführen.",
-     "Wikipedia verweist in seiner Übersicht aktueller Ereignisse auf die Zielmarke: Die Truppe soll im Laufe des Jahres 2027 nach und nach abgezogen werden, während die Blauhelme den libanesischen Streitkräften bis dahin weiter zur Seite stehen. Die Meldung beruft sich dabei auf Berichte der Nachrichtenagentur AP."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-19T02:13:26.408Z",
-    "time": "2026-12-18T19:57:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/unifil-peacekeeping-force-lebanon-humanitarian-israel-border-762e1fe6b3b99f9b93eb2a7f7686ba4a"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Sisu_XA-180.jpg/500px-Sisu_XA-180.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sisu_XA-180.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "H. Dahlmo"
-    },
-    "background": {
-     "title": "United Nations Interim Force in Lebanon",
-     "url": "https://de.wikipedia.org/wiki/United_Nations_Interim_Force_in_Lebanon",
-     "text": "United Nations Interim Force in Lebanon ( UNIFIL , deutsch Interimstruppe der Vereinten Nationen im Libanon ) ist eine Beobachtermission der Vereinten Nationen im Libanon . Die UNIFIL-Mission wurde 1978 ins Leben gerufen und ist eine der ältesten aktiven UN-Beobachtermissionen. Das Hauptquartier ist seit 1978 in Naqura ( Nakura ) stationiert."
-    }
-   },
-   {
     "id": "21956268ec1a",
     "headline": "Ukrainische Drohnen greifen Hubschrauberwerk in Rostow am Don an",
     "teaser": "Ukrainische Drohnen haben nach Angaben von Wikipedia das Militärhubschrauber-Werk Rostwertol in Rostow am Don in Russland angegriffen.",
@@ -747,7 +700,7 @@
       "url": "https://www.kyivpost.com/post/93429"
      }
     ],
-    "importance": 4,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2%2C_Russia.jpg/1280px-Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2%2C_Russia.jpg",
@@ -760,6 +713,42 @@
      "title": "Rostow am Don",
      "url": "https://de.wikipedia.org/wiki/Rostow_am_Don",
      "text": "Rostow am Don ( russisch Росто́в-на-Дону́ \"}}\"> \\u0420\\u043e\\u0441\\u0442\\u043e\\u0301\\u0432-\\u043d\\u0430-\\u0414\\u043e\\u043d\\u0443\\u0301 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q7737 (rus)-Tatiana Kerbush-\\u0420\\u043e\\u0441\\u0442\\u043e\\u0432-\\u043d\\u0430-\\u0414\\u043e\\u043d\\u0443.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Росто́в-на-Дону́ , Rostow-na-Donu ) ist eine der größten Städte im europäischen Teil Russlands . Sie liegt im Süden des Landes, 46 Kilometer vor der Mündung des Dons in das Asowsche Meer . Sie ist zugleich Hauptstadt der Oblast Rostow und wird als „Tor zum Kaukasus “ bezeichnet."
+    }
+   },
+   {
+    "id": "b1b181ec4dae",
+    "headline": "Chile stoppt Kupfermine von Anglo American nach Austritt",
+    "teaser": "Die chilenische Umweltbehörde hat den Betrieb einer Kupfermine von Anglo American östlich der Hauptstadt für zehn Tage untersagt. Anlass ist ein Austritt, über den die BBC berichtet.",
+    "paragraphs": [],
+    "category": "Umwelt",
+    "ai": true,
+    "aiAt": "2026-12-19T21:38:23.978Z",
+    "time": "2026-12-19T19:07:20.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/SantiagoSatellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:SantiagoSatellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Santiago de Chile",
+     "url": "https://de.wikipedia.org/wiki/Santiago_de_Chile",
+     "text": "Santiago de Chile , offiziell und kurz Santiago , ist die Hauptstadt und Primatstadt von Chile ."
     }
    },
    {
@@ -783,7 +772,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
@@ -799,14 +788,14 @@
     }
    },
    {
-    "id": "6231d9f15ea0",
-    "headline": "Fidschi verlängert Katastrophenzustand wegen Dürre",
-    "teaser": "Die Regierung von Fidschi hat den Katastrophenzustand verlängert, da eine durch El Niño verstärkte Dürre die Lage verschärft. Betroffen sind auch die Wasservorräte.",
+    "id": "714ea7e0bbdc",
+    "headline": "Melania Trump weist Epstein-Vorwürfe von Republikaner Massie als Lügen zurück",
+    "teaser": "First Lady Melania Trump hat die Epstein-Vorwürfe des republikanischen Trump-Kritikers Thomas Massie zurückgewiesen, wie BBC News am 19.12.2026 berichtete.",
     "paragraphs": [],
-    "category": "Wetter",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-19T08:00:52.972Z",
-    "time": "2026-12-19T04:47:47.000Z",
+    "aiAt": "2026-12-19T21:38:23.978Z",
+    "time": "2026-12-19T20:38:17.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -816,22 +805,98 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 3,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg/500px-Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Redigobius_bikolanus(Yaizu%2CShizuoka%2CJapan%2C2007).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
      "license": "GFDL",
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Seotaro"
+     "author": "(top)Cezary p(bottom)MattWade"
     },
     "background": {
-     "title": "Fidschi",
-     "url": "https://de.wikipedia.org/wiki/Fidschi",
-     "text": "Fidschi , offiziell Republik Fidschi (auf Fidschi : Viti bzw. Matanitu ko Viti ; englisch Fiji bzw. Republic of Fiji ), ist ein Inselstaat im Südpazifik nördlich von Neuseeland und östlich von Australien . Fidschi ist mit knapp einer Million Einwohner der bevölkerungsreichste Staat Ozeaniens nach Australien und Neuseeland. Mehr als drei Viertel der Einwohner leben auf der Hauptinsel Viti Levu ."
+     "title": "Weißes Haus",
+     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fes_Haus",
+     "text": "Das Weiße Haus ( englisch White House ) in Washington, D.C. ist Amts- und offizieller Regierungssitz des Präsidenten der Vereinigten Staaten von Amerika. Als Metonym ist es namensgebend für den Mitarbeiterstab des US-Präsidenten, das Executive Office of the President of the United States , ebenfalls meist als „Weißes Haus“ bezeichnet. Mitunter ist auch die ganze US-Regierung gemeint, vergleichbar den Begriffen 10 Downing Street , dem Ballhausplatz oder historisch der Wilhelmstraße ."
+    }
+   },
+   {
+    "id": "a271f0828dbb",
+    "headline": "EU und Indien unterzeichnen Freihandelsabkommen",
+    "teaser": "In Brüssel haben EU-Spitzen laut Europäischer Kommission das Freihandelsabkommen mit Indien unterschrieben.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-18T14:45:56.295Z",
+    "time": "2026-12-18T09:59:05.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "background": {
+     "title": "Europäische Union",
+     "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
+     "text": "Die Europäische Union , kurz EU , ist ein Staatenverbund aus 27 Staaten , davon 26 in Europa und mit Zypern einem geographisch in Asien liegenden Land. Zur EU gehören geographisch zudem einige Überseegebiete außerhalb des Kontinents. Sie hat insgesamt etwa 450 Millionen Einwohner . Die verbreitetsten Sprachen in der EU sind Deutsch und Französisch unter den Muttersprachen und Englisch als Zweit- oder Fremdsprache."
+    }
+   },
+   {
+    "id": "ff6dda013bf9",
+    "headline": "Kohlemine in Asansol: Zahl der Toten steigt auf 42",
+    "teaser": "Im westindischen Bundesstaat West Bengal hat die Zahl der Todesopfer nach einer Explosion in einer Kohlemine bei Asansol auf 42 zugenommen.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-19T02:13:26.408Z",
+    "time": "2026-12-18T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Swarnadip"
+    },
+    "background": {
+     "title": "Asansol",
+     "url": "https://de.wikipedia.org/wiki/Asansol",
+     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
     }
    },
    {
@@ -869,68 +934,6 @@
      "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
      "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
     }
-   },
-   {
-    "id": "a271f0828dbb",
-    "headline": "EU und Indien unterzeichnen Freihandelsabkommen",
-    "teaser": "In Brüssel haben EU-Spitzen laut Europäischer Kommission das Freihandelsabkommen mit Indien unterschrieben.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
-    "time": "2026-12-18T09:59:05.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "background": {
-     "title": "Europäische Union",
-     "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Union",
-     "text": "Die Europäische Union , kurz EU , ist ein Staatenverbund aus 27 Staaten , davon 26 in Europa und mit Zypern einem geographisch in Asien liegenden Land. Zur EU gehören geographisch zudem einige Überseegebiete außerhalb des Kontinents. Sie hat insgesamt etwa 450 Millionen Einwohner . Die verbreitetsten Sprachen in der EU sind Deutsch und Französisch unter den Muttersprachen und Englisch als Zweit- oder Fremdsprache."
-    }
-   },
-   {
-    "id": "d0fe176fc3e5",
-    "headline": "Neue Epstein-Akten: Veröffentlichung trotz neuem Gesetz ungewiss",
-    "teaser": "Die Trump-Regierung hat laut BBC News mit einem juristischen Streit um das neue Epstein-Gesetz gedroht. Rechtsexperten zufolge könnte dadurch die Veröffentlichung weiterer Erkenntnisse im Fall verzögert werden.",
-    "paragraphs": [],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-19T14:12:40.497Z",
-    "time": "2026-12-19T03:33:24.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": null,
-    "background": null
    }
   ],
   "bgl": [
@@ -1351,8 +1354,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 26,
-   "ms": 225,
+   "count": 22,
+   "ms": 325,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1360,8 +1363,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 10,
-   "ms": 227,
+   "count": 14,
+   "ms": 779,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1369,8 +1372,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18007,
+   "error": "HTTP 429",
+   "ms": 18351,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1379,7 +1382,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 734,
+   "ms": 918,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1388,7 +1391,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 2340,
+   "ms": 3035,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1397,7 +1400,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18018,
+   "ms": 19208,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1406,7 +1409,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 10210,
+   "ms": 12522,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1415,7 +1418,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 4,
-   "ms": 2745,
+   "ms": 2922,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1424,7 +1427,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2912,
+   "ms": 3153,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1433,7 +1436,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2612,
+   "ms": 2720,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1441,8 +1444,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 25,
-   "ms": 1322,
+   "count": 27,
+   "ms": 1777,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1451,7 +1454,7 @@
    "tab": "top",
    "ok": true,
    "count": 18,
-   "ms": 2463,
+   "ms": 2306,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1460,7 +1463,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2396,
+   "ms": 2640,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1503,9 +1506,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 386,
-  "input": 783616,
-  "output": 215046,
-  "usd": 0.186
+  "calls": 397,
+  "input": 804684,
+  "output": 221251,
+  "usd": 0.191
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:03:14.393Z",
+ "generated": "2026-12-20T05:03:34.550Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -7,6 +7,112 @@
  },
  "tabs": {
   "top": [
+   {
+    "id": "c80b87d9907d",
+    "headline": "Vance ausgebuht, Vizepräsident rügt Störer",
+    "teaser": "US-Vizepräsident Vance ist auf einer konservativen Konferenz ausgebuht worden und hat Zwischenrufer öffentlich zurechtgewiesen, berichtet die BBC.",
+    "paragraphs": [
+     "Die Rede fand bei der Veranstaltung AmericaFest statt, die von der Organisation Turning Point USA ausgerichtet wird. Diese Organisation wurde früher von Charlie Kirk geleitet, einem engen Freund Vances, der 2025 erschossen wurde. Weitere Einzelheiten zu den Zwischenrufen nennt die Quelle nicht."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T04:15:07.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "original image by NASA; crop by Ryan Kaldari"
+    },
+    "background": {
+     "title": "Vereinigte Staaten",
+     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
+     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
+    }
+   },
+   {
+    "id": "88a4273dd048",
+    "headline": "Serbien bittet um internationale Hilfe nach Fabrikexplosion",
+    "teaser": "Nach einer Explosion in einer Fabrik in Serbien mit 16 Toten sucht die Regierung laut BBC News internationale Unterstützung für die Ermittlungen.",
+    "paragraphs": [
+     "Serbien schließt nach Angaben der Regierung keine mögliche Ursache für die Explosion aus. Laut BBC News wird zudem behauptet, US-Beamte machten russische Spione dafür verantwortlich. Belege dafür nennt die Quelle nicht."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T02:00:53.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Serbien",
+     "url": "https://de.wikipedia.org/wiki/Serbien",
+     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+    }
+   },
+   {
+    "id": "4296b7db5f97",
+    "headline": "Proteste in Israel: Polizisten verletzt",
+    "teaser": "In Tel Aviv sind laut BBC News Polizisten bei Protesten gegen die Regierung verletzt worden, nachdem die Demonstrationen gewaltsam wurden.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T00:05:23.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Tel Aviv-Jaffa",
+     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
+     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
+    }
+   },
    {
     "id": "93cd4c92b70c",
     "headline": "Seltene Einblicke aus Darfur mitten im Bürgerkrieg",
@@ -28,7 +134,7 @@
       "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/DSC_6692-01.jpg/500px-DSC_6692-01.jpg",
@@ -44,45 +150,113 @@
     }
    },
    {
-    "id": "3148d8f04fa9",
-    "headline": "Russland soll drei Frachter angegriffen haben",
-    "teaser": "Rumänien wirft Russland vor, drei Handelsschiffe in seinen Gewässern angegriffen zu haben. Die EU-Kommission verurteilt die Angriffe und sieht die Schifffahrt sowie die europäische Sicherheit bedroht.",
-    "paragraphs": [
-     "Nach Angaben der Europäischen Kommission liegen die Angriffe im Schwarzen Meer, und zwar in den Hoheitsgewässern Rumäniens. Laut Kommission gefährden sie die Freiheit der Schifffahrt und die Sicherheit Europas."
-    ],
-    "category": "Konflikte",
+    "id": "4cd964223438",
+    "headline": "Wintersonnenwende: Wann ist der kürzeste Tag 2026?",
+    "teaser": "Die Wintersonnenwende fällt 2026 auf den 21. Dezember, wie die BBC berichtet. Der Artikel erklärt, was dieser Termin bedeutet.",
+    "paragraphs": [],
+    "category": "Wissenschaft",
     "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T17:22:40.000Z",
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T03:20:28.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887"
+      "url": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/1280px-Black_Sea_Nasa_May_25_2004.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Black_Sea_Nasa_May_25_2004.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mittsommernacht-in-helsinki.jpg/500px-Mittsommernacht-in-helsinki.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mittsommernacht-in-helsinki.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Marcela (Ralf Roletschek)© Ralf Roletschek .mw-parser-output .commons-creator-ta"
     },
     "background": {
-     "title": "Schwarzes Meer",
-     "url": "https://de.wikipedia.org/wiki/Schwarzes_Meer",
-     "text": "Das Schwarze Meer ist ein zwischen Südosteuropa , Osteuropa und Vorderasien gelegenes Binnenmeer , das über den Bosporus und die Dardanellen mit dem östlichen Mittelmeer verbunden ist. Es ist bis 2212 m tief und hat (ohne das Asowsche Meer ) eine Fläche von etwa 436.400 km². Das Volumen des Schwarzen Meeres beträgt 547.000 km³. Die durchschnittliche Wassertiefe beträgt 1253 Meter."
+     "title": "Sonnenwende",
+     "url": "https://de.wikipedia.org/wiki/Sonnenwende",
+     "text": "Zur Sonnenwende oder Sonnwende , auch Solstitium ( lateinisch für „Sonnenstillstand“), erreicht die Sonne in geographischen Breiten außerhalb der zwischen den Wendekreisen liegenden Tropen den höchsten (Sommersonnenwende) oder niedrigsten (Wintersonnenwende) mittäglichen Sonnenstand des Jahres:"
+    }
+   },
+   {
+    "id": "74696f2d1648",
+    "headline": "Burnham verurteilt Attacken auf König aus eigenen Reihen",
+    "teaser": "Mehrere Zeitungen greifen laut BBC auf, dass Andy Burnham Angriffe auf den König aus seiner eigenen Regierung verurteilt.",
+    "paragraphs": [
+     "Nach Angaben der BBC ist das Thema auf den Titelseiten mehrerer Zeitungen zu sehen. Die Überschrift spricht zudem von einem offenen Streit innerhalb der Labour-Partei um den König. Weitere Details nennt die Quelle nicht."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T03:11:07.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kreuzschnabel"
+    },
+    "background": {
+     "title": "Vereinigtes Königreich",
+     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
+     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
+    }
+   },
+   {
+    "id": "1e998fe15c4e",
+    "headline": "Wandern boomt in Kenia – und die Unfälle nehmen zu",
+    "teaser": "In Kenia zieht es immer mehr Menschen in die Berge zum Wandern. Laut BBC News steigen dabei auch die Zahl der Unfälle und Todesfälle.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T01:15:27.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kenya_relief_location_map.jpg/960px-Kenya_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kenya_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Kenia",
+     "url": "https://de.wikipedia.org/wiki/Kenia",
+     "text": "Kenia ([ .mw-parser-output .IPA a{text-decoration:none} ˈkʰeːni̯a ]; Swahili , englisch Kenya [ ˈkʰɛnjə, ˈkʰiːnjə ]; offiziell Republik Kenia ) ist ein Staat in Ostafrika . Die Hauptstadt und größte Stadt des Landes ist Nairobi , die zweite Millionenstadt ist Mombasa . Nach Nigeria und Südafrika besitzt Kenia 2020 die drittgrößte Wirtschaft in Subsahara-Afrika und die größte in Südost- und Zentralafrika. Kenia erlangte im Dezember 1963 die Unabhängigkeit von Großbritannien. Nach der Verabschiedung einer neuen Verfassung im August 2010 ist Kenia in 47 halbautonome Gebietskörperschaften , sogenannte Counties , unterteilt, in denen jeweils ein gewählter Gouverneur regiert."
     }
    },
    {
@@ -109,7 +283,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/United_States_Department_of_State_headquarters.jpg/500px-United_States_Department_of_State_headquarters.jpg",
@@ -125,14 +299,14 @@
     }
    },
    {
-    "id": "198400312dbf",
-    "headline": "Downing Street fordert Ende der Angriffe auf den König",
-    "teaser": "Die Regierung in London verlangt, dass Hintergrundgespräche gegen König Charles über einen Lords-Plan aufhören. Die Konservativen hatten nach Kritik eines nicht namentlich genannten Regierungsvertreters an dem Monarchen eine Untersuchung gefordert.",
+    "id": "3148d8f04fa9",
+    "headline": "Rumänien beschuldigt Russland: Angriff auf drei Frachtschiffe",
+    "teaser": "Rumänien wirft Russland vor, drei Frachtschiffe in den Gewässern des Nato-Landes angegriffen zu haben. Das berichtet die BBC unter Berufung auf die Vorwürfe aus Bukarest.",
     "paragraphs": [],
-    "category": "Politik",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T23:21:26.000Z",
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-19T17:22:40.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -142,23 +316,49 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 3,
+    "importance": 7,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg/1280px-Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Diliff"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/ROMANIA_Fizic.jpg/500px-ROMANIA_Fizic.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:ROMANIA_Fizic.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Crux"
     },
     "background": {
-     "title": "Buckingham Palace",
-     "url": "https://de.wikipedia.org/wiki/Buckingham_Palace",
-     "text": "Der Buckingham-Palast ( englisch Buckingham Palace ) ist die offizielle Residenz des britischen Monarchen in London . Das Gebäude im Stadtbezirk City of Westminster wird auch für Staatsanlässe genutzt. So werden dort ausländische Staatsoberhäupter bei ihrem Besuch in Großbritannien empfangen. Daneben ist er ein wichtiger Anziehungspunkt für Touristen. Im Jahr 1703 wurde der Palast als großes Stadthaus für John Sheffield, 1. Duke of Buckingham and Normanby , gebaut (Buckingham House). König Georg III. erwarb das Haus 1761 als private Residenz. Während der nächsten 75 Jahre wurde der Palast nach und nach erweitert, hauptsächlich unter Georg IV. ab 1826 durch die Architekten John Nash und …"
+     "title": "Rumänien",
+     "url": "https://de.wikipedia.org/wiki/Rum%C3%A4nien",
+     "text": "Rumänien ( rumänisch România ; [romɨˈnia] \"}}\"> [rom\\u0268\\u02c8nia] \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ro-Rom\\u00e2nia.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> [romɨˈnia] ) ist eine semipräsidentielle Republik in Osteuropa , Südosteuropa und teilweise in Ostmitteleuropa . Das Land liegt am Schwarzen Meer und erstreckt sich in westlicher Richtung über den Karpatenbogen bis zur Pannonischen Tiefebene . Rumänien grenzt an fünf Staaten: im Süden an Bulgarien , im Westen an Serbien und Ungarn , im Norden sowie im Osten an die Ukraine und Moldau ."
     }
+   },
+   {
+    "id": "eb8813b897b2",
+    "headline": "Familie nimmt junge Straftäter auf – harter Alltag",
+    "teaser": "Eine Familie lebt mit jungen Straftätern unter einem Dach. Laut BBC News sagt sie, das sei härter als ein regulärer Gefängnisalltag.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T00:49:44.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
    },
    {
     "id": "b1fcb931acd1",
@@ -197,14 +397,16 @@
     }
    },
    {
-    "id": "89475447438d",
-    "headline": "Ukraine: Verdächtiger in Kiew-Autobombe identifiziert",
-    "teaser": "Die ukrainische Regierung will nach eigenen Angaben einen Verdächtigen im Fall einer Autobombe in Kiew gefunden haben, bei der ein hochrangiger General getötet wurde.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "id": "58132a72c8f4",
+    "headline": "KI-Bots führen Anrufe für Menschen – mit Warnung",
+    "teaser": "Laut BBC News telefonieren KI-Bots inzwischen millionenfach im Auftrag von Menschen, begleitet von einer Warnung.",
+    "paragraphs": [
+     "Die Quelle, ein Bericht der BBC News vom 20.12.2026, nennt die Zahl der Anrufe in Millionenhöhe, nennt aber keine weiteren Details zu Umfang, Anbietern oder Art der Warnung. Der Artikel trägt die Überschrift, dass ein Nutzer eine KI-Anwendung um die Erledigung seiner Telefonate gebeten hat und schildert, was dabei passiert ist."
+    ],
+    "category": "Wissenschaft",
     "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T15:59:59.000Z",
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T00:40:33.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -214,23 +416,13 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 2,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
-    },
-    "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
-    }
+    "image": null,
+    "background": null
    },
    {
     "id": "accd96105fcb",
@@ -269,41 +461,13 @@
     }
    },
    {
-    "id": "76e351a908da",
-    "headline": "Donnarumma patzt erneut – Fragen um City-Keeper",
-    "teaser": "Bei Manchester City sorgt Torwart Gianluigi Donnarumma wieder für Kopfschütteln, nachdem ihm ein grober Fehler unterlaufen ist. Laut BBC News reagierten die Zuschauer im Etihad Stadium am Samstag mit Fassungslosigkeit.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-19T21:38:23.978Z",
-    "time": "2026-12-20T00:01:36.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
     "id": "721190740ee4",
-    "headline": "Melania Trump weist Epstein-Vorwürfe als unwahr zurück",
-    "teaser": "First Lady Melania Trump hat die Behauptungen des republikanischen Trump-Kritikers Thomas Massie zu den Epstein-Akten zurückgewiesen. Die Vorwürfe betreffen laut BBC mutmaßlich peinliche Informationen über sie.",
-    "paragraphs": [
-     "Massie hatte Donald Trump vorgeworfen, die Veröffentlichung von Dateien im Zusammenhang mit Jeffrey Epstein zu bremsen, weil darin unangenehme Angaben über dessen Ehefrau enthalten seien. Nach Angaben der BBC wies Melania Trump diese Darstellung entschieden als falsch zurück."
-    ],
+    "headline": "Melania Trump nennt Epstein-Vorwürfe Massies „Lügen“",
+    "teaser": "First Lady Melania Trump hat die Vorwürfe des republikanischen Abgeordneten Thomas Massie zurückgewiesen. Massie hatte ihrem Ehemann Donald Trump vorgeworfen, die Veröffentlichung von Akten im Zusammenhang mit Jeffrey Epstein zu verhindern, weil darin peinliche Informationen über seine Frau stehen könnten.",
+    "paragraphs": [],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-19T21:38:23.978Z",
+    "aiAt": "2026-12-20T05:03:34.550Z",
     "time": "2026-12-19T20:38:17.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -320,27 +484,27 @@
     "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "original image by NASA; crop by Ryan Kaldari"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "(top)Cezary p(bottom)MattWade"
     },
     "background": {
-     "title": "Vereinigte Staaten",
-     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
-     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
+     "title": "Weißes Haus",
+     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fes_Haus",
+     "text": "Das Weiße Haus ( englisch White House ) in Washington, D.C. ist Amts- und offizieller Regierungssitz des Präsidenten der Vereinigten Staaten von Amerika. Als Metonym ist es namensgebend für den Mitarbeiterstab des US-Präsidenten, das Executive Office of the President of the United States , ebenfalls meist als „Weißes Haus“ bezeichnet. Mitunter ist auch die ganze US-Regierung gemeint, vergleichbar den Begriffen 10 Downing Street , dem Ballhausplatz oder historisch der Wilhelmstraße ."
     }
    },
    {
-    "id": "3003ac47ddc4",
-    "headline": "König hält Weihnachtsansprache aus Highgrove",
-    "teaser": "Die Weihnachtsbotschaft von König Charles kommt in diesem Jahr erstmals aus Highgrove, wie die BBC berichtet.",
+    "id": "e5b2385d0e4d",
+    "headline": "Lowden wäre ein starker Bond gewesen, sagt Herron",
+    "teaser": "Der Autor der Slow-Horses-Romane, Mick Herron, hält Schauspieler Jack Lowden für einen großartigen James Bond. Die Rolle ging laut Quelle an Robert Pattinson.",
     "paragraphs": [],
-    "category": "Gesellschaft",
+    "category": "Kultur",
     "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T22:02:29.000Z",
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T01:06:55.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -350,208 +514,59 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Highgrove House",
-     "url": "https://de.wikipedia.org/wiki/Highgrove_House",
-     "text": "Highgrove House ist der Landsitz von Charles III. , bei Tetbury in Gloucestershire , Vereinigtes Königreich . Besitzer ist das Herzogtum Cornwall ."
-    }
-   },
-   {
-    "id": "026440e00c03",
-    "headline": "Arteta bei Arsenal: Pochettino einst Rückhalt, heute Maßstab",
-    "teaser": "Mikel Arteta hat Arsenal seit seiner Übernahme als Cheftrainer vor sieben Jahren stark verändert. Laut BBC News stellt sich nun die Frage, was als Nächstes auf den Spanier zukommt.",
-    "paragraphs": [
-     "Nach Angaben der BBC News war Thomas Tuchel nicht beteiligt, stattdessen wird in dem Bericht Pochettino genannt, der dem heutigen Trainer der Gunners einst als Rückhalt diente. Heute gilt laut dem Beitrag Arteta selbst als Referenz für den Verein. Der Sender ordnet die Entwicklung als große Umwandlung im Klub ein und lässt offen, welche Zukunft dem Spanier bevorsteht."
-    ],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T22:30:48.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Arsenal_1888_squad_photo.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Arsenal_1888_squad_photo.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Unknown authorUnknown author"
-    },
-    "background": {
-     "title": "FC Arsenal",
-     "url": "https://de.wikipedia.org/wiki/FC_Arsenal",
-     "text": "Der Arsenal Football Club – auch bekannt als FC Arsenal , Arsenal FC , (The) Arsenal , (The) Gunners (deutsche Übersetzung: „Schützen“ oder „Kanoniere“) oder im deutschsprachigen Raum auch Arsenal London genannt – ist ein 1886 gegründeter Fußballverein aus dem Stadtteil Holloway des Nordlondoner Bezirks Islington . Der Verein spielt in der Premier League und zählt mit 14 englischen Meisterschaften und 14 FA-Pokalsiegen zu den erfolgreichsten englischen Fußballvereinen ."
-    }
-   },
-   {
-    "id": "12c3816c9554",
-    "headline": "Nitin Kumar stürzt De Dekker und feiert Rekord",
-    "teaser": "Der Inder Nitin Kumar hat bei der Darts-Weltmeisterschaft Mike De Dekker besiegt und einen Rekord für asiatische Spieler ausgebaut. Beau Greaves ist nun die letzte Frau im Teilnehmerfeld.",
-    "paragraphs": [
-     "Laut BBC News verlängerte Kumar mit seinem Sieg eine Serie erfolgreicher Auftritte asiatischer Darts-Spieler bei dem Turnier. Lisa Ashton verlor dagegen gegen Dave Chisnall und musste die Weltmeisterschaft ebenfalls verlassen. Damit bleibt Beau Greaves als einzige Frau im Feld übrig."
-    ],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T22:21:09.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dartscheibe_f%C3%BCr_Steeldarts.jpg/1280px-Dartscheibe_f%C3%BCr_Steeldarts.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dartscheibe_f%C3%BCr_Steeldarts.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Oldtreesman22"
-    },
-    "background": {
-     "title": "Darts",
-     "url": "https://de.wikipedia.org/wiki/Darts",
-     "text": "Darts , auch Dart ( süddeutsch Spicken/Spicker/Spickern ), ist ein Wurf- und Präzisionssport sowie ein Geschicklichkeitsspiel , bei dem mit Pfeilen (den Darts ) auf eine runde Dartscheibe geworfen wird."
-    }
-   },
-   {
-    "id": "0072d9cd32c8",
-    "headline": "Cacace behält WBA-Titel nach Krimi gegen Ball",
-    "teaser": "Anthony Cacace verteidigt den WBA-Weltmeistertitel im Super-Federgewicht gegen Nick Ball in Belfast.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T23:39:27.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 1,
     "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Wikibelfast1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Wikibelfast1.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Conor2k10"
-    },
-    "background": {
-     "title": "Belfast",
-     "url": "https://de.wikipedia.org/wiki/Belfast",
-     "text": "Belfast [ .mw-parser-output .IPA a{text-decoration:none} bɛɫˈfɑːst ] ( irisch Béal Feirste [ ˌbʲeːɫ ˈfʲɛɾʲʃtʲə ]) ist die Hauptstadt von Nordirland im Vereinigten Königreich Großbritannien und Nordirland und die zweitgrößte Stadt der irischen Insel nach Dublin ."
-    }
-   },
+    "image": null,
+    "background": null
+   }
+  ],
+  "welt": [
    {
-    "id": "767ca7f287dd",
-    "headline": "Drei Tote bei Brand in Londonderry",
-    "teaser": "Bei einem Hausbrand in Londonderry sind laut Polizei drei Erwachsene ums Leben gekommen.",
+    "id": "ad7a8e57daf2",
+    "headline": "Rumänien wirft Russland Angriffe auf drei Frachtschiffe vor",
+    "teaser": "Rumänien beschuldigt Russland, drei Handelsschiffe in den Gewässern des Nato-Landes angegriffen zu haben. Auch die Europäische Kommission verurteilt die Angriffe laut ihrer Erklärung vom 19. Dezember 2026 scharf.",
     "paragraphs": [
-     "Zwei weitere Menschen wurden nach Angaben der Polizei mit Rauchvergiftung in ein Krankenhaus gebracht."
+     "Nach Angaben der Europäischen Kommission betreffen die Angriffe drei Handelsschiffe im Schwarzen Meer, und zwar in den Hoheitsgewässern Rumäniens. Die Kommission sieht darin eine Gefahr für die Freiheit der Schifffahrt und für die Sicherheit Europas.",
+     "Der britische Sender BBC berichtet, dass in Europa die Sorge über russische Schritte gegen Staaten wächst, die die Ukraine unterstützen."
     ],
-    "category": "Unglück",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-19T14:12:40.497Z",
-    "time": "2026-12-19T18:27:37.000Z",
+    "aiAt": "2026-12-20T00:03:14.393Z",
+    "time": "2026-12-19T17:22:40.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887"
      }
     ],
-    "importance": 4,
+    "importance": 8,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/DerryMontage3.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:DerryMontage3.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "AnGael"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/1280px-Black_Sea_Nasa_May_25_2004.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Black_Sea_Nasa_May_25_2004.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC"
     },
     "background": {
-     "title": "Derry",
-     "url": "https://de.wikipedia.org/wiki/Derry",
-     "text": "Derry [ .mw-parser-output .IPA a{text-decoration:none} ˈdɛɹɪ ] (offiziell Londonderry , zum Namensstreit siehe unter Geschichte; irisch Doire Cholm Chille [ ˈdɛɾʲə ˌxɔɫəm ˈçɪl̠ʲə ], deutsch ‚ Eichenhain des (hl.) Columcille ‘ , oder meist kurz Doire ‚ Eichenhain ‘ ) ist eine Stadt in Nordirland . Sie ist mit etwa 85.000 Einwohnern (Stand 2008) die zweitgrößte Stadt Nordirlands und viertgrößte der irischen Insel . Sie liegt am River Foyle in der historischen Grafschaft ( County ) Londonderry nahe der Grenze zur Republik Irland . Die Stadt Derry war seit 1973 Teil des größeren Districts Derry , zu dem auch das ländliche Umland der Stadt gehörte, und ist seit 2015 Teil des Districts Derry City …"
+     "title": "Schwarzes Meer",
+     "url": "https://de.wikipedia.org/wiki/Schwarzes_Meer",
+     "text": "Das Schwarze Meer ist ein zwischen Südosteuropa , Osteuropa und Vorderasien gelegenes Binnenmeer , das über den Bosporus und die Dardanellen mit dem östlichen Mittelmeer verbunden ist. Es ist bis 2212 m tief und hat (ohne das Asowsche Meer ) eine Fläche von etwa 436.400 km². Das Volumen des Schwarzen Meeres beträgt 547.000 km³. Die durchschnittliche Wassertiefe beträgt 1253 Meter."
     }
    },
-   {
-    "id": "971ff3bb518c",
-    "headline": "Steinmeier zieht harte Bilanz zehn Jahre nach Breitscheidplatz",
-    "teaser": "Bundespräsident Steinmeier zieht zehn Jahre nach dem Berliner Anschlag auf dem Breitscheidplatz eine kritische Bilanz. Beim Gedenken kündigte er an, dort wo der Staat Fehler gemacht hat, diese korrigieren zu wollen.",
-    "paragraphs": [
-     "Laut Deutsche Welle sprach Steinmeier bei der Gedenkveranstaltung an den Anschlag, der sich vor zehn Jahren ereignete. Wo der Staat Lücken gelassen habe, müsse er diese schließen, so der Bundespräsident nach Angaben des Senders. Das Portal hatte die Rede mit der Aussage überschrieben, der Staat habe versagt."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T18:05:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Charlottenburg_Blick_zum_Bikini-Haus.jpg/1280px-Charlottenburg_Blick_zum_Bikini-Haus.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Charlottenburg_Blick_zum_Bikini-Haus.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Fridolin freudenfett"
-    },
-    "background": {
-     "title": "Breitscheidplatz",
-     "url": "https://de.wikipedia.org/wiki/Breitscheidplatz",
-     "text": "Der Breitscheidplatz liegt im Berliner Ortsteil Charlottenburg ( Bezirk Charlottenburg-Wilmersdorf ) zwischen Kurfürstendamm , Budapester Straße und Tauentzienstraße . Er ist ein zentraler Platz in der City West . Nicht zuletzt durch die als Mahnmal erhaltene Kriegsruine der Kaiser-Wilhelm-Gedächtniskirche gehört er zu den bekanntesten Plätzen Berlins."
-    }
-   }
-  ],
-  "welt": [
    {
     "id": "f711e6ae8a8a",
     "headline": "Acht Palästinenser bei israelischen Angriffen im Gazastreifen getötet",
@@ -597,85 +612,6 @@
     }
    },
    {
-    "id": "ad7a8e57daf2",
-    "headline": "Rumänien wirft Russland Angriffe auf drei Frachtschiffe vor",
-    "teaser": "Rumänien beschuldigt Russland, drei Handelsschiffe in den Gewässern des Nato-Landes angegriffen zu haben. Auch die Europäische Kommission verurteilt die Angriffe laut ihrer Erklärung vom 19. Dezember 2026 scharf.",
-    "paragraphs": [
-     "Nach Angaben der Europäischen Kommission betreffen die Angriffe drei Handelsschiffe im Schwarzen Meer, und zwar in den Hoheitsgewässern Rumäniens. Die Kommission sieht darin eine Gefahr für die Freiheit der Schifffahrt und für die Sicherheit Europas.",
-     "Der britische Sender BBC berichtet, dass in Europa die Sorge über russische Schritte gegen Staaten wächst, die die Ukraine unterstützen."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T17:22:40.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/1280px-Black_Sea_Nasa_May_25_2004.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Black_Sea_Nasa_May_25_2004.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC"
-    },
-    "background": {
-     "title": "Schwarzes Meer",
-     "url": "https://de.wikipedia.org/wiki/Schwarzes_Meer",
-     "text": "Das Schwarze Meer ist ein zwischen Südosteuropa , Osteuropa und Vorderasien gelegenes Binnenmeer , das über den Bosporus und die Dardanellen mit dem östlichen Mittelmeer verbunden ist. Es ist bis 2212 m tief und hat (ohne das Asowsche Meer ) eine Fläche von etwa 436.400 km². Das Volumen des Schwarzen Meeres beträgt 547.000 km³. Die durchschnittliche Wassertiefe beträgt 1253 Meter."
-    }
-   },
-   {
-    "id": "29a4e0be7522",
-    "headline": "US-Plan: Waffenverkäufe im Wert von 7,8 Milliarden Dollar an vier Verbündete",
-    "teaser": "Das US-Außenministerium will nach Angaben der BBC Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen. Die Meldung stammt von 19.12.2026, 20:12 Uhr.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-19T21:38:23.978Z",
-    "time": "2026-12-19T19:12:38.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/United_States_Department_of_State_headquarters.jpg/500px-United_States_Department_of_State_headquarters.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_State_headquarters.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "AgnosticPreachersKid"
-    },
-    "background": {
-     "title": "Außenministerium der Vereinigten Staaten",
-     "url": "https://de.wikipedia.org/wiki/Au%C3%9Fenministerium_der_Vereinigten_Staaten",
-     "text": "Das Außenministerium der Vereinigten Staaten ( United States Department of State oder auch State Department ) ist für die Außenpolitik der Vereinigten Staaten zuständig. Es existiert seit dem 27. Juli 1789 und hat seinen Sitz in Washington, D.C. , 2201 C Street NW."
-    }
-   },
-   {
     "id": "82fcc54c06de",
     "headline": "Ukraine nennt Verdächtigen nach Autobombe in Kiew mit tödlichem Ausgang für General",
     "teaser": "Die ukrainischen Behörden haben nach eigenen Angaben einen Verdächtigen im Zusammenhang mit einer Autobombe in Kiew identifiziert, bei der ein hochrangiger General getötet wurde.",
@@ -696,7 +632,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 6,
+    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
@@ -740,7 +676,7 @@
       "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
@@ -753,6 +689,184 @@
      "title": "Bangladesch",
      "url": "https://de.wikipedia.org/wiki/Bangladesch",
      "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+    }
+   },
+   {
+    "id": "29a4e0be7522",
+    "headline": "US-Plan: Waffenverkäufe im Wert von 7,8 Milliarden Dollar an vier Verbündete",
+    "teaser": "Das US-Außenministerium will nach Angaben der BBC Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen. Die Meldung stammt von 19.12.2026, 20:12 Uhr.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-19T21:38:23.978Z",
+    "time": "2026-12-19T19:12:38.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/United_States_Department_of_State_headquarters.jpg/500px-United_States_Department_of_State_headquarters.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_State_headquarters.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "AgnosticPreachersKid"
+    },
+    "background": {
+     "title": "Außenministerium der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Au%C3%9Fenministerium_der_Vereinigten_Staaten",
+     "text": "Das Außenministerium der Vereinigten Staaten ( United States Department of State oder auch State Department ) ist für die Außenpolitik der Vereinigten Staaten zuständig. Es existiert seit dem 27. Juli 1789 und hat seinen Sitz in Washington, D.C. , 2201 C Street NW."
+    }
+   },
+   {
+    "id": "f1c8bc22bf4b",
+    "headline": "Sieben Tote und 20 Verletzte bei saudischen Luftangriffen in Sanaa",
+    "teaser": "Bei saudischen Luftangriffen in der von den Huthi kontrollierten Hauptstadt Sanaa im Jemen sind laut einer Wikipedia-Übersicht aktueller Ereignisse sieben Menschen getötet und 20 verletzt worden.",
+    "paragraphs": [
+     "Die Angaben stammen aus einer Übersicht aktueller Ereignisse der Wikipedia, die als Quelle den Sender Al Jazeera nennt. Weitere Details zu Ablauf, Zielen oder Hintergründen des Angriffs gehen aus der Quelle nicht hervor."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-19T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Old_sanaa.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Old_sanaa.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Antti Salonen"
+    },
+    "background": {
+     "title": "Sanaa",
+     "url": "https://de.wikipedia.org/wiki/Sanaa",
+     "text": "Sanaa ( arabisch صنعاء , DMG Ṣanʿāʾ [ .mw-parser-output .IPA a{text-decoration:none} sˤɑnʕaːʔ ], manchmal auch Sana’a geschrieben, veraltet Sana ) ist die Hauptstadt des Jemen mit 2.545.000 Einwohnern (Stand: 2017)."
+    }
+   },
+   {
+    "id": "76e318f59925",
+    "headline": "Serbien sucht internationale Hilfe bei Ermittlungen zu Fabrikexplosion",
+    "teaser": "Bei einer Explosion in einer Fabrik in Serbien sind 16 Menschen ums Leben gekommen. Die Regierung sucht laut BBC internationale Unterstützung für die Ermittlungen.",
+    "paragraphs": [
+     "Die serbische Regierung schließt nach eigenen Angaben keine mögliche Ursache für das Unglück aus. Zugleich wird berichtet, dass US-Beamte Berichten zufolge russische Spione für den Vorfall verantwortlich machen."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T02:00:53.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Serbien",
+     "url": "https://de.wikipedia.org/wiki/Serbien",
+     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+    }
+   },
+   {
+    "id": "99290a235392",
+    "headline": "Huthi greifen drei Kraftwerke in der saudischen Provinz Jazan an",
+    "teaser": "Die Huthi haben nach Angaben der Wikipedia-Aktualitätsseite drei Kraftwerke in der saudi-arabischen Provinz Jazan angegriffen, darunter eines in Al Madaya.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-19T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "0233739aa167",
+    "headline": "Proteste in Tel Aviv: Mehrere Polizisten verletzt",
+    "teaser": "In Tel Aviv sind Tausende Menschen gegen die Regierung auf die Straße gegangen, wobei die Proteste laut BBC News in Gewalt umschlugen und Polizisten verletzt wurden.",
+    "paragraphs": [
+     "Nach Angaben von BBC News folgten Tausende Menschen in Tel Aviv einem Aufruf des früheren Ministerpräsidenten Benjamin Netanjahu. Die Demonstrationen richteten sich gegen die Regierung in Israel. Die Quelle berichtet zudem, dass dabei Polizeibeamte verletzt wurden."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-20T05:03:34.550Z",
+    "time": "2026-12-20T00:05:23.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Tel Aviv-Jaffa",
+     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
+     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
     }
    },
    {
@@ -789,160 +903,6 @@
      "title": "Santiago de Chile",
      "url": "https://de.wikipedia.org/wiki/Santiago_de_Chile",
      "text": "Santiago de Chile , offiziell und kurz Santiago , ist die Hauptstadt und Primatstadt von Chile ."
-    }
-   },
-   {
-    "id": "21956268ec1a",
-    "headline": "Ukrainische Drohnen greifen Hubschrauberwerk in Rostow am Don an",
-    "teaser": "Ukrainische Drohnen haben nach Angaben von Wikipedia das Militärhubschrauber-Werk Rostwertol in Rostow am Don in Russland angegriffen.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-     },
-     {
-      "name": "Kyiv Post",
-      "url": "https://www.kyivpost.com/post/93429"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2%2C_Russia.jpg/1280px-Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2%2C_Russia.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2%2C_Russia.jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "Vyacheslav Argenberg"
-    },
-    "background": {
-     "title": "Rostow am Don",
-     "url": "https://de.wikipedia.org/wiki/Rostow_am_Don",
-     "text": "Rostow am Don ( russisch Росто́в-на-Дону́ \"}}\"> \\u0420\\u043e\\u0441\\u0442\\u043e\\u0301\\u0432-\\u043d\\u0430-\\u0414\\u043e\\u043d\\u0443\\u0301 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q7737 (rus)-Tatiana Kerbush-\\u0420\\u043e\\u0441\\u0442\\u043e\\u0432-\\u043d\\u0430-\\u0414\\u043e\\u043d\\u0443.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Росто́в-на-Дону́ , Rostow-na-Donu ) ist eine der größten Städte im europäischen Teil Russlands . Sie liegt im Süden des Landes, 46 Kilometer vor der Mündung des Dons in das Asowsche Meer . Sie ist zugleich Hauptstadt der Oblast Rostow und wird als „Tor zum Kaukasus “ bezeichnet."
-    }
-   },
-   {
-    "id": "761946d1226a",
-    "headline": "Frankreich: 662 Festnahmen bei Protesten gegen Lebenshaltungskosten",
-    "teaser": "Laut Innenminister Laurent Nuñez wurden in Frankreich 662 Menschen festgenommen, nachdem Proteste gegen die gestiegenen Lebenshaltungskosten stattfanden. Die Behörden genehmigten den Einsatz von Tränengas.",
-    "paragraphs": [
-     "Nach den Angaben des Innenministers beteiligten sich rund 73.000 Demonstrierende an den Protesten in Paris sowie in weiteren Städten wie Lyon und Marseille. Zur Eindämmung wurden insgesamt 70.000 Sicherheitskräfte eingesetzt."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/1280px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_(2).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Yann Caradec from Paris, France"
-    },
-    "background": {
-     "title": "Paris",
-     "url": "https://de.wikipedia.org/wiki/Paris",
-     "text": "Paris (deutsch: .mw-parser-output .IPA a{text-decoration:none} [ paˈʁiːs ] ; französisch: [ paʁi ] ) ist die Hauptstadt der Französischen Republik und Hauptort der Region Île-de-France . Mit rund 2,1 Millionen Einwohnern ist Paris die viertgrößte Stadt der Europäischen Union . Mit einer vergleichsweise kleinen Stadtfläche von 105,40 Quadratkilometern ist Paris mit 19.960 Einwohnern pro Quadratkilometer die am dichtesten besiedelte Großstadt Europas. Paris ist eine Metropole und Global City . Das zusammenhängend bebaute städtische Siedlungsgebiet (Unité urbaine de Paris) reicht bis weit über die administrativen Grenzen der Stadt Paris hinaus und zählte 2023 11.013.774 Einwohner auf einer …"
-    }
-   },
-   {
-    "id": "714ea7e0bbdc",
-    "headline": "Melania Trump weist Epstein-Vorwürfe von Republikaner Massie als Lügen zurück",
-    "teaser": "First Lady Melania Trump hat die Epstein-Vorwürfe des republikanischen Trump-Kritikers Thomas Massie zurückgewiesen, wie BBC News am 19.12.2026 berichtete.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-19T21:38:23.978Z",
-    "time": "2026-12-19T20:38:17.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "(top)Cezary p(bottom)MattWade"
-    },
-    "background": {
-     "title": "Weißes Haus",
-     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fes_Haus",
-     "text": "Das Weiße Haus ( englisch White House ) in Washington, D.C. ist Amts- und offizieller Regierungssitz des Präsidenten der Vereinigten Staaten von Amerika. Als Metonym ist es namensgebend für den Mitarbeiterstab des US-Präsidenten, das Executive Office of the President of the United States , ebenfalls meist als „Weißes Haus“ bezeichnet. Mitunter ist auch die ganze US-Regierung gemeint, vergleichbar den Begriffen 10 Downing Street , dem Ballhausplatz oder historisch der Wilhelmstraße ."
-    }
-   },
-   {
-    "id": "2aef6363fdf1",
-    "headline": "Russland meldet Angriff auf Brücke zur Krim",
-    "teaser": "Nach russischen Angaben hat die Ukraine eine Brücke zur Krim angegriffen. Der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-18T19:33:53.997Z",
-    "time": "2026-12-19T05:13:33.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "Росавтодор"
-    },
-    "background": {
-     "title": "Krim-Brücke",
-     "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
-     "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
     }
    }
   ],
@@ -1364,8 +1324,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 22,
-   "ms": 218,
+   "count": 23,
+   "ms": 196,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1373,8 +1333,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 4,
-   "ms": 474,
+   "count": 8,
+   "ms": 205,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1383,7 +1343,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18503,
+   "ms": 18054,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1392,7 +1352,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 951,
+   "ms": 673,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1401,7 +1361,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 2949,
+   "ms": 1411,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1410,7 +1370,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18974,
+   "ms": 20202,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1419,7 +1379,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 11327,
+   "ms": 10147,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1428,7 +1388,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 3,
-   "ms": 2437,
+   "ms": 2060,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1437,7 +1397,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3053,
+   "ms": 2288,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1446,7 +1406,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2376,
+   "ms": 2061,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1455,7 +1415,7 @@
    "tab": "top",
    "ok": true,
    "count": 31,
-   "ms": 1387,
+   "ms": 956,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1464,7 +1424,7 @@
    "tab": "top",
    "ok": true,
    "count": 18,
-   "ms": 1758,
+   "ms": 1062,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1473,7 +1433,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2081,
+   "ms": 1753,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1516,9 +1476,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 412,
-  "input": 832687,
-  "output": 228850,
-  "usd": 0.198
+  "calls": 429,
+  "input": 863280,
+  "output": 235858,
+  "usd": 0.204
  }
 }

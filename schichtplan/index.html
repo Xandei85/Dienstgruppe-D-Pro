@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#0b3d6b" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="DG D Pro" />
+  <title>Dienstgruppe D Pro</title>
+  <meta name="claude:search" content="Schichtplan-App für eine Polizei-Dienstgruppe im 4-Schicht-Modell. Man sieht pro Tag die Besetzung von Früh-, Spät- und Nachtdienst, trägt Urlaub oder Arbeitszeitausgleich ein, führt eine Wachhänger-Liste und sieht sein Stundenkonto mit Zulagen. Blau-weiße Oberfläche mit Monatsraster wie eine Excel-Tabelle." />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="css/app.css?v=1" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon.svg" alt="" width="30" height="30" />
+      <div>
+        <div class="brand-title" id="groupName">Dienstgruppe D</div>
+        <div class="brand-sub">Schichtplan Pro <span id="modeBadge" class="badge"></span></div>
+      </div>
+    </div>
+    <label class="me">
+      <span>Ich bin</span>
+      <select id="meSelect"></select>
+    </label>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <a href="#heute" data-tab="heute"><span class="ico">📍</span><span>Heute</span></a>
+    <a href="#monat" data-tab="monat"><span class="ico">🗓️</span><span>Monat</span></a>
+    <a href="#konto" data-tab="konto"><span class="ico">👤</span><span>Mein Konto</span></a>
+    <a href="#wache" data-tab="wache"><span class="ico">🛡️</span><span>Wache</span></a>
+    <a href="#statistik" data-tab="statistik"><span class="ico">📊</span><span>Statistik</span></a>
+    <a href="#verwaltung" data-tab="verwaltung"><span class="ico">⚙️</span><span>Verwaltung</span></a>
+  </nav>
+
+  <main id="view" class="view"><div class="loading">Lade …</div></main>
+
+  <dialog id="dlg"><div id="dlgBody"></div></dialog>
+  <dialog id="ask" class="ask"><p id="askText"></p><div class="row end"><button class="btn" id="askNo">Abbrechen</button><button class="btn primary" id="askYes">OK</button></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Supabase nur nötig, wenn in js/config.js eingetragen -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js?v=1"></script>
+  <script src="js/calc.js?v=1"></script>
+  <script src="js/store.js?v=1"></script>
+  <script src="js/app.js?v=1"></script>
+</body>
+</html>

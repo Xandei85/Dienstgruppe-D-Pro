@@ -32,15 +32,20 @@ Startdatum wie im Original (02.01.2026 = Spätdienst), in der Verwaltung änderb
 dadurch rechnerisch ca. 2 h/Woche Plus – genau das, was ihr über AZA wieder abbaut. Wer kein Soll
 möchte, stellt in der Verwaltung „kein Soll“ ein.
 
-**Zulage für Dienst zu ungünstigen Zeiten (DuZ, § 11 BayZulV, steuerfrei), Sätze ab 01.10.2026:**
+**Zulage für Dienst zu ungünstigen Zeiten (DuZ, § 11 BayZulV), € je Stunde:**
 
-| Zeit | € je Stunde |
-|---|---|
-| Nacht 20–6 Uhr (auch an Sonn-/Feiertagen) | 5,69 |
-| Sonn- und Feiertage; 24.12./31.12. sowie Karsamstag/Pfingstsamstag ab 12 Uhr | 4,36 |
-| übrige Samstage 13–20 Uhr (erhöhter Satz Polizei, steuerpflichtig) | 1,09 |
+| Dienstzeit | ab 01.10.2026 | ab 01.09.2027 | ab 01.01.2028 |
+|---|---:|---:|---:|
+| Sonn-/Feiertag 6–20 Uhr | 4,36 | 4,45 | 4,49 |
+| Sonn-/Feiertag 0–6 und 20–24 Uhr | 5,69 | 5,80 | 5,86 |
+| Karsamstag/Pfingstsamstag 12–20 Uhr | 4,36 | 4,45 | 4,49 |
+| 24./31.12. 12–20 Uhr (sofern kein Sonntag) | 4,36 | 4,45 | 4,49 |
+| Übriger Samstag 13–20 Uhr mit Polizeizulage | 1,09 | 1,11 | 1,12 |
+| Übriger Samstag 13–20 Uhr ohne diese Zulage | 0,86 | 0,88 | 0,89 |
+| Sonstige Nachtzeit 0–6 und 20–24 Uhr | 5,69 | 5,80 | 5,86 |
 
-Beim Nachtdienst (18:45–6:45) gibt es die Zulage nur für 20–6 Uhr, also 10 h × 5,69 € = **56,90 €** je Nacht (so auch in der Bezügemitteilung abgerechnet). Am 25.12. bringt F+N 91,78 €.
+Die App nimmt automatisch den Satz, der am jeweiligen Tag gilt. Beim Nachtdienst (18:45–6:45) gibt es die
+Zulage nur für 20–6 Uhr, also 10 Stunden: 56,90 € je Nacht ab 10/2026, 58,00 € ab 09/2027, 58,60 € ab 2028.
 
 **Mehrarbeitsvergütung (Art. 61 BayBesG), ab 01.10.2026:** A5–A8 19,00 € · A9–A12 26,09 € · A13–A16 35,95 € je Stunde –
 nur, wenn kein Freizeitausgleich innerhalb eines Jahres möglich war.
@@ -54,8 +59,6 @@ Quellen: [LfF – Anlage 4 BayZulV (gültig ab 1.10.2026)](https://www.lff.bayer
 
 ## Was gegenüber dem Original besser ist
 
-- **Datenschutz:** Im Original kann jeder, der den Link kennt, alle Daten lesen und ändern. Die Pro-Version
-  verlangt eine Anmeldung (gemeinsamer Gruppenzugang) – wichtig bei Dienstplänen der Polizei.
 - **Live für alle:** Änderungen erscheinen sofort auf allen Handys (ohne Neuladen).
 - **Änderungsprotokoll:** Wer hat wann was eingetragen?
 - **Tag statt nur Monat:** Tagesbemerkungen, Termine, Aushilfen und Wache gehören zu einem konkreten Tag.
@@ -68,7 +71,7 @@ Quellen: [LfF – Anlage 4 BayZulV (gültig ab 1.10.2026)](https://www.lff.bayer
    Einträge (TA/TÜ) werden automatisch gesetzt.
 2. **Urlaubsplanung mit Ampel:** Beim Eintragen von U sofort sehen, ob die Mindeststärke noch passt.
 3. **Benachrichtigungen** (Push oder Telegram/Signal-Bot): neue Tagesbemerkung, Tauschanfrage, morgen Dienst.
-4. **Persönliche Logins** statt Gruppenzugang, optional mit Rolle „DGL“ für Freigaben.
+4. **Optionaler Zugangsschutz** (z. B. gemeinsames Passwort), falls der Link einmal nach außen gelangt.
 5. **Monatsabschluss als PDF** für den DGL / die Personalstelle.
 6. **Fahrzeug- und Funkrufnamen-Einteilung** je Schicht (wer fährt mit wem, welcher Streifenwagen).
 7. **Sonderdienste/Einsätze** mit Stunden (z. B. Fußballeinsatz außerhalb des Rhythmus) direkt im Konto.

@@ -531,6 +531,7 @@
       yearRows.push({ mm, x, past });
     }
     const otRate = st.settings.overtimeRates[sel.grade] || 0;
+    const curR = C.ratesFor(new Date(y, m, 15), st.settings);
     const lost = s.duzPossible.eur - s.duzActual.eur;
     let h = `<div class="row between wrap">
       <label>Person: <select id="kontoSel">${mem.map((x) => `<option value="${x.id}" ${x.id === sel.id ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label>
@@ -543,7 +544,7 @@
       <div class="kpi ${s.saldo < 0 ? "neg" : "pos"}"><small>Saldo Monat</small><b>${C.signH(s.saldo)}</b><i>Über-/Unterstunden</i></div>
       <div class="kpi ${yearSaldo < 0 ? "neg" : "pos"}"><small>Stundenkonto ${y}</small><b>${C.signH(yearSaldo)}</b><i>inkl. Übertrag ${C.fmtH(Number(sel.carry_hours) || 0)}</i></div>
     </div>
-    <section class="card"><header><b>💶 Zulage für Dienst zu ungünstigen Zeiten (DuZ)</b><small>§ 11 BayZulV · Nacht und Sonn-/Feiertag steuerfrei, Samstag steuerpflichtig · Sätze ab ${esc(st.settings.rates.validFrom.split("-").reverse().join("."))}</small></header>
+    <section class="card"><header><b>💶 Zulage für Dienst zu ungünstigen Zeiten (DuZ)</b><small>§ 11 BayZulV · Nacht und Sonn-/Feiertag steuerfrei, Samstag steuerpflichtig · Sätze gültig ab ${esc(curR.from.split("-").reverse().join("."))}</small></header>
       <div class="duz-compare">
         <div><small>möglich (alle Dienste laut Plan)</small><b>${C.fmtEur(s.duzPossible.eur)}</b></div>
         <div class="arrow">→</div>
@@ -551,9 +552,9 @@
         <div><small>Differenz durch U/AZA usw.</small><b class="${lost > 0.005 ? "neg" : ""}">${lost > 0.005 ? "−" + C.fmtEur(lost) : C.fmtEur(0)}</b></div>
       </div>
       <table class="tbl"><thead><tr><th>Art</th><th>Satz / Std.</th><th>Stunden möglich</th><th>Stunden tatsächlich</th><th>Betrag</th></tr></thead><tbody>
-        <tr><td>🌙 Nacht 20–6 Uhr</td><td>${C.fmtEur(st.settings.rates.night)}</td><td>${C.fmtH(s.duzPossible.nacht)}</td><td>${C.fmtH(s.duzActual.nacht)}</td><td>≈ ${C.fmtEur(s.duzActual.nacht * st.settings.rates.night)}</td></tr>
-        <tr><td>☀️ Sonn-/Feiertag (6–20 Uhr)</td><td>${C.fmtEur(st.settings.rates.sun)}</td><td>${C.fmtH(s.duzPossible.sonn)}</td><td>${C.fmtH(s.duzActual.sonn)}</td><td>${C.fmtEur(s.duzActual.sonn * st.settings.rates.sun)}</td></tr>
-        <tr><td>🟦 Samstag 13–20 Uhr</td><td>${C.fmtEur(st.settings.rates.sat)}</td><td>${C.fmtH(s.duzPossible.samstag)}</td><td>${C.fmtH(s.duzActual.samstag)}</td><td>${C.fmtEur(s.duzActual.samstag * st.settings.rates.sat)}</td></tr>
+        <tr><td>🌙 Nacht 20–6 Uhr (auch an Sonn-/Feiertagen)</td><td>${C.fmtEur(curR.night)}</td><td>${C.fmtH(s.duzPossible.nacht)}</td><td>${C.fmtH(s.duzActual.nacht)}</td><td>${C.fmtEur(s.duzActual.nachtEur)}</td></tr>
+        <tr><td>☀️ Sonn-/Feiertag 6–20 Uhr (auch Karsamstag, Pfingstsamstag, 24./31.12. ab 12 Uhr)</td><td>${C.fmtEur(curR.sun)}</td><td>${C.fmtH(s.duzPossible.sonn)}</td><td>${C.fmtH(s.duzActual.sonn)}</td><td>${C.fmtEur(s.duzActual.sonnEur)}</td></tr>
+        <tr><td>🟦 Samstag 13–20 Uhr</td><td>${C.fmtEur(st.settings.policeAllowance === false ? curR.sat : curR.satPol)}</td><td>${C.fmtH(s.duzPossible.samstag)}</td><td>${C.fmtH(s.duzActual.samstag)}</td><td>${C.fmtEur(s.duzActual.samstagEur)}</td></tr>
       </tbody></table>
       <p class="hint">Zulage gibt es nur für die Stunden im jeweiligen Zeitfenster: beim Nachtdienst 18:45–6:45 also 10 Stunden (20–6 Uhr), nicht 12. Die DuZ wird i. d. R. mit dem übernächsten Monat ausgezahlt. Alle Angaben sind eine Schätzung – maßgeblich ist die Abrechnung des Landesamts für Finanzen.</p>
     </section>`;
@@ -717,11 +718,11 @@
         <label>Soll-Stunden berechnen<select name="sollMode"><option value="werktage" ${s.sollMode === "werktage" ? "selected" : ""}>Wochenstunden ÷ 5 × Werktage</option><option value="aus" ${s.sollMode === "aus" ? "selected" : ""}>kein Soll (nur Ist-Stunden)</option></select></label>
         <label>Urlaubsanspruch (Tage)<input type="number" name="vacationDays" value="${s.vacationDays}"/></label>
         <label class="pill"><input type="checkbox" name="augsburg" ${s.augsburg ? "checked" : ""}/> Augsburger Friedensfest (8.8.) als Feiertag</label>
-        <h4>Zulagen-Sätze DuZ (€ je Stunde)</h4>
-        <label>Nacht 20–6 Uhr<input type="number" step="0.01" name="r_night" value="${s.rates.night}"/></label>
-        <label>Sonn-/Feiertag<input type="number" step="0.01" name="r_sun" value="${s.rates.sun}"/></label>
-        <label>Samstag 13–20 Uhr<input type="number" step="0.01" name="r_sat" value="${s.rates.sat}"/></label>
-        <label>gültig ab<input type="date" name="r_valid" value="${s.rates.validFrom}"/></label>
+        <h4>Zulagen-Sätze DuZ (€ je Stunde, § 11 BayZulV)</h4>
+        <div class="full tbl-wrap"><table class="tbl"><thead><tr><th>gültig ab</th><th>Sonn-/Feiertag 6–20 Uhr*</th><th>Nacht 20–6 Uhr</th><th>Samstag 13–20 mit Polizeizulage</th><th>Samstag 13–20 ohne</th></tr></thead><tbody>
+        ${[0, 1, 2, 3].map((i) => { const r = s.rateTable[i] || { from: "", sun: "", night: "", satPol: "", sat: "" }; return `<tr><td><input type="date" name="rt_from_${i}" value="${esc(r.from)}"/></td>${["sun", "night", "satPol", "sat"].map((k) => `<td><input type="number" step="0.01" name="rt_${k}_${i}" value="${r[k]}"/></td>`).join("")}</tr>`; }).join("")}
+        </tbody></table><p class="hint">* gilt auch für Karsamstag, Pfingstsamstag und 24./31.12. jeweils 12–20 Uhr. Leere Zeile = nicht verwendet.</p></div>
+        <label class="pill full"><input type="checkbox" name="policeAllowance" ${s.policeAllowance !== false ? "checked" : ""}/> Samstagssatz mit Polizeizulage (Art. 34 Abs. 2 BayBesG) verwenden</label>
         <h4>Mehrarbeitsvergütung (€ je Stunde)</h4>
         ${Object.keys(s.overtimeRates).map((k) => `<label>${k}<input type="number" step="0.01" name="ot_${k}" value="${s.overtimeRates[k]}"/></label>`).join("")}
         <h4>Schulferien (eine Zeile: von bis Name)</h4>
@@ -738,7 +739,7 @@
         <div class="row wrap">
           <button class="btn" id="expJson">⬇️ Komplette Sicherung (JSON)</button>
           <label class="btn">⬆️ Sicherung einspielen<input type="file" id="impJson" accept=".json,application/json" hidden/></label>
-          ${st.mode === "demo" ? `<button class="btn danger" id="resetDemo">Demo-Daten zurücksetzen</button>` : `<button class="btn" id="logout">Abmelden</button>`}
+          ${st.mode === "demo" ? `<button class="btn danger" id="resetDemo">Demo-Daten zurücksetzen</button>` : ""}
         </div>
         <p class="hint">Betriebsart: <b>${st.mode === "demo" ? "DEMO – Daten nur auf diesem Gerät" : "LIVE – gemeinsame Datenbank, Änderungen erscheinen sofort bei allen"}</b></p>
       </section>
@@ -772,7 +773,8 @@
       ns.sollMode = f.get("sollMode");
       ns.vacationDays = +f.get("vacationDays") || 30;
       ns.augsburg = !!f.get("augsburg");
-      ns.rates = { night: +f.get("r_night"), sunNight: +f.get("r_night"), sun: +f.get("r_sun"), sat: +f.get("r_sat"), validFrom: f.get("r_valid") };
+      ns.rateTable = [0, 1, 2, 3].map((i) => ({ from: f.get(`rt_from_${i}`), sun: +f.get(`rt_sun_${i}`), night: +f.get(`rt_night_${i}`), satPol: +f.get(`rt_satPol_${i}`), sat: +f.get(`rt_sat_${i}`) })).filter((r) => /^\d{4}-\d{2}-\d{2}$/.test(r.from));
+      ns.policeAllowance = !!f.get("policeAllowance");
       Object.keys(ns.overtimeRates).forEach((k) => (ns.overtimeRates[k] = +f.get("ot_" + k)));
       ns.ferien = String(f.get("ferien")).split("\n").map((l) => l.trim()).filter(Boolean).map((l) => {
         const [from, to, ...rest] = l.split(/\s+/);

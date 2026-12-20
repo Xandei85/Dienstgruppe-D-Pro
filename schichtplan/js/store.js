@@ -17,7 +17,7 @@
 (function () {
   "use strict";
   const S = (window.Store = {});
-  const LS_KEY = "dgdpro:data:v2";
+  const LS_KEY = "dgdpro:data:v3";
 
   S.DEFAULT_SETTINGS = {
     groupName: "Dienstgruppe D",
@@ -29,7 +29,14 @@
       N: { label: "Nachtdienst", start: "18:45", end: "06:45" },
     },
     // § 11 BayZulV, Anlage 4 – gültig ab 01.10.2026 (Quelle: Landesamt für Finanzen)
-    rates: { night: 5.69, sunNight: 5.69, sun: 4.36, sat: 1.09, validFrom: "2026-10-01" }, // Samstag: erhöhter Satz für Polizei (Art. 34 BayBesG), lt. Bezügemitteilung
+    rates: { night: 5.69, sunNight: 5.69, sun: 4.36, sat: 1.09, validFrom: "2026-10-01" }, // (alt, nur noch Rückfall)
+    // § 11 BayZulV – Sätze je Stunde mit Stichtagen. satPol = Samstag mit Polizeizulage (Art. 34 Abs. 2 BayBesG)
+    rateTable: [
+      { from: "2026-10-01", sun: 4.36, night: 5.69, satPol: 1.09, sat: 0.86 },
+      { from: "2027-09-01", sun: 4.45, night: 5.80, satPol: 1.11, sat: 0.88 },
+      { from: "2028-01-01", sun: 4.49, night: 5.86, satPol: 1.12, sat: 0.89 },
+    ],
+    policeAllowance: true, // Samstagssatz mit Polizeizulage verwenden
     // Art. 61 BayBesG, Anlage 9 – Mehrarbeitsvergütung je Stunde ab 01.10.2026
     overtimeRates: { "A5-A8": 19.0, "A9-A12": 26.09, "A13-A16": 35.95 },
     minStaff: { F: 2, S: 2, N: 2 },
@@ -98,6 +105,8 @@
     const s = Object.assign(base, saved || {});
     s.shifts = Object.assign({}, base.shifts, (saved && saved.shifts) || {});
     s.rates = Object.assign({}, S.DEFAULT_SETTINGS.rates, (saved && saved.rates) || {});
+    if (!Array.isArray(s.rateTable) || !s.rateTable.length) s.rateTable = JSON.parse(JSON.stringify(S.DEFAULT_SETTINGS.rateTable));
+    s.rateTable.sort((a, b) => a.from.localeCompare(b.from));
     s.minStaff = Object.assign({}, S.DEFAULT_SETTINGS.minStaff, (saved && saved.minStaff) || {});
     return s;
   }
@@ -116,35 +125,8 @@
       weekly_hours: 40, carry_hours: 0, active: true, sort: i,
     }));
     const entries = {}, notes = {}, watch = {}, events = [], helpers = [];
-    const today = new Date();
     const st = mergeSettings({});
-    const codes = ["U", "U", "AZA", "AZA6", "AZA12", "U", "LG", "K"];
-    let seed = 7;
-    const rnd = () => ((seed = (seed * 9301 + 49297) % 233280) / 233280);
-    for (let off = -75; off <= 45; off++) {
-      const d = Calc.addDays(today, off);
-      const iso = Calc.iso(d);
-      const base = Calc.baseShifts(d, st);
-      if (!base.length) continue;
-      members.forEach((m) => {
-        if (rnd() < 0.09) entries[m.id + "|" + iso] = { member_id: m.id, date: iso, code: codes[Math.floor(rnd() * codes.length)], note: "" };
-      });
-      if (base.includes("N") && off < 0 && rnd() < 0.85) {
-        const present = members.filter((m) => !entries[m.id + "|" + iso]);
-        if (present.length) watch[iso] = present[Math.floor(rnd() * present.length)].id;
-      }
-    }
-    // ein paar Beispiele rund um heute
-    const nextDuty = (() => { for (let i = 0; i < 4; i++) { const d = Calc.addDays(today, i); if (Calc.baseShifts(d, st).length) return d; } return today; })();
-    const nd = Calc.iso(nextDuty);
-    const nd2 = Calc.iso(Calc.addDays(nextDuty, Calc.baseShifts(nextDuty, st).includes("S") ? 1 : 4));
-    notes[nd] = "Kontrollstelle B 15 ab 14 Uhr (2 Kräfte). Neuer Funkrufname ab heute beachten.";
-    notes[nd2] = "Puhl sucht Tauschpartner für den Nachtdienst – bitte melden!";
-    events.push({ id: uid(), date: nd, time: "15:00", title: "Fußballspiel Stadion – Verkehrslenkung", kind: "veranstaltung" });
-    events.push({ id: uid(), date: nd2, time: "07:15", title: "Dienstbesprechung DGL", kind: "besprechung" });
-    helpers.push({ id: uid(), date: nd2, name: "POM Huber (DG A)", shifts: "N", note: "Aushilfe Nacht" });
-    entries[members[1].id + "|" + nd2] = { member_id: members[1].id, date: nd2, code: "AZA12", note: "sucht Tauschpartner" };
-    return { members, entries, notes, watch, events, helpers, settings: st, log: [{ ts: new Date().toISOString(), who: "System", what: "Demo-Daten erzeugt" }] };
+    return { members, entries, notes, watch, events, helpers, settings: st, log: [] };
   }
 
   const Local = {
@@ -201,8 +183,6 @@
       state.mode = "supabase";
       sb = window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_KEY);
       S.sb = sb;
-      const { data: sess } = await sb.auth.getSession();
-      if (!sess || !sess.session) return { needLogin: true };
       data = await Remote.load();
       subscribeRealtime();
     } else {

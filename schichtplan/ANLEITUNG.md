@@ -2,25 +2,16 @@
 
 **Adresse der App:** https://xandei85.github.io/Dienstgruppe-D-Pro/schichtplan/
 
-Schon erledigt: eigenes Supabase-Projekt `dienstgruppe-d-pro` (Frankfurt), Tabellen mit Zugriffsschutz,
+Schon erledigt: eigenes Supabase-Projekt `dienstgruppe-d-pro` (Frankfurt), Tabellen,
 alle Eintragungen und Monatsbemerkungen aus der alten App übernommen (das Original wurde nur gelesen),
 App online gestellt.
 
 > Die alte App `Dienstgruppe-D` und ihr Supabase-Projekt wurden **nicht verändert** und laufen weiter.
 
-## Einmalig noch zu tun (ca. 3 Minuten)
-
-### 1. Gemeinsamen Zugang anlegen
-1. **supabase.com** öffnen → Projekt **dienstgruppe-d-pro** anklicken.
-2. Links **Authentication** → **Users** → **Add user** → **Create new user**.
-3. Eine E-Mail-Adresse und ein gutes Passwort eintragen, Haken bei **Auto Confirm User** → **Create user**.
-
-### 2. Fremde Registrierung abschalten
-1. Links **Authentication** → **Sign In / Providers**.
-2. **Allow new users to sign up** ausschalten → **Save**.
-
-Fertig. E-Mail und Passwort an die Kollegen weitergeben. Nach dem Anmelden wählt jeder oben bei
-**„Ich bin“** seinen Namen – so steht im Änderungsprotokoll, wer was eingetragen hat.
+## Zugang
+Die App funktioniert **ohne Anmeldung** (wie die alte App): Wer den Link hat, kann lesen und eintragen.
+Jeder wählt oben bei **„Ich bin“** seinen Namen – so steht im Änderungsprotokoll, wer was eingetragen hat.
+Den Link deshalb nur innerhalb der Dienstgruppe weitergeben.
 
 ## Auf dem Handy als App
 - **iPhone (Safari):** Seite öffnen → Teilen-Symbol → **„Zum Home-Bildschirm“**.

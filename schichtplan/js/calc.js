@@ -129,10 +129,19 @@
   //  nacht  : 20:00–06:00 (an Sonn-/Feiertagen gilt derselbe höhere Satz)
   //  sonn   : Sonn- und Feiertage, 24./31.12. ab 12 Uhr, Karsamstag/Pfingstsamstag ab 12 Uhr
   //  samstag: übrige Samstage 13:00–20:00
+  /** gültige Sätze für einen Tag (Stichtage aus settings.rateTable) */
+  C.ratesFor = function (d, settings) {
+    const iso = C.iso(d);
+    const t = settings.rateTable || [];
+    let r = t[0];
+    for (const x of t) if (x.from <= iso) r = x;
+    if (r) return r;
+    const o = settings.rates || {};
+    return { sun: o.sun || 0, night: o.night || 0, satPol: o.sat || 0, sat: o.sat || 0 };
+  };
   C.duzForShift = function (dateObj, code, settings) {
     const s = settings.shifts[code];
-    const r = settings.rates;
-    const out = { nacht: 0, sonn: 0, samstag: 0, eur: 0 };
+    const out = { nacht: 0, sonn: 0, samstag: 0, eur: 0, nachtEur: 0, sonnEur: 0, samstagEur: 0 };
     if (!s) return out;
     let a = C.toMin(s.start), b = C.toMin(s.end);
     if (b <= a) b += 1440;
@@ -147,15 +156,14 @@
         !!C.holidayName(d, settings) ||
         (h >= 12 && !!C.halfHolidayName(d, settings));
       const isSat = d.getDay() === 6 && h >= 13 && h < 20;
+      const r = C.ratesFor(d, settings);
       if (isNight) {
-        out.nacht += 0.25;
-        out.eur += 0.25 * (isSunHol ? r.sunNight : r.night);
+        out.nacht += 0.25; out.nachtEur += 0.25 * r.night; out.eur += 0.25 * r.night;
       } else if (isSunHol) {
-        out.sonn += 0.25;
-        out.eur += 0.25 * r.sun;
+        out.sonn += 0.25; out.sonnEur += 0.25 * r.sun; out.eur += 0.25 * r.sun;
       } else if (isSat) {
-        out.samstag += 0.25;
-        out.eur += 0.25 * r.sat;
+        const sr = settings.policeAllowance === false ? r.sat : r.satPol;
+        out.samstag += 0.25; out.samstagEur += 0.25 * sr; out.eur += 0.25 * sr;
       }
     }
     return out;
@@ -179,8 +187,8 @@
     const res = {
       soll: C.sollMonth(member, y, m, settings),
       worked: 0, credit: 0, possibleH: 0,
-      duzPossible: { nacht: 0, sonn: 0, samstag: 0, eur: 0 },
-      duzActual: { nacht: 0, sonn: 0, samstag: 0, eur: 0 },
+      duzPossible: { nacht: 0, sonn: 0, samstag: 0, eur: 0, nachtEur: 0, sonnEur: 0, samstagEur: 0 },
+      duzActual: { nacht: 0, sonn: 0, samstag: 0, eur: 0, nachtEur: 0, sonnEur: 0, samstagEur: 0 },
       codes: {}, codeHours: {}, days: [], watch: 0, nightsOnDuty: 0,
     };
     for (let d = 1; d <= C.daysInMonth(y, m); d++) {
@@ -192,7 +200,7 @@
       res.credit += md.credit;
       res.possibleH += md.base.reduce((t, s) => t + C.shiftHours(s, settings), 0);
       for (const s of md.base) add(res.duzPossible, C.duzForShift(dt, s, settings));
-      const dayDuz = { nacht: 0, sonn: 0, samstag: 0, eur: 0 };
+      const dayDuz = { nacht: 0, sonn: 0, samstag: 0, eur: 0, nachtEur: 0, sonnEur: 0, samstagEur: 0 };
       for (const s of md.eff) add(dayDuz, C.duzForShift(dt, s, settings));
       add(res.duzActual, dayDuz);
       if (entry && entry.code) {
@@ -207,7 +215,7 @@
     return res;
   };
   function add(a, b) {
-    a.nacht += b.nacht; a.sonn += b.sonn; a.samstag += b.samstag; a.eur += b.eur;
+    for (const k of ["nacht", "sonn", "samstag", "eur", "nachtEur", "sonnEur", "samstagEur"]) a[k] += b[k] || 0;
   }
 
   C.fmtH = (h) => {

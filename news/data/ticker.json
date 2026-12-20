@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T05:03:34.550Z",
+ "generated": "2026-12-20T10:51:22.619Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -7,6 +7,357 @@
  },
  "tabs": {
   "top": [
+   {
+    "id": "c303f5d28cc1",
+    "headline": "Tausende protestieren in Israel gegen Regierung Eisenkot",
+    "teaser": "In Israel sind Tausende gegen die Regierung von Ministerpräsident Gadi Eisenkot auf die Straße gegangen. Laut BBC schlugen die Proteste in Tel Aviv in Gewalt um.",
+    "paragraphs": [
+     "Nach Angaben von NPR blockierten die Demonstranten am Samstagabend eine wichtige Autobahn und zündeten Feuer an. Es war die bisher größte Kundgebung, seit Eisenkot in diesem Monat das Amt übernahm. Die Behörden warnten laut NPR verstärkt vor Gewalt gegen arabische Bürger.",
+     "Die BBC berichtet, dass der frühere Ministerpräsident Benjamin Netanyahu zu landesweiten Protesten aufgerufen hatte, mit dem Ziel, Eisenkot zu stürzen. Eisenkot erklärte laut BBC, die Regierung werde nicht einknicken."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T09:24:29.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+     }
+    ],
+    "importance": 7,
+    "breaking": true,
+    "image": null,
+    "background": {
+     "title": "Tel Aviv-Jaffa",
+     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
+     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
+    }
+   },
+   {
+    "id": "88a4273dd048",
+    "headline": "Explosion in Serbien: Geheimdienste sehen Moskau im Visier",
+    "teaser": "Bei einer Explosion in einer Fabrik in Serbien kamen laut BBC 16 Menschen ums Leben. Laut einem Medienbericht gehen US-Geheimdienste davon aus, dass Russland dahintersteckt.",
+    "paragraphs": [
+     "Serbien hält nach eigenen Angaben alle Ursachen für das Unglück offen und bittet deshalb um internationale Unterstützung bei der Untersuchung. Das Außenministerium in Moskau weist die Vorwürfe zurück und wirft dem Westen eine feindselige Haltung gegenüber Russland vor. Laut BBC sollen US-Vertreter russische Agenten für die Explosion verantwortlich machen, wobei dies bislang nur behauptet wird."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T08:34:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Serbien",
+     "url": "https://de.wikipedia.org/wiki/Serbien",
+     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+    }
+   },
+   {
+    "id": "a9c605385da1",
+    "headline": "EU kritisiert Hinrichtungen in Jordanien",
+    "teaser": "Die Europäische Kommission hat die Hinrichtung mehrerer verurteilter Straftäter in Jordanien am 19. Dezember scharf kritisiert.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T09:51:15.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Wadi_Rum_BW_16.JPG/500px-Wadi_Rum_BW_16.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_BW_16.JPG",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Berthold Werner"
+    },
+    "background": {
+     "title": "Jordanien",
+     "url": "https://de.wikipedia.org/wiki/Jordanien",
+     "text": "Jordanien ( arabisch الأردن , DMG al-Urdunn ), amtlich Haschemitisches Königreich Jordanien ( arabisch المملكة الأردنية الهاشمية , DMG al-Mamlaka al-Urdunniyya al-Hāšimiyya ), ist ein Staat in Vorderasien . Es grenzt an Israel , Palästina (wobei die Grenze unter israelischer Kontrolle steht), Syrien , Irak , Saudi-Arabien und an das Rote Meer am Golf von Akaba (an dem es eine Seegrenze zu Ägypten hat). Jordanien zählt zu den Maschrek -Staaten. Der Großteil der mehr als 11,5 Millionen Einwohner sind sunnitische Araber . Die Hauptstadt und zugleich größte Stadt ist Amman ."
+    }
+   },
+   {
+    "id": "59f0de5c71c4",
+    "headline": "Iran verbietet GTA 6",
+    "teaser": "Iran hat den Verkauf des Videospiels GTA 6 untersagt. Das teilte die Spielebehörde des Landes mit, wie die BBC berichtet.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T09:37:08.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Iran",
+     "url": "https://de.wikipedia.org/wiki/Iran",
+     "text": "Iran ( persisch ايران , DMG Īrān , .mw-parser-output .IPA a{text-decoration:none} [ ʔiːˈɾɒːn ] , amtlich seit 1979 Islamische Republik Iran ; auch der Iran; historisch als Exonym bis 1935 und teils darüber hinaus auch Persien ) ist ein Staat in Vorderasien . Er wird im Norden vom Kaspischen Meer und im Süden durch den Persischen Golf begrenzt. Im Westen grenzt er an den Irak , im Nordwesten an die Türkei , Armenien und Aserbaidschan . Im Nordosten grenzt er an Turkmenistan , im Osten an Afghanistan und Pakistan ."
+    }
+   },
+   {
+    "id": "6c711a46c7dd",
+    "headline": "Cyberangriffe treffen Australiens Innenministerium",
+    "teaser": "Das australische Innenministerium ist laut BBC von einer neuen Welle von Cyberangriffen betroffen. Mehrere Organisationen im Land wurden in den vergangenen Wochen angegriffen.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T05:26:43.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Australia_relief_map.jpg/960px-Australia_relief_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Australia_relief_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Виктор В"
+    },
+    "background": {
+     "title": "Australien",
+     "url": "https://de.wikipedia.org/wiki/Australien",
+     "text": "Australien (amtlicher deutscher Name; englisch Commonwealth of Australia , deutsch veraltet Australischer Bund ) ist ein Staat auf der Südhalbkugel der Erde , der das Festland des australischen Kontinents , die ihm südlich vorgelagerte Insel Tasmanien , die subantarktische Macquarieinsel mit ihren Nebeninseln und als Außengebiete die pazifische Norfolkinsel , die Kokosinseln , die Weihnachtsinsel , die Ashmore- und Cartierinseln sowie Heard und die McDonaldinseln im Indischen Ozean umfasst. Seit 1933 erhebt das Land auch Ansprüche auf das Australische Antarktis-Territorium . Mit dem Antarktis-Vertrag wurde die Geltendmachung für unbestimmte Zeit aufgeschoben. Die Nachbarstaaten Australiens …"
+    }
+   },
+   {
+    "id": "4bb77e22a5f1",
+    "headline": "Ex-Soldat stirbt nach verweigerter OP",
+    "teaser": "Der frühere Soldat Raymond Morris ist gestorben, nachdem Ärzten eine dringend nötige Darmoperation verweigert wurde. Das berichtet die BBC unter Berufung auf die Vorwürfe seiner Ehefrau.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T07:27:37.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "198400312dbf",
+    "headline": "Streit um den König: Downing Street fordert Ende der Angriffe",
+    "teaser": "Im Vereinigten Königreich gibt es Streit um den König: Der Premierminister-Sitz No 10 verlangt, dass Angriffe aus der Regierung aufhören. Auslöser sind Äußerungen im Zusammenhang mit einem Lords-Plan.",
+    "paragraphs": [
+     "Laut BBC News kritisierte Andy Burnham, dass Mitglieder seiner eigenen Regierung den König angreifen, wie mehrere Zeitungen auf ihren Titelseiten berichteten. Die Konservativen forderten daraufhin eine Untersuchung, nachdem eine nicht namentlich genannte Regierungsquelle den Monarchen kritisiert hatte. Nach Angaben von No 10 müssen die Hintergrundgespräche gegen den König im Zusammenhang mit dem Lords-Plan aufhören."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T05:37:34.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kreuzschnabel"
+    },
+    "background": {
+     "title": "Vereinigtes Königreich",
+     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
+     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
+    }
+   },
+   {
+    "id": "68c901b5f1d6",
+    "headline": "Neuseeland stellt Australien vor 351 Läufe",
+    "teaser": "Im zweiten Test in Adelaide hat Neuseeland den Gastgebern am letzten Tag ein Ziel von 351 Läufen gesetzt. Nach Angaben der BBC peilt Neuseeland damit einen Sieg gegen Australien an.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T09:05:24.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Adelaide_nth_tce1.8.jpg/1280px-Adelaide_nth_tce1.8.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Adelaide_nth_tce1.8.jpg",
+     "license": "CC BY-SA 2.5",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+     "author": "Adam.J.W.C."
+    },
+    "background": {
+     "title": "Adelaide",
+     "url": "https://de.wikipedia.org/wiki/Adelaide",
+     "text": "Adelaide .mw-parser-output .IPA a{text-decoration:none} [ ˈædəleɪd ] ist die Hauptstadt des Bundesstaates South Australia in Australien . Die Küstenstadt am Saint-Vincent-Golf wurde vom ersten Gouverneur des Staates, Captain John Hindmarsh (1785–1860), 1837 nach der britischen Königin Adelaide ( Adelheid von Sachsen-Meiningen ) benannt. Im Gegensatz zu Städten wie Sydney oder Hobart ging Adelaide nicht aus einer Sträflingskolonie hervor."
+    }
+   },
+   {
+    "id": "6fd7c21d7ee6",
+    "headline": "Sawyers feiert Comeback nach Achillessehnenriss",
+    "teaser": "Die britische Athletin Jazmin Sawyers ist nach einer Verletzung zurück und hat in diesem Jahr wichtige Medaillen gewonnen. Ihr Ziel sind nun die Olympischen Spiele in Los Angeles 2028.",
+    "paragraphs": [
+     "Laut BBC News hatte die Verletzung ihre Karriere gefährdet, doch sie kehrte zurück und holte in diesem Jahr bedeutende Medaillen. Nun richtet sie den Blick auf das Podium bei den Spielen 2028."
+    ],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T09:03:42.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "5b3f5d33a4bc",
+    "headline": "Real Madrid: Top in Europa, Schwäche in der Liga",
+    "teaser": "Real Madrid ist in der Champions League in dieser Saison ohne Niederlage, in der spanischen Liga läuft es dagegen schlechter. Das berichtet die BBC Sport.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T07:45:20.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Madrid_FC_first_team.jpg/500px-Madrid_FC_first_team.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Madrid_FC_first_team.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Unknown authorUnknown author"
+    },
+    "background": {
+     "title": "Real Madrid",
+     "url": "https://de.wikipedia.org/wiki/Real_Madrid",
+     "text": "Der Real Madrid Club de Fútbol [ .mw-parser-output .IPA a{text-decoration:none} reˌalmaˈðrið ˌklubdeˈfuðβol ], allgemein bekannt als Real Madrid , ist ein Fußballverein aus Madrid ."
+    }
+   },
    {
     "id": "c80b87d9907d",
     "headline": "Vance ausgebuht, Vizepräsident rügt Störer",
@@ -30,7 +381,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 3,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
@@ -46,16 +397,54 @@
     }
    },
    {
-    "id": "88a4273dd048",
-    "headline": "Serbien bittet um internationale Hilfe nach Fabrikexplosion",
-    "teaser": "Nach einer Explosion in einer Fabrik in Serbien mit 16 Toten sucht die Regierung laut BBC News internationale Unterstützung für die Ermittlungen.",
+    "id": "90c4b4519fde",
+    "headline": "Gerlach dankt Pflegekräften für Feiertags-Einsatz",
+    "teaser": "Bayerns Gesundheits- und Pflegeministerin Judith Gerlach hat Beschäftigten in Pflege und Medizin für ihren Einsatz über die Weihnachtsfeiertage gedankt. Auch pflegende Angehörige erhielten am Sonntag Lob und Anerkennung.",
     "paragraphs": [
-     "Serbien schließt nach Angaben der Regierung keine mögliche Ursache für die Explosion aus. Laut BBC News wird zudem behauptet, US-Beamte machten russische Spione dafür verantwortlich. Belege dafür nennt die Quelle nicht."
+     "Laut einer Pressemitteilung der Bayerischen Staatsregierung verzichten viele Beschäftigte gerade an den Feiertagen und zum Jahreswechsel auf Zeit mit ihren Familien, um Kranke und Pflegebedürftige zu versorgen. Die Ministerin sprach von einer großen Verantwortung und forderte gesellschaftliche Anerkennung für diese Arbeit.",
+     "Auch pflegende Angehörige stellte Gerlach heraus, die im Alltag oft viel Kraft aufbringen müssen. Nach ihren Worten bilden sie tragende Säulen der Gesellschaft, weshalb sie Dank verdienen. Die Ministerin kündigte an, sich im kommenden Jahr weiter für eine bessere Lage dieser Menschen einzusetzen.",
+     "Bereits jetzt verweist das Ministerium auf rund 100 Fachstellen für pflegende Angehörige sowie die Förderung von Kurzzeit-, Tages- und Nachtpflegeplätzen. Ziel sei es, Rahmenbedingungen zu schaffen, in denen auch genug Raum für die eigene Gesundheit bleibt."
     ],
-    "category": "Unglück",
+    "category": "Gesundheit",
     "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-20T02:00:53.000Z",
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T05:41:45.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Bayerische Staatsregierung",
+      "url": "http://www.bayern.de/gerlach-dankt-pflegekraeften-und-medizinischem-personal-fuer-einsatz-an-den-weihnachts-feiertagen-bayerns-gesundheits-und-pflegeministerin-wuerdigt-auch-das-grosse-engagement-der-pflegenden-angehoe/"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Softeis"
+    },
+    "background": {
+     "title": "Bayern",
+     "url": "https://de.wikipedia.org/wiki/Bayern",
+     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
+    }
+   },
+   {
+    "id": "4ce748cb8008",
+    "headline": "Man Utd: Januar-Neuzugänge brauchen Abstiegskampf-Mentalität",
+    "teaser": "Tony Pulis erklärt, welche Einstellung Mauricio Pochettino bei Winter-Verpflichtungen von Manchester United benötigt und warum auch der Spielstil angepasst werden muss.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T06:37:35.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -65,88 +454,22 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 1,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Man.utd_1911-12.jpg/500px-Man.utd_1911-12.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Man.utd_1911-12.jpg",
      "license": "Public domain",
      "licenseUrl": "",
-     "author": "NASA"
+     "author": "Not indicated"
     },
     "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
-    }
-   },
-   {
-    "id": "4296b7db5f97",
-    "headline": "Proteste in Israel: Polizisten verletzt",
-    "teaser": "In Tel Aviv sind laut BBC News Polizisten bei Protesten gegen die Regierung verletzt worden, nachdem die Demonstrationen gewaltsam wurden.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-20T00:05:23.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Tel Aviv-Jaffa",
-     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
-     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
-    }
-   },
-   {
-    "id": "93cd4c92b70c",
-    "headline": "Seltene Einblicke aus Darfur mitten im Bürgerkrieg",
-    "teaser": "Der Sender NPR spricht mit der AP-Reporterin Sam Mednick über ihre jüngste Berichterstattung aus der sudanesischen Region Darfur, wo Bürgerkrieg herrscht.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T22:27:10.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/DSC_6692-01.jpg/500px-DSC_6692-01.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:DSC_6692-01.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Taha hussain33"
-    },
-    "background": {
-     "title": "Darfur",
-     "url": "https://de.wikipedia.org/wiki/Darfur",
-     "text": "Darfur (eigentlich Dar Fur, von arabisch دار فور ‚Land der Fur‘ ) ist eine Region im Westen des Sudan . Die Bezeichnung wird heute hauptsächlich zusammenfassend für das Gebiet der sudanesischen Bundesstaaten Gharb Darfur (West-Darfur), Schamal Darfur (Nord-Darfur), Dschanub Darfur (Süd-Darfur), Scharq Darfur (Ost-Darfur) und Wasat Darfur (Zentral-Darfur) verwendet, kann aber ebenso die historische Region oder das gleichnamige Gebirge bezeichnen."
+     "title": "Manchester United",
+     "url": "https://de.wikipedia.org/wiki/Manchester_United",
+     "text": "Manchester United , (offiziell Manchester United Football Club ) – auch bekannt als United , Man United (oft als Man Utd abgekürzt), Red Devils oder MUFC , ist ein professioneller Fußballverein mit Sitz in Old Trafford , Greater Manchester , England . Der Verein spielt in der Premier League und ist mit 20 Meistertiteln zusammen mit dem FC Liverpool englischer Rekordmeister . Der Verein wurde 1878 als Newton Heath LYR Football Club gegründet und 1902 in Manchester United umbenannt. Nachdem der Verein eine Zeit lang in Clayton , Manchester, gespielt hatte, zog er 1910 in sein heutiges Stadion, Old Trafford , um."
     }
    },
    {
@@ -170,7 +493,7 @@
       "url": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 2,
+    "importance": 1,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Mittsommernacht-in-helsinki.jpg/500px-Mittsommernacht-in-helsinki.jpg",
@@ -183,44 +506,6 @@
      "title": "Sonnenwende",
      "url": "https://de.wikipedia.org/wiki/Sonnenwende",
      "text": "Zur Sonnenwende oder Sonnwende , auch Solstitium ( lateinisch für „Sonnenstillstand“), erreicht die Sonne in geographischen Breiten außerhalb der zwischen den Wendekreisen liegenden Tropen den höchsten (Sommersonnenwende) oder niedrigsten (Wintersonnenwende) mittäglichen Sonnenstand des Jahres:"
-    }
-   },
-   {
-    "id": "74696f2d1648",
-    "headline": "Burnham verurteilt Attacken auf König aus eigenen Reihen",
-    "teaser": "Mehrere Zeitungen greifen laut BBC auf, dass Andy Burnham Angriffe auf den König aus seiner eigenen Regierung verurteilt.",
-    "paragraphs": [
-     "Nach Angaben der BBC ist das Thema auf den Titelseiten mehrerer Zeitungen zu sehen. Die Überschrift spricht zudem von einem offenen Streit innerhalb der Labour-Partei um den König. Weitere Details nennt die Quelle nicht."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-20T03:11:07.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
-    },
-    "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
     }
    },
    {
@@ -244,7 +529,7 @@
       "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 3,
+    "importance": 2,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kenya_relief_location_map.jpg/960px-Kenya_relief_location_map.jpg",
@@ -258,19 +543,65 @@
      "url": "https://de.wikipedia.org/wiki/Kenia",
      "text": "Kenia ([ .mw-parser-output .IPA a{text-decoration:none} ˈkʰeːni̯a ]; Swahili , englisch Kenya [ ˈkʰɛnjə, ˈkʰiːnjə ]; offiziell Republik Kenia ) ist ein Staat in Ostafrika . Die Hauptstadt und größte Stadt des Landes ist Nairobi , die zweite Millionenstadt ist Mombasa . Nach Nigeria und Südafrika besitzt Kenia 2020 die drittgrößte Wirtschaft in Subsahara-Afrika und die größte in Südost- und Zentralafrika. Kenia erlangte im Dezember 1963 die Unabhängigkeit von Großbritannien. Nach der Verabschiedung einer neuen Verfassung im August 2010 ist Kenia in 47 halbautonome Gebietskörperschaften , sogenannte Counties , unterteilt, in denen jeweils ein gewählter Gouverneur regiert."
     }
-   },
+   }
+  ],
+  "welt": [
    {
-    "id": "e9797c9e4433",
-    "headline": "USA wollen Waffen für Milliardenbetrag verkaufen",
-    "teaser": "Das US-Außenministerium will laut BBC Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen. Ein ranghoher Demokrat zeigt sich über einen Plan zu Waffenlieferungen an Israel empört.",
+    "id": "de81d4613386",
+    "headline": "Proteste in Tel Aviv gegen Regierung Eisenkot werden gewalttätig",
+    "teaser": "In Tel Aviv haben Tausende Anhänger des früheren Ministerpräsidenten Benjamin Netanyahu gegen die neue Regierung unter Gadi Eisenkot demonstriert, die Proteste eskalierten. Dabei wurden nach Angaben aus den Quellen mindestens 43 Polizisten und 24 Demonstranten verletzt.",
     "paragraphs": [
-     "Nach Angaben der BBC will das US-Außenministerium Rüstungsgüter im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen. Die Meldung stammt aus einem Bericht vom 19. Dezember 2026.",
-     "Zu den Hintergründen nennt die Quelle nur die Überschrift, wonach ein führender Demokrat über einen Plan empört sei, Waffen im Umfang von etwa sechs Milliarden Dollar an Israel zu liefern. Weitere Details dazu enthält der vorliegende Text nicht."
+     "Netanyahu hatte nach Darstellung der BBC zu landesweiten Protesten aufgerufen, nachdem er als Ministerpräsident abgelöst worden war. Demonstranten blockierten laut Wikipedia den Ayalon Highway, setzten ein Polizeifahrzeug in Brand und warfen Steine sowie pyrotechnische Gegenstände.",
+     "Eisenkot erklärte laut BBC, die Regierung werde sich nicht ergeben. Die Quellen nennen als Datum der Ausschreitungen den 19. Dezember; die Angaben zu den Verletzten stammen laut Wikipedia unter Berufung auf AP und Ynet."
     ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T19:12:38.000Z",
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T09:24:29.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+     },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+     },
+     {
+      "name": "Ynet",
+      "url": "https://www.ynetnews.com/article/r1m3z2ezql"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Tel Aviv-Jaffa",
+     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
+     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
+    }
+   },
+   {
+    "id": "afd223205883",
+    "headline": "EU-Kommission kritisiert Hinrichtungen in Jordanien",
+    "teaser": "Die Europäische Kommission hat die Hinrichtung mehrerer verurteilter Straftäter in Jordanien am 19. Dezember scharf kritisiert. In einer gemeinsamen Erklärung aus Brüssel bezeichnet sie den Schritt als bedauerlich.",
+    "paragraphs": [
+     "Den Angaben der Europäischen Kommission zufolge wurden die Verurteilten wegen terroristischer Taten belangt, die die Kommission ausdrücklich verurteilt. In der Erklärung, die von der Außenbeauftragten Kallas sowie den Kommissarinnen und Kommissaren Suica und Lahbib unterzeichnet ist, heißt es weiter, dass die Hinrichtungen als Schritt gewertet werden, den man bedauert. Der vollständige Wortlaut ist in der vorliegenden Quelle nur ausschnittsweise enthalten."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T09:51:15.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -279,251 +610,25 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/United_States_Department_of_State_headquarters.jpg/500px-United_States_Department_of_State_headquarters.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_State_headquarters.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "AgnosticPreachersKid"
-    },
-    "background": {
-     "title": "Außenministerium der Vereinigten Staaten",
-     "url": "https://de.wikipedia.org/wiki/Au%C3%9Fenministerium_der_Vereinigten_Staaten",
-     "text": "Das Außenministerium der Vereinigten Staaten ( United States Department of State oder auch State Department ) ist für die Außenpolitik der Vereinigten Staaten zuständig. Es existiert seit dem 27. Juli 1789 und hat seinen Sitz in Washington, D.C. , 2201 C Street NW."
-    }
-   },
-   {
-    "id": "3148d8f04fa9",
-    "headline": "Rumänien beschuldigt Russland: Angriff auf drei Frachtschiffe",
-    "teaser": "Rumänien wirft Russland vor, drei Frachtschiffe in den Gewässern des Nato-Landes angegriffen zu haben. Das berichtet die BBC unter Berufung auf die Vorwürfe aus Bukarest.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-19T17:22:40.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/ROMANIA_Fizic.jpg/500px-ROMANIA_Fizic.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:ROMANIA_Fizic.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Wadi_Rum_BW_16.JPG/500px-Wadi_Rum_BW_16.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_BW_16.JPG",
      "license": "GFDL",
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Crux"
+     "author": "Berthold Werner"
     },
     "background": {
-     "title": "Rumänien",
-     "url": "https://de.wikipedia.org/wiki/Rum%C3%A4nien",
-     "text": "Rumänien ( rumänisch România ; [romɨˈnia] \"}}\"> [rom\\u0268\\u02c8nia] \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ro-Rom\\u00e2nia.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> [romɨˈnia] ) ist eine semipräsidentielle Republik in Osteuropa , Südosteuropa und teilweise in Ostmitteleuropa . Das Land liegt am Schwarzen Meer und erstreckt sich in westlicher Richtung über den Karpatenbogen bis zur Pannonischen Tiefebene . Rumänien grenzt an fünf Staaten: im Süden an Bulgarien , im Westen an Serbien und Ungarn , im Norden sowie im Osten an die Ukraine und Moldau ."
+     "title": "Jordanien",
+     "url": "https://de.wikipedia.org/wiki/Jordanien",
+     "text": "Jordanien ( arabisch الأردن , DMG al-Urdunn ), amtlich Haschemitisches Königreich Jordanien ( arabisch المملكة الأردنية الهاشمية , DMG al-Mamlaka al-Urdunniyya al-Hāšimiyya ), ist ein Staat in Vorderasien . Es grenzt an Israel , Palästina (wobei die Grenze unter israelischer Kontrolle steht), Syrien , Irak , Saudi-Arabien und an das Rote Meer am Golf von Akaba (an dem es eine Seegrenze zu Ägypten hat). Jordanien zählt zu den Maschrek -Staaten. Der Großteil der mehr als 11,5 Millionen Einwohner sind sunnitische Araber . Die Hauptstadt und zugleich größte Stadt ist Amman ."
     }
    },
-   {
-    "id": "eb8813b897b2",
-    "headline": "Familie nimmt junge Straftäter auf – harter Alltag",
-    "teaser": "Eine Familie lebt mit jungen Straftätern unter einem Dach. Laut BBC News sagt sie, das sei härter als ein regulärer Gefängnisalltag.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-20T00:49:44.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "b1fcb931acd1",
-    "headline": "Nach KI-Betrugsverdacht: Lerncoach tot aufgefunden",
-    "teaser": "Der koreanische Lerncoach Lee Jin-woo wurde tot aufgefunden, nachdem seine außergewöhnlichen Prüfungsergebnisse den Verdacht auf KI-Betrug geweckt hatten.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T23:05:29.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Satellite_image_of_South_Korea_in_January_2004.jpg/500px-Satellite_image_of_South_Korea_in_January_2004.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_South_Korea_in_January_2004.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Südkorea",
-     "url": "https://de.wikipedia.org/wiki/S%C3%BCdkorea",
-     "text": "Die Republik Korea ( koreanisch : 대한민국 ‚ Großkoreanische Republik ‘ , Hanja : 大韓民國 , IPA [ .mw-parser-output .IPA a{text-decoration:none} ˈtɛ̝ːɦa̠nminɡuk̚ ], revidierte Romanisierung : Daehan Minguk , McCune-Reischauer : Taehan Min’guk ), auf deutsch meist Südkorea genannt, ist ein demokratischer Staat in Ostasien . Sie nimmt seit der Teilung Koreas 1945 den südlichen Teil der Koreanischen Halbinsel ein. Das einzige Nachbarland ist das nördlich gelegene Nordkorea ; im Westen grenzt sie an das Gelbe Meer , im Süden an das Ostchinesische Meer und im Osten an das Japanische Meer . Die Republik Korea erkennt Nordkorea nicht an. Die Verfassung stellt klar, dass ihre Souveränität über gesamt …"
-    }
-   },
-   {
-    "id": "58132a72c8f4",
-    "headline": "KI-Bots führen Anrufe für Menschen – mit Warnung",
-    "teaser": "Laut BBC News telefonieren KI-Bots inzwischen millionenfach im Auftrag von Menschen, begleitet von einer Warnung.",
-    "paragraphs": [
-     "Die Quelle, ein Bericht der BBC News vom 20.12.2026, nennt die Zahl der Anrufe in Millionenhöhe, nennt aber keine weiteren Details zu Umfang, Anbietern oder Art der Warnung. Der Artikel trägt die Überschrift, dass ein Nutzer eine KI-Anwendung um die Erledigung seiner Telefonate gebeten hat und schildert, was dabei passiert ist."
-    ],
-    "category": "Wissenschaft",
-    "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-20T00:40:33.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "accd96105fcb",
-    "headline": "Kupfermine in Chile muss nach Austritt stoppen",
-    "teaser": "In Chile hat die Umweltaufsicht die Kupfermine Anglo American angewiesen, den Betrieb für zehn Tage einzustellen. Das Unternehmen soll nach einem Austritt von Stoffen den Betrieb ruhen lassen.",
-    "paragraphs": [],
-    "category": "Umwelt",
-    "ai": true,
-    "aiAt": "2026-12-19T21:38:23.978Z",
-    "time": "2026-12-19T19:07:20.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Glaciar_Grey%2C_Torres_del_Paine.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Glaciar_Grey%2C_Torres_del_Paine.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "welsh boy from London, U.K."
-    },
-    "background": {
-     "title": "Chile",
-     "url": "https://de.wikipedia.org/wiki/Chile",
-     "text": "Chile (deutsche Aussprache [ .mw-parser-output .IPA a{text-decoration:none} ˈtʃiːlə ] oder [ ˈçiːle ]; spanisch [ ˈt͜ʃiˑle ]; anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT Chile.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ), amtlich República de Chile ( deutsch Republik Chile ), ist ein Staat im Südwesten Südamerikas , der den westlichen Rand des Südkegels (Cono Sur) des Kontinents bildet. Chile erstreckt sich in Nord-Süd-Richtung zwischen den Breitengraden 17° 30′ S und 56° 0′ S. Somit beträgt die Nord-Süd-Ausdehnung rund 4200 Kilometer. In west-östlicher Richtung liegt Chile zwischen dem 76. und dem 64. westlichen …"
-    }
-   },
-   {
-    "id": "721190740ee4",
-    "headline": "Melania Trump nennt Epstein-Vorwürfe Massies „Lügen“",
-    "teaser": "First Lady Melania Trump hat die Vorwürfe des republikanischen Abgeordneten Thomas Massie zurückgewiesen. Massie hatte ihrem Ehemann Donald Trump vorgeworfen, die Veröffentlichung von Akten im Zusammenhang mit Jeffrey Epstein zu verhindern, weil darin peinliche Informationen über seine Frau stehen könnten.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-19T20:38:17.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "(top)Cezary p(bottom)MattWade"
-    },
-    "background": {
-     "title": "Weißes Haus",
-     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fes_Haus",
-     "text": "Das Weiße Haus ( englisch White House ) in Washington, D.C. ist Amts- und offizieller Regierungssitz des Präsidenten der Vereinigten Staaten von Amerika. Als Metonym ist es namensgebend für den Mitarbeiterstab des US-Präsidenten, das Executive Office of the President of the United States , ebenfalls meist als „Weißes Haus“ bezeichnet. Mitunter ist auch die ganze US-Regierung gemeint, vergleichbar den Begriffen 10 Downing Street , dem Ballhausplatz oder historisch der Wilhelmstraße ."
-    }
-   },
-   {
-    "id": "e5b2385d0e4d",
-    "headline": "Lowden wäre ein starker Bond gewesen, sagt Herron",
-    "teaser": "Der Autor der Slow-Horses-Romane, Mick Herron, hält Schauspieler Jack Lowden für einen großartigen James Bond. Die Rolle ging laut Quelle an Robert Pattinson.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-20T01:06:55.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 1,
-    "breaking": false,
-    "image": null,
-    "background": null
-   }
-  ],
-  "welt": [
    {
     "id": "ad7a8e57daf2",
     "headline": "Rumänien wirft Russland Angriffe auf drei Frachtschiffe vor",
@@ -552,7 +657,7 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887"
      }
     ],
-    "importance": 8,
+    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/1280px-Black_Sea_Nasa_May_25_2004.jpg",
@@ -588,7 +693,7 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
      },
      {
-      "name": "Anadolu Agency",
+      "name": "AFP via Anadolu Agency",
       "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
      },
      {
@@ -596,7 +701,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
@@ -609,42 +714,6 @@
      "title": "Gazastreifen",
      "url": "https://de.wikipedia.org/wiki/Gazastreifen",
      "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
-    }
-   },
-   {
-    "id": "82fcc54c06de",
-    "headline": "Ukraine nennt Verdächtigen nach Autobombe in Kiew mit tödlichem Ausgang für General",
-    "teaser": "Die ukrainischen Behörden haben nach eigenen Angaben einen Verdächtigen im Zusammenhang mit einer Autobombe in Kiew identifiziert, bei der ein hochrangiger General getötet wurde.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-19T18:30:01.545Z",
-    "time": "2026-12-19T15:59:59.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
-    },
-    "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
     }
    },
    {
@@ -692,84 +761,6 @@
     }
    },
    {
-    "id": "29a4e0be7522",
-    "headline": "US-Plan: Waffenverkäufe im Wert von 7,8 Milliarden Dollar an vier Verbündete",
-    "teaser": "Das US-Außenministerium will nach Angaben der BBC Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen. Die Meldung stammt von 19.12.2026, 20:12 Uhr.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-19T21:38:23.978Z",
-    "time": "2026-12-19T19:12:38.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/United_States_Department_of_State_headquarters.jpg/500px-United_States_Department_of_State_headquarters.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_State_headquarters.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "AgnosticPreachersKid"
-    },
-    "background": {
-     "title": "Außenministerium der Vereinigten Staaten",
-     "url": "https://de.wikipedia.org/wiki/Au%C3%9Fenministerium_der_Vereinigten_Staaten",
-     "text": "Das Außenministerium der Vereinigten Staaten ( United States Department of State oder auch State Department ) ist für die Außenpolitik der Vereinigten Staaten zuständig. Es existiert seit dem 27. Juli 1789 und hat seinen Sitz in Washington, D.C. , 2201 C Street NW."
-    }
-   },
-   {
-    "id": "f1c8bc22bf4b",
-    "headline": "Sieben Tote und 20 Verletzte bei saudischen Luftangriffen in Sanaa",
-    "teaser": "Bei saudischen Luftangriffen in der von den Huthi kontrollierten Hauptstadt Sanaa im Jemen sind laut einer Wikipedia-Übersicht aktueller Ereignisse sieben Menschen getötet und 20 verletzt worden.",
-    "paragraphs": [
-     "Die Angaben stammen aus einer Übersicht aktueller Ereignisse der Wikipedia, die als Quelle den Sender Al Jazeera nennt. Weitere Details zu Ablauf, Zielen oder Hintergründen des Angriffs gehen aus der Quelle nicht hervor."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-19T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Old_sanaa.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Old_sanaa.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Antti Salonen"
-    },
-    "background": {
-     "title": "Sanaa",
-     "url": "https://de.wikipedia.org/wiki/Sanaa",
-     "text": "Sanaa ( arabisch صنعاء , DMG Ṣanʿāʾ [ .mw-parser-output .IPA a{text-decoration:none} sˤɑnʕaːʔ ], manchmal auch Sana’a geschrieben, veraltet Sana ) ist die Hauptstadt des Jemen mit 2.545.000 Einwohnern (Stand: 2017)."
-    }
-   },
-   {
     "id": "76e318f59925",
     "headline": "Serbien sucht internationale Hilfe bei Ermittlungen zu Fabrikexplosion",
     "teaser": "Bei einer Explosion in einer Fabrik in Serbien sind 16 Menschen ums Leben gekommen. Die Regierung sucht laut BBC internationale Unterstützung für die Ermittlungen.",
@@ -792,7 +783,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
@@ -808,17 +799,89 @@
     }
    },
    {
-    "id": "99290a235392",
-    "headline": "Huthi greifen drei Kraftwerke in der saudischen Provinz Jazan an",
-    "teaser": "Die Huthi haben nach Angaben der Wikipedia-Aktualitätsseite drei Kraftwerke in der saudi-arabischen Provinz Jazan angegriffen, darunter eines in Al Madaya.",
+    "id": "f4e58aa79b59",
+    "headline": "Australisches Innenministerium von Cyberangriff getroffen",
+    "teaser": "Das australische Innenministerium ist laut BBC News von einer neuen Welle an Cyberangriffen betroffen. Mehrere Organisationen im Land waren in den vergangenen Wochen von einer Reihe solcher Angriffe betroffen.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T05:26:43.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Canberra_from_Mt_Ainslie_%285642431515%29.jpg/1280px-Canberra_from_Mt_Ainslie_%285642431515%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Canberra_from_Mt_Ainslie_(5642431515).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Tim J Keegan from Lake Macquarie, Australia"
+    },
+    "background": {
+     "title": "Canberra",
+     "url": "https://de.wikipedia.org/wiki/Canberra",
+     "text": "Canberra .mw-parser-output .IPA a{text-decoration:none} [ ˈkænbɹə ] ist die Hauptstadt Australiens und mit rund 450.000 Einwohnern dessen achtgrößte sowie die größte im Landesinneren liegende Stadt. Sie liegt im Australian Capital Territory (ACT), 248 km südwestlich von Sydney und 654 km nordöstlich von Melbourne . Wegen der Rivalität zwischen diesen beiden Städten wurde Canberra 1908 als Kompromisslösung zur Planhauptstadt bestimmt. Nach einem internationalen Städtebauwettbewerb entschied die australische Bundesregierung sich für den Entwurf der amerikanischen Architekten Walter Burley Griffin und Marion Mahony Griffin . Die Bauarbeiten begannen wenige Wochen vor der offiziellen …"
+    }
+   },
+   {
+    "id": "82fcc54c06de",
+    "headline": "Ukraine nennt Verdächtigen nach Autobombe in Kiew mit tödlichem Ausgang für General",
+    "teaser": "Die ukrainischen Behörden haben nach eigenen Angaben einen Verdächtigen im Zusammenhang mit einer Autobombe in Kiew identifiziert, bei der ein hochrangiger General getötet wurde.",
     "paragraphs": [],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-19T12:00:00.000Z",
-    "dateOnly": true,
+    "aiAt": "2026-12-19T18:30:01.545Z",
+    "time": "2026-12-19T15:59:59.000Z",
+    "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
+    },
+    "background": {
+     "title": "Kiew",
+     "url": "https://de.wikipedia.org/wiki/Kiew",
+     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
+    }
+   },
+   {
+    "id": "749e657be820",
+    "headline": "Frankreich: Festnahmen und Tränengas bei Protesten gegen Lebenshaltungskosten",
+    "teaser": "In Frankreich hat Innenminister Laurent Nuñez die Festnahme von 662 Menschen bekanntgegeben und den Einsatz von Tränengas gegen Proteste gegen die Lebenshaltungskosten genehmigt.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-19T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
@@ -828,56 +891,38 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "0233739aa167",
-    "headline": "Proteste in Tel Aviv: Mehrere Polizisten verletzt",
-    "teaser": "In Tel Aviv sind Tausende Menschen gegen die Regierung auf die Straße gegangen, wobei die Proteste laut BBC News in Gewalt umschlugen und Polizisten verletzt wurden.",
-    "paragraphs": [
-     "Nach Angaben von BBC News folgten Tausende Menschen in Tel Aviv einem Aufruf des früheren Ministerpräsidenten Benjamin Netanjahu. Die Demonstrationen richteten sich gegen die Regierung in Israel. Die Quelle berichtet zudem, dass dabei Polizeibeamte verletzt wurden."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-20T05:03:34.550Z",
-    "time": "2026-12-20T00:05:23.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
+     },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/europe/french-cities-ramp-up-defences-concern-new-unrest-could-disrupt-christmas-2026-12-19/"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg/1280px-La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_(2).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Yann Caradec from Paris, France"
+    },
     "background": {
-     "title": "Tel Aviv-Jaffa",
-     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
-     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
+     "title": "Paris",
+     "url": "https://de.wikipedia.org/wiki/Paris",
+     "text": "Paris (deutsch: .mw-parser-output .IPA a{text-decoration:none} [ paˈʁiːs ] ; französisch: [ paʁi ] ) ist die Hauptstadt der Französischen Republik und Hauptort der Region Île-de-France . Mit rund 2,1 Millionen Einwohnern ist Paris die viertgrößte Stadt der Europäischen Union . Mit einer vergleichsweise kleinen Stadtfläche von 105,40 Quadratkilometern ist Paris mit 19.960 Einwohnern pro Quadratkilometer die am dichtesten besiedelte Großstadt Europas. Paris ist eine Metropole und Global City . Das zusammenhängend bebaute städtische Siedlungsgebiet (Unité urbaine de Paris) reicht bis weit über die administrativen Grenzen der Stadt Paris hinaus und zählte 2023 11.013.774 Einwohner auf einer …"
     }
    },
    {
-    "id": "b1b181ec4dae",
-    "headline": "Chile stoppt Kupfermine von Anglo American nach Austritt",
-    "teaser": "Die chilenische Umweltbehörde hat den Betrieb einer Kupfermine von Anglo American östlich der Hauptstadt für zehn Tage untersagt. Anlass ist ein Austritt, über den die BBC berichtet.",
+    "id": "29a4e0be7522",
+    "headline": "US-Plan: Waffenverkäufe im Wert von 7,8 Milliarden Dollar an vier Verbündete",
+    "teaser": "Das US-Außenministerium will nach Angaben der BBC Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen. Die Meldung stammt von 19.12.2026, 20:12 Uhr.",
     "paragraphs": [],
-    "category": "Umwelt",
+    "category": "Politik",
     "ai": true,
     "aiAt": "2026-12-19T21:38:23.978Z",
-    "time": "2026-12-19T19:07:20.000Z",
+    "time": "2026-12-19T19:12:38.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -887,38 +932,38 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/SantiagoSatellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:SantiagoSatellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/United_States_Department_of_State_headquarters.jpg/500px-United_States_Department_of_State_headquarters.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_State_headquarters.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "AgnosticPreachersKid"
     },
     "background": {
-     "title": "Santiago de Chile",
-     "url": "https://de.wikipedia.org/wiki/Santiago_de_Chile",
-     "text": "Santiago de Chile , offiziell und kurz Santiago , ist die Hauptstadt und Primatstadt von Chile ."
+     "title": "Außenministerium der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Au%C3%9Fenministerium_der_Vereinigten_Staaten",
+     "text": "Das Außenministerium der Vereinigten Staaten ( United States Department of State oder auch State Department ) ist für die Außenpolitik der Vereinigten Staaten zuständig. Es existiert seit dem 27. Juli 1789 und hat seinen Sitz in Washington, D.C. , 2201 C Street NW."
     }
    }
   ],
   "bgl": [
    {
-    "id": "db019ab9165f",
-    "headline": "Frost, Glätte und Sturmböen: DWD warnt für Berchtesgadener Land",
-    "teaser": "Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau mehrere amtliche Warnungen herausgegeben. Betroffen sind Frost, vereinzelte Glätte und Sturmböen.",
+    "id": "896e559f5468",
+    "headline": "Wetterdienst warnt vor leichtem Schneefall im Berchtesgadener Land",
+    "teaser": "Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall und Ramsau eine amtliche Warnung vor leichtem Schneefall und Glätte herausgegeben. Sie gilt am Sonntag von 12 bis 20 Uhr.",
     "paragraphs": [
-     "Laut Deutschem Wetterdienst tritt leichter Frost bis minus 2 Grad auf, wodurch mögliche Frostschäden entstehen können. Frostschutzmaßnahmen werden daher gegebenenfalls empfohlen. Die Warnung gilt von Samstag, 19.12.2026, 18:00 Uhr, bis Sonntag, 20.12.2026, 10:00 Uhr.",
-     "Zusätzlich besteht nach Angaben des Wetterdienstes vereinzelt Glättegefahr mit Rutschgefahr, weshalb Autofahrer ihr Verhalten im Straßenverkehr anpassen sollten. Oberhalb von 1500 Metern treten zudem Sturmböen aus südlicher Richtung mit bis zu 85 km/h auf, in exponierten Lagen sind schwere Sturmböen bis 100 km/h möglich. Dabei besteht die Gefahr herabstürzender Äste und umherfliegender Gegenstände; frei stehende Objekte sollten gesichert werden. Diese Sturmwarnung gilt bis Sonntag, 20.12.2026, 15:00 Uhr."
+     "Oberhalb von 1000 Metern sind laut Deutschem Wetterdienst Schneemengen bis 5 Zentimeter zu erwarten, in Staulagen bis 10 Zentimeter. Die Schneefallgrenze sinkt dabei auf 1000 Meter.",
+     "Verbreitet kann es glatt werden, weshalb vor Rutschgefahr gewarnt wird. Autofahrer sollten ihr Verhalten an Schnee, Glätte und mögliche Sichtbehinderungen anpassen."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T17:00:00.000Z",
+    "aiAt": "2026-12-20T10:51:22.619Z",
+    "time": "2026-12-20T11:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -931,7 +976,7 @@
       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
@@ -1223,46 +1268,6 @@
      "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
      "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
     }
-   },
-   {
-    "id": "e600a6e10991",
-    "headline": "Landkreis beteiligt sich an Woche der Abfallvermeidung",
-    "teaser": "Das Landratsamt Berchtesgadener Land macht vom 21. bis 29. November 2026 bei der Europäischen Woche der Abfallvermeidung mit. Im Fokus stehen das Weitergeben statt Wegwerfen und Aktionen an den Wertstoffhöfen.",
-    "paragraphs": [
-     "Die Kommunale Abfallwirtschaft setzt dabei auf direkten Dialog an den Wertstoffhöfen. Abfallberater Andreas Wurm informiert die Bürgerinnen und Bürger vor Ort über Alternativen zur Entsorgung und wirbt für den landkreiseigenen Online-Verschenkmarkt, der kostenlos und ohne Account genutzt werden kann.",
-     "Laut Landratsamt sollen zudem regionale Flohmarkttermine auf der Plattform iverschwendnix.de bekannt gemacht werden. Landrat Michael Koller betont nach Angaben des Landratsamts die Bedeutung von Information und Aufklärung in der Abfallwirtschaft.",
-     "Die Europäische Woche der Abfallvermeidung gilt als europaweit größte Aufklärungskampagne zu diesem Thema und steht 2026 unter dem Motto „Ressourcen wertschätzen. Bewusst entscheiden!“. Flohmärkte und Second-Hand-Angebote sollen laut Quelle Rohstoffe, Energie und CO₂-Emissionen einsparen."
-    ],
-    "category": "Umwelt",
-    "ai": true,
-    "aiAt": "2026-12-16T19:09:58.492Z",
-    "time": "2026-11-29T09:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Landratsamt Berchtesgadener Land",
-      "url": "https://www.lra-bgl.de/aktuelles1/details/news/woche-der-abfallvermeidung/"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Günter Seggebäing, Coesfeld"
-    },
-    "background": {
-     "title": "Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
-     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
-    }
    }
   ],
   "polizei": []
@@ -1325,7 +1330,7 @@
    "tab": "welt",
    "ok": true,
    "count": 23,
-   "ms": 196,
+   "ms": 254,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1334,7 +1339,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 205,
+   "ms": 302,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1342,8 +1347,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18054,
+   "error": "HTTP 429",
+   "ms": 19579,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1352,7 +1357,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 673,
+   "ms": 794,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1360,8 +1365,8 @@
    "name": "Bayerische Staatsregierung",
    "tab": "welt",
    "ok": true,
-   "count": 8,
-   "ms": 1411,
+   "count": 7,
+   "ms": 2318,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1370,7 +1375,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 20202,
+   "ms": 16889,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1379,7 +1384,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 10147,
+   "ms": 12752,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1387,8 +1392,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 3,
-   "ms": 2060,
+   "count": 1,
+   "ms": 2565,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1397,7 +1402,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2288,
+   "ms": 3496,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1406,7 +1411,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2061,
+   "ms": 2463,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1414,8 +1419,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 31,
-   "ms": 956,
+   "count": 30,
+   "ms": 1358,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1423,8 +1428,8 @@
    "name": "Deutsche Welle",
    "tab": "top",
    "ok": true,
-   "count": 18,
-   "ms": 1062,
+   "count": 16,
+   "ms": 1893,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1433,7 +1438,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1753,
+   "ms": 2274,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1476,9 +1481,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 429,
-  "input": 863280,
-  "output": 235858,
-  "usd": 0.204
+  "calls": 450,
+  "input": 904712,
+  "output": 249300,
+  "usd": 0.215
  }
 }

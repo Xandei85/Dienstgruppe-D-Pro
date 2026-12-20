@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:55:40.509Z",
+ "generated": "2026-12-20T23:11:12.646Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -9,18 +9,18 @@
   "top": [
    {
     "id": "9aabfba24824",
-    "headline": "Großer Protest in Beirut: Schüsse nach Hisbollah-Kundgebung",
-    "teaser": "Nach einer Kundgebung von Hisbollah-Anhängern in Beirut ist laut Wikipedia-Ereignisübersicht eine Person getötet und 23 weitere verletzt worden. Die libanesischen Streitkräfte haben einen Verdächtigen festgenommen.",
+    "headline": "Hisbollah-Anhänger fluten Beirut – Streit mit Regierung",
+    "teaser": "In Beirut sind am Sonntag Anhänger der Hisbollah auf die Straße gegangen, bei einer Demonstration gegen die Regierung. Die Zahl der Teilnehmer wird in den Quellen unterschiedlich angegeben.",
     "paragraphs": [
-     "Anhänger der schiitischen Miliz Hisbollah haben am Sonntag in der libanesischen Hauptstadt gegen die Regierung demonstriert. Die Teilnehmerzahl wird unterschiedlich angegeben: Die BBC spricht von Zehntausenden, die Nachrichtenagentur AFP nennt unter Berufung auf eine nicht namentlich genannte Sicherheitsquelle mehr als 150.000, während NPR von Tausenden berichtet. Laut NPR verschärft sich damit ein Machtkampf zwischen beiden Seiten.",
-     "Kurz nach der Kundgebung fielen Schüsse, bei denen laut Wikipedia eine Person getötet und 23 weitere verletzt wurden. Die libanesischen Streitkräfte nahmen einen Verdächtigen fest. Die BBC beschreibt die Lage als schwerste Auseinandersetzung zwischen der Hisbollah und dem libanesischen Staat seit fast zwei Jahrzehnten."
+     "Laut BBC News beteiligten sich Zehntausende an der Kundgebung im Zentrum der libanesischen Hauptstadt, die Anhänger der bewaffneten Gruppe richtete sich gegen die Regierung. Nach Angaben der Nachrichtenagentur AFP, die sich auf eine nicht namentlich genannte Sicherheitsquelle beruft, nahmen mehr als 150.000 Menschen teil. NPR spricht dagegen nur von Tausenden Teilnehmern, die die bislang größten Proteste seit Wochen gewesen seien.",
+     "Der Protest findet inmitten einer Machtauseinandersetzung zwischen beiden Seiten statt, die laut BBC die schwerste Konfrontation mit dem libanesischen Staat seit fast zwei Jahrzehnten ist. Kurz nach der von der Hisbollah organisierten Kundgebung soll es laut Wikipedia-Eintrag zu einer Schießerei gekommen sein, bei der eine Person getötet und 23 weitere verletzt wurden; ein Verdächtiger sei von den libanesischen Streitkräften festgenommen worden."
     ],
-    "category": "Konflikte",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
+    "aiAt": "2026-12-20T23:11:12.646Z",
     "time": "2026-12-20T17:57:08.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
+    "sourceCount": 4,
     "singleSource": false,
     "contradiction": true,
     "headlineOnly": false,
@@ -39,11 +39,15 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
      },
      {
-      "name": "Al-Monitor",
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+     },
+     {
+      "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
      }
     ],
-    "importance": 6,
+    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
@@ -56,6 +60,224 @@
      "title": "Beirut",
      "url": "https://de.wikipedia.org/wiki/Beirut",
      "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "32af0df99f28",
+    "headline": "Hunger in Haiti nimmt zu – Helfer schlagen Alarm",
+    "teaser": "Laut einer Helferin der International Rescue Committee verschlimmern sich Hunger und Mangelernährung von Kindern in Haiti. Hilfe zu leisten sei wegen grassierender Bandengewalt schwierig.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T22:28:46.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Haiti_relief_location_map.jpg/960px-Haiti_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Haiti_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Alexrk2"
+    },
+    "background": {
+     "title": "Haiti",
+     "url": "https://de.wikipedia.org/wiki/Haiti",
+     "text": "Haiti (gesprochen [ .mw-parser-output .IPA a{text-decoration:none} haˈiːti ]; Haitianisch-Kreolisch Ayiti \"}}\"> Ayiti \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q33491 (hat)-AFRO-Ha\\u00efti-Ayiti.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Ayiti , französisch Haïti \"}}\"> Ha\\u00efti \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q150 (fra)-Mecanautes-Ha\\u00efti.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Haïti [ a.i.ti ] ), amtlich Republik Haiti , ist ein auf der Insel Hispaniola in den Großen Antillen gelegener Inselstaat . Er umfasst den westlichen Teil der Karibikinsel, deren Ostteil die Dominikanische Republik …"
+    }
+   },
+   {
+    "id": "2583edc862c4",
+    "headline": "Neue Angriffe auf Krim-Brücke – Bahnverkehr gestoppt",
+    "teaser": "Nach neuen Angriffen auf die Krimbrücke ist der Bahnverkehr laut Ukraine eingestellt worden.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-20T15:58:36.901Z",
+    "time": "2026-12-20T22:19:15.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "Росавтодор"
+    },
+    "background": {
+     "title": "Krim-Brücke",
+     "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
+     "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
+    }
+   },
+   {
+    "id": "5ccc4e8ac602",
+    "headline": "Zwei Diplomaten geflohen – London warnt Riad",
+    "teaser": "Großbritannien hat Saudi-Arabien laut BBC aufgefordert, dafür zu sorgen, dass sich Diplomaten an das Gesetz halten. Zwei Diplomaten sollen nach Vorwürfen zweier Frauen das Land verlassen haben.",
+    "paragraphs": [
+     "Laut BBC berichtet die Zeitung The Sun on Sunday, dass sich die beiden Diplomaten nach mutmaßlichen Vergewaltigungsvorwürfen zweier Frauen in London aus Großbritannien abgesetzt haben. Die britische Seite hat daraufhin Saudi-Arabien verwarnt, dass Diplomaten sich an die Gesetze zu halten haben. Weitere Angaben zu den Umständen nannte die Quelle nicht."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T21:06:14.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/London_by_Sentinel-2.jpg/500px-London_by_Sentinel-2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:London_by_Sentinel-2.jpg",
+     "license": "CC BY-SA 3.0 igo",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+     "author": "Copernicus Sentinel-2, ESA"
+    },
+    "background": {
+     "title": "London",
+     "url": "https://de.wikipedia.org/wiki/London",
+     "text": "London (deutsche Aussprache [ .mw-parser-output .IPA a{text-decoration:none} ˈlɔndɔn ] oder gelegentlich [ ˈlɔndən ], englische Aussprache [ ˈlʌndən ]) ist zugleich die Hauptstadt des Vereinigten Königreichs und Englands . Die Stadt liegt an der Themse im Südosten Englands. Das heutige Verwaltungsgebiet mit 33 Stadtbezirken entstand 1965 durch die Gründung von Greater London . Dort lebten 2022 rund 8,9 Millionen Menschen, davon rund 3,4 Millionen in den 13 Stadtbezirken Inner Londons . In der gesamten Metropolregion London lebten 2019 knapp 14,4 Millionen Einwohner."
+    }
+   },
+   {
+    "id": "abe1463ffc4f",
+    "headline": "Ipswich feuert Trainer O'Neil nach sechs Monaten",
+    "teaser": "Der Fußballklub Ipswich Town hat Trainer Gary O'Neil entlassen. Der Verein steht in der Premier League auf dem vorletzten Platz.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T22:54:58.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ipswich_from_the_air_-_geograph.org.uk_-_2689868.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ipswich_from_the_air_-_geograph.org.uk_-_2689868.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Thomas Nugent"
+    },
+    "background": {
+     "title": "Ipswich",
+     "url": "https://de.wikipedia.org/wiki/Ipswich",
+     "text": "Ipswich .mw-parser-output .IPA a{text-decoration:none} [ ˈɪpswɪt͡ʃ ] ist eine Großstadt mit ca. 150.000 Einwohnern in der Grafschaft Suffolk in East Anglia , England ."
+    }
+   },
+   {
+    "id": "4b0960d8622f",
+    "headline": "Zwei Tote bei Autobombe nahe Teheran",
+    "teaser": "In Safadasht in der Provinz Teheran sind bei einer Autobombe zwei Menschen getötet worden. Iranische und israelische Medien sprechen von einem gezielten Anschlag auf Forscher aus dem iranischen Atomprogramm.",
+    "paragraphs": [
+     "Der Vorfall wird in der Quelle im Zusammenhang mit dem Iran-Krieg 2026 geführt. Als Grundlage nennt die Wikipedia-Übersicht aktueller Ereignisse Berichte der Agentur AFP, verbreitet über L'Orient Today, sowie der Jerusalem Post. Weitere Angaben zu den Getöteten oder zu möglichen Tätern enthält die vorliegende Quelle nicht."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-20T19:55:40.509Z",
+    "time": "2026-12-20T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     {
+      "name": "AFP via L'Orient Today",
+      "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
+     },
+     {
+      "name": "The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "198400312dbf",
+    "headline": "Downing Street fordert Ende der Kritik am König",
+    "teaser": "Laut BBC News hat Downing Street verlangt, dass Hintergrundgespräche gegen König Charles über einen Plan zum Oberhaus aufhören müssen.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-20T15:58:36.901Z",
+    "time": "2026-12-20T19:08:49.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg/1280px-Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Diliff"
+    },
+    "background": {
+     "title": "Buckingham Palace",
+     "url": "https://de.wikipedia.org/wiki/Buckingham_Palace",
+     "text": "Der Buckingham-Palast ( englisch Buckingham Palace ) ist die offizielle Residenz des britischen Monarchen in London . Das Gebäude im Stadtbezirk City of Westminster wird auch für Staatsanlässe genutzt. So werden dort ausländische Staatsoberhäupter bei ihrem Besuch in Großbritannien empfangen. Daneben ist er ein wichtiger Anziehungspunkt für Touristen. Im Jahr 1703 wurde der Palast als großes Stadthaus für John Sheffield, 1. Duke of Buckingham and Normanby , gebaut (Buckingham House). König Georg III. erwarb das Haus 1761 als private Residenz. Während der nächsten 75 Jahre wurde der Palast nach und nach erweitert, hauptsächlich unter Georg IV. ab 1826 durch die Architekten John Nash und …"
     }
    },
    {
@@ -95,66 +317,90 @@
     }
    },
    {
-    "id": "a9c605385da1",
-    "headline": "Jordanien richtet neun Terroristen hin",
-    "teaser": "Jordanien hat neun wegen Terrordelikten verurteilte Häftlinge hingerichtet. Unter ihnen sind Täter eines Messerangriffs an der Botschaft Sri Lankas in Amman und einer Kirchenschießerei in Hamoud.",
+    "id": "b3c156d8f0c4",
+    "headline": "Greaves schreibt Geschichte: Comeback bringt sie in Runde drei",
+    "teaser": "Beau Greaves hat bei der PDC-Weltmeisterschaft mit einem starken Comeback die dritte Runde erreicht. Damit ist sie laut BBC News erst die zweite Frau überhaupt, der das gelingt.",
     "paragraphs": [
-     "Nach Angaben von Wikipedia gehört zu den Hingerichteten der Täter eines Messerangriffs an der sri-lankischen Botschaft in Amman, bei dem im November ein Sicherheitsbeamter starb. Ebenfalls darunter sind die drei Täter einer Kirchenschießerei in Hamoud vom Oktober, bei der zehn Menschen ums Leben kamen, sowie zwei Täter eines Anschlags von 2016 in Al-Karak mit zehn Toten.",
-     "Laut BBC handelte es sich um die größte Massenhinrichtung des Landes seit fast zehn Jahren. Die Europäische Kommission nannte die Hinrichtungen vom 19. Dezember in einer gemeinsamen Erklärung von Kallas und den Kommissaren Šuica und Lahbib einen zutiefst bedauerlichen Schritt. Unterschiedliche Angaben gibt es zur genauen Zahl der Hingerichteten: Wikipedia nennt neun, die BBC spricht von drei Männern, die zusammen mit sechs weiteren hingerichtet wurden."
+     "Laut BBC News gelang Greaves ein beeindruckendes Comeback. Die Quelle nennt sie die zweite Frau, die bei der PDC-Weltmeisterschaft die dritte Runde erreicht hat.",
+     "Titelverteidiger Luke Littler setzt nach Angaben der BBC seine Jagd auf einen dritten Titel in Folge fort und ist ebenfalls auf Kurs."
     ],
-    "category": "Justiz",
+    "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T21:33:46.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "Asharq Al-Awsat",
-      "url": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"
-     },
-     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889"
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Alsa%27adah_Street._King_Fisal_I_Square%2C_Amman_19.JPG/1280px-Alsa%27adah_Street._King_Fisal_I_Square%2C_Amman_19.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Alsa'adah_Street._King_Fisal_I_Square%2C_Amman_19.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Tarawneh"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dartscheibe_f%C3%BCr_Steeldarts.jpg/1280px-Dartscheibe_f%C3%BCr_Steeldarts.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dartscheibe_f%C3%BCr_Steeldarts.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Oldtreesman22"
     },
     "background": {
-     "title": "Amman",
-     "url": "https://de.wikipedia.org/wiki/Amman",
-     "text": "Amman ([ .mw-parser-output .IPA a{text-decoration:none} aˈmaːn ], arabisch عمان , DMG ʿAmmān ) ist die Hauptstadt des Haschimitischen Königreiches Jordanien und zählte Ende 2023 4.834.500 Einwohner (6.708.860 in der Metropolregion). Amman ist eine moderne Großstadt, in der überwiegend Muslime und 10 Prozent Christen leben. Die heutige Wirtschaftsmetropole begann erst nach der Staatsgründung Israels 1948 infolge der Flüchtlingsströme aus Palästina bis 1980 zu einer Millionenstadt zu wachsen."
+     "title": "Darts",
+     "url": "https://de.wikipedia.org/wiki/Darts",
+     "text": "Darts , auch Dart ( süddeutsch Spicken/Spicker/Spickern ), ist ein Wurf- und Präzisionssport sowie ein Geschicklichkeitsspiel , bei dem mit Pfeilen (den Darts ) auf eine runde Dartscheibe geworfen wird."
     }
    },
    {
-    "id": "4b0960d8622f",
-    "headline": "Zwei Tote bei Autobombe nahe Teheran",
-    "teaser": "In Safadasht in der Provinz Teheran sind bei einer Autobombe zwei Menschen getötet worden. Iranische und israelische Medien sprechen von einem gezielten Anschlag auf Forscher aus dem iranischen Atomprogramm.",
-    "paragraphs": [
-     "Der Vorfall wird in der Quelle im Zusammenhang mit dem Iran-Krieg 2026 geführt. Als Grundlage nennt die Wikipedia-Übersicht aktueller Ereignisse Berichte der Agentur AFP, verbreitet über L'Orient Today, sowie der Jerusalem Post. Weitere Angaben zu den Getöteten oder zu möglichen Tätern enthält die vorliegende Quelle nicht."
-    ],
-    "category": "Konflikte",
+    "id": "822b86a13c92",
+    "headline": "Arsenal will Flügelspieler Nusa holen",
+    "teaser": "Der FC Arsenal hat den norwegischen Flügelspieler Antonio Nusa für den Transfermarkt im Januar auf der Wunschliste. Das berichtet die BBC.",
+    "paragraphs": [],
+    "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T21:30:14.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Arsenal_1888_squad_photo.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Arsenal_1888_squad_photo.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Unknown authorUnknown author"
+    },
+    "background": {
+     "title": "FC Arsenal",
+     "url": "https://de.wikipedia.org/wiki/FC_Arsenal",
+     "text": "Der Arsenal Football Club – auch bekannt als FC Arsenal , Arsenal FC , (The) Arsenal , (The) Gunners (deutsche Übersetzung: „Schützen“ oder „Kanoniere“) oder im deutschsprachigen Raum auch Arsenal London genannt – ist ein 1886 gegründeter Fußballverein aus dem Stadtteil Holloway des Nordlondoner Bezirks Islington . Der Verein spielt in der Premier League und zählt mit 14 englischen Meisterschaften und 14 FA-Pokalsiegen zu den erfolgreichsten englischen Fußballvereinen ."
+    }
+   },
+   {
+    "id": "f85c4649d5ae",
+    "headline": "Bangladesch: Neun Banken stoppen Online-Dienste",
+    "teaser": "In Bangladesch haben neun Geschäftsbanken ihre digitalen Bankdienste ausgesetzt. Auslöser ist die Sorge vor Cyberangriffen, nachdem drei Banken angegriffen worden sein sollen.",
+    "paragraphs": [
+     "Laut einer Meldung, die sich auf die Financial Express und die Times of Bangladesh stützt, verlor eine der drei betroffenen Banken 1,3 Millionen Taka. Nach Angaben der Cyber-Sicherheitsstelle BGD e-Gov CIRT wurden bei den Angriffen auch KI-Agenten eingesetzt, unter anderem gegen das Nationale Datenzentrum und weitere Systeme."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-20T23:11:12.646Z",
     "time": "2026-12-20T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 2,
@@ -168,117 +414,15 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
      },
      {
-      "name": "AFP via L'Orient Today",
-      "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
+      "name": "The Financial Express",
+      "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
      },
      {
-      "name": "The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+      "name": "Times of Bangladesh",
+      "url": "https://tob.news/cyberattack-fears-grip-banking-sector-as-major-banks-suspend-digital-services/"
      }
     ],
     "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "2583edc862c4",
-    "headline": "Neue Angriffe auf Krim-Brücke – Bahnverkehr gestoppt",
-    "teaser": "Nach neuen Angriffen auf die Krimbrücke ist der Bahnverkehr laut Ukraine eingestellt worden.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-20T15:50:30.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "Росавтодор"
-    },
-    "background": {
-     "title": "Krim-Brücke",
-     "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
-     "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
-    }
-   },
-   {
-    "id": "198400312dbf",
-    "headline": "Downing Street fordert Ende der Kritik am König",
-    "teaser": "Laut BBC News hat Downing Street verlangt, dass Hintergrundgespräche gegen König Charles über einen Plan zum Oberhaus aufhören müssen.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-20T19:08:49.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg/1280px-Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Diliff"
-    },
-    "background": {
-     "title": "Buckingham Palace",
-     "url": "https://de.wikipedia.org/wiki/Buckingham_Palace",
-     "text": "Der Buckingham-Palast ( englisch Buckingham Palace ) ist die offizielle Residenz des britischen Monarchen in London . Das Gebäude im Stadtbezirk City of Westminster wird auch für Staatsanlässe genutzt. So werden dort ausländische Staatsoberhäupter bei ihrem Besuch in Großbritannien empfangen. Daneben ist er ein wichtiger Anziehungspunkt für Touristen. Im Jahr 1703 wurde der Palast als großes Stadthaus für John Sheffield, 1. Duke of Buckingham and Normanby , gebaut (Buckingham House). König Georg III. erwarb das Haus 1761 als private Residenz. Während der nächsten 75 Jahre wurde der Palast nach und nach erweitert, hauptsächlich unter Georg IV. ab 1826 durch die Architekten John Nash und …"
-    }
-   },
-   {
-    "id": "720548160b07",
-    "headline": "Bangladesch: 132 Einheiten nach tödlichen Protesten",
-    "teaser": "In Bangladesch setzt der Grenzschutz 132 Einheiten in neun Distrikten ein, nachdem es bei Protesten für die geplante Rückkehr der früheren Regierungschefin Sheikh Hasina aus Indien tödliche Gewalt gab.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
-     }
-    ],
-    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
@@ -294,50 +438,16 @@
     }
    },
    {
-    "id": "c7c3c92e6395",
-    "headline": "Papst begrüßt Gefangenenfreilassung auf Kuba und Waffenruhe in der Ukraine",
-    "teaser": "Papst Leo hat nach Angaben von NPR die Weihnachtsinitiativen zur Freilassung von Gefangenen auf Kuba und zu einer Waffenruhe in der Ukraine begrüßt.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-20T14:12:40.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-     }
+    "id": "7dff3ab48eda",
+    "headline": "Man United ganz unten: Pochettino glaubt an Rettung",
+    "teaser": "Manchester United steht zu Weihnachten erstmals seit 1936 auf dem letzten Platz der Premier League. Trainer Mauricio Pochettino und Kapitän Bruno Fernandes sind dennoch überzeugt, dass der Klub nicht absteigen wird.",
+    "paragraphs": [
+     "Laut BBC News wird der Klub am ersten Weihnachtstag das Tabellenende der höchsten englischen Liga belegen, so früh in einer Saison wie seit 1936 nicht mehr. Pochettino hält die aktuelle Lage nach Angaben des Senders für einen vorübergehenden Tiefpunkt. Auch Fernandes zeigt sich laut BBC News überzeugt, dass der Verein am Ende der Saison nicht in die zweite Liga muss."
     ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/View_from_Stpeters_bottomcropped.jpg/1920px-View_from_Stpeters_bottomcropped.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:View_from_Stpeters_bottomcropped.jpg",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "View from Stpeters.jpg: William Hall Derivative work including cropping the bott"
-    },
-    "background": {
-     "title": "Vatikanstadt",
-     "url": "https://de.wikipedia.org/wiki/Vatikanstadt",
-     "text": "Die Vatikanstadt (amtlich in Deutschland und der Schweiz Staat Vatikanstadt , in Österreich Staat der Vatikanstadt , italienisch Stato della Città del Vaticano ( IPA .mw-parser-output .IPA a{text-decoration:none} ['staːto della tʃitˈta del vatiˈkaːno] ), lateinisch Status Civitatis Vaticanae ) ist sowohl nach Fläche als auch nach Bevölkerungszahl der kleinste allgemein anerkannte Staat der Erde und der einzige mit Latein als Amtssprache. Der Stadtstaat liegt innerhalb der italienischen Hauptstadt Rom und ist damit als Enklave vollständig von Italien sowie als einziger Staat der Erde vollständig von einer Stadt (Rom) umgeben. Aufgrund ihrer geringen Fläche von 0,44 km² und ihren insgesamt …"
-    }
-   },
-   {
-    "id": "5f07e4ab8759",
-    "headline": "Man United auf Platz 20 zu Weihnachten",
-    "teaser": "Manchester United steht zu Weihnachten am Tabellenende der Premier League. Die BBC fragt, was die Geschichte über die Bedeutung der Weihnachtstabelle verrät.",
-    "paragraphs": [],
     "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T18:53:52.000Z",
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T21:04:39.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -347,7 +457,7 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
@@ -386,7 +496,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 3,
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
@@ -402,17 +512,17 @@
     }
    },
    {
-    "id": "b0640e1721d1",
-    "headline": "Spurs ziehen in der WSL davon, United will nachlegen",
-    "teaser": "Tottenham macht in der Women's Super League große Fortschritte und nähert sich den Spitzenplätzen an. Manchester United will laut BBC News mithalten, obwohl es am Sonntag gegen Tottenham verloren hat.",
+    "id": "ef2ec0fa86f8",
+    "headline": "Fünf Tote bei israelischem Beschuss im Gazastreifen",
+    "teaser": "Im Gazastreifen sind laut einer Quelle fünf Palästinenser durch israelischen Beschuss getötet worden. Die Angriffe gelten dort als Verstoß gegen das im Oktober 2025 vereinbarte Waffenstillstandsabkommen.",
     "paragraphs": [
-     "Nach Angaben der BBC News hat Tottenham in der englischen Frauen-Liga einen großen Sprung nach vorn gemacht und liegt nahe an den ersten drei Plätzen. Manchester United will laut dem Bericht nachziehen und offensiv mehr Durchschlagskraft entwickeln."
+     "Nach Angaben des Wikipedia-Eintrags zu aktuellen Ereignissen, der sich auf Al Jazeera beruft, kamen bei israelischem Beschuss mehrere Gebiete im Gazastreifen fünf Palästinenser ums Leben. Die Quelle beschreibt die Angriffe als fortgesetzten Bruch des Waffenstillstandsabkommens vom Oktober 2025. Weitere Details zu Hergang und Opfern nennt die Quelle nicht."
     ],
-    "category": "Sport",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T18:12:52.000Z",
-    "dateOnly": false,
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T12:00:00.000Z",
+    "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -420,63 +530,41 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "abe1463ffc4f",
-    "headline": "Ipswich wirft Trainer O'Neil raus – nach nur sechs Monaten",
-    "teaser": "Ipswich Town hat Cheftrainer Gary O'Neil entlassen, obwohl er erst sechs Monate im Amt war. Der Verein steht in der Premier League auf dem vorletzten Platz.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T19:43:57.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
      }
     ],
-    "importance": 1,
+    "importance": 7,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ipswich_from_the_air_-_geograph.org.uk_-_2689868.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ipswich_from_the_air_-_geograph.org.uk_-_2689868.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Thomas Nugent"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Gus at Dutch Wikipedia"
     },
     "background": {
-     "title": "Ipswich",
-     "url": "https://de.wikipedia.org/wiki/Ipswich",
-     "text": "Ipswich .mw-parser-output .IPA a{text-decoration:none} [ ˈɪpswɪt͡ʃ ] ist eine Großstadt mit ca. 150.000 Einwohnern in der Grafschaft Suffolk in East Anglia , England ."
+     "title": "Gazastreifen",
+     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
+     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
     }
    },
    {
-    "id": "dff5d0babb89",
-    "headline": "Sanitäter lässt Job hinter sich und hilft Kindern in Kyjiw",
-    "teaser": "Ein deutscher Notfallsanitäter hat sein Leben in Deutschland umgekrempelt und ist nach Kyjiw gegangen. Dort will er ukrainischen Kindern helfen, wie die Deutsche Welle berichtet.",
+    "id": "ebdfd630546a",
+    "headline": "Drohnenangriffe in Saporischschja: Fünf Tote, zwölf Verletzte",
+    "teaser": "Bei mehreren russischen Drohnenangriffen in der ukrainischen Stadt Saporischschja sind fünf Menschen getötet und zwölf weitere verletzt worden.",
     "paragraphs": [
-     "Laut Deutscher Welle hatte der Mann in Deutschland beruflich eine gute Stelle. Nach dem Beginn des russischen Einmarschs in die Ukraine änderte er seine Pläne und reiste in die ukrainische Hauptstadt, um Kinder aus dem Land in Sicherheit zu bringen."
+     "Laut einer Meldung der Wikipedia-Rubrik aktuelle Ereignisse, die sich auf die ukrainische Zeitung Ukrajinska Prawda beruft, trafen die Angriffe die Stadt in mehreren Wellen. Angaben zu genauen Uhrzeiten oder zu Schäden liegen in der Quelle nicht vor."
     ],
-    "category": "Gesellschaft",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T16:19:00.000Z",
-    "dateOnly": false,
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T12:00:00.000Z",
+    "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -484,95 +572,27 @@
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/wie-ein-deutscher-notfallsanitäter-kinder-aus-der-ukraine-evakuiert/a-80134172?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
-    },
-    "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
-    }
-   },
-   {
-    "id": "14f21e27cd78",
-    "headline": "England nach Sieg gegen Südafrika: Root sieht noch Lücke",
-    "teaser": "Nach dem Auftaktsieg gegen Südafrika im ersten Test in Johannesburg sagt Englands Kapitän Joe Root, seine Mannschaft sei noch weit von der Spitze entfernt. Das berichtet die BBC.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T17:47:56.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss"
+      "name": "Ukrainska Pravda",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
      }
     ],
-    "importance": 2,
+    "importance": 7,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Joburg_top.jpg/500px-Joburg_top.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Joburg_top.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "de:user:Zakysan and the only one ☝️ of their life is that he is not a good 😊 an"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Валерий Дед"
     },
     "background": {
-     "title": "Johannesburg",
-     "url": "https://de.wikipedia.org/wiki/Johannesburg",
-     "text": "Johannesburg , auch iGoli/eGoli ( isiZulu für ‚Ort des Goldes‘) oder iRhawutini ( isiXhosa ), umgangssprachlich oft Joburg oder Jozi , ist die Hauptstadt der Provinz Gauteng in Südafrika ."
-    }
-   },
-   {
-    "id": "515e00eb80c2",
-    "headline": "Sicherheitswarnung zwei Jahre vor Unglück auf Glasgower Jahrmarkt",
-    "teaser": "Bei einem Unfall mit dem Fahrgeschäft Jumpin' Frog in Glasgow wurden ein Kind und zwei Frauen verletzt, eine davon kritisch.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T15:38:02.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c83vvxr5k903o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg/500px-University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:University_of_Glasgow_Gilbert_Scott_Building_-_Feb_2008.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Diliff"
-    },
-    "background": {
-     "title": "Glasgow",
-     "url": "https://de.wikipedia.org/wiki/Glasgow",
-     "text": "Glasgow [ .mw-parser-output .IPA a{text-decoration:none} ˈɡlazgəʊ oder ˈglɑːzgəʊ ] ( Scots : Glesga , schottisch-gälisch : Glaschu [ ˈkl̪ˠas̪əxu ]; amtlich City of Glasgow ; Glaswegian = Adjektiv, Einwohner) ist mit über 635.640 Einwohnern vor Edinburgh die größte Stadt Schottlands und nach London und Birmingham die drittgrößte Stadt des Vereinigten Königreichs . Sie ist eine der 32 Council Areas Schottlands und liegt am Fluss Clyde . Im späten 19. und frühen 20. Jahrhundert hatte Glasgow mehr als eine Million Einwohner; 2017 lebten in der Greater Glasgow and Clyde Area 1.169.110 Personen."
+     "title": "Saporischschja",
+     "url": "https://de.wikipedia.org/wiki/Saporischschja",
+     "text": "Saporischschja ( ukrainisch Запоріжжя \"}}\"> \\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Запоріжжя .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Zaporizhzhia [ .mw-parser-output .IPA a{text-decoration:none} zɐpoˈr⁽ʲ⁾iʒʲːɐ ] , früher ukrainisch Олександрівськ \"}}\"> …"
     }
    }
   ],
@@ -656,7 +676,7 @@
       "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg/1280px-Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg",
@@ -669,6 +689,53 @@
      "title": "Teheran",
      "url": "https://de.wikipedia.org/wiki/Teheran",
      "text": "Teheran ( persisch تهران , DMG Tehrān , traditionell auch طهران , DMG Ṭehrān / .mw-parser-output .IPA a{text-decoration:none} teɦˈrɔːn /) ist die Hauptstadt Irans und der gleichnamigen iranischen Provinz . Im administrativen Stadtgebiet leben knapp 8,7 Millionen Menschen (laut Volkszählung von 2016). Die Bevölkerungszahl der Metropolregion wird auf rund 20 Millionen Einwohner geschätzt; die offizielle Statistik von 2011 belegt jedoch nur 15,2 Millionen Menschen. Als Industrie- und Handelsstadt mit Universitäten, Hochschulen, Bibliotheken und Museen ist Teheran ein bedeutendes Wirtschafts-, Wissenschafts- und Kulturzentrum sowie ein wichtiger Verkehrsknotenpunkt des Landes."
+    }
+   },
+   {
+    "id": "f711e6ae8a8a",
+    "headline": "Israelische Angriffe im Gazastreifen fordern mehrere Todesopfer",
+    "teaser": "Im Gazastreifen sind nach israelischen Angriffen mehrere Palästinenser ums Leben gekommen, darunter ein Säugling, wie aus Berichten von Al Jazeera und AFP hervorgeht. Die Angriffe werden im Zusammenhang mit einer Waffenruhe vom Oktober 2025 genannt, die damit nach diesen Angaben verletzt worden sei.",
+    "paragraphs": [
+     "Laut Berichten der Quelle Al Jazeera wurden am 20. Dezember fünf Palästinenser bei israelischem Beschuss in Teilen des Gazastreifens getötet. Dabei soll auch ein Säugling an den Folgen der bitteren Kälte gestorben sein.",
+     "Nach Angaben von AFP über Anadolu sowie Al Jazeera kamen am Vortag acht Palästinenser bei israelischen Angriffen ums Leben, darunter ein Mädchen und ein Mann, der an Verletzungen aus der Nacht zuvor starb. Bei einem israelischen Luftangriff auf eine Polizeistation in Khan Younis sollen zudem drei Menschen getötet worden sein."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+     },
+     {
+      "name": "AFP via Anadolu Agency",
+      "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Gus at Dutch Wikipedia"
+    },
+    "background": {
+     "title": "Gazastreifen",
+     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
+     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
     }
    },
    {
@@ -718,20 +785,20 @@
    },
    {
     "id": "241849cc3891",
-    "headline": "Zehntausende Hisbollah-Anhänger demonstrieren in Beirut gegen Regierung",
-    "teaser": "In der libanesischen Hauptstadt Beirut haben Anhänger der Hisbollah an einer großen Kundgebung teilgenommen, die sich gegen die Regierung richtete. Nach einer Schießerei kurz danach gibt es laut Berichten einen Toten und 23 Verletzte.",
+    "headline": "Zehntausende Hezbollah-Anhänger demonstrieren in Beirut",
+    "teaser": "In der Innenstadt von Beirut haben am Samstag zehntausende Anhänger der Hisbollah gegen die Regierung protestiert. Die Kundgebung fällt in die schwerste Auseinandersetzung zwischen der Miliz und dem libanesischen Staat seit fast zwei Jahrzehnten.",
     "paragraphs": [
-     "Laut BBC News nehmen Zehntausende Anhänger der Miliz an der Demonstration im Zentrum Beiruts teil, die vor dem Hintergrund der schwersten Auseinandersetzung mit dem libanesischen Staat seit fast zwei Jahrzehnten stattfindet. Die Zahl der Teilnehmer wird unterschiedlich angegeben: Nach Angaben der Nachrichtenagentur AFP, die sich auf eine nicht namentlich genannte Sicherheitsquelle beruft, sollen mehr als 150.000 Menschen gekommen sein.",
-     "Wikipedia verweist auf eine Schießerei kurz nach dem von der Hisbollah organisierten Protest, bei der laut dieser Quelle eine Person getötet und 23 weitere verletzt wurden. Die libanesischen Streitkräfte haben demnach einen Verdächtigen festgenommen. Die Angaben zur Zahl der Teilnehmer und zu den Opfern stammen aus unterschiedlichen Quellen und sind nicht abschließend bestätigt."
+     "Nach Angaben der Nachrichtenagentur AFP sollen sich mehr als 150.000 Anhänger an der Demonstration beteiligt haben; die Angabe beruht laut AFP auf einer nicht namentlich genannten Sicherheitsquelle. Die Zahl wird in den Quellen nicht unabhängig bestätigt.",
+     "Laut Wikipedia kam es kurz nach der von der Hisbollah organisierten Kundgebung gegen Pläne zur Entwaffnung der Miliz zu Schüssen, bei denen eine Person getötet und 23 weitere verletzt wurden. Die libanesischen Streitkräfte haben nach diesen Angaben einen Verdächtigen festgenommen."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
+    "aiAt": "2026-12-20T23:11:12.646Z",
     "time": "2026-12-20T17:57:08.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
-    "contradiction": true,
+    "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
@@ -744,7 +811,7 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
      },
      {
-      "name": "Al-Monitor",
+      "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
      }
     ],
@@ -761,6 +828,42 @@
      "title": "Beirut",
      "url": "https://de.wikipedia.org/wiki/Beirut",
      "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "8d52ee00dc44",
+    "headline": "Ukraine meldet neue Angriffe auf Krim-Brücke – Bahnverkehr gestoppt",
+    "teaser": "Nach Angaben der Ukraine sind auf der Krim-Brücke erneut Angriffe erfolgt, der Bahnverkehr über die Brücke wurde eingestellt.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-20T15:58:36.901Z",
+    "time": "2026-12-20T22:19:15.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "Росавтодор"
+    },
+    "background": {
+     "title": "Krim-Brücke",
+     "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
+     "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
     }
    },
    {
@@ -815,6 +918,90 @@
     }
    },
    {
+    "id": "cec4583db697",
+    "headline": "Neun Banken in Bangladesch stoppen digitale Dienste nach Cyberangriffen",
+    "teaser": "In Bangladesch haben neun Geschäftsbanken ihre digitalen Bankdienste vorübergehend ausgesetzt, nachdem Angriffe auf drei Banken gemeldet wurden. Die Sorge vor weiteren Cyberattacken ist der Grund.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     {
+      "name": "The Financial Express",
+      "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
+     },
+     {
+      "name": "Times of Bangladesh",
+      "url": "https://tob.news/cyberattack-fears-grip-banking-sector-as-major-banks-suspend-digital-services/"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
+    },
+    "background": {
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+    }
+   },
+   {
+    "id": "cd3fdeb828ee",
+    "headline": "Fünf Tote und zwölf Verletzte bei Drohnenangriffen in Saporischschja",
+    "teaser": "Bei mehreren russischen Drohnenangriffen in der ukrainischen Stadt Saporischschja sind laut Wikipedia fünf Menschen getötet und zwölf weitere verletzt worden.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     {
+      "name": "Ukrainska Pravda",
+      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Валерий Дед"
+    },
+    "background": {
+     "title": "Saporischschja",
+     "url": "https://de.wikipedia.org/wiki/Saporischschja",
+     "text": "Saporischschja ( ukrainisch Запоріжжя \"}}\"> \\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Запоріжжя .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Zaporizhzhia [ .mw-parser-output .IPA a{text-decoration:none} zɐpoˈr⁽ʲ⁾iʒʲːɐ ] , früher ukrainisch Олександрівськ \"}}\"> …"
+    }
+   },
+   {
     "id": "76e318f59925",
     "headline": "Serbien bittet nach Explosion in Sprengstofffabrik um internationale Hilfe",
     "teaser": "Nach einer Explosion in einer Sprengstofffabrik im serbischen Barič, bei der 16 Menschen ums Leben kamen, bittet Serbien um internationale Unterstützung bei den Ermittlungen. Laut einem Bericht der New York Times soll der russische Militärgeheimdienst GRU dahinterstecken.",
@@ -845,189 +1032,25 @@
       "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false"
      }
     ],
-    "importance": 6,
+    "importance": 5,
     "breaking": false,
     "image": null,
     "background": null
-   },
-   {
-    "id": "17b83008c4f3",
-    "headline": "Kohlemine in Asansol: Zahl der Toten steigt auf 50",
-    "teaser": "Bei einer Explosion in einer Kohlemine in Asansol im indischen Bundesstaat West Bengal sind nach Angaben aus den Quellen mindestens 50 Menschen ums Leben gekommen. Etwa acht weitere Personen gelten als vermisst.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-19T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/india/hopes-fade-survivors-india-coal-mine-blast-with-42-dead-2026-12-19/"
-     },
-     {
-      "name": "The Times of India",
-      "url": "https://timesofindia.indiatimes.com/india/missing-cctv-registers-found-cm-suvendu-adhikari-gives-update-as-6-held-in-chinakuri-blast-34-of-42-bodies-out/amp_articleshow/136879282.cms"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "author": "Swarnadip"
-    },
-    "background": {
-     "title": "Asansol",
-     "url": "https://de.wikipedia.org/wiki/Asansol",
-     "text": "Asansol ( Bengalisch : .mw-parser-output .Beng{font-size:110%} আসানসোল , Āsānasol ) ist eine Industriestadt im Distrikt Bardhaman im Westen des indischen Bundesstaates Westbengalen . Sie hat ungefähr 560.000 Einwohner (Volkszählung 2011)."
-    }
-   },
-   {
-    "id": "8d52ee00dc44",
-    "headline": "Ukraine meldet neue Angriffe auf Krim-Brücke – Bahnverkehr gestoppt",
-    "teaser": "Nach Angaben der Ukraine sind auf der Krim-Brücke erneut Angriffe erfolgt, der Bahnverkehr über die Brücke wurde eingestellt.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-20T15:50:30.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "Росавтодор"
-    },
-    "background": {
-     "title": "Krim-Brücke",
-     "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
-     "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
-    }
-   },
-   {
-    "id": "c5bea570650d",
-    "headline": "Feuer in Lagerhalle in Surat fordert neun Todesopfer",
-    "teaser": "Im indischen Surat im Bundesstaat Gujarat sind laut einer Quelle neun Menschen bei einem Brand in einer Lagerhalle ums Leben gekommen. Ein Feuerwehrmann wurde verletzt.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "The Tribune",
-      "url": "https://www.tribuneindia.com/news/india/9-dead-after-fire-breaks-out-at-furniture-warehouse-in-gujarats-surat/"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Althan_Surat.jpg/1280px-Althan_Surat.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Althan_Surat.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Rahul Bhadane"
-    },
-    "background": {
-     "title": "Surat",
-     "url": "https://de.wikipedia.org/wiki/Surat",
-     "text": "Surat ( Gujarati સુરત , Hindi .mw-parser-output .Deva{font-size:120%}@media all and (min-width:800px){.mw-parser-output .Deva{font-size:calc(120% - ((100vw - 800px)/80))}}@media all and (min-width:1000px){.mw-parser-output .Deva{font-size:100%}} सूरत ) ist eine Stadt mit etwa 4,5 Millionen Einwohnern im Südosten des indischen Bundesstaats Gujarat ."
-    }
-   },
-   {
-    "id": "f711e6ae8a8a",
-    "headline": "Acht Palästinenser bei israelischen Angriffen im Gazastreifen getötet",
-    "teaser": "Bei israelischen Angriffen im Gazastreifen sind laut einer Wikipedia-Übersicht über aktuelle Ereignisse vom 19.12.2026 acht Palästinenser ums Leben gekommen, darunter ein Mädchen, und drei weitere Menschen starben bei einem Angriff auf eine Polizeistation in Khan Younis.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T00:03:14.393Z",
-    "time": "2026-12-19T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-     },
-     {
-      "name": "AFP via Anadolu Agency",
-      "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Gus at Dutch Wikipedia"
-    },
-    "background": {
-     "title": "Gazastreifen",
-     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
-     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
-    }
    }
   ],
   "bgl": [
    {
     "id": "896e559f5468",
-    "headline": "Frost- und Glätte-Warnungen für Teile des Berchtesgadener Lands",
-    "teaser": "Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau Warnungen vor Frost und vereinzelter Glätte ausgegeben. Die Warnungen gelten von Sonntagabend, 20.12.2026, 20:00 Uhr, bis Montag, 21.12.2026, 10:00 Uhr.",
+    "headline": "Glättewarnung für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau",
+    "teaser": "Der Deutsche Wetterdienst warnt im Berchtesgadener Land vor Glätte, betroffen sind Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau bis 10 Uhr am Vormittag.",
     "paragraphs": [
-     "Laut Deutschem Wetterdienst tritt leichter Frost bis minus 2 Grad Celsius auf, wodurch mögliche Frostschäden drohen. Empfohlen werden gegebenenfalls Frostschutzmaßnahmen.",
-     "Zusätzlich warnt der Wetterdienst vor vereinzelter Glättegefahr mit Rutschgefahr. Autofahrer und Fußgänger sollten ihr Verhalten im Straßenverkehr entsprechend anpassen."
+     "Die Warnung gilt laut Deutschem Wetterdienst von Mitternacht bis 10 Uhr. Es besteht Rutschgefahr, weshalb Autofahrer ihr Verhalten im Straßenverkehr anpassen sollen.",
+     "Bereits seit Sonntagabend um 20 Uhr gilt außerdem eine Frostwarnung für dieselben Orte. Laut Wetterdienst tritt leichter Frost bis minus zwei Grad auf, wodurch Frostschäden möglich sind. Empfohlen werden gegebenenfalls Frostschutzmaßnahmen."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T19:00:00.000Z",
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T23:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -1394,7 +1417,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 271,
+   "ms": 433,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1402,8 +1425,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 16,
-   "ms": 153,
+   "count": 20,
+   "ms": 280,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1412,7 +1435,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 18860,
+   "ms": 19143,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1421,7 +1444,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 514,
+   "ms": 633,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1430,7 +1453,7 @@
    "tab": "welt",
    "ok": true,
    "count": 7,
-   "ms": 2549,
+   "ms": 2827,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1439,7 +1462,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 19149,
+   "ms": 18596,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1448,7 +1471,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 8907,
+   "ms": 10319,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1457,7 +1480,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 2,
-   "ms": 1647,
+   "ms": 2314,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1466,7 +1489,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 1899,
+   "ms": 2539,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1475,7 +1498,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1710,
+   "ms": 2416,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1483,8 +1506,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 28,
-   "ms": 900,
+   "count": 30,
+   "ms": 1115,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1493,7 +1516,7 @@
    "tab": "top",
    "ok": true,
    "count": 14,
-   "ms": 1088,
+   "ms": 1632,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1502,7 +1525,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1196,
+   "ms": 2026,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1545,9 +1568,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 498,
-  "input": 998656,
-  "output": 279043,
-  "usd": 0.239
+  "calls": 515,
+  "input": 1032877,
+  "output": 289449,
+  "usd": 0.248
  }
 }

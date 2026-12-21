@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T08:56:20.962Z",
+ "generated": "2026-12-21T18:45:34.028Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,14 +8,53 @@
  "tabs": {
   "top": [
    {
-    "id": "2583edc862c4",
-    "headline": "Neue Angriffe auf Krim-Brücke – Bahnverkehr gestoppt",
-    "teaser": "Nach neuen Angriffen auf die Krimbrücke ist der Bahnverkehr laut Ukraine eingestellt worden.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "id": "d86130620100",
+    "headline": "Explosion in Serbien: Verdacht fällt auf russischen Geheimdienst",
+    "teaser": "Nach der tödlichen Explosion in einer Fabrik im serbischen Barič wird Sabotage geprüft. Laut New York Times, über die die Deutsche Welle berichtet, steht der russische GRU im Verdacht.",
+    "paragraphs": [
+     "Laut Deutsche Welle berichtet die New York Times, dass US-Geheimdienste den russischen Militärgeheimdienst GRU verdächtigen, hinter den Explosionen in Barič zu stecken. Worauf sich dieser Verdacht stützt, sei unklar. Für die künftige Regierung Serbiens stehe viel auf dem Spiel.",
+     "Die BBC meldet, dass die europäische Stelle Eurojust ein Ermittlerteam entsendet, das die örtlichen Staatsanwälte unterstützen soll. Dabei sollen mutmaßliche Sabotageakte und Drohnenangriffe aus anderen Teilen Europas verglichen werden. Die Europäische Kommission teilt mit, Ursula von der Leyen sei in der vergangenen Woche in Barič gewesen, um nach der verheerenden Fabrikexplosion die Solidarität der EU mit Serbien zu bekunden."
+    ],
+    "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-21T06:32:34.000Z",
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T15:39:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890"
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "14594dc1b062",
+    "headline": "Grönland: Premier hatte Plan für Fall einer US-Festnahme",
+    "teaser": "Grönlands Regierungschef Jens-Frederik Nielsen hat laut BBC bestätigt, dass für den Fall seiner Festnahme durch die USA ein Plan existiert.",
+    "paragraphs": [
+     "Anlass sei die Festnahme des venezolanischen Staatschefs durch die USA gewesen, die Sorgen vor einer ähnlichen Aktion ausgelöst habe. Der Plan sei daraufhin vorsorglich aufgestellt worden. Weitere Angaben macht die Quelle nicht."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T16:47:35.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -25,35 +64,33 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "Росавтодор"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Greenland_edcp_relief_location_map.jpg/960px-Greenland_edcp_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Greenland_edcp_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
     },
     "background": {
-     "title": "Krim-Brücke",
-     "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
-     "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
+     "title": "Grönland",
+     "url": "https://de.wikipedia.org/wiki/Gr%C3%B6nland",
+     "text": "Grönland ( grönländisch Kalaallit Nunaat [ .mw-parser-output .IPA a{text-decoration:none} kaˈlaːɬːit nuˈnaːt ] , dänisch Grønland [ ˈɡ̊ʁɶnlanʔ ] ) ist ein politisch selbstverwalteter Bestandteil des Königreichs Dänemark . Der überwiegende Teil der Landesfläche besteht aus der größten Insel der Erde, gelegen im Nordatlantik bzw. Arktischen Ozean . Das Gebiet, das geografisch zu Nordamerika und geologisch zu dessen arktischer Teilregion gezählt wird, verfügt über die nördlichste Landfläche der Erde und ist nur spärlich besiedelt."
     }
    },
    {
-    "id": "84ad0bf358bc",
-    "headline": "Marcos nominiert Tito Sotto als neuen Vizepräsidenten",
-    "teaser": "Der philippinische Präsident Bongbong Marcos hat Senatspräsident pro tempore Tito Sotto als Vizepräsidenten nominiert. Er soll Sara Duterte im Amt ersetzen.",
-    "paragraphs": [
-     "Laut Wikipedia (Current events) wurde Sara Duterte nach einer Verurteilung im Amtsenthebungsverfahren wegen nicht erklärbaren Vermögens aus dem Amt entfernt. Für die Nachfolge hat Marcos nun Sotto vorgeschlagen. Sotto ist derzeit Senatspräsident pro tempore."
-    ],
-    "category": "Politik",
+    "id": "f360968206fa",
+    "headline": "Drohnenangriff in Nyala: Über 43 Tote",
+    "teaser": "In Nyala im Süden Darfurs im Sudan sind nach Angaben der Quelle bei einem Drohnenangriff auf einen belebten Markt und einen Fußballplatz über 43 Menschen getötet worden, darunter zehn Kinder, und Médecins Sans Frontières verurteilt den Angriff.",
+    "paragraphs": [],
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T08:56:20.962Z",
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 2,
     "singleSource": false,
@@ -66,76 +103,30 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
      },
      {
-      "name": "Rappler",
-      "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/"
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
      },
      {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/"
+      "name": "MEO",
+      "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
      }
     ],
-    "importance": 4,
+    "importance": 7,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Carport"
-    },
-    "background": {
-     "title": "Philippinen",
-     "url": "https://de.wikipedia.org/wiki/Philippinen",
-     "text": "Die Philippinen ([ .mw-parser-output .IPA a{text-decoration:none} filɪˈpiːnən ], amtlich Republik der Philippinen , Filipino Republika ng Pilipinas [ ˌpɪlɪˈpinɐs ], englisch Republic of the Philippines , spanisch República de Filipinas ) sind ein Staat und Archipel mit 7641 Inseln im westlichen Pazifischen Ozean und gehören zu Südostasien . Sie bilden den fünftgrößten Inselstaat der Welt nach Fläche. Mit rund 110 Millionen Einwohnern sind die Philippinen der vierzehntgrößte Staat der Welt. Die Bevölkerung besteht aus dutzenden verschiedenen Ethnien und Kulturen."
-    }
+    "image": null,
+    "background": null
    },
    {
-    "id": "d375543cce5c",
-    "headline": "Waffenruhe: Papst hofft auf längeren Frieden",
-    "teaser": "Papst Leo XIV. hofft laut Deutsche Welle auf einen längeren Frieden in der Ukraine, nachdem Russland und die Ukraine eine Waffenruhe vereinbart haben. Am selben Tag wird auch über einen Toten im Libanon berichtet.",
+    "id": "5842e0460123",
+    "headline": "Neue Haftbefehle nach Beirut-Explosion",
+    "teaser": "Ein Richter im Fall der Explosion im Hafen von Beirut hat laut BBC News neue Haftbefehle gegen frühere hohe Beamte erlassen.",
     "paragraphs": [
-     "Bei einer Massenkundgebung im Libanon kam nach Angaben der Deutschen Welle eine Person ums Leben. Der Sender meldete zudem, dass in China erstmals seit 2015 wieder Fälle des MERS-Virus registriert wurden."
+     "Nach Angaben der BBC sind bereits 30 Personen, darunter ein früherer Premierminister, vor den Richter geladen worden."
     ],
-    "category": "Politik",
+    "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T08:00:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/news-kompakt-papst-hofft-auf-längeren-frieden-in-der-ukraine/a-80268795?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beirut%2C_Central_District%2C_Nejmeh_Square.jpg/500px-Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Heinz Hövel"
-    },
-    "background": {
-     "title": "Libanon",
-     "url": "https://de.wikipedia.org/wiki/Libanon",
-     "text": "Libanon ([ .mw-parser-output .IPA a{text-decoration:none} ˈliːbanɔn ] oder der Libanon , amtlich: Libanesische Republik ; arabisch الجمهورية اللبنانية ) ist ein Staat in Vorderasien am Mittelmeer . Er grenzt im Norden und Osten an Syrien und im Süden entlang der Blauen Linie an Israel . Im Westen wird er vom Mittelmeer begrenzt. Der Libanon wird zum Maschrek und zur Levante gerechnet. In ihm lebten 2022 etwa 5,5 Millionen Menschen, knapp die Hälfte davon in der Hauptstadtregion Beirut . Die beiden nächstgrößten Städte sind Tripoli im Norden und Sidon im Süden."
-    }
-   },
-   {
-    "id": "d86130620100",
-    "headline": "Europäische Ermittler helfen bei tödlicher Explosion in Serbien",
-    "teaser": "Ein Team von Eurojust soll serbische Staatsanwälte unterstützen, die Ursache einer tödlichen Explosion zu klären. Verglichen werden sollen dabei mutmaßliche Sabotage- und Drohnenangriffe aus anderen Teilen Europas.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T05:14:59.000Z",
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T17:38:19.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -145,7 +136,458 @@
     "sources": [
      {
       "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Im_Hafen_von_Beirut.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Im_Hafen_von_Beirut.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "gregor rom"
+    },
+    "background": {
+     "title": "Hafen von Beirut",
+     "url": "https://de.wikipedia.org/wiki/Hafen_von_Beirut",
+     "text": "Der Hafen von Beirut ( arabisch مرفأ بيروت , DMG Marfaʾ Bairūt ) ist ein Seehafen im östlichen Mittelmeer und Bezirk in der libanesischen Hauptstadt Beirut . Er ist der größte Hafen des Landes."
+    }
+   },
+   {
+    "id": "02966a909de1",
+    "headline": "China kündigt Gegenmaßnahmen gegen US-Gesetze zu KI-Chips an",
+    "teaser": "China will gegen US-Gesetze vorgehen, die den Export von KI-Chips einschränken sollen. Das meldet die BBC am 21.12.2026.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T15:54:41.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1280px-2788-2888_San_Tomas_Expwy.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Coolcaesar"
+    },
+    "background": {
+     "title": "Nvidia",
+     "url": "https://de.wikipedia.org/wiki/Nvidia",
+     "text": "Die Nvidia Corporation (Eigen ­ schreibweise: NVIDIA, Aussprache: .mw-parser-output .IPA a{text-decoration:none} /ɛnˈvɪdiə/ , von lateinisch invidia „Neid“) ist ein US-amerikanisches Technologieunternehmen und einer der größten Entwickler von Grafik ­ prozessoren und Chipsätzen für Personal Computer , Server und Spielkonsolen . Der Hauptsitz liegt im kalifornischen Santa Clara . Das Unternehmen hielt auf dem Markt der diskreten Desktop- Grafikkarten im zweiten Quartal des Jahres 2022 einen Anteil von über 80 %. Die Nvidia Corporation besitzt keine eigenen Fertigungsstätten und arbeitet somit nach dem Fabless -Prinzip."
+    }
+   },
+   {
+    "id": "7ebd17f678e1",
+    "headline": "Dreizehn Schiffe im Hormus getroffen",
+    "teaser": "Laut BBC News wurden zwischen dem 14. und 20. Dezember angeblich dreizehn Schiffe, überwiegend Öltanker, in der Meerenge von Hormus und im nördlichen Golf getroffen. Die Zahl soll einen neuen Wochenrekord markieren.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T14:02:10.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+    },
+    "background": {
+     "title": "Straße von Hormus",
+     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
+     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
+    }
+   },
+   {
+    "id": "7bdefd4bf283",
+    "headline": "Sturzflut in Ecuador: 19 Tote, darunter fünf Kinder",
+    "teaser": "In der ecuadorianischen Küstenstadt San Vicente sind nach einer Sturzflut 19 Menschen gestorben, darunter fünf Kinder. Das berichtet die BBC.",
+    "paragraphs": [
+     "Sturzfluten haben die Stadt San Vicente getroffen, nachdem heftige Regenfälle die Flüsse über die Ufer treten ließen. Laut BBC steht der Starkregen im Zusammenhang mit El Niño."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:47:35.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "02166b801282",
+    "headline": "Tausende ohne Strom im Nordwesten der USA",
+    "teaser": "Im Nordwesten der USA sind laut einer BBC-Meldung vom 21.12.2026 Tausende Haushalte ohne Strom, während ein Wintersturm die Weihnachtsreisen bedroht.",
+    "paragraphs": [
+     "Die BBC berichtet, dass für diese Woche weiterer Regen, Schnee und starke Winde in den USA erwartet werden. Millionen Menschen sind dann zu Weihnachten unterwegs."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T17:47:35.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "15cfd8d43302",
+    "headline": "Goldmine im Sudan eingestürzt: Mehr als 30 Tote",
+    "teaser": "Im Sudan ist eine Goldmine eingestürzt. Laut Regierungsangaben sind dabei mehr als 30 Menschen ums Leben gekommen.",
+    "paragraphs": [
+     "Nach Angaben von Regierungsvertretern kamen beim Einsturz einer Goldmine im Sudan mehr als 30 Menschen ums Leben. Die Meldung stammt aus einer Zusammenstellung aktueller Ereignisse der Wikipedia, die sich auf Reuters beruft. Weitere Details zu Ort, Ablauf und Ursache nennt die Quelle nicht."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Sudan",
+     "url": "https://de.wikipedia.org/wiki/Sudan",
+     "text": "Die Republik Sudan ([ .mw-parser-output .IPA a{text-decoration:none} zu’daːn ], auch [ ’zuːdan ], englisch Republic of the Sudan , arabisch جمهورية السودان , DMG Ǧumhūriyyat as-Sūdān ) ist ein Staat in Nordost- Afrika mit Zugang zum Roten Meer . Er grenzt im Norden an Ägypten , im Osten an Eritrea , im Südosten an Äthiopien , im Süden an den Südsudan , im Südwesten an die Zentralafrikanische Republik , im Westen an den Tschad und im Nordwesten an Libyen . Mit einer Fläche von mehr als 1,8 Millionen Quadratkilometern ist das Land etwa fünfmal so groß wie Deutschland und drittgrößter Flächenstaat des afrikanischen Kontinents. Aufgrund regionaler Separatistenbewegungen und regelmäßiger …"
+    }
+   },
+   {
+    "id": "f956362d3ef1",
+    "headline": "Ex-Premier Vucevic in Serbien festgenommen",
+    "teaser": "In Serbien hat die Polizei den früheren Regierungschef Vucevic zusammen mit weiteren Verdächtigen in Gewahrsam genommen. Die Ermittlungen drehen sich um Korruptionsvorwürfe.",
+    "paragraphs": [
+     "Den Vorwürfen zufolge geht es um die Zeit, in der Vucevic als Bürgermeister von Novi Sad amtierte. Nähere Details zu den Ermittlungen nannte die Quelle nicht.",
+     "Die Meldung stammt von der Deutschen Welle und wurde am 21.12.2026 um 15:07 Uhr veröffentlicht."
+    ],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T14:07:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/serbiens-ex-regierungschef-vucevic-festgenommen/a-80270646?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Panorama_of_Novi_Sad.jpg/500px-Panorama_of_Novi_Sad.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Novi_Sad.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Ivan Aleksic from Belgrade, Serbia"
+    },
+    "background": {
+     "title": "Novi Sad",
+     "url": "https://de.wikipedia.org/wiki/Novi_Sad",
+     "text": "Novi Sad ( serbisch - kyrillisch Нови Сад [ .mw-parser-output .IPA a{text-decoration:none} ˈnɔ̂viː ˈsâːd ] anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"NoviSad.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ; deutsch Neusatz ; ungarisch Újvidék ; slowakisch Nový Sad ) ist die zweitgrößte Stadt in Serbien , die Hauptstadt der Vojvodina und administratives Zentrum des Okrug (etwa Landkreis) Južna Bačka ."
+    }
+   },
+   {
+    "id": "d8fb84545af9",
+    "headline": "Cambridge-Kanzler soll Amt ruhen lassen",
+    "teaser": "Der Kanzler der Universität Cambridge, Lord Chris Smith, wurde aufgefordert, sich zurückzuziehen. Hintergrund sind Vorwürfe wegen Fehlverhaltens.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T18:41:19.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ClareCollegeAndKingsChapel.jpg/500px-ClareCollegeAndKingsChapel.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:ClareCollegeAndKingsChapel.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Christian Richardt"
+    },
+    "background": {
+     "title": "University of Cambridge",
+     "url": "https://de.wikipedia.org/wiki/University_of_Cambridge",
+     "text": "Die University of Cambridge ( deutsch Universität Cambridge ) im Vereinigten Königreich wurde im Jahr 1209 gegründet. Die Universität ist gesetzlich verfasst als Körperschaft , besteht aus 31 Colleges und hat daher einen föderativen Charakter. Das offizielle Gründungsdatum des ersten Colleges, Peterhouse , war 1284."
+    }
+   },
+   {
+    "id": "7dc4186a7f2b",
+    "headline": "Drohnenangriff auf Auto im Irak: Vier Tote",
+    "teaser": "Im Irak sind laut einer Quelle vier Menschen bei einem mutmaßlichen US-Drohnenangriff auf ein Auto auf der Highway 6 ums Leben gekommen, ein weiterer wurde verletzt.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+     },
+     {
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/r2r2w170d"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "veröffentlicht von der NASA"
+    },
+    "background": {
+     "title": "Irak",
+     "url": "https://de.wikipedia.org/wiki/Irak",
+     "text": "Die Republik Irak (amtlich: arabisch جمهورية العراق , DMG Ǧumhūriyyat al-ʿIrāq , kurdisch كۆماری عێراق .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Komarî Êraq ), kurz (der) Irak (oder international auch Iraq ), ist ein Staat in Vorderasien . Der Irak grenzt an Kuwait , Saudi-Arabien , Jordanien , Syrien , die Türkei , Iran und den Persischen Golf und umfasst den größten Teil des zwischen Euphrat und Tigris gelegenen „Zweistromlandes“ Mesopotamien , in dem die frühesten Hochkulturen …"
+    }
+   },
+   {
+    "id": "12ba1ac8c2c5",
+    "headline": "Rebellen rücken auf Uvira vor",
+    "teaser": "Rebellen der M23-Kampagne haben ihren Vormarsch auf die Stadt Uvira in der Provinz Süd-Kivu im Osten der Demokratischen Republik Kongo wieder aufgenommen. Laut örtlichen Quellen sind sie weniger als 30 Kilometer von der Stadt entfernt.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "9e2cfd0750cc",
+    "headline": "Lebenslang für Ex-Mann nach Betäubung und Vergewaltigung",
+    "teaser": "Ein Mann ist für das Betäuben und Vergewaltigen seiner Ex-Frau zu mindestens 25 Jahren Haft verurteilt worden. Laut BBC News wurden außerdem vier weitere Männer für ihre Beteiligung inhaftiert.",
+    "paragraphs": [
+     "Nach Angaben von BBC News erhielt der Mann eine Mindeststrafe von 25 Jahren, die Richterin sprach von einer lebenslangen Verurteilung. Die Richterin lobte laut Bericht das Opfer ausdrücklich für seinen Mut. Vier weitere Männer wurden ebenfalls verurteilt, weil sie in die Tat verwickelt waren."
+    ],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T18:31:14.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "59123936224d",
+    "headline": "Mountbatten-Windsor vor Gericht: Mann wirkte bedrohlich",
+    "teaser": "Andrew Mountbatten-Windsor hat vor Gericht ausgesagt, ein auf sein Auto zulaufender Mann habe auf ihn wie eine feindliche Bedrohung gewirkt.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T18:17:47.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Stowmarket",
+     "url": "https://de.wikipedia.org/wiki/Stowmarket",
+     "text": "Stowmarket ist eine Kleinstadt in Suffolk , England . Sie liegt an der Landstraße A14 zwischen Bury St Edmunds im Westen und Ipswich im Südosten. Im Jahr 2011 hatte der Ort 19.280 Einwohner."
+    }
+   }
+  ],
+  "welt": [
+   {
+    "id": "2f77d7165b99",
+    "headline": "Drohnenangriff in Nyala: Über 43 Tote, Ärzte ohne Grenzen verurteilt Attacke",
+    "teaser": "Bei einem Drohnenangriff auf einen belebten Markt und einen Fußballplatz im sudanesischen Nyala in Süd-Darfur sind laut Quelle mehr als 43 Menschen getötet worden. Die Hilfsorganisation Ärzte ohne Grenzen verurteilt den Angriff.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
+     },
+     {
+      "name": "MEO",
+      "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "148c952f0bf5",
+    "headline": "Eurojust unterstützt Serbien bei Ermittlungen zu tödlicher Explosion",
+    "teaser": "Ein Team von Eurojust hilft den serbischen Staatsanwälten, nach der tödlichen Explosion in Barič die Ursache zu klären. Dabei sollen mutmaßliche Sabotage und Drohnenangriffe aus anderen Teilen Europas verglichen werden.",
+    "paragraphs": [
+     "Laut BBC News soll geprüft werden, ob es Parallelen zu mutmaßlichen Sabotageakten und Drohnenangriffen in anderen Ländern Europas gibt. Die Europäische Kommission berichtet, dass EU-Kommissionspräsidentin Ursula von der Leyen in der vergangenen Woche nach Barič gereist ist, um die Solidarität der EU mit Serbien zu bekunden. Anlass war eine verheerende Explosion in einer Fabrik."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T13:08:30.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890"
      }
     ],
     "importance": 6,
@@ -164,14 +606,14 @@
     }
    },
    {
-    "id": "7ba92a1afd42",
-    "headline": "Drogen-Drohnen über Punjab: Familien verlieren ihre Kinder",
-    "teaser": "Im indischen Punjab sterben laut BBC junge Menschen an Drogenüberdosen, während Drohnen Heroin über die Grenze aus Pakistan bringen.",
+    "id": "790ab268a774",
+    "headline": "Grönlands Regierungschef spricht über Notfallplan für den Fall einer US-Festnahme",
+    "teaser": "Grönlands Regierungschef Jens-Frederik Nielsen hat laut BBC News erklärt, dass ein Plan für den Fall seiner Festnahme durch die USA erstellt wurde. Hintergrund sei die US-Festnahme des venezolanischen Machthabers, die Sorgen vor einer ähnlichen Aktion ausgelöst habe.",
     "paragraphs": [],
-    "category": "Gesellschaft",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T06:24:40.000Z",
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T16:47:35.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -181,387 +623,24 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Amritsar_Street_Scene.JPG/500px-Amritsar_Street_Scene.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Amritsar_Street_Scene.JPG",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Julian Nyča"
-    },
-    "background": {
-     "title": "Punjab (Indien)",
-     "url": "https://de.wikipedia.org/wiki/Punjab_(Indien)",
-     "text": "Punjab oder Pandschab ( Panjabi ਪੰਜਾਬ \"}}\"> \\u0a2a\\u0a70\\u0a1c\\u0a3e\\u0a2c \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Pa-\\u0a2a\\u0a70\\u0a1c\\u0a3e\\u0a2c.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> ਪੰਜਾਬ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Pañjāb [ .mw-parser-output .IPA a{text-decoration:none} pʌnˈʤɑːb ] ) ist ein indischer Bundesstaat mit einer Fläche von 50.362 km² und knapp 28 Millionen Einwohnern (Volkszählung 2011) im Nordwesten Indiens."
-    }
-   },
-   {
-    "id": "4ca9eb935d2a",
-    "headline": "Burundi weist Rebellen-Vorwürfe zurück",
-    "teaser": "Burundi hat Behauptungen der Rebellen über Drohnenangriffe im Osten der Demokratischen Republik Kongo zurückgewiesen.",
-    "paragraphs": [
-     "Laut BBC News hat der Armeesprecher Gaspard Baratuza den Rebellen vorgeworfen, Burundi zu bedrohen."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T05:29:11.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Irembo.JPG/500px-Irembo.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Irembo.JPG",
-     "license": "CC BY-SA 2.5",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-     "author": "noebse"
-    },
-    "background": {
-     "title": "Burundi",
-     "url": "https://de.wikipedia.org/wiki/Burundi",
-     "text": "Burundi ( deutsch [ .mw-parser-output .IPA a{text-decoration:none} buˈʁʊndi ], französisch [ buʁunˈdi ], rundisch Republika y’Uburundi ) ist ein Binnenstaat in Ostafrika , im Großen Afrikanischen Grabenbruch . Er grenzt im Norden an Ruanda , im Osten an Tansania und im Westen an die Demokratische Republik Kongo und den Tanganjikasee , durch welchen der größte Teil der Grenze zur Demokratischen Republik Kongo führt. Seine Hauptstadt Gitega liegt in der Mitte des Landes. Als eines der flächenmäßig kleinsten Länder Afrikas ist es eines der am dichtesten besiedelten Länder der Welt. Das Bruttoinlandsprodukt (BIP) von schätzungsweise rund 344 US-Dollar pro Kopf (Stand: 2024) ist das …"
-    }
-   },
-   {
-    "id": "b18a170c6d04",
-    "headline": "Obdachlose in England: Weg von der Straße bis Weihnachten?",
-    "teaser": "Die britische Regierung hat Daten aus dem November vorgelegt. Kommunen zeigen sich laut Quelle zuversichtlich, allen Obdachlosen in England bis Weihnachten eine Perspektive von der Straße anbieten zu können.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T08:36:49.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Gulfstream.jpg/960px-Gulfstream.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gulfstream.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "RedAndr"
-    },
-    "background": {
-     "title": "England",
-     "url": "https://de.wikipedia.org/wiki/England",
-     "text": "England ist der größte und am dichtesten besiedelte Landesteil des Vereinigten Königreichs Großbritannien und Nordirland ."
-    }
-   },
-   {
-    "id": "9aba33a9e220",
-    "headline": "China: 60 Menschen nach Schweinefleisch-Skandal festgenommen",
-    "teaser": "In China sind laut BBC News 60 Menschen wegen eines Skandals mit krankem Schweinefleisch festgehalten worden.",
-    "paragraphs": [
-     "Kranke und sterbende Schweine sollen in Harbin günstig an Schlachthöfe verkauft worden sein. Das hat nach Angaben der BBC eine lokale Zeitung herausgefunden.",
-     "Die Quelle nennt nur diese Angaben; weitere Details zu den Festnahmen liegen nicht vor."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T05:06:46.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Harbin_NASA.jpg/500px-Harbin_NASA.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Harbin_NASA.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Harbin",
-     "url": "https://de.wikipedia.org/wiki/Harbin",
-     "text": "Harbin ( chinesisch .mw-parser-output .Hant{font-size:110%} 哈爾濱市 / .mw-parser-output .Hans{font-size:110%} 哈尔滨市 , Pinyin Hā’ěrbīn Shì , W.-G. Ha-erh-pin ; mandschurisch ᡥᠠᠯᠪᡳᠨ ; russisch Харби́н / Charbin russ. Aussprache \"}}\"> russ. Aussprache \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ru-\\u0425\\u0430\\u0440\\u0431\\u0438\\u043d.oga\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> russ. Aussprache ) ist die Hauptstadt der Provinz Heilongjiang ( Amur -Provinz), Mandschurei , Volksrepublik China , am Fluss Songhua Jiang mit 5.242.897 Einwohnern im Stadtgebiet (Zensus 2020). Im Gesamtgebiet lebten im Jahr 2020 zehn Millionen Personen. Von den in ganz China 15 …"
-    }
-   },
-   {
-    "id": "9aabfba24824",
-    "headline": "Zehntausende Hisbollah-Anhänger demonstrieren in Beirut",
-    "teaser": "Im Zentrum von Beirut hat laut BBC News eine Massendemonstration von Anhängern der Hisbollah stattgefunden, die in die schwerste Auseinandersetzung mit dem libanesischen Staat seit fast zwei Jahrzehnten fällt.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T03:20:39.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Yoniw"
-    },
-    "background": {
-     "title": "Beirut",
-     "url": "https://de.wikipedia.org/wiki/Beirut",
-     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
-    }
-   },
-   {
-    "id": "214b7b50ea24",
-    "headline": "240 Ausländer auf Inseln entdeckt – Polizei ermittelt",
-    "teaser": "In Thailand hat die Polizei nach dem Fund von 240 Ausländern auf Inseln Ermittlungen wegen Menschenhandels eingeleitet.",
-    "paragraphs": [
-     "Nach Angaben der Polizei hatten die Ausländer Schleusern Geld bezahlt, um nach Malaysia zu gelangen. Stattdessen seien sie in ein Lager in Thailand gebracht worden."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T04:56:57.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4_-_panoramio.jpg/500px-%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4_-_panoramio.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%E0%B9%82%E0%B8%84%E0%B8%A3%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A5%E0%B8%B9%E0%B8%81%E0%B8%9B%E0%B9%88%E0%B8%B2%E0%B8%8A%E0%B8%B2%E0%B8%A2%E0%B9%80%E0%B8%A5%E0%B8%99%E0%B9%80%E0%B8%89%E0%B8%A5%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4_-_panoramio.jpg",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "easy4444"
-    },
-    "background": {
-     "title": "Thailand",
-     "url": "https://de.wikipedia.org/wiki/Thailand",
-     "text": "Thailand ( thailändisch ประเทศไทย [ .mw-parser-output .IPA a{text-decoration:none} pratʰêːt tʰaj ] ), offiziell Königreich Thailand ( {{#parsoid\\u0000fragment:205}} ราชอาณาจักรไทย \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u0e23\\u0e32\\u0e0a\\u0e2d\\u0e32\\u0e13\\u0e32\\u0e08\\u0e31\\u0e01\\u0e23\\u0e44\\u0e17\\u0e22 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Th-pratheidthai raachaanaajakthai.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> ราชอาณาจักรไทย [ râːt͡ɕʰáʔaːnaːt͡ɕàk tʰaj ] , umgangssprachlich: {{#parsoid\\u0000fragment:208}} เมืองไทย \"}}\"> '\\\"`UNIQ--parsoid-00000001-QINU`\\\"' \\u0e40\\u0e21\\u0e37\\u0e2d\\u0e07\\u0e44\\u0e17\\u0e22 …"
-    }
-   },
-   {
-    "id": "e3c3e9c47457",
-    "headline": "Neuseeland schlägt Australien in der letzten Minute",
-    "teaser": "Neuseeland hat im Test in Adelaide einen Sieg gegen Australien eingefahren, der in der Schlussphase fiel. Es ist der erste Testsieg über Australien seit 15 Jahren.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T08:45:25.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Completed_Adelaide_Oval_2014_-_cropped_and_rotated.jpg/1280px-Completed_Adelaide_Oval_2014_-_cropped_and_rotated.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Completed_Adelaide_Oval_2014_-_cropped_and_rotated.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "This photo must be credited to Michael Coghlan Creative Commons sharealike licen"
-    },
-    "background": {
-     "title": "Adelaide Oval",
-     "url": "https://de.wikipedia.org/wiki/Adelaide_Oval",
-     "text": "Das Adelaide Oval ist ein Stadion im australischen Adelaide . Es wird hauptsächlich für Sportveranstaltungen wie Cricket und Australian Football verwendet."
-    }
-   },
-   {
-    "id": "034ea3e9a76e",
-    "headline": "Wenig Zucker in den ersten Jahren schützt später vor Krebs",
-    "teaser": "Laut Deutsche Welle kann ein geringer Zuckerkonsum in Schwangerschaft und frühester Kindheit das spätere Risiko für Krebs senken. Genannt werden außerdem Adipositas und Diabetes.",
-    "paragraphs": [
-     "Nach Angaben der Deutschen Welle geht es um den Zuckerkonsum während der Schwangerschaft sowie in den ersten Lebensjahren eines Kindes. Wird er gering gehalten, sinkt demnach das Risiko für Übergewicht, Zuckerkrankheit und Krebs, und zwar noch Jahrzehnte später."
-    ],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T07:05:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/zuckerverzicht-in-der-kindheit-senkt-späteres-krebsrisiko/a-80216961?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Sucre_blanc_cassonade_complet_rapadura.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Romain Behar"
-    },
-    "background": {
-     "title": "Zucker",
-     "url": "https://de.wikipedia.org/wiki/Zucker",
-     "text": "Als Zucker wird neben verschiedenen anderen Zuckerarten ein süß schmeckendes, kristallines Lebensmittel bezeichnet, das aus Pflanzen gewonnen wird und hauptsächlich aus Saccharose besteht. Saccharose ist ein Disaccharid, das zu gleichen Teilen aus zwei Einfachzuckern (Monosacchariden) besteht: Glucose und Fructose , die über eine glycosidische Bindung verknüpft sind."
-    }
-   },
-   {
-    "id": "6862da545b7d",
-    "headline": "Wäsche im Haus trocknen: Tipps für den Entfeuchter",
-    "teaser": "Die BBC gibt drei Expertentipps, wie man mit einem Entfeuchter beim Wäschetrocknen in der Wohnung mehr erreicht.",
-    "paragraphs": [
-     "Laut BBC News entsteht in kalten Häusern mehr Kondenswasser. Das kann zu Feuchtigkeitsschäden, Schimmel und Allergenen führen."
-    ],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T08:12:43.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Maytag_dehumidifier1.jpg/960px-Maytag_dehumidifier1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Maytag_dehumidifier1.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Dchristle at English Wikipedia"
-    },
-    "background": {
-     "title": "Luftentfeuchter",
-     "url": "https://de.wikipedia.org/wiki/Luftentfeuchter",
-     "text": "Ein Luftentfeuchter (umgangssprachlich Entfeuchter ) ist ein Gerät, das die absolute Luftfeuchtigkeit in einem Raum (dann auch Raumentfeuchter/Raumtrockner genannt) senkt."
-    }
-   },
-   {
-    "id": "4ce31166b633",
-    "headline": "Ex-Ratsmitglied wartet auf Urteil wegen Vergewaltigungen",
-    "teaser": "Philip Young und fünf weitere Männer werden in Großbritannien über zwei Tage verurteilt, wie die BBC meldet.",
-    "paragraphs": [],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T06:16:59.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "c6ce7b609e48",
-    "headline": "Vermisstes Kleinkind aus Australien ist tot",
-    "teaser": "In Australien hat ein Coroner entschieden, dass ein seit 2014 verschwundenes Kleinkind tot ist.",
-    "paragraphs": [],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T07:25:04.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Australia_relief_map.jpg/960px-Australia_relief_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Australia_relief_map.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Greenland_edcp_relief_location_map.jpg/960px-Greenland_edcp_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Greenland_edcp_relief_location_map.jpg",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Виктор В"
+     "author": "Uwe Dedering"
     },
     "background": {
-     "title": "Australien",
-     "url": "https://de.wikipedia.org/wiki/Australien",
-     "text": "Australien (amtlicher deutscher Name; englisch Commonwealth of Australia , deutsch veraltet Australischer Bund ) ist ein Staat auf der Südhalbkugel der Erde , der das Festland des australischen Kontinents , die ihm südlich vorgelagerte Insel Tasmanien , die subantarktische Macquarieinsel mit ihren Nebeninseln und als Außengebiete die pazifische Norfolkinsel , die Kokosinseln , die Weihnachtsinsel , die Ashmore- und Cartierinseln sowie Heard und die McDonaldinseln im Indischen Ozean umfasst. Seit 1933 erhebt das Land auch Ansprüche auf das Australische Antarktis-Territorium . Mit dem Antarktis-Vertrag wurde die Geltendmachung für unbestimmte Zeit aufgeschoben. Die Nachbarstaaten Australiens …"
+     "title": "Grönland",
+     "url": "https://de.wikipedia.org/wiki/Gr%C3%B6nland",
+     "text": "Grönland ( grönländisch Kalaallit Nunaat [ .mw-parser-output .IPA a{text-decoration:none} kaˈlaːɬːit nuˈnaːt ] , dänisch Grønland [ ˈɡ̊ʁɶnlanʔ ] ) ist ein politisch selbstverwalteter Bestandteil des Königreichs Dänemark . Der überwiegende Teil der Landesfläche besteht aus der größten Insel der Erde, gelegen im Nordatlantik bzw. Arktischen Ozean . Das Gebiet, das geografisch zu Nordamerika und geologisch zu dessen arktischer Teilregion gezählt wird, verfügt über die nördlichste Landfläche der Erde und ist nur spärlich besiedelt."
     }
-   }
-  ],
-  "welt": [
+   },
    {
     "id": "241849cc3891",
     "headline": "Hunderttausende Hisbollah-Anhänger demonstrieren in Beirut",
@@ -594,7 +673,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
@@ -610,61 +689,45 @@
     }
    },
    {
-    "id": "8b84e4c35e4a",
-    "headline": "Autobombe in Safadasht nahe Teheran tötet zwei Menschen",
-    "teaser": "In Safadasht in der Provinz Teheran im Iran sind bei einer Autobombe zwei Menschen getötet worden. Iranische und israelische Medien beschreiben den Anschlag als gezielte Tötung von Forschern, die mit dem iranischen Atomprogramm in Verbindung stehen.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "id": "f862fdd36c9b",
+    "headline": "Sintflutartiger Regen in Ecuador: 19 Tote in Küstenstadt San Vicente",
+    "teaser": "In der ecuadorianischen Küstenstadt San Vicente sind laut BBC News bei einer Sturzflut 19 Menschen ums Leben gekommen, darunter fünf Kinder.",
+    "paragraphs": [
+     "Die Sturzflut hat die Stadt San Vicente überrollt, nachdem heftige Regenfälle Flüsse über die Ufer treten ließen. Die Berichterstattung macht den Starkregen mit dem Wetterphänomen El Niño in Verbindung."
+    ],
+    "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:47:35.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "AFP via L'Orient Today",
-      "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
-     },
-     {
-      "name": "The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 9,
+    "importance": 6,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg/1280px-Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nature_Bridge_and_Parks%2C_Tehran_(27589907407).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Ninara from Helsinki, Finland"
-    },
-    "background": {
-     "title": "Teheran",
-     "url": "https://de.wikipedia.org/wiki/Teheran",
-     "text": "Teheran ( persisch تهران , DMG Tehrān , traditionell auch طهران , DMG Ṭehrān / .mw-parser-output .IPA a{text-decoration:none} teɦˈrɔːn /) ist die Hauptstadt Irans und der gleichnamigen iranischen Provinz . Im administrativen Stadtgebiet leben knapp 8,7 Millionen Menschen (laut Volkszählung von 2016). Die Bevölkerungszahl der Metropolregion wird auf rund 20 Millionen Einwohner geschätzt; die offizielle Statistik von 2011 belegt jedoch nur 15,2 Millionen Menschen. Als Industrie- und Handelsstadt mit Universitäten, Hochschulen, Bibliotheken und Museen ist Teheran ein bedeutendes Wirtschafts-, Wissenschafts- und Kulturzentrum sowie ein wichtiger Verkehrsknotenpunkt des Landes."
-    }
+    "image": null,
+    "background": null
    },
    {
-    "id": "48db84eaaf9d",
-    "headline": "Marcos nominiert Tito Sotto als neuen Vizepräsidenten der Philippinen",
-    "teaser": "Der philippinische Präsident Bongbong Marcos hat den Senatspräsidenten Tito Sotto als Nachfolger für Vizepräsidentin Sara Duterte vorgeschlagen. Duterte war zuvor nach einem Amtsenthebungsverfahren abgesetzt worden.",
+    "id": "c7a654d79255",
+    "headline": "Rebellen setzen Vormarsch auf Uvira im Osten der DR Kongo fort",
+    "teaser": "Rebellen der Front für die Wiedergründung der Nation setzen ihren Vormarsch auf die Stadt Uvira in der Provinz Süd-Kivu im Osten der Demokratischen Republik Kongo fort.",
     "paragraphs": [],
-    "category": "Politik",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T08:56:20.962Z",
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
@@ -674,326 +737,183 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
      },
      {
-      "name": "Rappler",
-      "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/"
-     },
-     {
       "name": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/"
+      "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Carport"
-    },
-    "background": {
-     "title": "Philippinen",
-     "url": "https://de.wikipedia.org/wiki/Philippinen",
-     "text": "Die Philippinen ([ .mw-parser-output .IPA a{text-decoration:none} filɪˈpiːnən ], amtlich Republik der Philippinen , Filipino Republika ng Pilipinas [ ˌpɪlɪˈpinɐs ], englisch Republic of the Philippines , spanisch República de Filipinas ) sind ein Staat und Archipel mit 7641 Inseln im westlichen Pazifischen Ozean und gehören zu Südostasien . Sie bilden den fünftgrößten Inselstaat der Welt nach Fläche. Mit rund 110 Millionen Einwohnern sind die Philippinen der vierzehntgrößte Staat der Welt. Die Bevölkerung besteht aus dutzenden verschiedenen Ethnien und Kulturen."
-    }
+    "image": null,
+    "background": null
    },
    {
-    "id": "18c67c3ad1b9",
-    "headline": "Bangladesch: Mindestens 17 Banken setzen digitale Dienste aus",
-    "teaser": "Nach Cyberangriffen auf drei Banken haben in Bangladesch mindestens 17 Geldhäuser ihre digitalen Bankdienste ausgesetzt. Laut Berichten lag der Schaden bei einer der betroffenen Banken bei 1,3 Millionen Taka.",
-    "paragraphs": [
-     "Laut der Meldung war einer der drei angegriffenen Banken ein Verlust von 1,3 Millionen Taka entstanden. Das Computer-Notfallteam BGD e-Gov CIRT teilte mit, dass bei Angriffen auf das Nationale Datenzentrum und weitere Systeme KI-Agenten eingesetzt worden seien."
-    ],
-    "category": "Konflikte",
+    "id": "fb5c83a88fb3",
+    "headline": "Goldmine in Sudan eingestürzt – über 30 Tote laut Regierungsangaben",
+    "teaser": "In Sudan ist eine Goldmine eingestürzt, nach Angaben von Regierungsbeamten sind dabei mehr als 30 Menschen ums Leben gekommen.",
+    "paragraphs": [],
+    "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-20T12:00:00.000Z",
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
      },
      {
-      "name": "The Financial Express",
-      "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
-     },
-     {
-      "name": "Times of Bangladesh",
-      "url": "https://tob.news/cyberattack-fears-grip-banking-sector-as-major-banks-suspend-digital-services/"
-     },
-     {
-      "name": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536"
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
-    },
-    "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
-    }
-   },
-   {
-    "id": "8d52ee00dc44",
-    "headline": "Ukraine meldet neue Angriffe auf Krim-Brücke – Bahnverkehr gestoppt",
-    "teaser": "Nach Angaben der Ukraine sind auf der Krim-Brücke erneut Angriffe erfolgt, der Bahnverkehr über die Brücke wurde eingestellt.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-21T06:32:34.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "Росавтодор"
-    },
-    "background": {
-     "title": "Krim-Brücke",
-     "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
-     "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
-    }
-   },
-   {
-    "id": "3ae07c365304",
-    "headline": "Drogendrohnen aus Pakistan belasten Familien im indischen Punjab",
-    "teaser": "Im indischen Punjab sterben laut BBC-Berichten junge Menschen an Drogenüberdosen, nachdem Drohnen Heroin über die Grenze aus Pakistan bringen.",
-    "paragraphs": [
-     "Nach Angaben der BBC schmuggeln Drohnen Heroin über die Grenze von Pakistan in den indischen Bundesstaat Punjab. Familien berichten, dass sie ihre Kinder durch Überdosierungen verlieren. Die Lage wird in den Berichten als Ursache für Angst und Abhängigkeit in der Region beschrieben."
-    ],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T06:24:40.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Amritsar_Street_Scene.JPG/500px-Amritsar_Street_Scene.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Amritsar_Street_Scene.JPG",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Julian Nyča"
-    },
-    "background": {
-     "title": "Punjab (Indien)",
-     "url": "https://de.wikipedia.org/wiki/Punjab_(Indien)",
-     "text": "Punjab oder Pandschab ( Panjabi ਪੰਜਾਬ \"}}\"> \\u0a2a\\u0a70\\u0a1c\\u0a3e\\u0a2c \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Pa-\\u0a2a\\u0a70\\u0a1c\\u0a3e\\u0a2c.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> ਪੰਜਾਬ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Pañjāb [ .mw-parser-output .IPA a{text-decoration:none} pʌnˈʤɑːb ] ) ist ein indischer Bundesstaat mit einer Fläche von 50.362 km² und knapp 28 Millionen Einwohnern (Volkszählung 2011) im Nordwesten Indiens."
-    }
-   },
-   {
-    "id": "e8ee2ae7ec85",
-    "headline": "Burundi weist Rebellenvorwürfe zu Drohnenangriffen im Osten der DR Kongo zurück",
-    "teaser": "Die burundische Armee hat Behauptungen von Rebellen über Drohnenangriffe im Osten der Demokratischen Republik Kongo zurückgewiesen.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T05:29:11.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "background": {
-     "title": "Demokratische Republik Kongo",
-     "url": "https://de.wikipedia.org/wiki/Demokratische_Republik_Kongo",
-     "text": "Die Demokratische Republik Kongo ( deutsch [ .mw-parser-output .IPA a{text-decoration:none} ˈkʰɔŋgo ], französisch [ kɔ̃go ], abgekürzt DR Kongo oder DRK , insbesondere im anglophonen und frankophonen Sprachraum auch als Congo-Kinshasa bezeichnet, oder einfach Kongo mit bestimmtem männlichen Artikel der oder sächlich ohne Artikel) ist eine Republik in Zentralafrika . Sie ist nach Fläche der (nach Algerien ) zweitgrößte und nach Bevölkerungszahl der viertgrößte Staat Afrikas und grenzt (von Norden im Uhrzeigersinn) an die Zentralafrikanische Republik , den Südsudan , Uganda , Ruanda , Burundi , Tansania , Sambia , Angola , den Atlantik und die Republik Kongo ."
-    }
-   },
-   {
-    "id": "148c952f0bf5",
-    "headline": "Eurojust-Team soll Serbien bei Ursachenermittlung nach tödlicher Explosion helfen",
-    "teaser": "Ein Team der EU-Justizbehörde Eurojust unterstützt laut BBC News die serbischen Staatsanwälte bei der Frage, was zu einer tödlichen Explosion geführt hat.",
-    "paragraphs": [
-     "Den Angaben zufolge sollen die Ermittler vor Ort dabei mutmaßliche Sabotageakte mit Drohnenangriffen aus anderen Teilen Europas vergleichen. Weitere Details zu Ort, Opfern und dem bisherigen Ermittlungsstand nennt die Quelle nicht."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T05:14:59.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
-    }
-   },
-   {
-    "id": "8c011596a10c",
-    "headline": "China nimmt 60 Menschen wegen Skandal um kranke Schweine fest",
-    "teaser": "In China sind laut BBC News 60 Menschen im Zusammenhang mit einem Skandal um verkaufte kranke Schweine festgenommen worden.",
-    "paragraphs": [
-     "Nach Angaben der BBC hatte eine lokale Zeitung in Harbin herausgefunden, dass kranke und sterbende Schweine günstig an Schlachthöfe verkauft wurden."
-    ],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T05:06:46.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Harbin_NASA.jpg/500px-Harbin_NASA.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Harbin_NASA.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
      "license": "Public domain",
      "licenseUrl": "",
      "author": "unbekannt"
     },
     "background": {
-     "title": "Harbin",
-     "url": "https://de.wikipedia.org/wiki/Harbin",
-     "text": "Harbin ( chinesisch .mw-parser-output .Hant{font-size:110%} 哈爾濱市 / .mw-parser-output .Hans{font-size:110%} 哈尔滨市 , Pinyin Hā’ěrbīn Shì , W.-G. Ha-erh-pin ; mandschurisch ᡥᠠᠯᠪᡳᠨ ; russisch Харби́н / Charbin russ. Aussprache \"}}\"> russ. Aussprache \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ru-\\u0425\\u0430\\u0440\\u0431\\u0438\\u043d.oga\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> russ. Aussprache ) ist die Hauptstadt der Provinz Heilongjiang ( Amur -Provinz), Mandschurei , Volksrepublik China , am Fluss Songhua Jiang mit 5.242.897 Einwohnern im Stadtgebiet (Zensus 2020). Im Gesamtgebiet lebten im Jahr 2020 zehn Millionen Personen. Von den in ganz China 15 …"
+     "title": "Sudan",
+     "url": "https://de.wikipedia.org/wiki/Sudan",
+     "text": "Die Republik Sudan ([ .mw-parser-output .IPA a{text-decoration:none} zu’daːn ], auch [ ’zuːdan ], englisch Republic of the Sudan , arabisch جمهورية السودان , DMG Ǧumhūriyyat as-Sūdān ) ist ein Staat in Nordost- Afrika mit Zugang zum Roten Meer . Er grenzt im Norden an Ägypten , im Osten an Eritrea , im Südosten an Äthiopien , im Süden an den Südsudan , im Südwesten an die Zentralafrikanische Republik , im Westen an den Tschad und im Nordwesten an Libyen . Mit einer Fläche von mehr als 1,8 Millionen Quadratkilometern ist das Land etwa fünfmal so groß wie Deutschland und drittgrößter Flächenstaat des afrikanischen Kontinents. Aufgrund regionaler Separatistenbewegungen und regelmäßiger …"
     }
    },
    {
-    "id": "afd223205883",
-    "headline": "Jordanien vollstreckt Todesurteile gegen neun Häftlinge wegen Terrordelikten",
-    "teaser": "Jordanien hat neun wegen Terrorstraftaten verurteilte Gefangene hingerichtet. Die EU-Kommission äußerte sich am Samstag kritisch zu den Vollstreckungen.",
-    "paragraphs": [
-     "Laut Wikipedia unter Berufung auf die Zeitung Asharq Al-Awsat gehören zu den Hingerichteten der Täter eines Messerangriffs auf die Botschaft Sri Lankas in Amman, bei dem im November ein Sicherheitsbeamter getötet wurde. Außerdem wurden die drei Täter eines Kirchenangriffs in Hamoud im Oktober, bei dem zehn Menschen starben, sowie zwei Beteiligte eines Anschlags von 2016 in Al-Karak mit zehn Toten exekutiert.",
-     "Die Hinrichtungen fanden nach Angaben der Europäischen Kommission am 19. Dezember statt. Diese bezeichnete das Vorgehen Jordaniens als tief bedauerlichen Schritt und verwies auf die Schwere der begangenen Terrorakte."
-    ],
-    "category": "Justiz",
+    "id": "a89c478663bc",
+    "headline": "China kündigt Gegenmaßnahmen gegen US-Gesetze zu KI-Chipexporten an",
+    "teaser": "China will laut BBC News Maßnahmen gegen US-Gesetze ergreifen, die den Export von KI-Chips einschränken sollen.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-20T12:00:00.000Z",
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T15:54:41.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1280px-2788-2888_San_Tomas_Expwy.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Coolcaesar"
+    },
+    "background": {
+     "title": "Nvidia",
+     "url": "https://de.wikipedia.org/wiki/Nvidia",
+     "text": "Die Nvidia Corporation (Eigen ­ schreibweise: NVIDIA, Aussprache: .mw-parser-output .IPA a{text-decoration:none} /ɛnˈvɪdiə/ , von lateinisch invidia „Neid“) ist ein US-amerikanisches Technologieunternehmen und einer der größten Entwickler von Grafik ­ prozessoren und Chipsätzen für Personal Computer , Server und Spielkonsolen . Der Hauptsitz liegt im kalifornischen Santa Clara . Das Unternehmen hielt auf dem Markt der diskreten Desktop- Grafikkarten im zweiten Quartal des Jahres 2022 einen Anteil von über 80 %. Die Nvidia Corporation besitzt keine eigenen Fertigungsstätten und arbeitet somit nach dem Fabless -Prinzip."
+    }
+   },
+   {
+    "id": "d9ab3090a575",
+    "headline": "Vier Tote nach mutmaßlichem US-Drohnenangriff auf Auto in Irak",
+    "teaser": "Im Irak sind laut einer Meldung vier Menschen getötet worden, darunter zwei Iraner, nachdem ein Auto auf dem Highway 6 mutmaßlich von einer US-Drohne getroffen wurde. Ein weiterer Mensch wurde verletzt.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
      },
      {
-      "name": "Asharq Al-Awsat",
-      "url": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"
-     },
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889"
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/r2r2w170d"
      }
     ],
     "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Wadi_Rum_BW_16.JPG/500px-Wadi_Rum_BW_16.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Wadi_Rum_BW_16.JPG",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Berthold Werner"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "veröffentlicht von der NASA"
     },
     "background": {
-     "title": "Jordanien",
-     "url": "https://de.wikipedia.org/wiki/Jordanien",
-     "text": "Jordanien ( arabisch الأردن , DMG al-Urdunn ), amtlich Haschemitisches Königreich Jordanien ( arabisch المملكة الأردنية الهاشمية , DMG al-Mamlaka al-Urdunniyya al-Hāšimiyya ), ist ein Staat in Vorderasien . Es grenzt an Israel , Palästina (wobei die Grenze unter israelischer Kontrolle steht), Syrien , Irak , Saudi-Arabien und an das Rote Meer am Golf von Akaba (an dem es eine Seegrenze zu Ägypten hat). Jordanien zählt zu den Maschrek -Staaten. Der Großteil der mehr als 11,5 Millionen Einwohner sind sunnitische Araber . Die Hauptstadt und zugleich größte Stadt ist Amman ."
+     "title": "Irak",
+     "url": "https://de.wikipedia.org/wiki/Irak",
+     "text": "Die Republik Irak (amtlich: arabisch جمهورية العراق , DMG Ǧumhūriyyat al-ʿIrāq , kurdisch كۆماری عێراق .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Komarî Êraq ), kurz (der) Irak (oder international auch Iraq ), ist ein Staat in Vorderasien . Der Irak grenzt an Kuwait , Saudi-Arabien , Jordanien , Syrien , die Türkei , Iran und den Persischen Golf und umfasst den größten Teil des zwischen Euphrat und Tigris gelegenen „Zweistromlandes“ Mesopotamien , in dem die frühesten Hochkulturen …"
+    }
+   },
+   {
+    "id": "07c7ed7dc070",
+    "headline": "Wintersturm im Nordwesten der USA: Tausende ohne Strom",
+    "teaser": "Im Nordwesten der USA sind laut BBC News Tausende Haushalte ohne Strom. Ein Wintersturm könnte zudem die Weihnachtsreisen vieler Menschen im Land erschweren.",
+    "paragraphs": [
+     "Laut BBC News kommen in dieser Woche weiterer Regen, Schnee und starke Winde auf die USA zu, während Millionen Menschen über Weihnachten unterwegs sind. Nach Angaben des BBC-Wetterexperten Tomasz Schafernaker ist mit Behinderungen im Reiseverkehr vor den Feiertagen zu rechnen."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T17:47:35.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "original image by NASA; crop by Ryan Kaldari"
+    },
+    "background": {
+     "title": "Vereinigte Staaten",
+     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
+     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
     }
    }
   ],
   "bgl": [
    {
-    "id": "896e559f5468",
-    "headline": "Glättewarnung für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau",
-    "teaser": "Der Deutsche Wetterdienst warnt im Berchtesgadener Land vor Glätte, betroffen sind Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau bis 10 Uhr am Vormittag.",
+    "id": "56d9200b9a03",
+    "headline": "Frostwarnung und Glättegefahr im Berchtesgadener Land",
+    "teaser": "Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing vor mäßigem Frost bis -6 °C sowie vor Glätte. Die Warnungen gelten von Dienstagabend, 22:00 Uhr, bis Mittwochvormittag, 10:00 Uhr.",
     "paragraphs": [
-     "Die Warnung gilt laut Deutschem Wetterdienst von Mitternacht bis 10 Uhr. Es besteht Rutschgefahr, weshalb Autofahrer ihr Verhalten im Straßenverkehr anpassen sollen.",
-     "Bereits seit Sonntagabend um 20 Uhr gilt außerdem eine Frostwarnung für dieselben Orte. Laut Wetterdienst tritt leichter Frost bis minus zwei Grad auf, wodurch Frostschäden möglich sind. Empfohlen werden gegebenenfalls Frostschutzmaßnahmen."
+     "Laut Deutschem Wetterdienst muss mit möglichen Frostschäden gerechnet werden. Empfohlen wird, gegebenenfalls Frostschutzmaßnahmen zu ergreifen.",
+     "Zugleich besteht nach Angaben des Wetterdienstes Glättegefahr mit erhöhter Rutschgefahr. Autofahrer und Fußgänger sollten ihr Verhalten im Straßenverkehr entsprechend anpassen."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-20T23:11:12.646Z",
-    "time": "2026-12-20T23:00:00.000Z",
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T21:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -1022,16 +942,16 @@
     }
    },
    {
-    "id": "847e7dbea268",
-    "headline": "Hohlweg am Jenner wegen Lawinengefahr gesperrt",
-    "teaser": "Die Gemeinde Schönau am Königssee hat den Hohlweg am Jenner zwischen Krautkaser Bergstation und Mitterkaseralm wegen akuter Lawinengefahr gesperrt. Die Sperrung gilt bis auf Weiteres.",
+    "id": "0a6e88bdaf69",
+    "headline": "Hohlweg am Jenner nach Lawinensperrung wieder freigegeben",
+    "teaser": "Die Gemeinde Schönau am Königssee hat die Sperrung des Hohlwegs im Jennergebiet aufgehoben, weil sich die Lawinensituation entspannt hat. Die Allgemeinverfügung endete am Montag, 21. Dezember, um die Mittagszeit.",
     "paragraphs": [
-     "Nach Angaben des Landratsamts Berchtesgadener Land ist das Betreten und Befahren des Wegabschnitts seit Freitag, 18. Dezember, 12 Uhr, untersagt. Die Maßnahme wurde per Allgemeinverfügung angeordnet und soll die Menschen vor möglichen Lawinenabgängen schützen.",
-     "Passanten und Gäste sollen den Bereich großräumig umgehen, den Absperrungen und Hinweisen vor Ort folgen und Einsatzkräfte nicht behindern oder gefährden."
+     "Der Abschnitt zwischen der Krautkaser-Bergstation und der Mitterkaseralm war seit Freitag, 18. Dezember, um 12 Uhr wegen akuter Lawinengefahr gesperrt. Betreten und Befahren waren untersagt, die Anordnung diente dem Schutz von Leib und Leben.",
+     "Nach Angaben des Landratsamts Berchtesgadener Land besteht laut der Gemeinde Schönau am Königssee keine konkrete Gefahr mehr. Der Weg ist somit wieder frei; die Gemeinde hatte zuvor darum gebeten, bei Sperrungen Absperrungen und Hinweisen zu folgen."
     ],
     "category": "Verkehr",
     "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
+    "aiAt": "2026-12-21T18:45:34.028Z",
     "time": "2026-12-21T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -1048,16 +968,16 @@
     "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Panorama_sch%C3%B6nau_am_k%C3%B6nigssee.jpg/1280px-Panorama_sch%C3%B6nau_am_k%C3%B6nigssee.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Panorama_sch%C3%B6nau_am_k%C3%B6nigssee.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Geolina163"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Jenner_von_K%C3%B6nigssee.jpg/1280px-Jenner_von_K%C3%B6nigssee.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Jenner_von_K%C3%B6nigssee.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Jörg Braukmann"
     },
     "background": {
-     "title": "Schönau am Königssee",
-     "url": "https://de.wikipedia.org/wiki/Sch%C3%B6nau_am_K%C3%B6nigssee",
-     "text": "Schönau am Königssee (amtlich Schönau a.Königssee , bis 1978 Schönau ) ist eine Gemeinde im oberbayerischen Landkreis Berchtesgadener Land . Der Sitz der Gemeindeverwaltung ist im Gemeindeteil Unterschönau . Zum Gemeindegebiet gehört der fjordartig eingebettete, bis zu 190 m tiefe Königssee mit der Kirche St. Bartholomä ."
+     "title": "Jenner (Berg)",
+     "url": "https://de.wikipedia.org/wiki/Jenner_(Berg)",
+     "text": "Der Jenner ist ein 1874 m ü. NHN hoher Berg, der zum Göllstock in den Berchtesgadener Alpen gehört. Er ist einer der wenigen Berge in der Region, der mit einer Seilbahn erschlossen wurde und mit ihr über alle Jahreszeiten hinweg besucht wird. Wiewohl Ende der Skisaison 2024 der Betrieb der alpinen Skipisten auf dem Jenner endgültig eingestellt wurde, stiegen die Besucherzahlen in der Wintersaison 2025 dank alternativer Angebote sogar wieder etwas an."
     }
    },
    {
@@ -1398,8 +1318,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 25,
-   "ms": 274,
+   "count": 33,
+   "ms": 267,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1407,8 +1327,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 12,
-   "ms": 199,
+   "count": 18,
+   "ms": 254,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1417,7 +1337,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 17862,
+   "ms": 20937,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1425,8 +1345,8 @@
    "name": "Europäische Kommission",
    "tab": "welt",
    "ok": true,
-   "count": 9,
-   "ms": 1045,
+   "count": 8,
+   "ms": 627,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1434,8 +1354,8 @@
    "name": "Bayerische Staatsregierung",
    "tab": "welt",
    "ok": true,
-   "count": 7,
-   "ms": 3017,
+   "count": 8,
+   "ms": 2050,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1444,7 +1364,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 20175,
+   "ms": 19888,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1453,7 +1373,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 11072,
+   "ms": 10205,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1462,7 +1382,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 2,
-   "ms": 2712,
+   "ms": 2313,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1471,7 +1391,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2936,
+   "ms": 2601,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1480,7 +1400,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2970,
+   "ms": 2352,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1488,8 +1408,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 36,
-   "ms": 1479,
+   "count": 37,
+   "ms": 1285,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1498,7 +1418,7 @@
    "tab": "top",
    "ok": true,
    "count": 17,
-   "ms": 2340,
+   "ms": 2118,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1507,7 +1427,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2162,
+   "ms": 1721,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1550,9 +1470,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 557,
-  "input": 1112271,
-  "output": 309534,
-  "usd": 0.266
+  "calls": 587,
+  "input": 1171712,
+  "output": 325918,
+  "usd": 0.28
  }
 }

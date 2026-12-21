@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T23:11:12.646Z",
+ "generated": "2026-12-21T02:10:13.843Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,58 +8,41 @@
  "tabs": {
   "top": [
    {
-    "id": "9aabfba24824",
-    "headline": "Hisbollah-Anhänger fluten Beirut – Streit mit Regierung",
-    "teaser": "In Beirut sind am Sonntag Anhänger der Hisbollah auf die Straße gegangen, bei einer Demonstration gegen die Regierung. Die Zahl der Teilnehmer wird in den Quellen unterschiedlich angegeben.",
+    "id": "198400312dbf",
+    "headline": "Anonyme Kritik am König soll aufhören",
+    "teaser": "Downing Street verlangt, dass anonyme Angriffe aus der Regierung gegen den König enden. Auslöser ist ein Streit um einen Plan zum Oberhaus.",
     "paragraphs": [
-     "Laut BBC News beteiligten sich Zehntausende an der Kundgebung im Zentrum der libanesischen Hauptstadt, die Anhänger der bewaffneten Gruppe richtete sich gegen die Regierung. Nach Angaben der Nachrichtenagentur AFP, die sich auf eine nicht namentlich genannte Sicherheitsquelle beruft, nahmen mehr als 150.000 Menschen teil. NPR spricht dagegen nur von Tausenden Teilnehmern, die die bislang größten Proteste seit Wochen gewesen seien.",
-     "Der Protest findet inmitten einer Machtauseinandersetzung zwischen beiden Seiten statt, die laut BBC die schwerste Konfrontation mit dem libanesischen Staat seit fast zwei Jahrzehnten ist. Kurz nach der von der Hisbollah organisierten Kundgebung soll es laut Wikipedia-Eintrag zu einer Schießerei gekommen sein, bei der eine Person getötet und 23 weitere verletzt wurden; ein Verdächtiger sei von den libanesischen Streitkräften festgenommen worden."
+     "Die Konservativen hatten eine Untersuchung gefordert, nachdem eine nicht namentlich genannte Regierungsquelle den Monarchen kritisiert hatte. Nach Angaben von No 10 müssen solche Briefings gegen den König aufhören."
     ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-20T23:11:12.646Z",
-    "time": "2026-12-20T17:57:08.000Z",
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-21T01:55:08.000Z",
     "dateOnly": false,
-    "sourceCount": 4,
-    "singleSource": false,
-    "contradiction": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+      "url": "https://www.bbc.co.uk/news/articles/c699904zmj8vo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Yoniw"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Downing-street-sign-871279439999FNo8.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Downing-street-sign-871279439999FNo8.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Vera Kratochvil"
     },
     "background": {
-     "title": "Beirut",
-     "url": "https://de.wikipedia.org/wiki/Beirut",
-     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+     "title": "Downing Street",
+     "url": "https://de.wikipedia.org/wiki/Downing_Street",
+     "text": "Die Downing Street [ .mw-parser-output .IPA a{text-decoration:none} ˈdaʊnɪŋstɹiːt ] ist eine Straße im Zentrum Londons , in der sich seit mehr als zweihundert Jahren die offiziellen Amts- und Wohnsitze von zwei der wichtigsten britischen Regierungsmitglieder befinden – des Premierministers des Vereinigten Königreichs und des Schatzkanzlers . Die berühmteste Hausnummer in der Downing Street ist die Nr. 10 . Hier befindet sich der offizielle Amts- und Wohnsitz des ersten Lords des Schatzamtes und somit auch des Premierministers, da beide Ämter von ein und derselben Person bekleidet werden. Infolgedessen wird „Downing Street“ oder „Number 10“ oft als Abkürzung für den Premierminister oder …"
     }
    },
    {
@@ -83,7 +66,7 @@
       "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Haiti_relief_location_map.jpg/960px-Haiti_relief_location_map.jpg",
@@ -119,7 +102,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
@@ -132,6 +115,42 @@
      "title": "Krim-Brücke",
      "url": "https://de.wikipedia.org/wiki/Krim-Br%C3%BCcke",
      "text": "Die Krim-Brücke , auch Kertsch-Brücke genannt, ( russisch Крымский мост .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Krymski most ; ukrainisch Міст через Керченську протоку Mist tscheres Kertschensku protoku , inoffiziell ukrainisch Кримський міст Krymskyj mist ; Projektname: Brücke über die Straße von Kertsch ) ist eine Straßen- und Eisenbahnverbindung von der Halbinsel Krim in der Ukraine über die Straße von Kertsch zur Halbinsel Taman in der russischen Region Krasnodar . Die …"
+    }
+   },
+   {
+    "id": "7ba92a1afd42",
+    "headline": "Drogen-Drohnen setzen Punjab unter Druck",
+    "teaser": "Im indischen Punjab fliegen Drohnen laut BBC Heroin über die Grenze aus Pakistan. Familien verlieren nach Angaben der Quelle ihre Kinder durch Drogenüberdosen.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-21T00:12:22.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Amritsar_Street_Scene.JPG/500px-Amritsar_Street_Scene.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Amritsar_Street_Scene.JPG",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Julian Nyča"
+    },
+    "background": {
+     "title": "Punjab (Indien)",
+     "url": "https://de.wikipedia.org/wiki/Punjab_(Indien)",
+     "text": "Punjab oder Pandschab ( Panjabi ਪੰਜਾਬ \"}}\"> \\u0a2a\\u0a70\\u0a1c\\u0a3e\\u0a2c \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Pa-\\u0a2a\\u0a70\\u0a1c\\u0a3e\\u0a2c.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> ਪੰਜਾਬ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Pañjāb [ .mw-parser-output .IPA a{text-decoration:none} pʌnˈʤɑːb ] ) ist ein indischer Bundesstaat mit einer Fläche von 50.362 km² und knapp 28 Millionen Einwohnern (Volkszählung 2011) im Nordwesten Indiens."
     }
    },
    {
@@ -173,6 +192,183 @@
     }
    },
    {
+    "id": "9aabfba24824",
+    "headline": "Zehntausende Hisbollah-Anhänger in Beirut auf der Straße",
+    "teaser": "In der libanesischen Hauptstadt Beirut haben Zehntausende Anhänger der Hisbollah demonstriert. Die Kundgebung fällt in die schwerste Auseinandersetzung der Miliz mit dem libanesischen Staat seit fast zwei Jahrzehnten.",
+    "paragraphs": [
+     "Nach Angaben einer nicht namentlich genannten Sicherheitsquelle, die von der Nachrichtenagentur AFP zitiert wird, nahmen mehr als 150.000 Menschen an dem Protest teil. Die BBC spricht in ihrer Berichterstattung dagegen allgemein von Zehntausenden. Hintergrund ist ein Patt zwischen der bewaffneten Gruppe und der Regierung im Libanon."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-20T17:57:08.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "author": "Yoniw"
+    },
+    "background": {
+     "title": "Beirut",
+     "url": "https://de.wikipedia.org/wiki/Beirut",
+     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "d97913bbdce6",
+    "headline": "Weihnachtsgeschenke loswerden: So klappt der Verkauf",
+    "teaser": "Laut BBC News geben Experten Tipps, wie man unerwünschte Weihnachtsgeschenke mit Gewinn wieder verkaufen kann.",
+    "paragraphs": [
+     "Dabei sollen Verkäufer unter anderem darauf achten, die Etiketten unbeschädigt zu lassen. Auch Betrügern im Internet sollte man laut den Experten aus dem Weg gehen."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-21T00:43:14.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "cff612a1a6c8",
+    "headline": "Luftentfeuchter richtig nutzen: Drei Expertentipps",
+    "teaser": "Ein Bericht der BBC nennt drei Expertentipps, wie man Luftentfeuchter besser einsetzt.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-21T00:41:33.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Maytag_dehumidifier1.jpg/960px-Maytag_dehumidifier1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Maytag_dehumidifier1.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Dchristle at English Wikipedia"
+    },
+    "background": {
+     "title": "Luftentfeuchter",
+     "url": "https://de.wikipedia.org/wiki/Luftentfeuchter",
+     "text": "Ein Luftentfeuchter (umgangssprachlich Entfeuchter ) ist ein Gerät, das die absolute Luftfeuchtigkeit in einem Raum (dann auch Raumentfeuchter/Raumtrockner genannt) senkt."
+    }
+   },
+   {
+    "id": "4492dab59d6f",
+    "headline": "Weihnachtspause: Wie viel Schaden richtet das Schlemmen an?",
+    "teaser": "Ernährungsberater und Personal Trainer erklären laut BBC News, was einige Wochen des Überessens über Feiertage für Ernährung und Fitness bedeuten.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-21T00:36:12.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr1ew4y994ylo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Fra_Bartolomeo_-_Holy_Family_-_BStGS_WAF_191.jpg/1280px-Fra_Bartolomeo_-_Holy_Family_-_BStGS_WAF_191.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fra_Bartolomeo_-_Holy_Family_-_BStGS_WAF_191.jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "background": {
+     "title": "Weihnachten",
+     "url": "https://de.wikipedia.org/wiki/Weihnachten",
+     "text": "Weihnachten , auch Weihnacht , Christfest oder Heiliger Christ genannt, ist im Christentum das Fest der Geburt Jesu Christi . Festtag ist der 25. Dezember, der Christtag , auch Hochfest der Geburt des Herrn (lateinisch Sollemnitas Nativitatis Domini oder In Nativitate Domini ), dessen Feierlichkeiten am Vorabend, dem Heiligen Abend (auch Heiligabend, Heilige Nacht, Christnacht, Weihnachtsabend), beginnen. Der 25. Dezember ist in vielen Staaten ein gesetzlicher Feiertag . In Deutschland , Österreich , den Niederlanden , Teilen der Schweiz und vielen anderen europäischen Ländern kommt im Kirchenjahr als zweiter Weihnachtsfeiertag der 26. Dezember hinzu, der auch als Stephanstag begangen wird. …"
+    }
+   },
+   {
+    "id": "c417dfdee86e",
+    "headline": "Wetter-Urgestein Schafernaker verabschiedet sich von der BBC",
+    "teaser": "Der BBC-Meteorologe Tomasz Schafernaker hat seine letzte Wettervorhersage im Programm News at Ten präsentiert. Nach eigenen Angaben der Quelle arbeitete er 25 Jahre für den britischen Sender.",
+    "paragraphs": [
+     "Die Verabschiedung fand am Sonntagabend statt, wie die BBC News berichtet. Laut Bericht war es seine letzte Wettervorhersage für den Sender.",
+     "Schafernaker war nach Angaben der Quelle 25 Jahre für die BBC tätig. Ein Video dokumentiert den Abschied."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-20T23:52:22.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/BBCBroadcastingHouse.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:BBCBroadcastingHouse.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Zizzu02"
+    },
+    "background": {
+     "title": "British Broadcasting Corporation",
+     "url": "https://de.wikipedia.org/wiki/British_Broadcasting_Corporation",
+     "text": "Die British Broadcasting Corporation , kurz BBC [ .mw-parser-output .IPA a{text-decoration:none} biːbiːˈsiː ], ist eine öffentlich-rechtliche Rundfunkanstalt des Vereinigten Königreichs , die mehrere Hörfunk - und Fernsehprogramme sowie einen Internet-Nachrichtendienst betreibt. Sie hat ihren Sitz im Broadcasting House in Westminster , London, und ist die älteste nationale Rundfunkanstalt der Welt."
+    }
+   },
+   {
     "id": "abe1463ffc4f",
     "headline": "Ipswich feuert Trainer O'Neil nach sechs Monaten",
     "teaser": "Der Fußballklub Ipswich Town hat Trainer Gary O'Neil entlassen. Der Verein steht in der Premier League auf dem vorletzten Platz.",
@@ -193,7 +389,7 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 2,
+    "importance": 1,
     "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ipswich_from_the_air_-_geograph.org.uk_-_2689868.jpg",
@@ -206,273 +402,6 @@
      "title": "Ipswich",
      "url": "https://de.wikipedia.org/wiki/Ipswich",
      "text": "Ipswich .mw-parser-output .IPA a{text-decoration:none} [ ˈɪpswɪt͡ʃ ] ist eine Großstadt mit ca. 150.000 Einwohnern in der Grafschaft Suffolk in East Anglia , England ."
-    }
-   },
-   {
-    "id": "4b0960d8622f",
-    "headline": "Zwei Tote bei Autobombe nahe Teheran",
-    "teaser": "In Safadasht in der Provinz Teheran sind bei einer Autobombe zwei Menschen getötet worden. Iranische und israelische Medien sprechen von einem gezielten Anschlag auf Forscher aus dem iranischen Atomprogramm.",
-    "paragraphs": [
-     "Der Vorfall wird in der Quelle im Zusammenhang mit dem Iran-Krieg 2026 geführt. Als Grundlage nennt die Wikipedia-Übersicht aktueller Ereignisse Berichte der Agentur AFP, verbreitet über L'Orient Today, sowie der Jerusalem Post. Weitere Angaben zu den Getöteten oder zu möglichen Tätern enthält die vorliegende Quelle nicht."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "AFP via L'Orient Today",
-      "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
-     },
-     {
-      "name": "The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "198400312dbf",
-    "headline": "Downing Street fordert Ende der Kritik am König",
-    "teaser": "Laut BBC News hat Downing Street verlangt, dass Hintergrundgespräche gegen König Charles über einen Plan zum Oberhaus aufhören müssen.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-20T19:08:49.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg/1280px-Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_from_gardens%2C_London%2C_UK_-_Diliff.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Diliff"
-    },
-    "background": {
-     "title": "Buckingham Palace",
-     "url": "https://de.wikipedia.org/wiki/Buckingham_Palace",
-     "text": "Der Buckingham-Palast ( englisch Buckingham Palace ) ist die offizielle Residenz des britischen Monarchen in London . Das Gebäude im Stadtbezirk City of Westminster wird auch für Staatsanlässe genutzt. So werden dort ausländische Staatsoberhäupter bei ihrem Besuch in Großbritannien empfangen. Daneben ist er ein wichtiger Anziehungspunkt für Touristen. Im Jahr 1703 wurde der Palast als großes Stadthaus für John Sheffield, 1. Duke of Buckingham and Normanby , gebaut (Buckingham House). König Georg III. erwarb das Haus 1761 als private Residenz. Während der nächsten 75 Jahre wurde der Palast nach und nach erweitert, hauptsächlich unter Georg IV. ab 1826 durch die Architekten John Nash und …"
-    }
-   },
-   {
-    "id": "c303f5d28cc1",
-    "headline": "Netanjahu will Regierung stürzen – Proteste eskalieren",
-    "teaser": "In Israel sind Proteste gegen die neue Regierung eskaliert. Laut Deutscher Welle fordert Ex-Premier Netanjahu den Sturz des Kabinetts, während Regierungschef Eisenkot erklärt, die Regierung werde nicht nachgeben.",
-    "paragraphs": [
-     "Tausende Menschen zogen in Tel Aviv auf die Straße, nachdem der frühere Regierungschef Benjamin Netanjahu zu Protesten aufgerufen hatte. Laut BBC wurden die Demonstrationen anschließend gewalttätig. Eisenkot rief die Opposition nach Angaben der Deutschen Welle dazu auf, die Lage zu beruhigen."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T11:26:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Tel Aviv-Jaffa",
-     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
-     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
-    }
-   },
-   {
-    "id": "b3c156d8f0c4",
-    "headline": "Greaves schreibt Geschichte: Comeback bringt sie in Runde drei",
-    "teaser": "Beau Greaves hat bei der PDC-Weltmeisterschaft mit einem starken Comeback die dritte Runde erreicht. Damit ist sie laut BBC News erst die zweite Frau überhaupt, der das gelingt.",
-    "paragraphs": [
-     "Laut BBC News gelang Greaves ein beeindruckendes Comeback. Die Quelle nennt sie die zweite Frau, die bei der PDC-Weltmeisterschaft die dritte Runde erreicht hat.",
-     "Titelverteidiger Luke Littler setzt nach Angaben der BBC seine Jagd auf einen dritten Titel in Folge fort und ist ebenfalls auf Kurs."
-    ],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-20T23:11:12.646Z",
-    "time": "2026-12-20T21:33:46.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dartscheibe_f%C3%BCr_Steeldarts.jpg/1280px-Dartscheibe_f%C3%BCr_Steeldarts.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dartscheibe_f%C3%BCr_Steeldarts.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Oldtreesman22"
-    },
-    "background": {
-     "title": "Darts",
-     "url": "https://de.wikipedia.org/wiki/Darts",
-     "text": "Darts , auch Dart ( süddeutsch Spicken/Spicker/Spickern ), ist ein Wurf- und Präzisionssport sowie ein Geschicklichkeitsspiel , bei dem mit Pfeilen (den Darts ) auf eine runde Dartscheibe geworfen wird."
-    }
-   },
-   {
-    "id": "822b86a13c92",
-    "headline": "Arsenal will Flügelspieler Nusa holen",
-    "teaser": "Der FC Arsenal hat den norwegischen Flügelspieler Antonio Nusa für den Transfermarkt im Januar auf der Wunschliste. Das berichtet die BBC.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-20T23:11:12.646Z",
-    "time": "2026-12-20T21:30:14.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Arsenal_1888_squad_photo.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Arsenal_1888_squad_photo.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Unknown authorUnknown author"
-    },
-    "background": {
-     "title": "FC Arsenal",
-     "url": "https://de.wikipedia.org/wiki/FC_Arsenal",
-     "text": "Der Arsenal Football Club – auch bekannt als FC Arsenal , Arsenal FC , (The) Arsenal , (The) Gunners (deutsche Übersetzung: „Schützen“ oder „Kanoniere“) oder im deutschsprachigen Raum auch Arsenal London genannt – ist ein 1886 gegründeter Fußballverein aus dem Stadtteil Holloway des Nordlondoner Bezirks Islington . Der Verein spielt in der Premier League und zählt mit 14 englischen Meisterschaften und 14 FA-Pokalsiegen zu den erfolgreichsten englischen Fußballvereinen ."
-    }
-   },
-   {
-    "id": "f85c4649d5ae",
-    "headline": "Bangladesch: Neun Banken stoppen Online-Dienste",
-    "teaser": "In Bangladesch haben neun Geschäftsbanken ihre digitalen Bankdienste ausgesetzt. Auslöser ist die Sorge vor Cyberangriffen, nachdem drei Banken angegriffen worden sein sollen.",
-    "paragraphs": [
-     "Laut einer Meldung, die sich auf die Financial Express und die Times of Bangladesh stützt, verlor eine der drei betroffenen Banken 1,3 Millionen Taka. Nach Angaben der Cyber-Sicherheitsstelle BGD e-Gov CIRT wurden bei den Angriffen auch KI-Agenten eingesetzt, unter anderem gegen das Nationale Datenzentrum und weitere Systeme."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-20T23:11:12.646Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "The Financial Express",
-      "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
-     },
-     {
-      "name": "Times of Bangladesh",
-      "url": "https://tob.news/cyberattack-fears-grip-banking-sector-as-major-banks-suspend-digital-services/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
-    },
-    "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
-    }
-   },
-   {
-    "id": "7dff3ab48eda",
-    "headline": "Man United ganz unten: Pochettino glaubt an Rettung",
-    "teaser": "Manchester United steht zu Weihnachten erstmals seit 1936 auf dem letzten Platz der Premier League. Trainer Mauricio Pochettino und Kapitän Bruno Fernandes sind dennoch überzeugt, dass der Klub nicht absteigen wird.",
-    "paragraphs": [
-     "Laut BBC News wird der Klub am ersten Weihnachtstag das Tabellenende der höchsten englischen Liga belegen, so früh in einer Saison wie seit 1936 nicht mehr. Pochettino hält die aktuelle Lage nach Angaben des Senders für einen vorübergehenden Tiefpunkt. Auch Fernandes zeigt sich laut BBC News überzeugt, dass der Verein am Ende der Saison nicht in die zweite Liga muss."
-    ],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-20T23:11:12.646Z",
-    "time": "2026-12-20T21:04:39.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Man.utd_1911-12.jpg/500px-Man.utd_1911-12.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Man.utd_1911-12.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Not indicated"
-    },
-    "background": {
-     "title": "Manchester United",
-     "url": "https://de.wikipedia.org/wiki/Manchester_United",
-     "text": "Manchester United , (offiziell Manchester United Football Club ) – auch bekannt als United , Man United (oft als Man Utd abgekürzt), Red Devils oder MUFC , ist ein professioneller Fußballverein mit Sitz in Old Trafford , Greater Manchester , England . Der Verein spielt in der Premier League und ist mit 20 Meistertiteln zusammen mit dem FC Liverpool englischer Rekordmeister . Der Verein wurde 1878 als Newton Heath LYR Football Club gegründet und 1902 in Manchester United umbenannt. Nachdem der Verein eine Zeit lang in Clayton , Manchester, gespielt hatte, zog er 1910 in sein heutiges Stadion, Old Trafford , um."
     }
    },
    {
@@ -512,17 +441,17 @@
     }
    },
    {
-    "id": "ef2ec0fa86f8",
-    "headline": "Fünf Tote bei israelischem Beschuss im Gazastreifen",
-    "teaser": "Im Gazastreifen sind laut einer Quelle fünf Palästinenser durch israelischen Beschuss getötet worden. Die Angriffe gelten dort als Verstoß gegen das im Oktober 2025 vereinbarte Waffenstillstandsabkommen.",
+    "id": "ca1e44512dbd",
+    "headline": "Doppel-Blockbuster spült Rekordsumme in US-Kinos",
+    "teaser": "Die Filme Avengers: Doomsday und Dune: Part Three haben an einem Wochenende in den USA und Kanada 465 Millionen Dollar an den Kinokassen eingespielt, laut BBC News ein Rekord.",
     "paragraphs": [
-     "Nach Angaben des Wikipedia-Eintrags zu aktuellen Ereignissen, der sich auf Al Jazeera beruft, kamen bei israelischem Beschuss mehrere Gebiete im Gazastreifen fünf Palästinenser ums Leben. Die Quelle beschreibt die Angriffe als fortgesetzten Bruch des Waffenstillstandsabkommens vom Oktober 2025. Weitere Details zu Hergang und Opfern nennt die Quelle nicht."
+     "Laut BBC News bescherten die beiden Filme gemeinsam den Kinos in den USA und Kanada ein außergewöhnlich starkes Wochenende. Der Disney-Film Avengers: Doomsday erhielt dabei schlechte Kritiken, was den Erfolg an den Kassen nicht verhinderte."
     ],
-    "category": "Konflikte",
+    "category": "Kultur",
     "ai": true,
-    "aiAt": "2026-12-20T23:11:12.646Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-20T20:05:13.000Z",
+    "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -530,41 +459,67 @@
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "b3c156d8f0c4",
+    "headline": "Greaves schreibt Geschichte: Comeback bringt sie in Runde drei",
+    "teaser": "Beau Greaves hat bei der PDC-Weltmeisterschaft mit einem starken Comeback die dritte Runde erreicht. Damit ist sie laut BBC News erst die zweite Frau überhaupt, der das gelingt.",
+    "paragraphs": [
+     "Laut BBC News gelang Greaves ein beeindruckendes Comeback. Die Quelle nennt sie die zweite Frau, die bei der PDC-Weltmeisterschaft die dritte Runde erreicht hat.",
+     "Titelverteidiger Luke Littler setzt nach Angaben der BBC seine Jagd auf einen dritten Titel in Folge fort und ist ebenfalls auf Kurs."
+    ],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-20T23:11:12.646Z",
+    "time": "2026-12-20T21:33:46.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Gus at Dutch Wikipedia"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dartscheibe_f%C3%BCr_Steeldarts.jpg/1280px-Dartscheibe_f%C3%BCr_Steeldarts.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dartscheibe_f%C3%BCr_Steeldarts.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Oldtreesman22"
     },
     "background": {
-     "title": "Gazastreifen",
-     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
-     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
+     "title": "Darts",
+     "url": "https://de.wikipedia.org/wiki/Darts",
+     "text": "Darts , auch Dart ( süddeutsch Spicken/Spicker/Spickern ), ist ein Wurf- und Präzisionssport sowie ein Geschicklichkeitsspiel , bei dem mit Pfeilen (den Darts ) auf eine runde Dartscheibe geworfen wird."
     }
    },
    {
-    "id": "ebdfd630546a",
-    "headline": "Drohnenangriffe in Saporischschja: Fünf Tote, zwölf Verletzte",
-    "teaser": "Bei mehreren russischen Drohnenangriffen in der ukrainischen Stadt Saporischschja sind fünf Menschen getötet und zwölf weitere verletzt worden.",
+    "id": "5f07e4ab8759",
+    "headline": "Man Utd am Tabellenende – Weihnachten auf Platz 20",
+    "teaser": "Manchester United steht zur Weihnachtszeit am Tabellenende der Premier League. Laut BBC News verlor der Klub am Samstagabend 2:3 gegen Arsenal, das die Tabellenführung mit sechs Punkten Vorsprung zurückeroberte.",
     "paragraphs": [
-     "Laut einer Meldung der Wikipedia-Rubrik aktuelle Ereignisse, die sich auf die ukrainische Zeitung Ukrajinska Prawda beruft, trafen die Angriffe die Stadt in mehreren Wellen. Angaben zu genauen Uhrzeiten oder zu Schäden liegen in der Quelle nicht vor."
+     "Nach Angaben der BBC bleibt Manchester United auch über die Feiertage Schlusslicht der obersten englischen Liga, und das erstmals seit 1936 zum Christmas Day. Trainer Mauricio Pochettino und Kapitän Bruno Fernandes äußern sich laut BBC zuversichtlich, dass der Klub nicht absteigen wird und die Krise nur vorübergehend ist.",
+     "Arsenal, amtierender Meister, setzte sich in einem Torreigen mit fünf Treffern 3:2 gegen United durch. Ein Bericht der BBC fragt zudi, welche Aussagekraft die Weihnachtstabelle hat, ohne dafür eine konkrete Antwort zu geben."
     ],
-    "category": "Konflikte",
+    "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-20T23:11:12.646Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-20T21:04:39.000Z",
+    "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -572,81 +527,27 @@
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "Ukrainska Pravda",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 1,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "Валерий Дед"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Man.utd_1911-12.jpg/500px-Man.utd_1911-12.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Man.utd_1911-12.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Not indicated"
     },
     "background": {
-     "title": "Saporischschja",
-     "url": "https://de.wikipedia.org/wiki/Saporischschja",
-     "text": "Saporischschja ( ukrainisch Запоріжжя \"}}\"> \\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Запоріжжя .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Zaporizhzhia [ .mw-parser-output .IPA a{text-decoration:none} zɐpoˈr⁽ʲ⁾iʒʲːɐ ] , früher ukrainisch Олександрівськ \"}}\"> …"
+     "title": "Manchester United",
+     "url": "https://de.wikipedia.org/wiki/Manchester_United",
+     "text": "Manchester United , (offiziell Manchester United Football Club ) – auch bekannt als United , Man United (oft als Man Utd abgekürzt), Red Devils oder MUFC , ist ein professioneller Fußballverein mit Sitz in Old Trafford , Greater Manchester , England . Der Verein spielt in der Premier League und ist mit 20 Meistertiteln zusammen mit dem FC Liverpool englischer Rekordmeister . Der Verein wurde 1878 als Newton Heath LYR Football Club gegründet und 1902 in Manchester United umbenannt. Nachdem der Verein eine Zeit lang in Clayton , Manchester, gespielt hatte, zog er 1910 in sein heutiges Stadion, Old Trafford , um."
     }
    }
   ],
   "welt": [
-   {
-    "id": "cda2001e1520",
-    "headline": "Bangladesch: Grenzschutz verlegt Einheiten nach tödlichen Protesten",
-    "teaser": "In Bangladesch hat die Grenzschutzbehörde 132 Züge in neun Distrikten eingesetzt, nachdem es bei Protesten für die Rückkehr der früheren Premierministerin Sheikh Hasina aus Indien tödliche Gewalt gab. Bei Zusammenstößen in den Distrikten Gopalganj und Madaripur wurden nach Angaben von Reuters und The Business Standard mindestens sieben Menschen getötet und mindestens 62 weitere verletzt.",
-    "paragraphs": [
-     "Den Angaben zufolge kam es am Donnerstag bei Auseinandersetzungen zwischen Anhängern der Awami-Liga und Sicherheitskräften in den Orten Muksudpur und Rajoir zu den Opfern. Die Grenzschutzbehörde verlegte nach Informationen von AFP, zitiert über France 24, daraufhin Einheiten in neun Distrikte des Landes."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
-     },
-     {
-      "name": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
-    },
-    "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
-    }
-   },
    {
     "id": "8b84e4c35e4a",
     "headline": "Autobombe in Safadasht nahe Teheran tötet zwei Menschen",
@@ -676,7 +577,7 @@
       "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
      }
     ],
-    "importance": 6,
+    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg/1280px-Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg",
@@ -689,98 +590,6 @@
      "title": "Teheran",
      "url": "https://de.wikipedia.org/wiki/Teheran",
      "text": "Teheran ( persisch تهران , DMG Tehrān , traditionell auch طهران , DMG Ṭehrān / .mw-parser-output .IPA a{text-decoration:none} teɦˈrɔːn /) ist die Hauptstadt Irans und der gleichnamigen iranischen Provinz . Im administrativen Stadtgebiet leben knapp 8,7 Millionen Menschen (laut Volkszählung von 2016). Die Bevölkerungszahl der Metropolregion wird auf rund 20 Millionen Einwohner geschätzt; die offizielle Statistik von 2011 belegt jedoch nur 15,2 Millionen Menschen. Als Industrie- und Handelsstadt mit Universitäten, Hochschulen, Bibliotheken und Museen ist Teheran ein bedeutendes Wirtschafts-, Wissenschafts- und Kulturzentrum sowie ein wichtiger Verkehrsknotenpunkt des Landes."
-    }
-   },
-   {
-    "id": "f711e6ae8a8a",
-    "headline": "Israelische Angriffe im Gazastreifen fordern mehrere Todesopfer",
-    "teaser": "Im Gazastreifen sind nach israelischen Angriffen mehrere Palästinenser ums Leben gekommen, darunter ein Säugling, wie aus Berichten von Al Jazeera und AFP hervorgeht. Die Angriffe werden im Zusammenhang mit einer Waffenruhe vom Oktober 2025 genannt, die damit nach diesen Angaben verletzt worden sei.",
-    "paragraphs": [
-     "Laut Berichten der Quelle Al Jazeera wurden am 20. Dezember fünf Palästinenser bei israelischem Beschuss in Teilen des Gazastreifens getötet. Dabei soll auch ein Säugling an den Folgen der bitteren Kälte gestorben sein.",
-     "Nach Angaben von AFP über Anadolu sowie Al Jazeera kamen am Vortag acht Palästinenser bei israelischen Angriffen ums Leben, darunter ein Mädchen und ein Mann, der an Verletzungen aus der Nacht zuvor starb. Bei einem israelischen Luftangriff auf eine Polizeistation in Khan Younis sollen zudem drei Menschen getötet worden sein."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T23:11:12.646Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
-     },
-     {
-      "name": "AFP via Anadolu Agency",
-      "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Gus at Dutch Wikipedia"
-    },
-    "background": {
-     "title": "Gazastreifen",
-     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
-     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
-    }
-   },
-   {
-    "id": "de81d4613386",
-    "headline": "Proteste in Tel Aviv gegen Regierung unter Eisenkot eskalieren",
-    "teaser": "In Tel Aviv haben tausende Anhänger des früheren Ministerpräsidenten Benjamin Netanyahu gegen die neue Regierung von Gadi Eisenkot demonstriert, die Proteste wurden laut Berichten gewaltsam. Dabei gab es zahlreiche Verletzte auf beiden Seiten.",
-    "paragraphs": [
-     "Laut BBC war der Aufruf zu landesweiten Protesten von Netanyahu ausgegangen, der nach eigenen Angaben aus dem Amt gedrängt wurde und die neu gewählte Regierung stürzen will. Eisenkot erklärte daraufhin, seine Regierung werde sich nicht unter Druck beugen.",
-     "Nach Angaben der Wikipedia-Liste aktueller Ereignisse, die sich auf AP und Ynet stützt, wurden mindestens 43 Polizisten und 24 Demonstranten verletzt. Demonstranten blockierten den Ayalon-Highway, setzten ein Polizeifahrzeug in Brand und warfen Steine und Pyrotechnik. Die Angaben zu den Ursachen der Eskalation unterscheiden sich in den Quellen nicht, die Zeitangaben der Meldungen weichen jedoch voneinander ab."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T11:14:22.000Z",
-    "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
-     },
-     {
-      "name": "Ynet",
-      "url": "https://www.ynetnews.com/article/r1m3z2ezql"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Tel Aviv-Jaffa",
-     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
-     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
     }
    },
    {
@@ -815,7 +624,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
@@ -828,6 +637,57 @@
      "title": "Beirut",
      "url": "https://de.wikipedia.org/wiki/Beirut",
      "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "afd223205883",
+    "headline": "Jordanien vollstreckt neun Todesurteile wegen Terrordelikten",
+    "teaser": "Jordanien hat neun wegen Terrordelikten verurteilte Häftlinge hingerichtet. Die Vollstreckung wurde am 19. Dezember bekannt; die EU-Kommission kritisierte sie scharf.",
+    "paragraphs": [
+     "Unter den Hingerichteten ist laut Wikipedia-Lagebericht der Täter eines Messerangriffs auf die Botschaft Sri Lankas in Amman, bei dem im November ein Sicherheitsbeamter starb. Auch die drei Täter eines Kirchenangriffs in Hamoud im Oktober, bei dem zehn Menschen getötet wurden, sowie zwei Täter eines Anschlags von 2016 in Al-Karak gehören zu den Hingerichteten.",
+     "Die BBC spricht von der größten Massenhinrichtung des Landes seit fast einem Jahrzehnt. Die Europäische Kommission nannte die Hinrichtungen am 19. Dezember einen tief bedauerlichen Schritt; die Taten der Verurteilten seien verabscheuungswürdig gewesen, die Kommission lehnt die Todesstrafe jedoch ab."
+    ],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-20T19:55:40.509Z",
+    "time": "2026-12-20T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     {
+      "name": "Asharq Al-Awsat",
+      "url": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Alsa%27adah_Street._King_Fisal_I_Square%2C_Amman_19.JPG/1280px-Alsa%27adah_Street._King_Fisal_I_Square%2C_Amman_19.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Alsa'adah_Street._King_Fisal_I_Square%2C_Amman_19.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Tarawneh"
+    },
+    "background": {
+     "title": "Amman",
+     "url": "https://de.wikipedia.org/wiki/Amman",
+     "text": "Amman ([ .mw-parser-output .IPA a{text-decoration:none} aˈmaːn ], arabisch عمان , DMG ʿAmmān ) ist die Hauptstadt des Haschimitischen Königreiches Jordanien und zählte Ende 2023 4.834.500 Einwohner (6.708.860 in der Metropolregion). Amman ist eine moderne Großstadt, in der überwiegend Muslime und 10 Prozent Christen leben. Die heutige Wirtschaftsmetropole begann erst nach der Staatsgründung Israels 1948 infolge der Flüchtlingsströme aus Palästina bis 1980 zu einer Millionenstadt zu wachsen."
     }
    },
    {
@@ -867,57 +727,6 @@
     }
    },
    {
-    "id": "afd223205883",
-    "headline": "Jordanien vollstreckt neun Todesurteile wegen Terrordelikten",
-    "teaser": "Jordanien hat neun wegen Terrordelikten verurteilte Häftlinge hingerichtet. Die Vollstreckung wurde am 19. Dezember bekannt; die EU-Kommission kritisierte sie scharf.",
-    "paragraphs": [
-     "Unter den Hingerichteten ist laut Wikipedia-Lagebericht der Täter eines Messerangriffs auf die Botschaft Sri Lankas in Amman, bei dem im November ein Sicherheitsbeamter starb. Auch die drei Täter eines Kirchenangriffs in Hamoud im Oktober, bei dem zehn Menschen getötet wurden, sowie zwei Täter eines Anschlags von 2016 in Al-Karak gehören zu den Hingerichteten.",
-     "Die BBC spricht von der größten Massenhinrichtung des Landes seit fast einem Jahrzehnt. Die Europäische Kommission nannte die Hinrichtungen am 19. Dezember einen tief bedauerlichen Schritt; die Taten der Verurteilten seien verabscheuungswürdig gewesen, die Kommission lehnt die Todesstrafe jedoch ab."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-20T19:55:40.509Z",
-    "time": "2026-12-20T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "Asharq Al-Awsat",
-      "url": "https://english.aawsat.com/arab-world/5354754-jordan-hangs-nine-convicted-terrorism-offenses"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2889"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Alsa%27adah_Street._King_Fisal_I_Square%2C_Amman_19.JPG/1280px-Alsa%27adah_Street._King_Fisal_I_Square%2C_Amman_19.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Alsa'adah_Street._King_Fisal_I_Square%2C_Amman_19.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Tarawneh"
-    },
-    "background": {
-     "title": "Amman",
-     "url": "https://de.wikipedia.org/wiki/Amman",
-     "text": "Amman ([ .mw-parser-output .IPA a{text-decoration:none} aˈmaːn ], arabisch عمان , DMG ʿAmmān ) ist die Hauptstadt des Haschimitischen Königreiches Jordanien und zählte Ende 2023 4.834.500 Einwohner (6.708.860 in der Metropolregion). Amman ist eine moderne Großstadt, in der überwiegend Muslime und 10 Prozent Christen leben. Die heutige Wirtschaftsmetropole begann erst nach der Staatsgründung Israels 1948 infolge der Flüchtlingsströme aus Palästina bis 1980 zu einer Millionenstadt zu wachsen."
-    }
-   },
-   {
     "id": "cec4583db697",
     "headline": "Neun Banken in Bangladesch stoppen digitale Dienste nach Cyberangriffen",
     "teaser": "In Bangladesch haben neun Geschäftsbanken ihre digitalen Bankdienste vorübergehend ausgesetzt, nachdem Angriffe auf drei Banken gemeldet wurden. Die Sorge vor weiteren Cyberattacken ist der Grund.",
@@ -946,7 +755,130 @@
       "url": "https://tob.news/cyberattack-fears-grip-banking-sector-as-major-banks-suspend-digital-services/"
      }
     ],
-    "importance": 4,
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
+    },
+    "background": {
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+    }
+   },
+   {
+    "id": "cf75e4a2d12b",
+    "headline": "Huthi greifen Flüssiggasfirma in Dschidda an – saudische Luftangriffe im Jemen",
+    "teaser": "Die Huthi haben nach Angaben aus einer Meldung eine Firma für Flüssiggas im saudischen Dschidda angegriffen. Zugleich sollen saudische Luftangriffe im Jemen fünf Menschen getötet haben.",
+    "paragraphs": [
+     "Laut einer Meldung, die sich auf The New Arab stützt, richtete sich der Angriff der Huthi gegen ein Unternehmen für Flüssiggas in der Hafenstadt Dschidda in Saudi-Arabien. Weitere Angaben zu Schäden oder Opfern nennt die Quelle nicht.",
+     "Im Jemen sollen saudische Luftangriffe nach Angaben derselben Quelle vier Menschen im Gouvernement Hudaida getötet haben. Ein weiterer Mensch kam demnach in der Hauptstadt Sanaa ums Leben, die unter Kontrolle der Huthi steht."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-20T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     {
+      "name": "The New Arab",
+      "url": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%AC%D8%AF%D8%A9_%D8%BA%D8%B1%D8%A8_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9_%282025%29_%28cropped%29.jpg/1280px-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%AC%D8%AF%D8%A9_%D8%BA%D8%B1%D8%A8_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9_%282025%29_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D9%8A%D8%A9_%D9%81%D9%8A_%D9%85%D8%AF%D9%8A%D9%86%D8%A9_%D8%AC%D8%AF%D8%A9_%D8%BA%D8%B1%D8%A8_%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9_(2025)_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Saudi Press Agency (SPA)"
+    },
+    "background": {
+     "title": "Dschidda",
+     "url": "https://de.wikipedia.org/wiki/Dschidda",
+     "text": "Dschidda (auch Djidda und Djeddah ; arabisch جدّة Dschiddah , DMG Ğidda ; englische Transkription : Jeddah , Jiddah , Jedda , Jidda ) ist die bedeutendste Hafenstadt Saudi-Arabiens am Roten Meer . Sie liegt in der Provinz Mekka ."
+    }
+   },
+   {
+    "id": "74f2ef636b39",
+    "headline": "Fünf Palästinenser bei israelischem Beschuss im Gazastreifen getötet",
+    "teaser": "Im Gazastreifen sind laut Wikipedia-Eintrag zum Tagesgeschehen fünf Palästinenser durch israelischen Beschuss ums Leben gekommen. Dies gilt als Verstoß gegen die im Oktober 2025 unterzeichnete Waffenruhe.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-20T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Gus at Dutch Wikipedia"
+    },
+    "background": {
+     "title": "Gazastreifen",
+     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
+     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
+    }
+   },
+   {
+    "id": "cda2001e1520",
+    "headline": "Bangladesch: Grenzschutz verlegt 132 Einheiten in neun Distrikte",
+    "teaser": "Die Border Guard Bangladesh hat nach tödlichen Protesten 132 Züge in neun Distrikten eingesetzt. Die Proteste richten sich laut Wikipedia-Eintrag zu aktuellen Ereignissen zugunsten einer geplanten Rückkehr der früheren Premierministerin Sheikh Hasina aus Indien.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-20T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+     }
+    ],
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
@@ -1002,40 +934,36 @@
     }
    },
    {
-    "id": "76e318f59925",
-    "headline": "Serbien bittet nach Explosion in Sprengstofffabrik um internationale Hilfe",
-    "teaser": "Nach einer Explosion in einer Sprengstofffabrik im serbischen Barič, bei der 16 Menschen ums Leben kamen, bittet Serbien um internationale Unterstützung bei den Ermittlungen. Laut einem Bericht der New York Times soll der russische Militärgeheimdienst GRU dahinterstecken.",
+    "id": "de81d4613386",
+    "headline": "Proteste in Tel Aviv nach Aufrufen Netanjahus gegen Regierung Eisenkot",
+    "teaser": "In Tel Aviv sind Tausende Menschen auf die Straße gegangen, nachdem der frühere Ministerpräsident Benjamin Netanjahu zu Protesten aufgerufen hatte. Laut BBC News sind die Demonstrationen dabei gewalttätig geworden.",
     "paragraphs": [
-     "Serbien erklärt laut BBC, dass keine Ursache für die Explosion ausgeschlossen werde. Nach Angaben der Quellen gibt es zudem Berichte, wonach US-Geheimdienstkreise den russischen Militärgeheimdienst GRU für die tödlichen Detonationen verantwortlich halten, was sich auf einen Bericht der New York Times stützt. Eine offizielle Bestätigung dieser Angaben lag in den Quellen nicht vor."
+     "Netanjahu hatte nach Angaben der BBC landesweite Proteste gefordert, um den neu gewählten Gadi Eisenkot aus dem Amt zu drängen. Ministerpräsident Eisenkot erklärte daraufhin, seine Regierung werde nicht aufgeben."
     ],
-    "category": "Konflikte",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-20T15:58:36.901Z",
-    "time": "2026-12-20T02:00:53.000Z",
+    "aiAt": "2026-12-21T02:10:13.843Z",
+    "time": "2026-12-20T11:14:22.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-     },
-     {
-      "name": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html?eafs_enabled=false"
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 5,
     "breaking": false,
     "image": null,
-    "background": null
+    "background": {
+     "title": "Tel Aviv-Jaffa",
+     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
+     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
+    }
    }
   ],
   "bgl": [
@@ -1237,124 +1165,6 @@
      "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Berchtesgadener_Land",
      "text": "Das Biosphärenreservat Berchtesgadener Land mit der Selbstbezeichnung Biosphärenregion Berchtesgadener Land umschließt mit seinen 840 km² das gesamte Gebiet des Landkreises Berchtesgadener Land in Bayern ( Deutschland ). Es stellt eine Erweiterung des Biosphärenreservats Berchtesgaden (auch: Alpenpark Berchtesgaden ) mit seinerzeit 467 km² Gebietsfläche dar, dem am 20. November 1990 von der UNESCO das Prädikat „UNESCO Biosphärenreservat “ verliehen wurde."
     }
-   },
-   {
-    "id": "1edaca7a180d",
-    "headline": "Geologe Thomas Hornung spricht über Erdgeschichte der Berchtesgadener Berge",
-    "teaser": "Im Nationalparkzentrum Haus der Berge in Berchtesgaden startet die Winter-Vortragsreihe des Nationalparks mit einem Abend zur Geologie der Region. Der Geologe und Buchautor Thomas Hornung wird dabei die Erdgeschichte der Berge erläutern.",
-    "paragraphs": [
-     "Laut Nationalpark Berchtesgaden erzählen die Berge der Region von rund 250 Millionen Jahren Erdgeschichte, die teils zwischen Tälern, Wäldern und Almweiden verborgen liegt und teils an den Gipfeln sichtbar ist. Der Referent will in Schlaglichtern und Höhepunkten zeigen, wie sich diese Spuren in den Gesteinen lesen lassen.",
-     "Die Veranstaltung ist Teil des alpenweiten Festivals „Berge lesen“ der Alpenkonvention, das das alpine Kulturerbe und die Bergwelt in den Mittelpunkt stellt. Der Eintritt ist laut Veranstalter frei."
-    ],
-    "category": "Wissenschaft",
-    "ai": true,
-    "aiAt": "2026-12-16T19:08:46.503Z",
-    "time": "2026-12-07T09:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Nationalpark Berchtesgaden",
-      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Wikiuser100"
-    },
-    "background": {
-     "title": "Berchtesgaden",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
-     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
-    }
-   },
-   {
-    "id": "b2b851be35e0",
-    "headline": "Siegerfotos des Wettbewerbs Europäischer Naturfotograf des Jahres im Haus der Berge",
-    "teaser": "Im Nationalparkzentrum Haus der Berge in Berchtesgaden sind die Siegerbilder des Fotowettbewerbs Europäischer Naturfotograf des Jahres 2025 zu sehen. Die Ausstellung läuft bis zum 28. Februar 2027 und ist kostenfrei.",
-    "paragraphs": [
-     "Ausgezeichnet wurden Aufnahmen aus der Tierfotografie in drei Kategorien sowie aus fünf weiteren Naturthemen, darunter Pflanzen und Pilze, Landschafts- und Unterwasserfotografie sowie die Kategorie Atelier Natur mit künstlerischen Schwerpunkten. Eine internationale Jury hat die Auswahl getroffen, veranstaltet wird der Wettbewerb von der Gesellschaft für Naturfotografie (GDT).",
-     "Insgesamt 66 großformatige Fotografien sind im Untergeschoss des Nationalparkzentrums zu sehen; die Bilder verzichten nach Angaben der Veranstalter auf digitale Bildmanipulation und sollen das Verständnis für die Natur fördern. Das Haus der Berge in der Hanielstraße 7 ist täglich von 9 bis 17 Uhr geöffnet, weitere Informationen gibt es laut Nationalpark Berchtesgaden auf dessen Webseite."
-    ],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-16T19:03:52.094Z",
-    "time": "2026-12-04T09:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Nationalpark Berchtesgaden",
-      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=49/26"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Watzmann3.jpg/1280px-Watzmann3.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Watzmann3.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Nachtgiger"
-    },
-    "background": {
-     "title": "Nationalpark Berchtesgaden",
-     "url": "https://de.wikipedia.org/wiki/Nationalpark_Berchtesgaden",
-     "text": "Der Nationalpark Berchtesgaden in den Gemeinden Ramsau bei Berchtesgaden , Schönau am Königssee und Berchtesgaden in den Berchtesgadener Alpen im bayerischen Landkreis Berchtesgadener Land ist der einzige deutsche Nationalpark in den Alpen ."
-    }
-   },
-   {
-    "id": "7ba3d4e2546f",
-    "headline": "Lawinenlagebericht Bayern: Gefahrenstufen künftig nach Höhe und Exposition",
-    "teaser": "Der Lawinenwarndienst Bayern hat die Darstellung seines Lawinenlageberichts für den Bayerischen Alpenraum umgestellt. Die Gefahrenstufen werden seit diesem Winter zusätzlich nach Höhenlage und Himmelsrichtung ausgewiesen.",
-    "paragraphs": [
-     "Auf der Übersichtskarte erscheint jede Vorhersageregion nun in einer einzigen Farbe, die jeweils die höchste prognostizierte Gefahrenstufe zeigt. Die bisherige Trennung in Lagen oberhalb und unterhalb der Waldgrenze entfällt damit, wie der Lawinenwarndienst Bayern in einer Mitteilung vom 2. Dezember erläutert. Auf den ersten Blick wirke die Karte dadurch weniger detailliert, tatsächlich sei das Gegenteil der Fall.",
-     "Hinter einer Vorhersageregion verbirgt sich ein Bergsymbol mit einer groben Übersicht über die Abhängigkeit der Gefahrenstufen von der Höhe sowie über die vorherrschenden Lawinenprobleme. Über die Detailansicht gelangt man zu einem dreidimensionalen Berg, auf dem die Stufen sowohl nach Höhenlage als auch nach Exposition dargestellt sind. Laut Lawinenwarndienst ist dies möglich, weil inzwischen genügend Daten zum Schneedeckenaufbau und zum Lawinengeschehen in verschiedenen Höhen und Expositionen vorliegen.",
-     "Die Lawinenwarner müssen die Gefahrenstufe damit nicht mehr nur für eine ganze Höhenstufe festlegen, sondern zusätzlich für einzelne Himmelsrichtungen. Maßgeblich ist meist das ausgeprägteste Lawinenproblem samt dem Bereich, in dem es am stärksten auftritt. Wenn sich ein Problem je nach Höhe oder Ausrichtung unterschiedlich stark zeigt oder mehrere Probleme zusammenfallen, können die Grenzen zwischen den Stufen jedoch unscharf verlaufen."
-    ],
-    "category": "Natur",
-    "ai": true,
-    "aiAt": "2026-12-16T19:03:52.094Z",
-    "time": "2026-12-02T13:48:19.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Lawinenwarndienst Bayern",
-      "url": "https://lawinenwarndienst.bayern.de/neue-dimension-lawinenwarnung/"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Günter Seggebäing, Coesfeld"
-    },
-    "background": {
-     "title": "Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
-     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
-    }
    }
   ],
   "polizei": []
@@ -1417,7 +1227,7 @@
    "tab": "welt",
    "ok": true,
    "count": 22,
-   "ms": 433,
+   "ms": 316,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1425,8 +1235,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 20,
-   "ms": 280,
+   "count": 11,
+   "ms": 177,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1434,8 +1244,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "HTTP 429",
-   "ms": 19143,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18516,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1444,16 +1254,16 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 633,
+   "ms": 522,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
    "id": "bayern",
    "name": "Bayerische Staatsregierung",
    "tab": "welt",
-   "ok": true,
-   "count": 7,
-   "ms": 2827,
+   "ok": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18515,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1462,16 +1272,16 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18596,
+   "ms": 15814,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
    "id": "nationalpark",
    "name": "Nationalpark Berchtesgaden",
    "tab": "bgl",
-   "ok": true,
-   "count": 8,
-   "ms": 10319,
+   "ok": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18511,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1480,25 +1290,25 @@
    "tab": "bgl",
    "ok": true,
    "count": 2,
-   "ms": 2314,
+   "ms": 2018,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
    "id": "lawinen",
    "name": "Lawinenwarndienst Bayern",
    "tab": "bgl",
-   "ok": true,
-   "count": 10,
-   "ms": 2539,
+   "ok": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18510,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
    "id": "polizei-bayern",
    "name": "Polizeipräsidium Oberbayern Süd",
    "tab": "polizei",
-   "ok": true,
-   "count": 0,
-   "ms": 2416,
+   "ok": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18508,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1507,7 +1317,7 @@
    "tab": "top",
    "ok": true,
    "count": 30,
-   "ms": 1115,
+   "ms": 991,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1516,7 +1326,7 @@
    "tab": "top",
    "ok": true,
    "count": 14,
-   "ms": 1632,
+   "ms": 1554,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1525,7 +1335,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2026,
+   "ms": 1754,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1568,9 +1378,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 515,
-  "input": 1032877,
-  "output": 289449,
-  "usd": 0.248
+  "calls": 530,
+  "input": 1060951,
+  "output": 297716,
+  "usd": 0.255
  }
 }

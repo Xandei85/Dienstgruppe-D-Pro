@@ -1,118 +1,36 @@
 {
  "current": {
-  "key": "2026-12-20-abend",
-  "slot": "abend",
-  "label": "Abend-Lagebericht",
-  "generated": "2026-12-20T23:12:52.594Z",
-  "from": "2026-12-20T11:12:52.594Z",
-  "to": "2026-12-20T23:12:52.594Z",
+  "key": "2026-12-21-morgen",
+  "slot": "morgen",
+  "label": "Morgen-Lagebericht",
+  "generated": "2026-12-21T08:58:41.165Z",
+  "from": "2026-12-20T20:58:41.165Z",
+  "to": "2026-12-21T08:58:41.165Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage: Gewalt, Proteste und Anschläge weltweit",
+  "title": "Lage am Montagmorgen: Krisen und Konflikte",
   "overall": "angespannt",
-  "intro": "Guten Abend, willkommen zum Lagebericht für Montag, den 21. Dezember, um 00:12 Uhr. Wir blicken auf die letzten zwölf Stunden und die wichtigsten Themen: Proteste in Israel und im Libanon, Gewalt im Gazastreifen und ein tödlicher Anschlag nahe Teheran.",
-  "outro": "Das war die Lage für heute Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+  "intro": "Guten Morgen, willkommen zum Lagebericht am Montag, 21. Dezember, 9 Uhr 58. Wir blicken auf die vergangenen zwölf Stunden, mit Protesten im Libanon, einem Machtwechsel auf den Philippinen und neuen Angriffen auf die Krim-Brücke.",
+  "outro": "Das war die Lage am Montagmorgen. Wir melden uns mit neuen Informationen zurück.",
   "segments": [
    {
     "region": "Naher Osten",
-    "place": "Gazastreifen",
-    "lat": 31.4,
-    "lon": 34.4,
-    "zoom": 2,
-    "headline": "Mehrere Tote bei israelischen Angriffen in Gaza",
-    "facts": [
-     "Am 20. Dezember fünf Palästinenser getötet",
-     "Vortag laut AFP acht Tote, darunter ein Mädchen",
-     "Angriffe gelten laut Quellen als Bruch der Waffenruhe"
-    ],
-    "narration": "Im Gazastreifen sind nach israelischen Angriffen mehrere Palästinenser ums Leben gekommen. Laut Al Jazeera wurden am 20. Dezember fünf Menschen bei Beschuss getötet, dabei soll auch ein Säugling an den Folgen der Kälte gestorben sein. Die Angriffe werden nach diesen Angaben als Verstoß gegen die Waffenruhe vom Oktober 2025 gewertet.",
-    "level": "hoch",
-    "time": "2026-12-20T12:00:00.000Z",
-    "tab": "welt",
-    "storyId": "f711e6ae8a8a",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Gus at Dutch Wikipedia"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
-     },
-     {
-      "name": "AFP via Anadolu Agency",
-      "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
-     }
-    ]
-   },
-   {
-    "region": "Naher Osten",
-    "place": "Tel Aviv",
-    "lat": 32.08,
-    "lon": 34.78,
-    "zoom": 4,
-    "headline": "Gewaltsame Proteste in Tel Aviv gegen Regierung",
-    "facts": [
-     "Tausende Anhänger Netanjahus demonstrierten",
-     "Mindestens 43 Polizisten und 24 Demonstranten verletzt",
-     "Ayalon-Highway blockiert, Polizeifahrzeug brannte"
-    ],
-    "narration": "In Israel sind Proteste gegen die neue Regierung eskaliert. In Tel Aviv demonstrierten tausende Anhänger des früheren Ministerpräsidenten Netanjahu, die laut BBC gewaltsam wurden. Nach Angaben der Wikipedia-Liste wurden mindestens 43 Polizisten und 24 Demonstranten verletzt. Regierungschef Eisenkot erklärte, seine Regierung werde sich nicht unter Druck beugen.",
-    "level": "hoch",
-    "time": "2026-12-20T11:14:22.000Z",
-    "tab": "welt",
-    "storyId": "de81d4613386",
-    "image": null,
-    "sourceCount": 3,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
-     },
-     {
-      "name": "Ynet",
-      "url": "https://www.ynetnews.com/article/r1m3z2ezql"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ]
-   },
-   {
-    "region": "Naher Osten",
-    "place": "Beirut",
+    "place": "Beirut, Libanon",
     "lat": 33.89,
     "lon": 35.5,
     "zoom": 4,
-    "headline": "Hisbollah-Kundgebung in Beirut, eine Tote",
+    "headline": "Großdemonstration der Hisbollah in Beirut",
     "facts": [
-     "Zehntausende Anhänger demonstrierten gegen Regierung",
-     "AFP nennt über 150.000, Quellen uneinheitlich",
-     "Schüsse danach: eine Person tot, 23 verletzt"
+     "Schwerste Auseinandersetzung mit dem Staat seit fast zwei …",
+     "Laut AFP mehr als 150.000 Teilnehmer",
+     "Eine Person erschossen, 23 verletzt"
     ],
-    "narration": "In Beirut haben Anhänger der Hisbollah gegen die Regierung protestiert. Laut BBC beteiligten sich Zehntausende, die Teilnehmerzahl wird in den Quellen unterschiedlich angegeben. Kurz nach der Kundgebung soll es laut Wikipedia zu Schüssen gekommen sein, bei denen eine Person getötet und 23 weitere verletzt wurden. Ein Verdächtiger sei festgenommen worden.",
+    "narration": "Wir beginnen im Libanon. In Beirut haben Anhänger der Hisbollah gegen die Regierung demonstriert, und laut BBC News ist es die schwerste Auseinandersetzung mit dem Staat seit fast zwei Jahrzehnten. Die Kundgebung richtete sich gegen Pläne zur Entwaffnung der Hisbollah. Nach Angaben der Nachrichtenagentur AFP nahmen mehr als 150.000 Menschen teil, diese Zahl stammt von einem nicht namentlich genannten Sicherheitsvertreter. Kurz nach dem Protest wurde im Stadtzentrum nach ersten Angaben eine Person erschossen, 23 weitere wurden verletzt, und laut Wikipedia nahm die Armee einen Tatverdächtigen fest.",
     "level": "hoch",
-    "time": "2026-12-20T17:57:08.000Z",
-    "tab": "top",
-    "storyId": "9aabfba24824",
+    "time": "2026-12-21T03:20:39.000Z",
+    "tab": "welt",
+    "storyId": "241849cc3891",
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
@@ -120,168 +38,206 @@
      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
      "author": "Yoniw"
     },
-    "sourceCount": 4,
+    "sourceCount": 2,
     "sources": [
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
-     },
-     {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
      },
      {
       "name": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
-     }
-    ]
-   },
-   {
-    "region": "Naher Osten",
-    "place": "Safadasht bei Teheran",
-    "lat": 35.8,
-    "lon": 51.1,
-    "zoom": 4,
-    "headline": "Autobombe nahe Teheran tötet zwei Menschen",
-    "facts": [
-     "Zwei Menschen bei Autobombe getötet",
-     "Gezielter Anschlag auf Forscher laut Medien",
-     "Keine Angaben zu Tätern in der Quelle"
-    ],
-    "narration": "Im Iran sind in Safadasht in der Provinz Teheran bei einer Autobombe zwei Menschen getötet worden. Iranische und israelische Medien sprechen von einem gezielten Anschlag auf Forscher, die mit dem iranischen Atomprogramm in Verbindung stehen. Weitere Angaben zu möglichen Tätern liegen nicht vor.",
-    "level": "hoch",
-    "time": "2026-12-20T12:00:00.000Z",
-    "tab": "welt",
-    "storyId": "8b84e4c35e4a",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg/1280px-Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nature_Bridge_and_Parks%2C_Tehran_(27589907407).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Ninara from Helsinki, Finland"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
      },
      {
-      "name": "AFP via L'Orient Today",
-      "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
-     },
-     {
-      "name": "The Jerusalem Post",
-      "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
-     }
-    ]
-   },
-   {
-    "region": "Asien",
-    "place": "Bangladesch",
-    "lat": 23.8,
-    "lon": 90.4,
-    "zoom": 2,
-    "headline": "Bangladesch: Tote bei Protesten und Cyberangriffen",
-    "facts": [
-     "Mindestens sieben Tote bei Protesten, 62 Verletzte",
-     "Grenzschutz verlegt Einheiten in neun Distrikte",
-     "Neun Banken stoppen digitale Dienste"
-    ],
-    "narration": "In Bangladesch hat die Grenzschutzbehörde nach tödlichen Protesten 132 Züge in neun Distrikten eingesetzt. Laut Reuters und The Business Standard starben mindestens sieben Menschen, mindestens 62 wurden verletzt. Zudem haben neun Geschäftsbanken nach Cyberangriffen auf drei Banken ihre digitalen Dienste vorübergehend ausgesetzt.",
-    "level": "mittel",
-    "time": "2026-12-20T12:00:00.000Z",
-    "tab": "welt",
-    "storyId": "cda2001e1520",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
-    },
-    "sourceCount": 3,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
-     },
-     {
-      "name": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
-     },
-     {
-      "name": "The Financial Express",
-      "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/news-kompakt-papst-hofft-auf-längeren-frieden-in-der-ukraine/a-80268795?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    },
    {
     "region": "Europa",
-    "place": "Saporischschja",
-    "lat": 47.84,
-    "lon": 35.14,
-    "zoom": 4,
-    "headline": "Fünf Tote bei Drohnenangriffen in Saporischschja",
+    "place": "Krim-Brücke",
+    "lat": 45.3,
+    "lon": 36.5,
+    "zoom": 3,
+    "headline": "Neue Angriffe auf Krim-Brücke, Bahnverkehr gestoppt",
     "facts": [
-     "Mehrere russische Drohnenangriffe",
-     "Fünf Menschen getötet, zwölf verletzt",
-     "Angriffe trafen die Stadt in mehreren Wellen"
+     "Ukraine meldet erneute Angriffe",
+     "Bahnverkehr über die Brücke eingestellt"
     ],
-    "narration": "Auch in der Ukraine gab es Opfer. In Saporischschja sind bei mehreren russischen Drohnenangriffen laut Wikipedia fünf Menschen getötet und zwölf weitere verletzt worden. Die Angriffe trafen die Stadt nach Angaben der ukrainischen Zeitung Ukrajinska Prawda in mehreren Wellen.",
-    "level": "mittel",
-    "time": "2026-12-20T12:00:00.000Z",
+    "narration": "Weiter nach Europa. Auf der Krim-Brücke sind nach Angaben der Ukraine erneut Angriffe erfolgt. Der Bahnverkehr über die Brücke wurde daraufhin eingestellt. Weitere Angaben liegen derzeit nicht vor.",
+    "level": "hoch",
+    "time": "2026-12-21T06:32:34.000Z",
     "tab": "welt",
-    "storyId": "cd3fdeb828ee",
+    "storyId": "8d52ee00dc44",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "Валерий Дед"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "Росавтодор"
     },
     "sourceCount": 1,
     "sources": [
      {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Ostasien",
+    "place": "Manila, Philippinen",
+    "lat": 14.6,
+    "lon": 120.98,
+    "zoom": 4,
+    "headline": "Marcos schlägt Tito Sotto als Vizepräsidenten vor",
+    "facts": [
+     "Nachfolger für Sara Duterte",
+     "Duterte nach Amtsenthebungsverfahren abgesetzt",
+     "Sotto ist Senatspräsident pro tempore"
+    ],
+    "narration": "Auf den Philippinen hat Präsident Bongbong Marcos den Senatspräsidenten Tito Sotto als neuen Vizepräsidenten vorgeschlagen. Er soll Sara Duterte im Amt nachfolgen. Duterte war zuvor nach einem Amtsenthebungsverfahren abgesetzt worden. Sotto ist derzeit Senatspräsident pro tempore.",
+    "level": "mittel",
+    "time": "2026-12-21T08:56:20.962Z",
+    "tab": "welt",
+    "storyId": "48db84eaaf9d",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
      },
      {
-      "name": "Ukrainska Pravda",
-      "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
+      "name": "Rappler",
+      "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/"
+     }
+    ]
+   },
+   {
+    "region": "Ostasien",
+    "place": "Harbin, China",
+    "lat": 45.8,
+    "lon": 126.53,
+    "zoom": 4,
+    "headline": "60 Festnahmen nach Skandal um kranke Schweine",
+    "facts": [
+     "60 Menschen festgenommen",
+     "Kranke Schweine an Schlachthöfe verkauft",
+     "Aufdeckung durch lokale Zeitung"
+    ],
+    "narration": "Aus China wird der Festnahme von 60 Menschen berichtet. Sie stehen im Zusammenhang mit einem Skandal um kranke Schweine, die in Harbin günstig an Schlachthöfe verkauft worden sein sollen. Nach Angaben der BBC hatte eine lokale Zeitung den Fall aufgedeckt.",
+    "level": "mittel",
+    "time": "2026-12-21T05:06:46.000Z",
+    "tab": "top",
+    "storyId": "9aba33a9e220",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Harbin_NASA.jpg/500px-Harbin_NASA.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Harbin_NASA.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Südasien",
+    "place": "Punjab, Indien",
+    "lat": 31.15,
+    "lon": 75.34,
+    "zoom": 3,
+    "headline": "Drogendrohnen aus Pakistan belasten Familien",
+    "facts": [
+     "Junge Menschen sterben an Überdosen",
+     "Heroin per Drohne über die Grenze"
+    ],
+    "narration": "Im indischen Punjab sterben laut BBC junge Menschen an Drogenüberdosen. Nach Angaben des Senders bringen Drohnen Heroin über die Grenze aus Pakistan. Familien berichten, sie verlieren ihre Kinder durch Überdosierungen.",
+    "level": "mittel",
+    "time": "2026-12-21T06:24:40.000Z",
+    "tab": "welt",
+    "storyId": "3ae07c365304",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Amritsar_Street_Scene.JPG/500px-Amritsar_Street_Scene.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Amritsar_Street_Scene.JPG",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Julian Nyča"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "Serbien",
+    "lat": 44.02,
+    "lon": 21.01,
+    "zoom": 2,
+    "headline": "Eurojust hilft bei Ermittlungen zu tödlicher Explosion",
+    "facts": [
+     "Eurojust-Team unterstützt serbische Staatsanwälte",
+     "Vergleich mit möglichen Sabotageakten",
+     "Weitere Details nicht genannt"
+    ],
+    "narration": "Auch in Europa, in Serbien, unterstützt ein Team der EU-Justizbehörde Eurojust die Staatsanwälte bei der Klärung einer tödlichen Explosion. Laut BBC News sollen mutmaßliche Sabotageakte mit Drohnenangriffen aus anderen Teilen Europas verglichen werden. Weitere Angaben zu Ort und Opfern liegen nicht vor.",
+    "level": "mittel",
+    "time": "2026-12-21T05:14:59.000Z",
+    "tab": "welt",
+    "storyId": "148c952f0bf5",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "region": "Heimat",
-    "place": "Berchtesgaden",
+    "place": "Berchtesgadener Land",
     "lat": 47.63,
     "lon": 13,
     "zoom": 3,
-    "headline": "Glättewarnung im Berchtesgadener Land bis 10 Uhr",
+    "headline": "Glättewarnung und Lawinensperrung am Jenner",
     "facts": [
-     "Glätte in Berchtesgaden, Bad Reichenhall, Freilassing",
-     "Gültig von Mitternacht bis 10 Uhr",
-     "Frost bis minus zwei Grad möglich"
+     "Glätte bis 10 Uhr in Berchtesgaden und Umgebung",
+     "Hohlweg am Jenner bis auf Weiteres gesperrt",
+     "Lawinengefahr laut Landratsamt"
     ],
-    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt im Berchtesgadener Land vor Glätte in Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau. Die Warnung gilt von Mitternacht bis 10 Uhr, Autofahrer sollen ihr Verhalten anpassen.",
-    "level": "niedrig",
+    "narration": "Zum Schluss ins Berchtesgadener Land. Der Deutsche Wetterdienst warnt vor Glätte in Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau bis 10 Uhr. Außerdem hat die Gemeinde Schönau am Königssee den Hohlweg am Jenner wegen akuter Lawinengefahr bis auf Weiteres gesperrt. Passanten sollen den Bereich großräumig umgehen.",
+    "level": "mittel",
     "time": "2026-12-20T23:00:00.000Z",
     "tab": "bgl",
     "storyId": "896e559f5468",
@@ -297,60 +253,415 @@
      {
       "name": "Deutscher Wetterdienst",
       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+     },
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/hohlweg-am-jenner-wegen-akuter-lawinengefahr-gesperrt/"
      }
     ]
    }
   ],
   "next": {
-   "label": "Morgen-Lagebericht",
-   "at": "2026-12-21T04:30:00.000Z"
+   "label": "Abend-Lagebericht",
+   "at": "2026-12-21T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-20-abend-mxwgoqcy.mp3",
-   "duration": 140.307,
+   "src": "data/audio/2026-12-21-morgen-mxx1m365.mp3",
+   "duration": 136.053,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 14.96
+     "end": 13.62
     },
     {
-     "start": 15.66,
-     "end": 34.12
+     "start": 14.32,
+     "end": 45.24
     },
     {
-     "start": 34.82,
-     "end": 54.79
+     "start": 45.94,
+     "end": 56.22
     },
     {
-     "start": 55.49,
-     "end": 73.97
+     "start": 56.92,
+     "end": 71.26
     },
     {
-     "start": 74.67,
-     "end": 89.5
+     "start": 71.96,
+     "end": 84.75
     },
     {
-     "start": 90.2,
-     "end": 108.72
+     "start": 85.45,
+     "end": 96.62
     },
     {
-     "start": 109.42,
-     "end": 123.1
+     "start": 97.32,
+     "end": 113.49
     },
     {
-     "start": 123.8,
-     "end": 135.86
+     "start": 114.19,
+     "end": 130.81
     },
     {
-     "start": 136.56,
-     "end": 139.61
+     "start": 131.51,
+     "end": 135.35
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-20-abend",
+   "slot": "abend",
+   "label": "Abend-Lagebericht",
+   "generated": "2026-12-20T23:12:52.594Z",
+   "from": "2026-12-20T11:12:52.594Z",
+   "to": "2026-12-20T23:12:52.594Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage: Gewalt, Proteste und Anschläge weltweit",
+   "overall": "angespannt",
+   "intro": "Guten Abend, willkommen zum Lagebericht für Montag, den 21. Dezember, um 00:12 Uhr. Wir blicken auf die letzten zwölf Stunden und die wichtigsten Themen: Proteste in Israel und im Libanon, Gewalt im Gazastreifen und ein tödlicher Anschlag nahe Teheran.",
+   "outro": "Das war die Lage für heute Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+   "segments": [
+    {
+     "region": "Naher Osten",
+     "place": "Gazastreifen",
+     "lat": 31.4,
+     "lon": 34.4,
+     "zoom": 2,
+     "headline": "Mehrere Tote bei israelischen Angriffen in Gaza",
+     "facts": [
+      "Am 20. Dezember fünf Palästinenser getötet",
+      "Vortag laut AFP acht Tote, darunter ein Mädchen",
+      "Angriffe gelten laut Quellen als Bruch der Waffenruhe"
+     ],
+     "narration": "Im Gazastreifen sind nach israelischen Angriffen mehrere Palästinenser ums Leben gekommen. Laut Al Jazeera wurden am 20. Dezember fünf Menschen bei Beschuss getötet, dabei soll auch ein Säugling an den Folgen der Kälte gestorben sein. Die Angriffe werden nach diesen Angaben als Verstoß gegen die Waffenruhe vom Oktober 2025 gewertet.",
+     "level": "hoch",
+     "time": "2026-12-20T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "f711e6ae8a8a",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "Gus at Dutch Wikipedia"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies"
+      },
+      {
+       "name": "AFP via Anadolu Agency",
+       "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Tel Aviv",
+     "lat": 32.08,
+     "lon": 34.78,
+     "zoom": 4,
+     "headline": "Gewaltsame Proteste in Tel Aviv gegen Regierung",
+     "facts": [
+      "Tausende Anhänger Netanjahus demonstrierten",
+      "Mindestens 43 Polizisten und 24 Demonstranten verletzt",
+      "Ayalon-Highway blockiert, Polizeifahrzeug brannte"
+     ],
+     "narration": "In Israel sind Proteste gegen die neue Regierung eskaliert. In Tel Aviv demonstrierten tausende Anhänger des früheren Ministerpräsidenten Netanjahu, die laut BBC gewaltsam wurden. Nach Angaben der Wikipedia-Liste wurden mindestens 43 Polizisten und 24 Demonstranten verletzt. Regierungschef Eisenkot erklärte, seine Regierung werde sich nicht unter Druck beugen.",
+     "level": "hoch",
+     "time": "2026-12-20T11:14:22.000Z",
+     "tab": "welt",
+     "storyId": "de81d4613386",
+     "image": null,
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
+      },
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9"
+      },
+      {
+       "name": "Ynet",
+       "url": "https://www.ynetnews.com/article/r1m3z2ezql"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-top-1016-xml-mrss"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Beirut",
+     "lat": 33.89,
+     "lon": 35.5,
+     "zoom": 4,
+     "headline": "Hisbollah-Kundgebung in Beirut, eine Tote",
+     "facts": [
+      "Zehntausende Anhänger demonstrierten gegen Regierung",
+      "AFP nennt über 150.000, Quellen uneinheitlich",
+      "Schüsse danach: eine Person tot, 23 verletzt"
+     ],
+     "narration": "In Beirut haben Anhänger der Hisbollah gegen die Regierung protestiert. Laut BBC beteiligten sich Zehntausende, die Teilnehmerzahl wird in den Quellen unterschiedlich angegeben. Kurz nach der Kundgebung soll es laut Wikipedia zu Schüssen gekommen sein, bei denen eine Person getötet und 23 weitere verletzt wurden. Ein Verdächtiger sei festgenommen worden.",
+     "level": "hoch",
+     "time": "2026-12-20T17:57:08.000Z",
+     "tab": "top",
+     "storyId": "9aabfba24824",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Yoniw"
+     },
+     "sourceCount": 4,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+      },
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Safadasht bei Teheran",
+     "lat": 35.8,
+     "lon": 51.1,
+     "zoom": 4,
+     "headline": "Autobombe nahe Teheran tötet zwei Menschen",
+     "facts": [
+      "Zwei Menschen bei Autobombe getötet",
+      "Gezielter Anschlag auf Forscher laut Medien",
+      "Keine Angaben zu Tätern in der Quelle"
+     ],
+     "narration": "Im Iran sind in Safadasht in der Provinz Teheran bei einer Autobombe zwei Menschen getötet worden. Iranische und israelische Medien sprechen von einem gezielten Anschlag auf Forscher, die mit dem iranischen Atomprogramm in Verbindung stehen. Weitere Angaben zu möglichen Tätern liegen nicht vor.",
+     "level": "hoch",
+     "time": "2026-12-20T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "8b84e4c35e4a",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg/1280px-Nature_Bridge_and_Parks%2C_Tehran_%2827589907407%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nature_Bridge_and_Parks%2C_Tehran_(27589907407).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "Ninara from Helsinki, Finland"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+      },
+      {
+       "name": "AFP via L'Orient Today",
+       "url": "https://today.lorientlejour.com/article/1558351/2-killed-in-vehicle-explosion-near-irans-capital.html"
+      },
+      {
+       "name": "The Jerusalem Post",
+       "url": "https://www.jpost.com/middle-east/iran-news/article-918762"
+      }
+     ]
+    },
+    {
+     "region": "Asien",
+     "place": "Bangladesch",
+     "lat": 23.8,
+     "lon": 90.4,
+     "zoom": 2,
+     "headline": "Bangladesch: Tote bei Protesten und Cyberangriffen",
+     "facts": [
+      "Mindestens sieben Tote bei Protesten, 62 Verletzte",
+      "Grenzschutz verlegt Einheiten in neun Distrikte",
+      "Neun Banken stoppen digitale Dienste"
+     ],
+     "narration": "In Bangladesch hat die Grenzschutzbehörde nach tödlichen Protesten 132 Züge in neun Distrikten eingesetzt. Laut Reuters und The Business Standard starben mindestens sieben Menschen, mindestens 62 wurden verletzt. Zudem haben neun Geschäftsbanken nach Cyberangriffen auf drei Banken ihre digitalen Dienste vorübergehend ausgesetzt.",
+     "level": "mittel",
+     "time": "2026-12-20T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "cda2001e1520",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Faisal Akram from Dhaka, Bangladesh"
+     },
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+      },
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/live-news/20261220-bangladesh-deploys-security-personnel-after-protest-deaths"
+      },
+      {
+       "name": "The Business Standard",
+       "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
+      },
+      {
+       "name": "The Financial Express",
+       "url": "https://thefinancialexpress.com.bd/national/tk-1m-disappears-from-bdbl-account-amid-cyber-scare"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Saporischschja",
+     "lat": 47.84,
+     "lon": 35.14,
+     "zoom": 4,
+     "headline": "Fünf Tote bei Drohnenangriffen in Saporischschja",
+     "facts": [
+      "Mehrere russische Drohnenangriffe",
+      "Fünf Menschen getötet, zwölf verletzt",
+      "Angriffe trafen die Stadt in mehreren Wellen"
+     ],
+     "narration": "Auch in der Ukraine gab es Opfer. In Saporischschja sind bei mehreren russischen Drohnenangriffen laut Wikipedia fünf Menschen getötet und zwölf weitere verletzt worden. Die Angriffe trafen die Stadt nach Angaben der ukrainischen Zeitung Ukrajinska Prawda in mehreren Wellen.",
+     "level": "mittel",
+     "time": "2026-12-20T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "cd3fdeb828ee",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "author": "Валерий Дед"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
+      },
+      {
+       "name": "Ukrainska Pravda",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068637/"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgaden",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 3,
+     "headline": "Glättewarnung im Berchtesgadener Land bis 10 Uhr",
+     "facts": [
+      "Glätte in Berchtesgaden, Bad Reichenhall, Freilassing",
+      "Gültig von Mitternacht bis 10 Uhr",
+      "Frost bis minus zwei Grad möglich"
+     ],
+     "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt im Berchtesgadener Land vor Glätte in Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau. Die Warnung gilt von Mitternacht bis 10 Uhr, Autofahrer sollen ihr Verhalten anpassen.",
+     "level": "niedrig",
+     "time": "2026-12-20T23:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "896e559f5468",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Morgen-Lagebericht",
+    "at": "2026-12-21T04:30:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-20-abend-mxwgoqcy.mp3",
+    "duration": 140.307,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 14.96
+     },
+     {
+      "start": 15.66,
+      "end": 34.12
+     },
+     {
+      "start": 34.82,
+      "end": 54.79
+     },
+     {
+      "start": 55.49,
+      "end": 73.97
+     },
+     {
+      "start": 74.67,
+      "end": 89.5
+     },
+     {
+      "start": 90.2,
+      "end": 108.72
+     },
+     {
+      "start": 109.42,
+      "end": 123.1
+     },
+     {
+      "start": 123.8,
+      "end": 135.86
+     },
+     {
+      "start": 136.56,
+      "end": 139.61
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-20-morgen",
    "slot": "morgen",
@@ -899,46 +1210,6 @@
    "next": {
     "label": "Morgen-Lagebericht",
     "at": "2026-12-20T04:30:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-19-abend-mxuxx8ez.mp3",
-    "duration": 131.805,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 15.98
-     },
-     {
-      "start": 16.68,
-      "end": 41.88
-     },
-     {
-      "start": 42.58,
-      "end": 63.31
-     },
-     {
-      "start": 64.02,
-      "end": 78.32
-     },
-     {
-      "start": 79.02,
-      "end": 93.56
-     },
-     {
-      "start": 94.26,
-      "end": 104.16
-     },
-     {
-      "start": 104.86,
-      "end": 126.65
-     },
-     {
-      "start": 127.35,
-      "end": 131.11
-     }
-    ]
    }
   },
   {
@@ -1683,325 +1954,20 @@
     "label": "Abend-Lagebericht",
     "at": "2026-12-18T20:00:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-17-abend",
-   "slot": "abend",
-   "label": "Abend-Lagebericht",
-   "generated": "2026-12-17T22:43:29.763Z",
-   "from": "2026-12-17T10:43:29.763Z",
-   "to": "2026-12-17T22:43:29.763Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Abend: Unglücke und Politik",
-   "overall": "erhöht",
-   "intro": "Guten Abend. Hier ist Ihr Lagebericht am Donnerstag, dem 17. Dezember, für die Zeit von 11:43 bis 23:43 Uhr. Im Mittelpunkt stehen ein Grubenunglück im indischen Asansol, ein Erdrutsch in Peru und politische Entscheidungen in den USA und auf den Philippinen.",
-   "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
-   "segments": [
-    {
-     "region": "Südasien",
-     "place": "Asansol, Westbengalen",
-     "lat": 23.68,
-     "lon": 86.95,
-     "zoom": 4,
-     "headline": "Asansol: Zahl der Toten nach Minenexplosion auf 33",
-     "facts": [
-      "Rettungskräfte fanden 15 weitere Leichen",
-      "Explosion am Sonntag in einer Kohlemine",
-      "Angaben vom 17. Dezember 2026"
-     ],
-     "narration": "Wir beginnen in Südasien. Nach einer Explosion in einer Kohlemine im indischen Asansol in Westbengalen steigt die Zahl der Toten auf 33. Rettungskräfte haben dort 15 weitere Leichen gefunden. Die Explosion hatte sich am Sonntag ereignet.",
-     "level": "hoch",
-     "time": "2026-12-17T12:00:00.000Z",
-     "tab": "welt",
-     "storyId": "ff6dda013bf9",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "author": "Swarnadip"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion"
-      }
-     ]
-    },
-    {
-     "region": "Südamerika",
-     "place": "Region Huancavelica, Peru",
-     "lat": -12.79,
-     "lon": -74.98,
-     "zoom": 3,
-     "headline": "Erdrutsch in Peru: Mindestens 13 Tote",
-     "facts": [
-      "Mindestens 13 Menschen getötet",
-      "Zwölf weitere Menschen verletzt",
-      "Häuser unter Schlammmasse verschüttet"
-     ],
-     "narration": "Weiter nach Südamerika. In den peruanischen Anden sind nach einem Erdrutsch mindestens 13 Menschen ums Leben gekommen. Nach Angaben des nationalen Instituts für Zivilschutz wurden zwölf weitere verletzt. Laut BBC wurden Häuser von einer dreistöckigen Schlamm- und Geröllmasse verschüttet. Als Ursache nennt der Sender außergewöhnlich starke Niederschläge, die mit El Niño in Verbindung gebracht werden.",
-     "level": "hoch",
-     "time": "2026-12-17T20:51:07.000Z",
-     "tab": "welt",
-     "storyId": "94a11c23451a",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Panor%C3%A1mica_de_Huancavelica.jpg/1280px-Panor%C3%A1mica_de_Huancavelica.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Huancavelica.jpg",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "author": "David Alexis from Lima, Peru"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-      },
-      {
-       "name": "Internazionale",
-       "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/17/at-least-13-dead-in-peru-landslide-triggered-by-heavy-rains-in-andean-region"
-      }
-     ]
-    },
-    {
-     "region": "Ostafrika",
-     "place": "Küste vor Dschibuti",
-     "lat": 12.6,
-     "lon": 43.2,
-     "zoom": 3,
-     "headline": "Tanker vor Dschibuti in Brand: Seeleute vermisst",
-     "facts": [
-      "Sieben Seeleute laut Behörden vermisst",
-      "Brandursache laut Behörden unbekannt",
-      "Eine Quelle nennt vier Vermisste"
-     ],
-     "narration": "Weiter an die Küste Ostafrikas. Vor Dschibuti ist ein Tanker in Brand geraten, sieben Besatzungsmitglieder gelten als vermisst. Die Ursache des Feuers ist nach Angaben der Behörden noch unbekannt. Laut britischer Schifffahrtsbehörde soll der Tanker Lilac von einem Projektil getroffen worden sein. Eine andere Quelle nennt dagegen vier Vermisste und einen Angriff, der den Huthi zugeschrieben wird.",
-     "level": "hoch",
-     "time": "2026-12-17T14:42:20.000Z",
-     "tab": "welt",
-     "storyId": "d79d19ddc316",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Djibouti_relief_location_map.jpg/960px-Djibouti_relief_location_map.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Djibouti_relief_location_map.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Carport"
-     },
-     "sourceCount": 3,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_16"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://aje.news/5xvref?update=5252276"
-      },
-      {
-       "name": "Arab News",
-       "url": "https://www.arabnews.com/world/tanker-sinks-off-djibouti-allegedly-in-houthi-attack-3016747"
-      }
-     ]
-    },
-    {
-     "region": "Südostasien",
-     "place": "Philippinen",
-     "lat": 12.88,
-     "lon": 121.77,
-     "zoom": 2,
-     "headline": "Philippinen: Vizepräsidentin Sara Duterte abgesetzt",
-     "facts": [
-      "Senat sprach Duterte schuldig",
-      "Kein öffentliches Amt mehr erlaubt",
-      "Gründe laut Quellen unterschiedlich"
-     ],
-     "narration": "Nach Südostasien. Auf den Philippinen ist Vizepräsidentin Sara Duterte per Amtsenthebungsverfahren aus ihrem Amt entfernt worden. Der Senat sprach die 48-Jährige schuldig, sie darf künftig kein öffentliches Amt mehr bekleiden. Die Quellen nennen unterschiedliche Gründe. Wikipedia verweist auf Vertrauensbruch, die BBC auf nicht erklärbares Vermögen.",
-     "level": "mittel",
-     "time": "2026-12-17T12:00:00.000Z",
-     "tab": "welt",
-     "storyId": "14f2e0107911",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Carport"
-     },
-     "sourceCount": 4,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-      },
-      {
-       "name": "AFP",
-       "url": "https://www.afp.com/en/senate-votes-oust-philippine-vp-duterte-office"
-      },
-      {
-       "name": "Rappler",
-       "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/"
-      },
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Nordamerika",
-     "place": "Washington",
-     "lat": 38.9,
-     "lon": -77.04,
-     "zoom": 4,
-     "headline": "Epstein-Gesetz tritt trotz Trump-Veto in Kraft",
-     "facts": [
-      "Kongress überstimmte Trumps Veto",
-      "Repräsentantenhaus und Senat stimmten zu",
-      "Veto nur 20 Minuten vor Inkrafttreten"
-     ],
-     "narration": "Weiter in die USA. Das Gesetz zu den Epstein-Akten ist trotz des Vetos von Präsident Trump in Kraft getreten. Nach Angaben von Wikipedia stimmten sowohl das Repräsentantenhaus als auch der Senat für die Überstimmung. Laut BBC wurde das Veto nur 20 Minuten vor dem geplanten Inkrafttreten per Brief verkündet. Trump hatte unter anderem die Privatsphäre der Opfer als gefährdet genannt.",
-     "level": "mittel",
-     "time": "2026-12-17T22:21:37.000Z",
-     "tab": "welt",
-     "storyId": "8e28f09e64fd",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-     },
-     "sourceCount": 3,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_17"
-      },
-      {
-       "name": "RTÉ",
-       "url": "https://www.rte.ie/news/us/2026/1217/1603194-trump-epstein/"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Brüssel",
-     "lat": 50.85,
-     "lon": 4.35,
-     "zoom": 4,
-     "headline": "EU-Rekordstrafe: 1,9 Milliarden Euro für Tiktok",
-     "facts": [
-      "Vorwurf: suchtfördernde Funktionen der App",
-      "Tiktok will Entscheidung anfechten",
-      "Drohende Zwangsgelder ohne Aktionsplan"
-     ],
-     "narration": "Nach Europa. Die EU-Kommission hat Tiktok mit einer Rekordstrafe von 1,9 Milliarden Euro belegt. Der Vorwurf lautet, suchtfördernde Funktionen der App seien nicht ausreichend angegangen worden. Laut EU-Kommission soll das Netzwerk unter anderem unendliches Scrollen und automatisch startende Videos entfernen. Tiktok kündigte an, die Entscheidung zurückzuweisen und Berufung einzulegen.",
-     "level": "mittel",
-     "time": "2026-12-17T22:09:22.000Z",
-     "tab": "top",
-     "storyId": "e1d99e454c06",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg/500px-Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Museos_Capitolinos%2C_Roma%2C_Italia%2C_2022-09-16%2C_DD_86-88_HDR.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-     },
-     "sourceCount": 3,
-     "sources": [
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
-      },
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/videos/cmn4kk0d0wv8o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-top-1016-xml-mrss"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgaden und Ramsau",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 4,
-     "headline": "Sturmböen-Warnung für Berchtesgaden und Ramsau",
-     "facts": [
-      "Gültig vom 18.12. bis 19.12. Nacht",
-      "Föhn-Windböen bis 60 km/h aus Süden",
-      "Sturmböen 70 bis 85 km/h über 1500 m"
-     ],
-     "narration": "Zum Schluss in die Heimat. Für Berchtesgaden und Ramsau hat der Deutsche Wetterdienst Warnungen vor Windböen und Sturmböen herausgegeben. Die Warnungen gelten vom 18. Dezember, 9:00 Uhr, bis in die Nacht zum 19. Dezember. In den Föhntälern sind Böen bis 60 Kilometer pro Stunde aus Süden zu erwarten. Gewarnt wird vor umherfliegenden leichten Gegenständen.",
-     "level": "mittel",
-     "time": "2026-12-18T08:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "490858df4a85",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Morgen-Lagebericht",
-    "at": "2026-12-18T04:30:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 10,
-   "input": 84416,
-   "output": 39803
+   "calls": 11,
+   "input": 91739,
+   "output": 42225
   }
  },
- "generated": "2026-12-20T23:12:52.594Z",
+ "generated": "2026-12-21T08:58:41.165Z",
  "costThisMonth": {
-  "calls": 10,
-  "input": 84416,
-  "output": 39803,
-  "usd": 0.028
+  "calls": 11,
+  "input": 91739,
+  "output": 42225,
+  "usd": 0.03
  }
 }

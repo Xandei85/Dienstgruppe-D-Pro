@@ -1,66 +1,62 @@
 {
  "current": {
-  "key": "2026-12-21-abend",
-  "slot": "abend",
-  "label": "Abend-Lagebericht",
-  "generated": "2026-12-22T01:15:00.578Z",
-  "from": "2026-12-21T13:15:00.578Z",
-  "to": "2026-12-22T01:15:00.578Z",
+  "key": "2026-12-22-morgen",
+  "slot": "morgen",
+  "label": "Morgen-Lagebericht",
+  "generated": "2026-12-22T07:39:17.860Z",
+  "from": "2026-12-21T19:39:17.860Z",
+  "to": "2026-12-22T07:39:17.860Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am späten Dienstagabend",
-  "overall": "angespannt",
-  "intro": "Guten Abend, willkommen zum Lagebericht für Dienstag, den 22. Dezember. Wir blicken auf die vergangenen zwölf Stunden, mit Angriffen im Sudan, im Irak und im Gazastreifen, neuen Exportregeln für KI-Chips und einer Explosion in Serbien.",
-  "outro": "Das war die Lage für heute Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+  "title": "Lage am Morgen: Chips, Gaza, Sturm",
+  "overall": "erhöht",
+  "intro": "Guten Morgen. Hier ist die Lage am Dienstag, dem 22. Dezember, für die vergangenen zwölf Stunden. Die wichtigsten Themen sind neue US-Exportregeln für KI-Chips, Luftangriffe im Gazastreifen, ein Wintersturm in den Vereinigten Staaten und eine Übergangslösung an der Spitze der Vereinten Nationen.",
+  "outro": "Das war die Lage am Morgen. Wir melden uns im Laufe des Tages mit neuen Entwicklungen zurück.",
   "segments": [
    {
-    "region": "Afrika",
-    "place": "Nyala, Süd-Darfur",
-    "lat": 12.05,
-    "lon": 24.88,
+    "region": "Nordamerika",
+    "place": "Washington",
+    "lat": 38.9,
+    "lon": -77.04,
     "zoom": 4,
-    "headline": "Drohnenangriff in Nyala: Über 43 Tote",
+    "headline": "US-Kongress beschließt Exportbeschränkungen für KI-Chips",
     "facts": [
-     "Angriff auf Markt und Fußballplatz",
-     "Laut Quelle mehr als 43 Tote",
-     "Ärzte ohne Grenzen verurteilt Angriff"
+     "Strengere Ausfuhrregeln für KI-Chips beschlossen",
+     "Auslöser ist ein Skandal um Nvidia",
+     "China kündigt bei weiterem Vorgehen Gegenmaßnahmen an"
     ],
-    "narration": "Beginnen wir im Sudan. In der Stadt Nyala in Süd-Darfur sind laut einer Meldung bei einem Drohnenangriff auf einen belebten Markt und einen Fußballplatz mehr als 43 Menschen getötet worden. Die Hilfsorganisation Ärzte ohne Grenzen verurteilt den Angriff scharf.",
+    "narration": "Den Anfang macht Washington. Der US-Kongress hat strengere Ausfuhrregeln für KI-Chips beschlossen, nachdem es einen Skandal um den Chiphersteller Nvidia gab. Laut dem chinesischen Handelsministerium drohen im Falle eines weiteren Vorgehens der USA Gegenmaßnahmen aus Peking. Die Europäische Kommission bedauert die Verabschiedung des Gesetzes, das die Kontrollen mit anderen Staaten abstimmen soll.",
     "level": "hoch",
-    "time": "2026-12-21T12:00:00.000Z",
+    "time": "2026-12-22T06:54:51.000Z",
     "tab": "welt",
-    "storyId": "2f77d7165b99",
+    "storyId": "f2681c351196",
     "image": null,
     "sourceCount": 2,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
-     },
-     {
-      "name": "MEO",
-      "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
      }
     ]
    },
    {
     "region": "Naher Osten",
     "place": "Gazastreifen",
-    "lat": 31.42,
-    "lon": 34.35,
+    "lat": 31.4,
+    "lon": 34.4,
     "zoom": 3,
-    "headline": "Israelische Angriffe im Gazastreifen: Sieben Tote",
+    "headline": "Israelische Luftangriffe im Gazastreifen: Sieben Tote",
     "facts": [
-     "Laut Gesundheitsbehörden sieben Tote",
-     "Israelische Armee: Angriffe gegen Hamas",
-     "Nach BBC starb ein Kind im UN-Gebäude"
+     "Sieben Tote laut Gesundheitsbehörden",
+     "Angriffe laut israelischem Militär gegen Hamas",
+     "Laut BBC traf ein Angriff ein UN-Gebäude"
     ],
-    "narration": "Weiter in den Nahen Osten. Im Gazastreifen sind nach Angaben der Gesundheitsbehörden sieben Menschen bei israelischen Luftangriffen getötet worden. Das israelische Militär erklärt, die Angriffe hätten sich gegen Kämpfer der Hamas gerichtet. Laut BBC traf einer der Angriffe auch ein Gebäude des UN-Büros, in dem ein Kind Schutz gesucht hatte; das Kind starb.",
+    "narration": "Im Gazastreifen sind nach Angaben von Gesundheitsbehörden bei israelischen Luftangriffen sieben Menschen getötet worden. Das israelische Militär erklärt, die Angriffe hätten sich gegen Kämpfer der Hamas gerichtet. Nach Angaben der BBC traf einer der Angriffe auch ein Gebäude des UN-Büros, in dem ein Kind Schutz gesucht hatte. Weitere Details zu diesem Vorfall liegen nicht vor.",
     "level": "hoch",
     "time": "2026-12-21T22:44:35.000Z",
     "tab": "welt",
@@ -81,200 +77,455 @@
     ]
    },
    {
-    "region": "Naher Osten",
-    "place": "Straße von Hormus",
-    "lat": 26.56,
-    "lon": 56.25,
-    "zoom": 3,
-    "headline": "Dreizehn Schiffe in Hormus getroffen",
+    "region": "Nordamerika",
+    "place": "Vereinigte Staaten",
+    "lat": 39,
+    "lon": -98,
+    "zoom": 2,
+    "headline": "Wintersturm lässt Hunderttausende ohne Strom",
     "facts": [
-     "Zeitraum 14. bis 20. Dezember",
-     "Überwiegend Öltanker betroffen",
-     "Neuer Wochenrekord laut Meldung"
+     "Hunderttausende Haushalte ohne Strom",
+     "Sturm bedroht Weihnachtsreisen",
+     "Weiterer Regen, Schnee und starker Wind erwartet"
     ],
-    "narration": "Auch in der Meerenge von Hormus gibt es Nachrichten. Laut BBC News wurden zwischen dem 14. und 20. Dezember angeblich dreizehn Schiffe getroffen, überwiegend Öltanker. Die Zahl soll einen neuen Wochenrekord markieren.",
-    "level": "hoch",
-    "time": "2026-12-21T14:02:10.000Z",
-    "tab": "top",
-    "storyId": "7ebd17f678e1",
+    "narration": "Weiter in die Vereinigten Staaten. Dort sind laut BBC Hunderttausende Haushalte ohne Strom, während ein Wintersturm die Reisen zu Weihnachten bedroht. Für diese Woche werden weiterer Regen, Schnee und starke Winde erwartet, und zugleich sind viele Millionen Menschen unterwegs.",
+    "level": "mittel",
+    "time": "2026-12-22T03:36:05.000Z",
+    "tab": "welt",
+    "storyId": "6714811fcf80",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
      "license": "Public domain",
      "licenseUrl": "",
-     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+     "author": "original image by NASA; crop by Ryan Kaldari"
     },
     "sourceCount": 1,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "region": "Europa",
-    "place": "Barič, Serbien",
-    "lat": 44.9,
-    "lon": 20.6,
+    "region": "International",
+    "place": "New York",
+    "lat": 40.75,
+    "lon": -73.97,
     "zoom": 4,
-    "headline": "Explosion in Serbien: Verdacht auf GRU",
+    "headline": "UN-Sicherheitsrat ohne Einigung über Nachfolge",
     "facts": [
-     "Tödliche Fabrikexplosion in Barič",
-     "Sabotage wird geprüft",
-     "Eurojust entsendet Ermittlerteam"
+     "Keine Einigung auf Nachfolger für Guterres",
+     "Übergangsverantwortlicher ab 1. Januar",
+     "Weltorganisation wird übergangsweise geführt"
     ],
-    "narration": "In Europa ist eine tödliche Explosion in einer Fabrik im serbischen Barič Thema. Dort wird Sabotage geprüft. Laut New York Times, über die die Deutsche Welle berichtet, verdächtigen US-Geheimdienste den russischen Militärgeheimdienst GRU, dies ist aber nicht belegt. Die BBC meldet, dass Eurojust ein Ermittlerteam entsendet.",
-    "level": "mittel",
-    "time": "2026-12-21T20:38:00.000Z",
+    "narration": "Bei den Vereinten Nationen gibt es noch keine Entscheidung über die Nachfolge von Generalsekretär António Guterres. Der UN-Sicherheitsrat konnte sich nicht auf einen Nachfolger einigen. Stattdessen soll ab dem 1. Januar ein Übergangsverantwortlicher die Weltorganisation führen.",
+    "level": "hoch",
+    "time": "2026-12-22T04:12:42.000Z",
     "tab": "top",
-    "storyId": "d86130620100",
+    "storyId": "f3ac4b7b6dc2",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg/500px-United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+     "author": "Neptuul"
     },
-    "sourceCount": 2,
+    "sourceCount": 1,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
-     }
-    ]
-   },
-   {
-    "region": "Nordamerika",
-    "place": "Washington",
-    "lat": 38.9,
-    "lon": -77.04,
-    "zoom": 4,
-    "headline": "US-Kongress beschließt Exportregeln für KI-Chips",
-    "facts": [
-     "Neue Beschränkungen für KI-Chips",
-     "Auslöser ist ein Skandal um Nvidia",
-     "EU-Kommission bedauert den Beschluss"
-    ],
-    "narration": "Wirtschaftlich geht es in die USA. Der US-Kongress hat laut BBC neue Exportbeschränkungen für KI-Chips beschlossen, ausgelöst durch einen Skandal um den Chiphersteller Nvidia. Die EU-Kommission bedauert die Verabschiedung des Gesetzes und verweist zugleich auf die enge Partnerschaft mit den USA.",
-    "level": "mittel",
-    "time": "2026-12-21T22:52:24.000Z",
-    "tab": "welt",
-    "storyId": "f2681c351196",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
      }
     ]
    },
    {
     "region": "Naher Osten",
-    "place": "Highway 6, Irak",
-    "lat": 33.3,
-    "lon": 44.4,
-    "zoom": 3,
-    "headline": "Vier Tote nach mutmaßlichem US-Drohnenangriff",
+    "place": "Iran",
+    "lat": 35.7,
+    "lon": 51.4,
+    "zoom": 2,
+    "headline": "Iran: Berichte über mehr Folter und Hinrichtungen",
     "facts": [
-     "Vier Tote, darunter zwei Iraner",
-     "Auto auf Highway 6 getroffen",
-     "Ein weiterer Mensch verletzt"
+     "Menschenrechtsorganisationen werfen Iran Folter vor",
+     "Vorwürfe betreffen die Zeit seit Januar",
+     "Quelle ist laut BBC eine Berufung auf Iraner"
     ],
-    "narration": "Im Irak sind laut einer Meldung vier Menschen getötet worden, darunter zwei Iraner. Ihr Auto auf dem Highway 6 soll mutmaßlich von einer US-Drohne getroffen worden sein. Ein weiterer Mensch wurde verletzt.",
+    "narration": "Aus dem Iran kommen neue Vorwürfe. Menschenrechtsorganisationen werfen dem Land vor, seit dem Vorgehen im Januar den Einsatz von Folter gegen Häftlinge verstärkt zu haben. Die BBC berichtet unter Berufung auf Aussagen von Iranern.",
     "level": "mittel",
-    "time": "2026-12-21T12:00:00.000Z",
-    "tab": "welt",
-    "storyId": "d9ab3090a575",
+    "time": "2026-12-22T06:00:17.000Z",
+    "tab": "top",
+    "storyId": "78f4747bd389",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "veröffentlicht von der NASA"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
     },
-    "sourceCount": 2,
+    "sourceCount": 1,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
-     },
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Heimat",
+    "place": "Berchtesgaden",
+    "lat": 47.63,
+    "lon": 13,
+    "zoom": 4,
+    "headline": "Frostwarnung und Glättegefahr im Berchtesgadener Land",
+    "facts": [
+     "Frost bis minus sechs Grad angekündigt",
+     "Glättegefahr mit erhöhter Rutschgefahr",
+     "Gilt ab Dienstagabend bis Mittwochvormittag"
+    ],
+    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing vor mäßigem Frost bis minus sechs Grad sowie vor Glätte. Die Warnung gilt von Dienstagabend, 22:00 Uhr, bis Mittwochvormittag, 10:00 Uhr. Autofahrer und Fußgänger sollten ihr Verhalten im Straßenverkehr entsprechend anpassen.",
+    "level": "mittel",
+    "time": "2026-12-21T21:00:00.000Z",
+    "tab": "bgl",
+    "storyId": "56d9200b9a03",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
+    },
+    "sourceCount": 1,
+    "sources": [
      {
-      "name": "Ynet News",
-      "url": "https://www.ynetnews.com/article/r2r2w170d"
-     },
-     {
-      "name": "Haaretz",
-      "url": "https://www.haaretz.com/middle-east-news/2026-12-21/ty-article/reports-two-iranians-among-four-killed-in-iraq-car-explosion/000001a2-9977-d8db-a7f3-99f79b8a0000"
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
     ]
    }
   ],
   "next": {
-   "label": "Morgen-Lagebericht",
-   "at": "2026-12-22T04:30:00.000Z"
+   "label": "Abend-Lagebericht",
+   "at": "2026-12-22T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-21-abend-mxy0hnc2.mp3",
-   "duration": 109.485,
+   "src": "data/audio/2026-12-22-morgen-mxye7ug4.mp3",
+   "duration": 124.163,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 13.95
+     "end": 16.24
     },
     {
-     "start": 14.65,
-     "end": 28.2
+     "start": 16.94,
+     "end": 36.95
     },
     {
-     "start": 28.9,
-     "end": 46.54
+     "start": 37.65,
+     "end": 56.21
     },
     {
-     "start": 47.24,
-     "end": 59.4
+     "start": 56.91,
+     "end": 70.52
     },
     {
-     "start": 60.1,
-     "end": 77.45
+     "start": 71.22,
+     "end": 85.65
     },
     {
-     "start": 78.16,
-     "end": 93.51
+     "start": 86.35,
+     "end": 98.26
     },
     {
-     "start": 94.21,
-     "end": 104.67
+     "start": 98.96,
+     "end": 118.36
     },
     {
-     "start": 105.38,
-     "end": 108.79
+     "start": 119.06,
+     "end": 123.46
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-21-abend",
+   "slot": "abend",
+   "label": "Abend-Lagebericht",
+   "generated": "2026-12-22T01:15:00.578Z",
+   "from": "2026-12-21T13:15:00.578Z",
+   "to": "2026-12-22T01:15:00.578Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am späten Dienstagabend",
+   "overall": "angespannt",
+   "intro": "Guten Abend, willkommen zum Lagebericht für Dienstag, den 22. Dezember. Wir blicken auf die vergangenen zwölf Stunden, mit Angriffen im Sudan, im Irak und im Gazastreifen, neuen Exportregeln für KI-Chips und einer Explosion in Serbien.",
+   "outro": "Das war die Lage für heute Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+   "segments": [
+    {
+     "region": "Afrika",
+     "place": "Nyala, Süd-Darfur",
+     "lat": 12.05,
+     "lon": 24.88,
+     "zoom": 4,
+     "headline": "Drohnenangriff in Nyala: Über 43 Tote",
+     "facts": [
+      "Angriff auf Markt und Fußballplatz",
+      "Laut Quelle mehr als 43 Tote",
+      "Ärzte ohne Grenzen verurteilt Angriff"
+     ],
+     "narration": "Beginnen wir im Sudan. In der Stadt Nyala in Süd-Darfur sind laut einer Meldung bei einem Drohnenangriff auf einen belebten Markt und einen Fußballplatz mehr als 43 Menschen getötet worden. Die Hilfsorganisation Ärzte ohne Grenzen verurteilt den Angriff scharf.",
+     "level": "hoch",
+     "time": "2026-12-21T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "2f77d7165b99",
+     "image": null,
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
+      },
+      {
+       "name": "MEO",
+       "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Gazastreifen",
+     "lat": 31.42,
+     "lon": 34.35,
+     "zoom": 3,
+     "headline": "Israelische Angriffe im Gazastreifen: Sieben Tote",
+     "facts": [
+      "Laut Gesundheitsbehörden sieben Tote",
+      "Israelische Armee: Angriffe gegen Hamas",
+      "Nach BBC starb ein Kind im UN-Gebäude"
+     ],
+     "narration": "Weiter in den Nahen Osten. Im Gazastreifen sind nach Angaben der Gesundheitsbehörden sieben Menschen bei israelischen Luftangriffen getötet worden. Das israelische Militär erklärt, die Angriffe hätten sich gegen Kämpfer der Hamas gerichtet. Laut BBC traf einer der Angriffe auch ein Gebäude des UN-Büros, in dem ein Kind Schutz gesucht hatte; das Kind starb.",
+     "level": "hoch",
+     "time": "2026-12-21T22:44:35.000Z",
+     "tab": "welt",
+     "storyId": "2f3ef7ca81cf",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "Gus at Dutch Wikipedia"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Straße von Hormus",
+     "lat": 26.56,
+     "lon": 56.25,
+     "zoom": 3,
+     "headline": "Dreizehn Schiffe in Hormus getroffen",
+     "facts": [
+      "Zeitraum 14. bis 20. Dezember",
+      "Überwiegend Öltanker betroffen",
+      "Neuer Wochenrekord laut Meldung"
+     ],
+     "narration": "Auch in der Meerenge von Hormus gibt es Nachrichten. Laut BBC News wurden zwischen dem 14. und 20. Dezember angeblich dreizehn Schiffe getroffen, überwiegend Öltanker. Die Zahl soll einen neuen Wochenrekord markieren.",
+     "level": "hoch",
+     "time": "2026-12-21T14:02:10.000Z",
+     "tab": "top",
+     "storyId": "7ebd17f678e1",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "MODIS Land Rapid Response Team, NASA GSFC"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Barič, Serbien",
+     "lat": 44.9,
+     "lon": 20.6,
+     "zoom": 4,
+     "headline": "Explosion in Serbien: Verdacht auf GRU",
+     "facts": [
+      "Tödliche Fabrikexplosion in Barič",
+      "Sabotage wird geprüft",
+      "Eurojust entsendet Ermittlerteam"
+     ],
+     "narration": "In Europa ist eine tödliche Explosion in einer Fabrik im serbischen Barič Thema. Dort wird Sabotage geprüft. Laut New York Times, über die die Deutsche Welle berichtet, verdächtigen US-Geheimdienste den russischen Militärgeheimdienst GRU, dies ist aber nicht belegt. Die BBC meldet, dass Eurojust ein Ermittlerteam entsendet.",
+     "level": "mittel",
+     "time": "2026-12-21T20:38:00.000Z",
+     "tab": "top",
+     "storyId": "d86130620100",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-top-1016-xml-mrss"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Europäische Kommission",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
+      }
+     ]
+    },
+    {
+     "region": "Nordamerika",
+     "place": "Washington",
+     "lat": 38.9,
+     "lon": -77.04,
+     "zoom": 4,
+     "headline": "US-Kongress beschließt Exportregeln für KI-Chips",
+     "facts": [
+      "Neue Beschränkungen für KI-Chips",
+      "Auslöser ist ein Skandal um Nvidia",
+      "EU-Kommission bedauert den Beschluss"
+     ],
+     "narration": "Wirtschaftlich geht es in die USA. Der US-Kongress hat laut BBC neue Exportbeschränkungen für KI-Chips beschlossen, ausgelöst durch einen Skandal um den Chiphersteller Nvidia. Die EU-Kommission bedauert die Verabschiedung des Gesetzes und verweist zugleich auf die enge Partnerschaft mit den USA.",
+     "level": "mittel",
+     "time": "2026-12-21T22:52:24.000Z",
+     "tab": "welt",
+     "storyId": "f2681c351196",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Europäische Kommission",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Highway 6, Irak",
+     "lat": 33.3,
+     "lon": 44.4,
+     "zoom": 3,
+     "headline": "Vier Tote nach mutmaßlichem US-Drohnenangriff",
+     "facts": [
+      "Vier Tote, darunter zwei Iraner",
+      "Auto auf Highway 6 getroffen",
+      "Ein weiterer Mensch verletzt"
+     ],
+     "narration": "Im Irak sind laut einer Meldung vier Menschen getötet worden, darunter zwei Iraner. Ihr Auto auf dem Highway 6 soll mutmaßlich von einer US-Drohne getroffen worden sein. Ein weiterer Mensch wurde verletzt.",
+     "level": "mittel",
+     "time": "2026-12-21T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "d9ab3090a575",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "veröffentlicht von der NASA"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+      },
+      {
+       "name": "Ynet News",
+       "url": "https://www.ynetnews.com/article/r2r2w170d"
+      },
+      {
+       "name": "Haaretz",
+       "url": "https://www.haaretz.com/middle-east-news/2026-12-21/ty-article/reports-two-iranians-among-four-killed-in-iraq-car-explosion/000001a2-9977-d8db-a7f3-99f79b8a0000"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Morgen-Lagebericht",
+    "at": "2026-12-22T04:30:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-21-abend-mxy0hnc2.mp3",
+    "duration": 109.485,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 13.95
+     },
+     {
+      "start": 14.65,
+      "end": 28.2
+     },
+     {
+      "start": 28.9,
+      "end": 46.54
+     },
+     {
+      "start": 47.24,
+      "end": 59.4
+     },
+     {
+      "start": 60.1,
+      "end": 77.45
+     },
+     {
+      "start": 78.16,
+      "end": 93.51
+     },
+     {
+      "start": 94.21,
+      "end": 104.67
+     },
+     {
+      "start": 105.38,
+      "end": 108.79
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-21-morgen",
    "slot": "morgen",
@@ -891,50 +1142,6 @@
    "next": {
     "label": "Morgen-Lagebericht",
     "at": "2026-12-21T04:30:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-20-abend-mxwgoqcy.mp3",
-    "duration": 140.307,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 14.96
-     },
-     {
-      "start": 15.66,
-      "end": 34.12
-     },
-     {
-      "start": 34.82,
-      "end": 54.79
-     },
-     {
-      "start": 55.49,
-      "end": 73.97
-     },
-     {
-      "start": 74.67,
-      "end": 89.5
-     },
-     {
-      "start": 90.2,
-      "end": 108.72
-     },
-     {
-      "start": 109.42,
-      "end": 123.1
-     },
-     {
-      "start": 123.8,
-      "end": 135.86
-     },
-     {
-      "start": 136.56,
-      "end": 139.61
-     }
-    ]
    }
   },
   {
@@ -1695,247 +1902,20 @@
     "label": "Abend-Lagebericht",
     "at": "2026-12-19T20:00:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-18-abend",
-   "slot": "abend",
-   "label": "Abend-Lagebericht",
-   "generated": "2026-12-18T23:09:05.588Z",
-   "from": "2026-12-18T11:09:05.588Z",
-   "to": "2026-12-18T23:09:05.588Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Abend: Unglücke und Urteile",
-   "overall": "angespannt",
-   "intro": "Guten Abend. Hier ist der Lagebericht für Samstag, den 19. Dezember, für den Zeitraum von 12:09 bis 00:09 Uhr. Im Mittelpunkt stehen ein Grubenunglück in Indien, ein Bootsunglück vor Lampedusa, ein Angriff auf eine Brücke zur Krim und ein Urteil in den USA.",
-   "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
-   "segments": [
-    {
-     "region": "Südasien",
-     "place": "Kulti bei Asansol, Indien",
-     "lat": 23.68,
-     "lon": 86.98,
-     "zoom": 4,
-     "headline": "Kohlemine in Indien: Zahl der Toten steigt auf 42",
-     "facts": [
-      "42 Tote laut Berichten",
-      "Explosion in einer Kohlemine bei Asansol",
-      "Rettungskräfte fanden weitere Leichen"
-     ],
-     "narration": "Im indischen Bundesstaat West Bengal ist die Zahl der Toten nach einer Explosion in einer Kohlemine bei Asansol laut Berichten auf 42 gestiegen. Rettungskräfte haben im Bergwerk weitere Leichen gefunden. Die Angaben stammen von Al Jazeera und aus Wikipedia.",
-     "level": "hoch",
-     "time": "2026-12-18T12:00:00.000Z",
-     "tab": "welt",
-     "storyId": "ff6dda013bf9",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Court_road.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Court_road.jpg",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "author": "Swarnadip"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Lampedusa, Italien",
-     "lat": 35.5,
-     "lon": 12.61,
-     "zoom": 4,
-     "headline": "Boot prallt auf Felsen: Mindestens 15 Migranten tot",
-     "facts": [
-      "Mindestens 15 Tote, darunter sieben Kinder",
-      "49 Menschen aus Afrika an Bord",
-      "32 Menschen gerettet"
-     ],
-     "narration": "Vor der italienischen Insel Lampedusa sind nach dem Aufprall eines Schlauchboots an Felsen mindestens 15 Migranten ums Leben gekommen, darunter sieben Kinder. Laut Wikipedia unter Berufung auf Reuters waren 49 Menschen aus Afrika an Bord, die von Libyen aus aufgebrochen waren. Nach Angaben der BBC wurden 32 Menschen gerettet, bei den Vermissten gibt es unterschiedliche Angaben.",
-     "level": "hoch",
-     "time": "2026-12-18T16:24:32.000Z",
-     "tab": "welt",
-     "storyId": "69ec6db80304",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lampedusa_island.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Lampedusa_island.jpg",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "author": "Luca Siragusa"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/world/four-dead-32-survivors-migrant-shipwreck-off-italys-lampedusa-ansa-says-2026-12-18/"
-      }
-     ]
-    },
-    {
-     "region": "Osteuropa",
-     "place": "Kertsch, Brücke zur Krim",
-     "lat": 45.36,
-     "lon": 36.55,
-     "zoom": 4,
-     "headline": "Brücke zur Krim laut Russland angegriffen",
-     "facts": [
-      "Angriff laut russischen Angaben",
-      "Zugverkehr vorübergehend eingestellt",
-      "Meldung bislang von der BBC belegt"
-     ],
-     "narration": "Nach russischen Angaben hat die Ukraine eine Brücke zur Krim angegriffen. Der Zugverkehr wurde laut Verkehrsministerium vorübergehend eingestellt. Die Meldung stammt bislang von der BBC.",
-     "level": "mittel",
-     "time": "2026-12-18T21:45:15.000Z",
-     "tab": "welt",
-     "storyId": "2aef6363fdf1",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "author": "Росавтодор"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Berlin, Breitscheidplatz",
-     "lat": 52.51,
-     "lon": 13.38,
-     "zoom": 4,
-     "headline": "Zehn Jahre nach dem Berliner Weihnachtsmarkt-Anschlag",
-     "facts": [
-      "13 Tote, 67 Verletzte",
-      "Gestohlener Lastwagen als Tatwaffe",
-      "Als Täter wird ein Islamist genannt"
-     ],
-     "narration": "Vor zehn Jahren wurde der Weihnachtsmarkt auf dem Berliner Breitscheidplatz Ort eines Anschlags. Dabei kamen 13 Menschen ums Leben, 67 wurden verletzt. Als Tatwaffe diente ein gestohlener Lastwagen, als Täter wird ein Islamist genannt. Laut Deutscher Welle sind die Folgen bis heute spürbar.",
-     "level": "mittel",
-     "time": "2026-12-18T20:51:00.000Z",
-     "tab": "top",
-     "storyId": "65fbc108aa97",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Charlottenburg_Blick_zum_Bikini-Haus.jpg/1280px-Charlottenburg_Blick_zum_Bikini-Haus.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Charlottenburg_Blick_zum_Bikini-Haus.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": "Fridolin freudenfett"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-top-1016-xml-mrss"
-      }
-     ]
-    },
-    {
-     "region": "Nordamerika",
-     "place": "USA",
-     "lat": 39.8,
-     "lon": -98.6,
-     "zoom": 2,
-     "headline": "Mangione zu mehr als 35 Jahren Haft verurteilt",
-     "facts": [
-      "Über 35 Jahre Bundesgefängnis",
-      "Mord an Brian Thompson im Jahr 2024",
-      "Entschuldigung laut BBC News"
-     ],
-     "narration": "In den USA ist Luigi Mangione zu mehr als 35 Jahren Bundesgefängnis verurteilt worden. Das Urteil betrifft den Mord an Brian Thompson, dem Chef von UnitedHealthcare, im Jahr 2024. Laut BBC News entschuldigte sich Mangione ausführlich, während Angehörige ihr Leid schilderten. Weitere Anklagen des Bundesstaats New York bleiben bestehen.",
-     "level": "mittel",
-     "time": "2026-12-18T22:41:40.000Z",
-     "tab": "welt",
-     "storyId": "121f9571a673",
-     "image": null,
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgaden, Bad Reichenhall, …",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 3,
-     "headline": "Wetterwarnungen im Berchtesgadener Land",
-     "facts": [
-      "Glätte durch leichten Frost bis minus 2 Grad",
-      "Sturmböen bis 100 Kilometer pro Stunde",
-      "Warnung vor herabstürzenden Ästen"
-     ],
-     "narration": "Aus dem Berchtesgadener Land warnt der Deutsche Wetterdienst für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau vor leichtem Frost und vereinzelter Glätte. Oberhalb von 1500 Metern sind Sturmböen bis 85 Kilometer pro Stunde zu erwarten, in exponierten Lagen bis 100 Kilometer pro Stunde. Vor herabstürzenden Ästen wird gewarnt, die Sturmwarnung gilt bis zum 20. Dezember, 15:00 Uhr.",
-     "level": "mittel",
-     "time": "2026-12-18T17:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "db019ab9165f",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Morgen-Lagebericht",
-    "at": "2026-12-19T04:30:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 12,
-   "input": 100232,
-   "output": 44177
+   "calls": 13,
+   "input": 106402,
+   "output": 47522
   }
  },
- "generated": "2026-12-22T01:15:00.578Z",
+ "generated": "2026-12-22T07:39:17.860Z",
  "costThisMonth": {
-  "calls": 12,
-  "input": 100232,
-  "output": 44177,
-  "usd": 0.032
+  "calls": 13,
+  "input": 106402,
+  "output": 47522,
+  "usd": 0.034
  }
 }

@@ -1,66 +1,146 @@
 {
  "current": {
-  "key": "2026-12-22-morgen",
-  "slot": "morgen",
-  "label": "Morgen-Lagebericht",
-  "generated": "2026-12-22T07:39:17.860Z",
-  "from": "2026-12-21T19:39:17.860Z",
-  "to": "2026-12-22T07:39:17.860Z",
+  "key": "2026-12-22-abend",
+  "slot": "abend",
+  "label": "Abend-Lagebericht",
+  "generated": "2026-12-22T21:02:38.050Z",
+  "from": "2026-12-22T09:02:38.050Z",
+  "to": "2026-12-22T21:02:38.050Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Morgen: Chips, Gaza, Sturm",
-  "overall": "erhöht",
-  "intro": "Guten Morgen. Hier ist die Lage am Dienstag, dem 22. Dezember, für die vergangenen zwölf Stunden. Die wichtigsten Themen sind neue US-Exportregeln für KI-Chips, Luftangriffe im Gazastreifen, ein Wintersturm in den Vereinigten Staaten und eine Übergangslösung an der Spitze der Vereinten Nationen.",
-  "outro": "Das war die Lage am Morgen. Wir melden uns im Laufe des Tages mit neuen Entwicklungen zurück.",
+  "title": "Abendlage: Unglücke, Konflikte und Exportstreit",
+  "overall": "angespannt",
+  "intro": "Guten Abend. Es ist Dienstag, der 22. Dezember, 22 Uhr, und dies ist der Abend-Lagebericht für die vergangenen zwölf Stunden. Wir sprechen über Erdrutsch und Explosionen, über Gewalt im Jemen und im Gazastreifen, über Spannungen rund um den Iran und über neue US-Regeln für Chip-Exporte.",
+  "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
   "segments": [
    {
-    "region": "Nordamerika",
-    "place": "Washington",
-    "lat": 38.9,
-    "lon": -77.04,
-    "zoom": 4,
-    "headline": "US-Kongress beschließt Exportbeschränkungen für KI-Chips",
+    "region": "Südamerika",
+    "place": "Departamento Puno, Peru",
+    "lat": -15.84,
+    "lon": -70.02,
+    "zoom": 3,
+    "headline": "Erdrutsch in Peru: mindestens 23 Tote",
     "facts": [
-     "Strengere Ausfuhrregeln für KI-Chips beschlossen",
-     "Auslöser ist ein Skandal um Nvidia",
-     "China kündigt bei weiterem Vorgehen Gegenmaßnahmen an"
+     "Mindestens 23 Menschen als tot gemeldet",
+     "Mehrere weitere gelten als vermisst",
+     "Laut Wikipedia-Chronik und BBC News"
     ],
-    "narration": "Den Anfang macht Washington. Der US-Kongress hat strengere Ausfuhrregeln für KI-Chips beschlossen, nachdem es einen Skandal um den Chiphersteller Nvidia gab. Laut dem chinesischen Handelsministerium drohen im Falle eines weiteren Vorgehens der USA Gegenmaßnahmen aus Peking. Die Europäische Kommission bedauert die Verabschiedung des Gesetzes, das die Kontrollen mit anderen Staaten abstimmen soll.",
+    "narration": "Wir beginnen in Südamerika. Im peruanischen Departamento Puno hat ein Erdrutsch nach den bisherigen Angaben mindestens 23 Menschen das Leben gekostet. Mehrere weitere gelten noch als vermisst. Laut Wikipedia gab es fünf Tage zuvor im Departamento Huancavelica bereits einen Schlammrutsch mit mindestens 25 Toten.",
     "level": "hoch",
-    "time": "2026-12-22T06:54:51.000Z",
+    "time": "2026-12-22T12:00:00.000Z",
     "tab": "welt",
-    "storyId": "f2681c351196",
-    "image": null,
+    "storyId": "a5b818ef5206",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG/960px-Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
     "sourceCount": 2,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
      },
      {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
+      "name": "BBC News",
+      "url": "https://www.bbc.com/news/articles/c8755641ylxeo"
+     },
+     {
+      "name": "UPI",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/22/1341797967657/"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "Barič bei Belgrad, Serbien",
+    "lat": 44.8,
+    "lon": 20.6,
+    "zoom": 4,
+    "headline": "Explosionen in Serbien: Zahl der Toten steigt auf 20",
+    "facts": [
+     "Sprengstofffabrik in Barič bei Belgrad",
+     "Opferzahl steigt durch Krankenhaustote",
+     "Kreml weist russische Beteiligung zurück"
+    ],
+    "narration": "Weiter nach Europa. In Serbien ist die Zahl der Todesopfer nach den Explosionen in einer Sprengstofffabrik bei Belgrad auf 20 gestiegen. Mehrere Verletzte sind im Krankenhaus gestorben. Die serbischen Behörden schließen Sabotage laut BBC nicht aus, der Kreml bezeichnet Vorwürfe einer russischen Verwicklung als haltlos.",
+    "level": "hoch",
+    "time": "2026-12-22T12:57:35.000Z",
+    "tab": "welt",
+    "storyId": "bee40b6625b6",
+    "image": null,
+    "sourceCount": 3,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     {
+      "name": "AA",
+      "url": "https://www.aa.com.tr/en/europe/death-toll-from-factory-explosions-in-serbia-rises-to-20/4167210"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/nach-explosion-in-serbien-wie-sicher-ist-polens-tnt-produktion/a-80276857?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    },
    {
     "region": "Naher Osten",
-    "place": "Gazastreifen",
-    "lat": 31.4,
-    "lon": 34.4,
-    "zoom": 3,
-    "headline": "Israelische Luftangriffe im Gazastreifen: Sieben Tote",
+    "place": "Jemen",
+    "lat": 15.37,
+    "lon": 44.19,
+    "zoom": 2,
+    "headline": "Jemen: Streit nach Angriff mit 17 Toten",
     "facts": [
-     "Sieben Tote laut Gesundheitsbehörden",
-     "Angriffe laut israelischem Militär gegen Hamas",
-     "Laut BBC traf ein Angriff ein UN-Gebäude"
+     "Laut BBC News 17 Menschen getötet",
+     "Huthi und Regierung weisen einander Schuld zu",
+     "Keine unabhängige Bestätigung in Meldungen"
     ],
-    "narration": "Im Gazastreifen sind nach Angaben von Gesundheitsbehörden bei israelischen Luftangriffen sieben Menschen getötet worden. Das israelische Militär erklärt, die Angriffe hätten sich gegen Kämpfer der Hamas gerichtet. Nach Angaben der BBC traf einer der Angriffe auch ein Gebäude des UN-Büros, in dem ein Kind Schutz gesucht hatte. Weitere Details zu diesem Vorfall liegen nicht vor.",
+    "narration": "Im Jemen sind nach einem Angriff laut Berichten 17 Menschen getötet worden. Die Huthi und die jemenitische Regierung geben sich gegenseitig die Schuld. Die Quelle BBC News berichtet darüber, weitere Einzelheiten liegen derzeit nicht vor.",
     "level": "hoch",
-    "time": "2026-12-21T22:44:35.000Z",
+    "time": "2026-12-22T17:11:51.000Z",
     "tab": "welt",
-    "storyId": "2f3ef7ca81cf",
+    "storyId": "36c50db0d43d",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Yemen_relief_location_map.jpg/960px-Yemen_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Yemen_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Naher Osten",
+    "place": "Gaza-Stadt, Gazastreifen",
+    "lat": 31.5,
+    "lon": 34.47,
+    "zoom": 3,
+    "headline": "Gaza: Neun Tote binnen 24 Stunden",
+    "facts": [
+     "Neun Palästinenser in 24 Stunden getötet",
+     "32 weitere Menschen verletzt",
+     "Drei Tote bei Drohnenangriff auf Auto"
+    ],
+    "narration": "Im Gazastreifen sind nach Angaben des Gesundheitsministeriums binnen 24 Stunden neun Palästinenser bei israelischen Angriffen getötet worden. Weitere 32 wurden verletzt. Bei einem Drohnenangriff auf ein Auto in Gaza-Stadt kamen laut denselben Angaben drei Menschen ums Leben.",
+    "level": "hoch",
+    "time": "2026-12-22T12:00:00.000Z",
+    "tab": "welt",
+    "storyId": "73e47d0088b9",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
@@ -68,189 +148,404 @@
      "licenseUrl": "",
      "author": "Gus at Dutch Wikipedia"
     },
-    "sourceCount": 1,
+    "sourceCount": 2,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Nordamerika",
-    "place": "Vereinigte Staaten",
-    "lat": 39,
-    "lon": -98,
-    "zoom": 2,
-    "headline": "Wintersturm lässt Hunderttausende ohne Strom",
-    "facts": [
-     "Hunderttausende Haushalte ohne Strom",
-     "Sturm bedroht Weihnachtsreisen",
-     "Weiterer Regen, Schnee und starker Wind erwartet"
-    ],
-    "narration": "Weiter in die Vereinigten Staaten. Dort sind laut BBC Hunderttausende Haushalte ohne Strom, während ein Wintersturm die Reisen zu Weihnachten bedroht. Für diese Woche werden weiterer Regen, Schnee und starke Winde erwartet, und zugleich sind viele Millionen Menschen unterwegs.",
-    "level": "mittel",
-    "time": "2026-12-22T03:36:05.000Z",
-    "tab": "welt",
-    "storyId": "6714811fcf80",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "original image by NASA; crop by Ryan Kaldari"
-    },
-    "sourceCount": 1,
-    "sources": [
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "International",
-    "place": "New York",
-    "lat": 40.75,
-    "lon": -73.97,
-    "zoom": 4,
-    "headline": "UN-Sicherheitsrat ohne Einigung über Nachfolge",
-    "facts": [
-     "Keine Einigung auf Nachfolger für Guterres",
-     "Übergangsverantwortlicher ab 1. Januar",
-     "Weltorganisation wird übergangsweise geführt"
-    ],
-    "narration": "Bei den Vereinten Nationen gibt es noch keine Entscheidung über die Nachfolge von Generalsekretär António Guterres. Der UN-Sicherheitsrat konnte sich nicht auf einen Nachfolger einigen. Stattdessen soll ab dem 1. Januar ein Übergangsverantwortlicher die Weltorganisation führen.",
-    "level": "hoch",
-    "time": "2026-12-22T04:12:42.000Z",
-    "tab": "top",
-    "storyId": "f3ac4b7b6dc2",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg/500px-United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Neptuul"
-    },
-    "sourceCount": 1,
-    "sources": [
+      "name": "AA",
+      "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
+     },
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza"
      }
     ]
    },
    {
     "region": "Naher Osten",
-    "place": "Iran",
-    "lat": 35.7,
-    "lon": 51.4,
-    "zoom": 2,
-    "headline": "Iran: Berichte über mehr Folter und Hinrichtungen",
+    "place": "Süden des Irak, Landstraße 6",
+    "lat": 30.51,
+    "lon": 47.78,
+    "zoom": 3,
+    "headline": "Irak: Iran beschuldigt USA nach Drohnenangriff",
     "facts": [
-     "Menschenrechtsorganisationen werfen Iran Folter vor",
-     "Vorwürfe betreffen die Zeit seit Januar",
-     "Quelle ist laut BBC eine Berufung auf Iraner"
+     "Vier Tote bei mutmaßlichem Drohnenangriff",
+     "Darunter drei Iraner laut Berichten",
+     "Washington hat sich bislang nicht geäußert"
     ],
-    "narration": "Aus dem Iran kommen neue Vorwürfe. Menschenrechtsorganisationen werfen dem Land vor, seit dem Vorgehen im Januar den Einsatz von Folter gegen Häftlinge verstärkt zu haben. Die BBC berichtet unter Berufung auf Aussagen von Iranern.",
-    "level": "mittel",
-    "time": "2026-12-22T06:00:17.000Z",
-    "tab": "top",
-    "storyId": "78f4747bd389",
+    "narration": "Im Süden des Irak sollen bei einem mutmaßlichen US-Drohnenangriff auf ein Auto am Montag vier Menschen getötet worden sein. Nach Angaben der BBC macht der Iran die Vereinigten Staaten dafür verantwortlich. Eine Stellungnahme aus Washington lag zum Zeitpunkt der Berichte noch nicht vor.",
+    "level": "hoch",
+    "time": "2026-12-22T12:47:13.000Z",
+    "tab": "welt",
+    "storyId": "2ec7397647a8",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "veröffentlicht von der NASA"
     },
-    "sourceCount": 1,
+    "sourceCount": 3,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261222-drone-strike-in-iraq-kills-kataeb-hezbollah-commander-3-iranians"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
      }
     ]
    },
    {
-    "region": "Heimat",
-    "place": "Berchtesgaden",
-    "lat": 47.63,
-    "lon": 13,
-    "zoom": 4,
-    "headline": "Frostwarnung und Glättegefahr im Berchtesgadener Land",
+    "region": "Ostasien",
+    "place": "Peking und Washington",
+    "lat": 39.9,
+    "lon": 116.4,
+    "zoom": 2,
+    "headline": "USA bremsen Chip-Exporte, Peking droht",
     "facts": [
-     "Frost bis minus sechs Grad angekündigt",
-     "Glättegefahr mit erhöhter Rutschgefahr",
-     "Gilt ab Dienstagabend bis Mittwochvormittag"
+     "Neue US-Hürden für Chip-Exporte nach China",
+     "Peking kündigt Gegenmaßnahmen an",
+     "Auch die EU äußert Kritik"
     ],
-    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing vor mäßigem Frost bis minus sechs Grad sowie vor Glätte. Die Warnung gilt von Dienstagabend, 22:00 Uhr, bis Mittwochvormittag, 10:00 Uhr. Autofahrer und Fußgänger sollten ihr Verhalten im Straßenverkehr entsprechend anpassen.",
+    "narration": "Nach Ostasien. Die Vereinigten Staaten haben laut Deutscher Welle neue Hürden für den Export von Computerchips nach China beschlossen. Das chinesische Handelsministerium kündigt laut BBC Gegenmaßnahmen an, falls Washington nachlegt. Auch die EU übt Kritik an dem Schritt, Analysten erwarten laut NPR Verzögerungen bei neuen KI-Modellen.",
     "level": "mittel",
-    "time": "2026-12-21T21:00:00.000Z",
-    "tab": "bgl",
-    "storyId": "56d9200b9a03",
+    "time": "2026-12-22T14:38:28.000Z",
+    "tab": "welt",
+    "storyId": "ce153f8ed38f",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg/500px-Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Wikiuser100"
+     "author": "Anthony Maw, Vancouver, Canada"
     },
-    "sourceCount": 1,
+    "sourceCount": 3,
     "sources": [
      {
-      "name": "Deutscher Wetterdienst",
-      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    }
   ],
   "next": {
-   "label": "Abend-Lagebericht",
-   "at": "2026-12-22T20:00:00.000Z"
+   "label": "Morgen-Lagebericht",
+   "at": "2026-12-23T04:30:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-22-morgen-mxye7ug4.mp3",
-   "duration": 124.163,
+   "src": "data/audio/2026-12-22-abend-mxz6wxya.mp3",
+   "duration": 119.778,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 16.24
+     "end": 17.48
     },
     {
-     "start": 16.94,
-     "end": 36.95
+     "start": 18.18,
+     "end": 36.16
     },
     {
-     "start": 37.65,
-     "end": 56.21
+     "start": 36.86,
+     "end": 53.59
     },
     {
-     "start": 56.91,
-     "end": 70.52
+     "start": 54.29,
+     "end": 66.17
     },
     {
-     "start": 71.22,
-     "end": 85.65
+     "start": 66.87,
+     "end": 82.02
     },
     {
-     "start": 86.35,
-     "end": 98.26
+     "start": 82.72,
+     "end": 97.05
     },
     {
-     "start": 98.96,
-     "end": 118.36
+     "start": 97.75,
+     "end": 115.72
     },
     {
-     "start": 119.06,
-     "end": 123.46
+     "start": 116.42,
+     "end": 119.08
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-22-morgen",
+   "slot": "morgen",
+   "label": "Morgen-Lagebericht",
+   "generated": "2026-12-22T07:39:17.860Z",
+   "from": "2026-12-21T19:39:17.860Z",
+   "to": "2026-12-22T07:39:17.860Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Morgen: Chips, Gaza, Sturm",
+   "overall": "erhöht",
+   "intro": "Guten Morgen. Hier ist die Lage am Dienstag, dem 22. Dezember, für die vergangenen zwölf Stunden. Die wichtigsten Themen sind neue US-Exportregeln für KI-Chips, Luftangriffe im Gazastreifen, ein Wintersturm in den Vereinigten Staaten und eine Übergangslösung an der Spitze der Vereinten Nationen.",
+   "outro": "Das war die Lage am Morgen. Wir melden uns im Laufe des Tages mit neuen Entwicklungen zurück.",
+   "segments": [
+    {
+     "region": "Nordamerika",
+     "place": "Washington",
+     "lat": 38.9,
+     "lon": -77.04,
+     "zoom": 4,
+     "headline": "US-Kongress beschließt Exportbeschränkungen für KI-Chips",
+     "facts": [
+      "Strengere Ausfuhrregeln für KI-Chips beschlossen",
+      "Auslöser ist ein Skandal um Nvidia",
+      "China kündigt bei weiterem Vorgehen Gegenmaßnahmen an"
+     ],
+     "narration": "Den Anfang macht Washington. Der US-Kongress hat strengere Ausfuhrregeln für KI-Chips beschlossen, nachdem es einen Skandal um den Chiphersteller Nvidia gab. Laut dem chinesischen Handelsministerium drohen im Falle eines weiteren Vorgehens der USA Gegenmaßnahmen aus Peking. Die Europäische Kommission bedauert die Verabschiedung des Gesetzes, das die Kontrollen mit anderen Staaten abstimmen soll.",
+     "level": "hoch",
+     "time": "2026-12-22T06:54:51.000Z",
+     "tab": "welt",
+     "storyId": "f2681c351196",
+     "image": null,
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Europäische Kommission",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Gazastreifen",
+     "lat": 31.4,
+     "lon": 34.4,
+     "zoom": 3,
+     "headline": "Israelische Luftangriffe im Gazastreifen: Sieben Tote",
+     "facts": [
+      "Sieben Tote laut Gesundheitsbehörden",
+      "Angriffe laut israelischem Militär gegen Hamas",
+      "Laut BBC traf ein Angriff ein UN-Gebäude"
+     ],
+     "narration": "Im Gazastreifen sind nach Angaben von Gesundheitsbehörden bei israelischen Luftangriffen sieben Menschen getötet worden. Das israelische Militär erklärt, die Angriffe hätten sich gegen Kämpfer der Hamas gerichtet. Nach Angaben der BBC traf einer der Angriffe auch ein Gebäude des UN-Büros, in dem ein Kind Schutz gesucht hatte. Weitere Details zu diesem Vorfall liegen nicht vor.",
+     "level": "hoch",
+     "time": "2026-12-21T22:44:35.000Z",
+     "tab": "welt",
+     "storyId": "2f3ef7ca81cf",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "Gus at Dutch Wikipedia"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Nordamerika",
+     "place": "Vereinigte Staaten",
+     "lat": 39,
+     "lon": -98,
+     "zoom": 2,
+     "headline": "Wintersturm lässt Hunderttausende ohne Strom",
+     "facts": [
+      "Hunderttausende Haushalte ohne Strom",
+      "Sturm bedroht Weihnachtsreisen",
+      "Weiterer Regen, Schnee und starker Wind erwartet"
+     ],
+     "narration": "Weiter in die Vereinigten Staaten. Dort sind laut BBC Hunderttausende Haushalte ohne Strom, während ein Wintersturm die Reisen zu Weihnachten bedroht. Für diese Woche werden weiterer Regen, Schnee und starke Winde erwartet, und zugleich sind viele Millionen Menschen unterwegs.",
+     "level": "mittel",
+     "time": "2026-12-22T03:36:05.000Z",
+     "tab": "welt",
+     "storyId": "6714811fcf80",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "original image by NASA; crop by Ryan Kaldari"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "International",
+     "place": "New York",
+     "lat": 40.75,
+     "lon": -73.97,
+     "zoom": 4,
+     "headline": "UN-Sicherheitsrat ohne Einigung über Nachfolge",
+     "facts": [
+      "Keine Einigung auf Nachfolger für Guterres",
+      "Übergangsverantwortlicher ab 1. Januar",
+      "Weltorganisation wird übergangsweise geführt"
+     ],
+     "narration": "Bei den Vereinten Nationen gibt es noch keine Entscheidung über die Nachfolge von Generalsekretär António Guterres. Der UN-Sicherheitsrat konnte sich nicht auf einen Nachfolger einigen. Stattdessen soll ab dem 1. Januar ein Übergangsverantwortlicher die Weltorganisation führen.",
+     "level": "hoch",
+     "time": "2026-12-22T04:12:42.000Z",
+     "tab": "top",
+     "storyId": "f3ac4b7b6dc2",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg/500px-United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Neptuul"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Iran",
+     "lat": 35.7,
+     "lon": 51.4,
+     "zoom": 2,
+     "headline": "Iran: Berichte über mehr Folter und Hinrichtungen",
+     "facts": [
+      "Menschenrechtsorganisationen werfen Iran Folter vor",
+      "Vorwürfe betreffen die Zeit seit Januar",
+      "Quelle ist laut BBC eine Berufung auf Iraner"
+     ],
+     "narration": "Aus dem Iran kommen neue Vorwürfe. Menschenrechtsorganisationen werfen dem Land vor, seit dem Vorgehen im Januar den Einsatz von Folter gegen Häftlinge verstärkt zu haben. Die BBC berichtet unter Berufung auf Aussagen von Iranern.",
+     "level": "mittel",
+     "time": "2026-12-22T06:00:17.000Z",
+     "tab": "top",
+     "storyId": "78f4747bd389",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Uwe Dedering"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgaden",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 4,
+     "headline": "Frostwarnung und Glättegefahr im Berchtesgadener Land",
+     "facts": [
+      "Frost bis minus sechs Grad angekündigt",
+      "Glättegefahr mit erhöhter Rutschgefahr",
+      "Gilt ab Dienstagabend bis Mittwochvormittag"
+     ],
+     "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing vor mäßigem Frost bis minus sechs Grad sowie vor Glätte. Die Warnung gilt von Dienstagabend, 22:00 Uhr, bis Mittwochvormittag, 10:00 Uhr. Autofahrer und Fußgänger sollten ihr Verhalten im Straßenverkehr entsprechend anpassen.",
+     "level": "mittel",
+     "time": "2026-12-21T21:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "56d9200b9a03",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Abend-Lagebericht",
+    "at": "2026-12-22T20:00:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-22-morgen-mxye7ug4.mp3",
+    "duration": 124.163,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 16.24
+     },
+     {
+      "start": 16.94,
+      "end": 36.95
+     },
+     {
+      "start": 37.65,
+      "end": 56.21
+     },
+     {
+      "start": 56.91,
+      "end": 70.52
+     },
+     {
+      "start": 71.22,
+      "end": 85.65
+     },
+     {
+      "start": 86.35,
+      "end": 98.26
+     },
+     {
+      "start": 98.96,
+      "end": 118.36
+     },
+     {
+      "start": 119.06,
+      "end": 123.46
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-21-abend",
    "slot": "abend",
@@ -791,50 +1086,6 @@
    "next": {
     "label": "Abend-Lagebericht",
     "at": "2026-12-21T20:00:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-21-morgen-mxx1m365.mp3",
-    "duration": 136.053,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 13.62
-     },
-     {
-      "start": 14.32,
-      "end": 45.24
-     },
-     {
-      "start": 45.94,
-      "end": 56.22
-     },
-     {
-      "start": 56.92,
-      "end": 71.26
-     },
-     {
-      "start": 71.96,
-      "end": 84.75
-     },
-     {
-      "start": 85.45,
-      "end": 96.62
-     },
-     {
-      "start": 97.32,
-      "end": 113.49
-     },
-     {
-      "start": 114.19,
-      "end": 130.81
-     },
-     {
-      "start": 131.51,
-      "end": 135.35
-     }
-    ]
    }
   },
   {
@@ -1649,273 +1900,20 @@
     "label": "Morgen-Lagebericht",
     "at": "2026-12-20T04:30:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-19-morgen",
-   "slot": "morgen",
-   "label": "Morgen-Lagebericht",
-   "generated": "2026-12-19T08:02:39.500Z",
-   "from": "2026-12-18T20:02:39.500Z",
-   "to": "2026-12-19T08:02:39.500Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Samstagmorgen: Krim, Japan und mehr",
-   "overall": "erhöht",
-   "intro": "Guten Morgen. Hier ist der Lagebericht für Samstag, den 19. Dezember, um 09:02 Uhr. Wir blicken auf die letzten zwölf Stunden, von 21:02 bis 09:02 Uhr, und auf die Themen Krieg auf der Krim, Verteidigung in Japan, ein Urteil in New York und eine Dürre in Fidschi.",
-   "outro": "Das war die Lage für diesen Morgen. Wir wünschen Ihnen einen guten Start in das Wochenende.",
-   "segments": [
-    {
-     "region": "Europa",
-     "place": "Krim",
-     "lat": 45,
-     "lon": 34.1,
-     "zoom": 3,
-     "headline": "Brücke zur Krim laut Russland angegriffen",
-     "facts": [
-      "Angriff laut russischen Angaben",
-      "Ukraine soll verantwortlich sein",
-      "Zugverkehr vorübergehend eingestellt"
-     ],
-     "narration": "Auf der Krim gibt es nach russischen Angaben einen Angriff auf eine Brücke zur Halbinsel. Die Ukraine soll dafür verantwortlich sein. Laut dem russischen Verkehrsministerium wurde der Zugverkehr vorübergehend eingestellt. Die Angaben stammen bislang nur von russischer Seite.",
-     "level": "hoch",
-     "time": "2026-12-19T05:13:33.000Z",
-     "tab": "welt",
-     "storyId": "2aef6363fdf1",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "author": "Росавтодор"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Ostasien",
-     "place": "Japan",
-     "lat": 36.2,
-     "lon": 138.25,
-     "zoom": 2,
-     "headline": "Japan beschließt deutlich höhere Verteidigungsausgaben",
-     "facts": [
-      "Plan zur deutlichen Ausgabenerhöhung gebilligt",
-      "Begründung: starkes Krisengefühl",
-      "Peking wirft Tokio Gefährdung vor"
-     ],
-     "narration": "Weiter nach Ostasien. Japan hat einen Plan gebilligt, der die Verteidigungsausgaben deutlich erhöht. Die Regierung begründet den Schritt mit einem starken Krisengefühl. Laut dem Plan, auf den sich die BBC beruft, ist China die größte strategische Herausforderung für Japan. Peking wirft Tokio daraufhin vor, den regionalen Frieden zu gefährden.",
-     "level": "hoch",
-     "time": "2026-12-19T03:10:23.000Z",
-     "tab": "welt",
-     "storyId": "cad255400df2",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Alexrk2"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Nordamerika",
-     "place": "New York",
-     "lat": 40.71,
-     "lon": -74,
-     "zoom": 4,
-     "headline": "Mangione zu mehr als 35 Jahren Haft verurteilt",
-     "facts": [
-      "Verurteilung wegen Tötung von Brian Thompson",
-      "Mangione hatte die Tat eingeräumt",
-      "Anklagepunkte des Bundesstaates bleiben"
-     ],
-     "narration": "In den Vereinigten Staaten ist Luigi Mangione zu mehr als 35 Jahren Haft verurteilt worden. Das Gericht in New York sprach das Urteil wegen der Tötung von Brian Thompson aus. Mangione hatte die Tat zuvor eingeräumt und sich ausführlich entschuldigt. Laut Berichten bleiben Anklagepunkte des Bundesstaates New York bestehen.",
-     "level": "mittel",
-     "time": "2026-12-19T00:16:22.000Z",
-     "tab": "welt",
-     "storyId": "121f9571a673",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/NYC_Montage_2014_4_-_Jleon.jpg/960px-NYC_Montage_2014_4_-_Jleon.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:NYC_Montage_2014_4_-_Jleon.jpg",
-      "license": "GFDL",
-      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-      "author": "Jleon"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_18"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/"
-      }
-     ]
-    },
-    {
-     "region": "Nordamerika",
-     "place": "USA",
-     "lat": 39.8,
-     "lon": -98.6,
-     "zoom": 2,
-     "headline": "USA prüfen Abschiebung tausender Somalier",
-     "facts": [
-      "Prüfung laut BBC",
-      "Mehrere tausend somalische Flüchtlinge betroffen",
-      "Begründung: angeblich anhaltende Terrorgefahr"
-     ],
-     "narration": "Auch in den USA gibt es eine Entscheidung mit Folgen für viele Menschen. Die US-Regierung prüft laut BBC die Abschiebung von Tausenden somalischen Flüchtlingen. Das Außenministerium begründet dies mit einer angeblich anhaltenden Terrorgefahr.",
-     "level": "mittel",
-     "time": "2026-12-19T07:27:23.000Z",
-     "tab": "top",
-     "storyId": "86435f3d30d3",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg/500px-Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg",
-      "license": "CC BY-SA 3.0 igo",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
-      "author": "Copernicus Sentinel-2, ESA"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Pazifik",
-     "place": "Fidschi",
-     "lat": -17.7,
-     "lon": 178,
-     "zoom": 2,
-     "headline": "Fidschi verlängert Katastrophenzustand wegen Dürre",
-     "facts": [
-      "Katastrophenzustand wird verlängert",
-      "Ursache: durch El Niño verstärkte Dürre",
-      "Wasservorräte sind betroffen"
-     ],
-     "narration": "Im Pazifik verlängert Fidschi den Katastrophenzustand. Grund ist eine Dürre, die durch El Niño verstärkt wurde. Betroffen sind auch die Wasservorräte des Inselstaates.",
-     "level": "mittel",
-     "time": "2026-12-19T04:47:47.000Z",
-     "tab": "welt",
-     "storyId": "6231d9f15ea0",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg/500px-Redigobius_bikolanus%28Yaizu%2CShizuoka%2CJapan%2C2007%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Redigobius_bikolanus(Yaizu%2CShizuoka%2CJapan%2C2007).jpg",
-      "license": "GFDL",
-      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-      "author": "Seotaro"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Berlin",
-     "lat": 52.51,
-     "lon": 13.38,
-     "zoom": 4,
-     "headline": "Zehn Jahre nach dem Berliner Weihnachtsmarkt-Anschlag",
-     "facts": [
-      "Anschlag am Breitscheidplatz vor zehn Jahren",
-      "13 Menschen kamen ums Leben",
-      "67 Menschen wurden verletzt"
-     ],
-     "narration": "In Europa erinnert Deutschland an den Anschlag auf dem Weihnachtsmarkt am Berliner Breitscheidplatz, der sich vor zehn Jahren ereignete. Dabei kamen 13 Menschen ums Leben, 67 wurden verletzt. Als Täter wird ein Islamist genannt. Nach Angaben der Deutschen Welle sind die Folgen bis heute spürbar.",
-     "level": "mittel",
-     "time": "2026-12-18T20:51:00.000Z",
-     "tab": "top",
-     "storyId": "65fbc108aa97",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Charlottenburg_Blick_zum_Bikini-Haus.jpg/1280px-Charlottenburg_Blick_zum_Bikini-Haus.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Charlottenburg_Blick_zum_Bikini-Haus.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": "Fridolin freudenfett"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-top-1016-xml-mrss"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgaden",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 4,
-     "headline": "Wetterwarnung: Frost, Glätte und Sturmböen",
-     "facts": [
-      "Leichter Frost bis minus 2 Grad",
-      "Vereinzelt Glätte, bis 10:00 Uhr",
-      "Sturmböen über 1500 Metern Höhe"
-     ],
-     "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau vor leichtem Frost und vereinzelter Glätte. Die Warnung gilt bis 10:00 Uhr. Oberhalb von 1500 Metern sind Sturmböen bis 85 Kilometer pro Stunde angekündigt, vor herabstürzenden Ästen wird gewarnt.",
-     "level": "mittel",
-     "time": "2026-12-18T17:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "db019ab9165f",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Abend-Lagebericht",
-    "at": "2026-12-19T20:00:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 13,
-   "input": 106402,
-   "output": 47522
+   "calls": 14,
+   "input": 115477,
+   "output": 50946
   }
  },
- "generated": "2026-12-22T07:39:17.860Z",
+ "generated": "2026-12-22T21:02:38.050Z",
  "costThisMonth": {
-  "calls": 13,
-  "input": 106402,
-  "output": 47522,
-  "usd": 0.034
+  "calls": 14,
+  "input": 115477,
+  "output": 50946,
+  "usd": 0.037
  }
 }

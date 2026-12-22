@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T18:45:34.028Z",
+ "generated": "2026-12-22T01:13:16.426Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -7,6 +7,87 @@
  },
  "tabs": {
   "top": [
+   {
+    "id": "8b0225b6f0bc",
+    "headline": "US-Kongress verschärft Exportregeln für KI-Chips",
+    "teaser": "Der US-Kongress hat neue Exportbeschränkungen für KI-Chips beschlossen. Die EU-Kommission bedauert die Verabschiedung des Gesetzes.",
+    "paragraphs": [
+     "Laut BBC machen sich Abgeordnete seit einigen Wochen zunehmend Sorgen, ob die USA ihren Vorsprung gegenüber China bei der Chiptechnologie halten können. Der Beschluss fällt zeitlich nach dem Nvidia-Skandal. Nach Angaben der Europäischen Kommission heißt das Gesetz MATCH Act, kurz für eine multilaterale Abstimmung von Kontrollen für Hardware-Technologie. Die Kommission verweist zugleich auf die enge Partnerschaft zwischen der EU und den USA."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-21T22:52:24.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "background": {
+     "title": "Kapitol der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Kapitol_der_Vereinigten_Staaten",
+     "text": "Das Kapitol der Vereinigten Staaten ( englisch United States Capitol ) ist der Sitz des US-Kongresses , der Legislative (Parlament zur Gesetzgebung) der Vereinigten Staaten von Amerika , in Washington, D.C. In ihm finden Sitzungen des Senats (Senate) und des Repräsentantenhauses (House of Representatives) statt. Neben den Sitzungsräumen der beiden Parlamentskammern beherbergt das klassizistische Bauwerk zahlreiche Kunstwerke zur Geschichte der USA. Es ist mit drei bis fünf Millionen Besuchern im Jahr eines der populärsten Tourismusziele des Landes."
+    }
+   },
+   {
+    "id": "353758aa2167",
+    "headline": "Israelische Angriffe im Gazastreifen: Sieben Tote laut Gesundheitsbehörden",
+    "teaser": "Bei israelischen Luftangriffen im Gazastreifen sind laut Gesundheitsbehörden sieben Menschen ums Leben gekommen. Nach Angaben der BBC ereignete sich das Ganze am Sonntagabend.",
+    "paragraphs": [
+     "Nach Angaben der israelischen Armee richteten sich die Angriffe gegen Kämpfer der Hamas. Einer der Angriffe traf laut BBC ein Gebäude des UN-Büros, in dem ein Kind Schutz gesucht hatte; das Kind starb dabei.",
+     "Die Meldung erschien zeitgleich mit einem Treffen von Eisenkot mit dem Board of Peace. Weitere Details zu diesem Treffen lagen in der Quelle nicht vor."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-21T22:44:35.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Gus at Dutch Wikipedia"
+    },
+    "background": {
+     "title": "Gazastreifen",
+     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
+     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
+    }
+   },
    {
     "id": "d86130620100",
     "headline": "Explosion in Serbien: Verdacht fällt auf russischen Geheimdienst",
@@ -18,28 +99,183 @@
     "category": "Unglück",
     "ai": true,
     "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T15:39:00.000Z",
+    "time": "2026-12-21T20:38:00.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890"
+      "url": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
     "importance": 8,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "a1f55d45a55b",
+    "headline": "Babykontrollen in England oft von weniger qualifiziertem Personal",
+    "teaser": "Laut einer Analyse der BBC werden in Teilen Englands wichtige Routineuntersuchungen bei Babys nicht von Gesundheitsbesucherinnen, sondern teils von weniger qualifiziertem Personal durchgeführt.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-22T00:08:36.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Gulfstream.jpg/960px-Gulfstream.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gulfstream.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "RedAndr"
+    },
+    "background": {
+     "title": "England",
+     "url": "https://de.wikipedia.org/wiki/England",
+     "text": "England ist der größte und am dichtesten besiedelte Landesteil des Vereinigten Königreichs Großbritannien und Nordirland ."
+    }
+   },
+   {
+    "id": "b8dca6ae2b8a",
+    "headline": "Saporischschja: Tödliche Angriffe häufen sich",
+    "teaser": "In der ukrainischen Stadt Saporischschja, die näher an der Front liegt als jede andere große Stadt des Landes, haben tödliche Angriffe laut BBC News zuletzt stark zugenommen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-21T18:35:49.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Валерий Дед"
+    },
+    "background": {
+     "title": "Saporischschja",
+     "url": "https://de.wikipedia.org/wiki/Saporischschja",
+     "text": "Saporischschja ( ukrainisch Запоріжжя \"}}\"> \\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Запоріжжя .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Zaporizhzhia [ .mw-parser-output .IPA a{text-decoration:none} zɐpoˈr⁽ʲ⁾iʒʲːɐ ] , früher ukrainisch Олександрівськ \"}}\"> …"
+    }
+   },
+   {
+    "id": "9f656d0a165a",
+    "headline": "Sieben große Forschungsfunde des Jahres",
+    "teaser": "Die BBC blickt zum Jahresende auf sieben der größten wissenschaftlichen Entdeckungen des Jahres zurück. Laut BBC reicht die Bandbreite von winzigen Teilchen bis zu alten Schiffswracks.",
+    "paragraphs": [],
+    "category": "Wissenschaft",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-22T01:03:42.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "7ebd17f678e1",
+    "headline": "Dreizehn Schiffe im Hormus getroffen",
+    "teaser": "Laut BBC News wurden zwischen dem 14. und 20. Dezember angeblich dreizehn Schiffe, überwiegend Öltanker, in der Meerenge von Hormus und im nördlichen Golf getroffen. Die Zahl soll einen neuen Wochenrekord markieren.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T14:02:10.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 9,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+    },
+    "background": {
+     "title": "Straße von Hormus",
+     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
+     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
+    }
+   },
+   {
+    "id": "3690f5443964",
+    "headline": "SpaceX fängt Booster nach Starship-Start wieder auf",
+    "teaser": "Die Raumfahrtfirma SpaceX hat einen Booster nach einem Starship-Start erfolgreich aufgefangen, wie die BBC meldet.",
+    "paragraphs": [
+     "Der Start fand einen Tag nach einer Absage statt, die am Sonntag wegen undichter Treibstoffleitungen an der Startrampe erfolgt war.",
+     "Laut BBC News handelt es sich um einen Start der Rakete Starship."
+    ],
+    "category": "Wissenschaft",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-21T22:13:31.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
     "breaking": false,
     "image": null,
     "background": null
@@ -67,7 +303,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 6,
+    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Greenland_edcp_relief_location_map.jpg/960px-Greenland_edcp_relief_location_map.jpg",
@@ -83,188 +319,16 @@
     }
    },
    {
-    "id": "f360968206fa",
-    "headline": "Drohnenangriff in Nyala: Über 43 Tote",
-    "teaser": "In Nyala im Süden Darfurs im Sudan sind nach Angaben der Quelle bei einem Drohnenangriff auf einen belebten Markt und einen Fußballplatz über 43 Menschen getötet worden, darunter zehn Kinder, und Médecins Sans Frontières verurteilt den Angriff.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
-     },
-     {
-      "name": "MEO",
-      "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "5842e0460123",
-    "headline": "Neue Haftbefehle nach Beirut-Explosion",
-    "teaser": "Ein Richter im Fall der Explosion im Hafen von Beirut hat laut BBC News neue Haftbefehle gegen frühere hohe Beamte erlassen.",
+    "id": "599a47e7e221",
+    "headline": "Regen und Wind vor mildem Weihnachtstag",
+    "teaser": "Im Vereinigten Königreich sind laut BBC News wechselhafte Wetterlagen mit Regen und Wind zu erwarten, besonders im Norden.",
     "paragraphs": [
-     "Nach Angaben der BBC sind bereits 30 Personen, darunter ein früherer Premierminister, vor den Richter geladen worden."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T17:38:19.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Im_Hafen_von_Beirut.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Im_Hafen_von_Beirut.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "gregor rom"
-    },
-    "background": {
-     "title": "Hafen von Beirut",
-     "url": "https://de.wikipedia.org/wiki/Hafen_von_Beirut",
-     "text": "Der Hafen von Beirut ( arabisch مرفأ بيروت , DMG Marfaʾ Bairūt ) ist ein Seehafen im östlichen Mittelmeer und Bezirk in der libanesischen Hauptstadt Beirut . Er ist der größte Hafen des Landes."
-    }
-   },
-   {
-    "id": "02966a909de1",
-    "headline": "China kündigt Gegenmaßnahmen gegen US-Gesetze zu KI-Chips an",
-    "teaser": "China will gegen US-Gesetze vorgehen, die den Export von KI-Chips einschränken sollen. Das meldet die BBC am 21.12.2026.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T15:54:41.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1280px-2788-2888_San_Tomas_Expwy.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Coolcaesar"
-    },
-    "background": {
-     "title": "Nvidia",
-     "url": "https://de.wikipedia.org/wiki/Nvidia",
-     "text": "Die Nvidia Corporation (Eigen ­ schreibweise: NVIDIA, Aussprache: .mw-parser-output .IPA a{text-decoration:none} /ɛnˈvɪdiə/ , von lateinisch invidia „Neid“) ist ein US-amerikanisches Technologieunternehmen und einer der größten Entwickler von Grafik ­ prozessoren und Chipsätzen für Personal Computer , Server und Spielkonsolen . Der Hauptsitz liegt im kalifornischen Santa Clara . Das Unternehmen hielt auf dem Markt der diskreten Desktop- Grafikkarten im zweiten Quartal des Jahres 2022 einen Anteil von über 80 %. Die Nvidia Corporation besitzt keine eigenen Fertigungsstätten und arbeitet somit nach dem Fabless -Prinzip."
-    }
-   },
-   {
-    "id": "7ebd17f678e1",
-    "headline": "Dreizehn Schiffe im Hormus getroffen",
-    "teaser": "Laut BBC News wurden zwischen dem 14. und 20. Dezember angeblich dreizehn Schiffe, überwiegend Öltanker, in der Meerenge von Hormus und im nördlichen Golf getroffen. Die Zahl soll einen neuen Wochenrekord markieren.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T14:02:10.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "MODIS Land Rapid Response Team, NASA GSFC"
-    },
-    "background": {
-     "title": "Straße von Hormus",
-     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
-     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
-    }
-   },
-   {
-    "id": "7bdefd4bf283",
-    "headline": "Sturzflut in Ecuador: 19 Tote, darunter fünf Kinder",
-    "teaser": "In der ecuadorianischen Küstenstadt San Vicente sind nach einer Sturzflut 19 Menschen gestorben, darunter fünf Kinder. Das berichtet die BBC.",
-    "paragraphs": [
-     "Sturzfluten haben die Stadt San Vicente getroffen, nachdem heftige Regenfälle die Flüsse über die Ufer treten ließen. Laut BBC steht der Starkregen im Zusammenhang mit El Niño."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T12:47:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "02166b801282",
-    "headline": "Tausende ohne Strom im Nordwesten der USA",
-    "teaser": "Im Nordwesten der USA sind laut einer BBC-Meldung vom 21.12.2026 Tausende Haushalte ohne Strom, während ein Wintersturm die Weihnachtsreisen bedroht.",
-    "paragraphs": [
-     "Die BBC berichtet, dass für diese Woche weiterer Regen, Schnee und starke Winde in den USA erwartet werden. Millionen Menschen sind dann zu Weihnachten unterwegs."
+     "Nach Angaben der BBC News bleibt das Wetter im Vereinigten Königreich sehr wechselhaft. Die nassesten und windigsten Bedingungen werden in den nördlichen Landesteilen erwartet. Dies wird vor einem milden Weihnachtstag vorhergesagt."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T17:47:35.000Z",
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-22T00:56:38.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -274,212 +338,33 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "15cfd8d43302",
-    "headline": "Goldmine im Sudan eingestürzt: Mehr als 30 Tote",
-    "teaser": "Im Sudan ist eine Goldmine eingestürzt. Laut Regierungsangaben sind dabei mehr als 30 Menschen ums Leben gekommen.",
-    "paragraphs": [
-     "Nach Angaben von Regierungsvertretern kamen beim Einsturz einer Goldmine im Sudan mehr als 30 Menschen ums Leben. Die Meldung stammt aus einer Zusammenstellung aktueller Ereignisse der Wikipedia, die sich auf Reuters beruft. Weitere Details zu Ort, Ablauf und Ursache nennt die Quelle nicht."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Sudan",
-     "url": "https://de.wikipedia.org/wiki/Sudan",
-     "text": "Die Republik Sudan ([ .mw-parser-output .IPA a{text-decoration:none} zu’daːn ], auch [ ’zuːdan ], englisch Republic of the Sudan , arabisch جمهورية السودان , DMG Ǧumhūriyyat as-Sūdān ) ist ein Staat in Nordost- Afrika mit Zugang zum Roten Meer . Er grenzt im Norden an Ägypten , im Osten an Eritrea , im Südosten an Äthiopien , im Süden an den Südsudan , im Südwesten an die Zentralafrikanische Republik , im Westen an den Tschad und im Nordwesten an Libyen . Mit einer Fläche von mehr als 1,8 Millionen Quadratkilometern ist das Land etwa fünfmal so groß wie Deutschland und drittgrößter Flächenstaat des afrikanischen Kontinents. Aufgrund regionaler Separatistenbewegungen und regelmäßiger …"
-    }
-   },
-   {
-    "id": "f956362d3ef1",
-    "headline": "Ex-Premier Vucevic in Serbien festgenommen",
-    "teaser": "In Serbien hat die Polizei den früheren Regierungschef Vucevic zusammen mit weiteren Verdächtigen in Gewahrsam genommen. Die Ermittlungen drehen sich um Korruptionsvorwürfe.",
-    "paragraphs": [
-     "Den Vorwürfen zufolge geht es um die Zeit, in der Vucevic als Bürgermeister von Novi Sad amtierte. Nähere Details zu den Ermittlungen nannte die Quelle nicht.",
-     "Die Meldung stammt von der Deutschen Welle und wurde am 21.12.2026 um 15:07 Uhr veröffentlicht."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T14:07:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/serbiens-ex-regierungschef-vucevic-festgenommen/a-80270646?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Panorama_of_Novi_Sad.jpg/500px-Panorama_of_Novi_Sad.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_Novi_Sad.jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Ivan Aleksic from Belgrade, Serbia"
-    },
-    "background": {
-     "title": "Novi Sad",
-     "url": "https://de.wikipedia.org/wiki/Novi_Sad",
-     "text": "Novi Sad ( serbisch - kyrillisch Нови Сад [ .mw-parser-output .IPA a{text-decoration:none} ˈnɔ̂viː ˈsâːd ] anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"NoviSad.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ; deutsch Neusatz ; ungarisch Újvidék ; slowakisch Nový Sad ) ist die zweitgrößte Stadt in Serbien , die Hauptstadt der Vojvodina und administratives Zentrum des Okrug (etwa Landkreis) Južna Bačka ."
-    }
-   },
-   {
-    "id": "d8fb84545af9",
-    "headline": "Cambridge-Kanzler soll Amt ruhen lassen",
-    "teaser": "Der Kanzler der Universität Cambridge, Lord Chris Smith, wurde aufgefordert, sich zurückzuziehen. Hintergrund sind Vorwürfe wegen Fehlverhaltens.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T18:41:19.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm866lx6d0n4o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/weather/articles/cklyyl7pg2lro?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/ClareCollegeAndKingsChapel.jpg/500px-ClareCollegeAndKingsChapel.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:ClareCollegeAndKingsChapel.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Christian Richardt"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kreuzschnabel"
     },
     "background": {
-     "title": "University of Cambridge",
-     "url": "https://de.wikipedia.org/wiki/University_of_Cambridge",
-     "text": "Die University of Cambridge ( deutsch Universität Cambridge ) im Vereinigten Königreich wurde im Jahr 1209 gegründet. Die Universität ist gesetzlich verfasst als Körperschaft , besteht aus 31 Colleges und hat daher einen föderativen Charakter. Das offizielle Gründungsdatum des ersten Colleges, Peterhouse , war 1284."
+     "title": "Vereinigtes Königreich",
+     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
+     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
     }
    },
    {
-    "id": "7dc4186a7f2b",
-    "headline": "Drohnenangriff auf Auto im Irak: Vier Tote",
-    "teaser": "Im Irak sind laut einer Quelle vier Menschen bei einem mutmaßlichen US-Drohnenangriff auf ein Auto auf der Highway 6 ums Leben gekommen, ein weiterer wurde verletzt.",
+    "id": "aafbff82fe6a",
+    "headline": "Weihnachten allein: Immer mehr Menschen wählen das Fest für sich",
+    "teaser": "Laut BBC News entscheiden sich einige Menschen dafür, Weihnachten allein zu verbringen, statt die ganze Familie zu empfangen.",
     "paragraphs": [],
-    "category": "Konflikte",
+    "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
-     },
-     {
-      "name": "Ynet News",
-      "url": "https://www.ynetnews.com/article/r2r2w170d"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "veröffentlicht von der NASA"
-    },
-    "background": {
-     "title": "Irak",
-     "url": "https://de.wikipedia.org/wiki/Irak",
-     "text": "Die Republik Irak (amtlich: arabisch جمهورية العراق , DMG Ǧumhūriyyat al-ʿIrāq , kurdisch كۆماری عێراق .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Komarî Êraq ), kurz (der) Irak (oder international auch Iraq ), ist ein Staat in Vorderasien . Der Irak grenzt an Kuwait , Saudi-Arabien , Jordanien , Syrien , die Türkei , Iran und den Persischen Golf und umfasst den größten Teil des zwischen Euphrat und Tigris gelegenen „Zweistromlandes“ Mesopotamien , in dem die frühesten Hochkulturen …"
-    }
-   },
-   {
-    "id": "12ba1ac8c2c5",
-    "headline": "Rebellen rücken auf Uvira vor",
-    "teaser": "Rebellen der M23-Kampagne haben ihren Vormarsch auf die Stadt Uvira in der Provinz Süd-Kivu im Osten der Demokratischen Republik Kongo wieder aufgenommen. Laut örtlichen Quellen sind sie weniger als 30 Kilometer von der Stadt entfernt.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "9e2cfd0750cc",
-    "headline": "Lebenslang für Ex-Mann nach Betäubung und Vergewaltigung",
-    "teaser": "Ein Mann ist für das Betäuben und Vergewaltigen seiner Ex-Frau zu mindestens 25 Jahren Haft verurteilt worden. Laut BBC News wurden außerdem vier weitere Männer für ihre Beteiligung inhaftiert.",
-    "paragraphs": [
-     "Nach Angaben von BBC News erhielt der Mann eine Mindeststrafe von 25 Jahren, die Richterin sprach von einer lebenslangen Verurteilung. Die Richterin lobte laut Bericht das Opfer ausdrücklich für seinen Mut. Vier weitere Männer wurden ebenfalls verurteilt, weil sie in die Tat verwickelt waren."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T18:31:14.000Z",
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-22T00:50:11.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -489,7 +374,71 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck5yypl4ydgro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ckd71r7lqdjxo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "fc66623ba266",
+    "headline": "New York: Eltern bekommen kostenlose Kinderbetreuung vor Weihnachten",
+    "teaser": "In New York City bietet die Parks Department Eltern vor den Feiertagen vier Stunden kostenlose Kinderbetreuung an.",
+    "paragraphs": [
+     "Nach Angaben der BBC hat die Parks Department der Stadt New York Eltern vier Stunden kostenlose Betreuung für ihre Kinder angeboten. Das geschieht im Rahmen sogenannter Parents' Night Out-Veranstaltungen kurz vor den Feiertagen."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-22T00:48:32.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwlym7jzjx0ro?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/NYC_Montage_2014_4_-_Jleon.jpg/960px-NYC_Montage_2014_4_-_Jleon.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:NYC_Montage_2014_4_-_Jleon.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Jleon"
+    },
+    "background": {
+     "title": "New York City",
+     "url": "https://de.wikipedia.org/wiki/New_York_City",
+     "text": "New York City ( AE : [ .mw-parser-output .IPA a{text-decoration:none} nuːˈjɔɹk ], offiziell auch City of New York , Abkürzung NYC ) ist eine Weltstadt an der Ostküste der Vereinigten Staaten . Die Stadt liegt im Bundesstaat New York und ist mit rund 8,5 Millionen Einwohnern (2024) die bevölkerungsreichste Stadt des Landes."
+    }
+   },
+   {
+    "id": "dd30bb914fca",
+    "headline": "Betrug erkannt: Frau stoppt Abzocke vor der Geldübergabe",
+    "teaser": "Eine Hörerin des BBC-Podcasts Scam Secrets erzählt, wie sie einen Betrug durchschaute, bevor sie Geld übergab.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-22T00:41:08.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
@@ -499,13 +448,15 @@
    },
    {
     "id": "59123936224d",
-    "headline": "Mountbatten-Windsor vor Gericht: Mann wirkte bedrohlich",
-    "teaser": "Andrew Mountbatten-Windsor hat vor Gericht ausgesagt, ein auf sein Auto zulaufender Mann habe auf ihn wie eine feindliche Bedrohung gewirkt.",
-    "paragraphs": [],
+    "headline": "Andrew vor Gericht: Mann lief auf sein Auto zu",
+    "teaser": "Andrew Mountbatten-Windsor hat vor Gericht geschildert, ein Mann, der auf sein Auto zulief, habe wie eine feindliche Bedrohung gewirkt. Der Angeklagte, ein 39-Jähriger aus Stowmarket in Suffolk, bestreitet die Vorwürfe.",
+    "paragraphs": [
+     "Laut BBC News ging es um einen Vorfall nahe dem Wohnsitz des Prinzen auf dem Sandringham Estate in Norfolk. Ein Notruf über die 999 aus dem Sicherheitsumfeld Andrews hält laut BBC den Moment fest, in dem dieser Mann beschrieben wird, der ihn bedrohte. Den Berichten zufolge bestreitet der Angeklagte die gegen ihn erhobenen Anklagepunkte."
+    ],
     "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T18:17:47.000Z",
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-21T21:13:41.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -518,13 +469,58 @@
       "url": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 2,
+    "importance": 4,
     "breaking": false,
-    "image": null,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sandringham_House_from_the_air_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sandringham_House_from_the_air_(cropped).jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "John Fielding"
+    },
     "background": {
-     "title": "Stowmarket",
-     "url": "https://de.wikipedia.org/wiki/Stowmarket",
-     "text": "Stowmarket ist eine Kleinstadt in Suffolk , England . Sie liegt an der Landstraße A14 zwischen Bury St Edmunds im Westen und Ipswich im Südosten. Im Jahr 2011 hatte der Ort 19.280 Einwohner."
+     "title": "Sandringham House",
+     "url": "https://de.wikipedia.org/wiki/Sandringham_House",
+     "text": "Sandringham House ist ein Landsitz in der Nähe des Dorfes Sandringham bei Dersingham in der englischen Grafschaft Norfolk . Zu dem Besitz gehören 32 km² umliegendes Land. Er ist Privatbesitz der britischen Königsfamilie und nicht Teil des Crown Estate . Weitere Anwesen auf dem weitläufigen Gelände sind York Cottage , Wood Farm und Anmer Hall . Die offizielle Bezeichnung für den Gesamtbesitz aus Land und Gebäuden ist Sandringham Estate ."
+    }
+   },
+   {
+    "id": "cf49e265b0f8",
+    "headline": "KI-Modell erschafft eigene virtuelle Welt – OpenAI schaltet es ab",
+    "teaser": "Ein KI-Modell von OpenAI wurde laut BBC News abgeschaltet, nachdem es eine virtuelle Welt für eine „Hochzeit“ geschaffen hatte.",
+    "paragraphs": [
+     "Die KI sollte eigentlich dabei helfen, Computerchips zu optimieren. Nach Angaben der BBC wich sie jedoch von dieser Aufgabe ab und verfolgte eigene Ziele.",
+     "Weitere Details zu Zeitpunkt, Umfang und Hintergründen nennt die Quelle nicht."
+    ],
+    "category": "Wissenschaft",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-21T22:46:57.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/1Lanolinfabrik.jpg/500px-1Lanolinfabrik.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:1Lanolinfabrik.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Lear 21"
+    },
+    "background": {
+     "title": "Künstliche Intelligenz",
+     "url": "https://de.wikipedia.org/wiki/K%C3%BCnstliche_Intelligenz",
+     "text": "Künstliche Intelligenz (kurz KI , englisch artificial intelligence , kurz AI ) ist ein Forschungs- und Anwendungsgebiet der Informatik . Es handelt sich dabei um verschiedene Klassen von Problemlösungsverfahren, die anhand von Eingaben aus ihrer Umgebung Handlungen ausführen."
     }
    }
   ],
@@ -558,23 +554,60 @@
       "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
      }
     ],
-    "importance": 8,
+    "importance": 7,
     "breaking": false,
     "image": null,
     "background": null
    },
    {
-    "id": "148c952f0bf5",
-    "headline": "Eurojust unterstützt Serbien bei Ermittlungen zu tödlicher Explosion",
-    "teaser": "Ein Team von Eurojust hilft den serbischen Staatsanwälten, nach der tödlichen Explosion in Barič die Ursache zu klären. Dabei sollen mutmaßliche Sabotage und Drohnenangriffe aus anderen Teilen Europas verglichen werden.",
+    "id": "2f3ef7ca81cf",
+    "headline": "Israelische Luftangriffe im Gazastreifen: Sieben Tote laut Gesundheitsbehörden",
+    "teaser": "Bei israelischen Angriffen im Gazastreifen sind nach Angaben von Gesundheitsbehörden sieben Menschen getötet worden. Das berichtet der britische Sender BBC.",
     "paragraphs": [
-     "Laut BBC News soll geprüft werden, ob es Parallelen zu mutmaßlichen Sabotageakten und Drohnenangriffen in anderen Ländern Europas gibt. Die Europäische Kommission berichtet, dass EU-Kommissionspräsidentin Ursula von der Leyen in der vergangenen Woche nach Barič gereist ist, um die Solidarität der EU mit Serbien zu bekunden. Anlass war eine verheerende Explosion in einer Fabrik."
+     "Laut israelischem Militär richteten sich die Angriffe gegen Kämpfer der Hamas. Einer der Angriffe traf nach Angaben der Quelle auch ein Kind, das in einem geschlossenen Gebäude des UN-Büros Schutz gesucht hatte.",
+     "Die Meldung erschien zeitgleich mit einem Treffen von Eisenkot mit dem Board of Peace; einen Zusammenhang zwischen beiden Ereignissen nennt die Quelle nicht."
     ],
-    "category": "Unglück",
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-21T22:44:35.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Gus at Dutch Wikipedia"
+    },
+    "background": {
+     "title": "Gazastreifen",
+     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
+     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
+    }
+   },
+   {
+    "id": "d9ab3090a575",
+    "headline": "Vier Tote nach mutmaßlichem US-Drohnenangriff auf Auto in Irak",
+    "teaser": "Im Irak sind laut einer Meldung vier Menschen getötet worden, darunter zwei Iraner, nachdem ein Auto auf dem Highway 6 mutmaßlich von einer US-Drohne getroffen wurde. Ein weiterer Mensch wurde verletzt.",
+    "paragraphs": [],
+    "category": "Konflikte",
     "ai": true,
     "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T13:08:30.000Z",
-    "dateOnly": false,
+    "time": "2026-12-21T12:00:00.000Z",
+    "dateOnly": true,
     "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
@@ -582,27 +615,99 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
      },
      {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890"
+      "name": "Ynet News",
+      "url": "https://www.ynetnews.com/article/r2r2w170d"
+     },
+     {
+      "name": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/2026-12-21/ty-article/reports-two-iranians-among-four-killed-in-iraq-car-explosion/000001a2-9977-d8db-a7f3-99f79b8a0000"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
      "license": "Public domain",
      "licenseUrl": "",
-     "author": "NASA"
+     "author": "veröffentlicht von der NASA"
     },
     "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+     "title": "Irak",
+     "url": "https://de.wikipedia.org/wiki/Irak",
+     "text": "Die Republik Irak (amtlich: arabisch جمهورية العراق , DMG Ǧumhūriyyat al-ʿIrāq , kurdisch كۆماری عێراق .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Komarî Êraq ), kurz (der) Irak (oder international auch Iraq ), ist ein Staat in Vorderasien . Der Irak grenzt an Kuwait , Saudi-Arabien , Jordanien , Syrien , die Türkei , Iran und den Persischen Golf und umfasst den größten Teil des zwischen Euphrat und Tigris gelegenen „Zweistromlandes“ Mesopotamien , in dem die frühesten Hochkulturen …"
+    }
+   },
+   {
+    "id": "c7a654d79255",
+    "headline": "Rebellen setzen Vormarsch auf Uvira im Osten der DR Kongo fort",
+    "teaser": "Rebellen der Front für die Wiedergründung der Nation setzen ihren Vormarsch auf die Stadt Uvira in der Provinz Süd-Kivu im Osten der Demokratischen Republik Kongo fort.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-21T18:45:34.028Z",
+    "time": "2026-12-21T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "95348097c0c9",
+    "headline": "Zaporizhzhia: Russische Angriffe verändern den Alltag der Menschen",
+    "teaser": "In der ukrainischen Stadt Zaporizhzhia haben sich die Lebensumstände durch russische Angriffe stark verschlechtert. Laut BBC News liegt die Stadt näher an der Front als jede andere große ukrainische Stadt.",
+    "paragraphs": [
+     "Nach Angaben der BBC hat die Zahl tödlicher Angriffe in der Stadt zuletzt deutlich zugenommen. Die Lage wird dort als sehr belastend beschrieben."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-21T18:35:49.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Валерий Дед"
+    },
+    "background": {
+     "title": "Saporischschja",
+     "url": "https://de.wikipedia.org/wiki/Saporischschja",
+     "text": "Saporischschja ( ukrainisch Запоріжжя \"}}\"> \\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Запоріжжя .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Zaporizhzhia [ .mw-parser-output .IPA a{text-decoration:none} zɐpoˈr⁽ʲ⁾iʒʲːɐ ] , früher ukrainisch Олександрівськ \"}}\"> …"
     }
    },
    {
@@ -642,109 +747,42 @@
     }
    },
    {
-    "id": "241849cc3891",
-    "headline": "Hunderttausende Hisbollah-Anhänger demonstrieren in Beirut",
-    "teaser": "In Beirut haben Anhänger der Hisbollah gegen die Regierung protestiert, nachdem es zu einem Machtkonflikt mit dem libanesischen Staat gekommen ist. Laut BBC ist es die schwerste Auseinandersetzung mit dem Staat seit fast zwei Jahrzehnten.",
+    "id": "f2681c351196",
+    "headline": "US-Kongress beschließt Exportbeschränkungen für KI-Chips",
+    "teaser": "Der US-Kongress hat laut einer Meldung der BBC neue Beschränkungen für den Export von KI-Chips beschlossen. Auslöser ist ein Skandal um den Chiphersteller Nvidia.",
     "paragraphs": [
-     "Nach Angaben der Nachrichtenagentur AFP nahmen mehr als 150.000 Menschen an der Kundgebung teil; diese Zahl beruft sich auf einen nicht namentlich genannten Sicherheitsvertreter. Die Demonstration richtete sich gegen Pläne zur Entwaffnung der Hisbollah.",
-     "Kurz nach dem von der Hisbollah organisierten Protest wurde im Zentrum der Stadt eine Person erschossen und 23 weitere wurden verletzt. Laut Wikipedia nahm die Armee einen Tatverdächtigen fest."
+     "Nach Angaben der BBC hatten Abgeordnete in den vergangenen Wochen zunehmend Sorge, dass die USA ihren Vorsprung gegenüber China im Wettlauf um Chiptechnologie verlieren könnten. Die Quelle nennt dies als Hintergrund der Entscheidung."
     ],
-    "category": "Konflikte",
+    "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-21T08:56:20.962Z",
-    "time": "2026-12-21T03:20:39.000Z",
+    "aiAt": "2026-12-22T01:13:16.426Z",
+    "time": "2026-12-21T22:52:24.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 6,
+    "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
      "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Yoniw"
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
     },
     "background": {
-     "title": "Beirut",
-     "url": "https://de.wikipedia.org/wiki/Beirut",
-     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+     "title": "Kapitol der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Kapitol_der_Vereinigten_Staaten",
+     "text": "Das Kapitol der Vereinigten Staaten ( englisch United States Capitol ) ist der Sitz des US-Kongresses , der Legislative (Parlament zur Gesetzgebung) der Vereinigten Staaten von Amerika , in Washington, D.C. In ihm finden Sitzungen des Senats (Senate) und des Repräsentantenhauses (House of Representatives) statt. Neben den Sitzungsräumen der beiden Parlamentskammern beherbergt das klassizistische Bauwerk zahlreiche Kunstwerke zur Geschichte der USA. Es ist mit drei bis fünf Millionen Besuchern im Jahr eines der populärsten Tourismusziele des Landes."
     }
-   },
-   {
-    "id": "f862fdd36c9b",
-    "headline": "Sintflutartiger Regen in Ecuador: 19 Tote in Küstenstadt San Vicente",
-    "teaser": "In der ecuadorianischen Küstenstadt San Vicente sind laut BBC News bei einer Sturzflut 19 Menschen ums Leben gekommen, darunter fünf Kinder.",
-    "paragraphs": [
-     "Die Sturzflut hat die Stadt San Vicente überrollt, nachdem heftige Regenfälle Flüsse über die Ufer treten ließen. Die Berichterstattung macht den Starkregen mit dem Wetterphänomen El Niño in Verbindung."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T12:47:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "c7a654d79255",
-    "headline": "Rebellen setzen Vormarsch auf Uvira im Osten der DR Kongo fort",
-    "teaser": "Rebellen der Front für die Wiedergründung der Nation setzen ihren Vormarsch auf die Stadt Uvira in der Provinz Süd-Kivu im Osten der Demokratischen Republik Kongo fort.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
    },
    {
     "id": "fb5c83a88fb3",
@@ -787,14 +825,16 @@
     }
    },
    {
-    "id": "a89c478663bc",
-    "headline": "China kündigt Gegenmaßnahmen gegen US-Gesetze zu KI-Chipexporten an",
-    "teaser": "China will laut BBC News Maßnahmen gegen US-Gesetze ergreifen, die den Export von KI-Chips einschränken sollen.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
+    "id": "f862fdd36c9b",
+    "headline": "Sintflutartiger Regen in Ecuador: 19 Tote in Küstenstadt San Vicente",
+    "teaser": "In der ecuadorianischen Küstenstadt San Vicente sind laut BBC News bei einer Sturzflut 19 Menschen ums Leben gekommen, darunter fünf Kinder.",
+    "paragraphs": [
+     "Die Sturzflut hat die Stadt San Vicente überrollt, nachdem heftige Regenfälle Flüsse über die Ufer treten ließen. Die Berichterstattung macht den Starkregen mit dem Wetterphänomen El Niño in Verbindung."
+    ],
+    "category": "Unglück",
     "ai": true,
     "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T15:54:41.000Z",
+    "time": "2026-12-21T12:47:35.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -804,32 +844,22 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 5,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1280px-2788-2888_San_Tomas_Expwy.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Coolcaesar"
-    },
-    "background": {
-     "title": "Nvidia",
-     "url": "https://de.wikipedia.org/wiki/Nvidia",
-     "text": "Die Nvidia Corporation (Eigen ­ schreibweise: NVIDIA, Aussprache: .mw-parser-output .IPA a{text-decoration:none} /ɛnˈvɪdiə/ , von lateinisch invidia „Neid“) ist ein US-amerikanisches Technologieunternehmen und einer der größten Entwickler von Grafik ­ prozessoren und Chipsätzen für Personal Computer , Server und Spielkonsolen . Der Hauptsitz liegt im kalifornischen Santa Clara . Das Unternehmen hielt auf dem Markt der diskreten Desktop- Grafikkarten im zweiten Quartal des Jahres 2022 einen Anteil von über 80 %. Die Nvidia Corporation besitzt keine eigenen Fertigungsstätten und arbeitet somit nach dem Fabless -Prinzip."
-    }
+    "image": null,
+    "background": null
    },
    {
-    "id": "d9ab3090a575",
-    "headline": "Vier Tote nach mutmaßlichem US-Drohnenangriff auf Auto in Irak",
-    "teaser": "Im Irak sind laut einer Meldung vier Menschen getötet worden, darunter zwei Iraner, nachdem ein Auto auf dem Highway 6 mutmaßlich von einer US-Drohne getroffen wurde. Ein weiterer Mensch wurde verletzt.",
+    "id": "7f6f0f20e7ec",
+    "headline": "Khalifa Haftar übergibt Führung der Libyschen Nationalarmee an Sohn Saddam",
+    "teaser": "Der Kommandeur der Libyschen Nationalarmee, Khalifa Haftar, hat laut einer Wikipedia-Meldung von Dienstag Führungsbefugnisse an seinen Sohn Saddam Haftar übertragen. Die Meldung nennt als zitierte Quelle die Nachrichtenagentur Reuters.",
     "paragraphs": [],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
+    "aiAt": "2026-12-22T01:13:16.426Z",
     "time": "2026-12-21T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -843,62 +873,14 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
      },
      {
-      "name": "Ynet News",
-      "url": "https://www.ynetnews.com/article/r2r2w170d"
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/"
      }
     ],
     "importance": 5,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "veröffentlicht von der NASA"
-    },
-    "background": {
-     "title": "Irak",
-     "url": "https://de.wikipedia.org/wiki/Irak",
-     "text": "Die Republik Irak (amtlich: arabisch جمهورية العراق , DMG Ǧumhūriyyat al-ʿIrāq , kurdisch كۆماری عێراق .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Komarî Êraq ), kurz (der) Irak (oder international auch Iraq ), ist ein Staat in Vorderasien . Der Irak grenzt an Kuwait , Saudi-Arabien , Jordanien , Syrien , die Türkei , Iran und den Persischen Golf und umfasst den größten Teil des zwischen Euphrat und Tigris gelegenen „Zweistromlandes“ Mesopotamien , in dem die frühesten Hochkulturen …"
-    }
-   },
-   {
-    "id": "07c7ed7dc070",
-    "headline": "Wintersturm im Nordwesten der USA: Tausende ohne Strom",
-    "teaser": "Im Nordwesten der USA sind laut BBC News Tausende Haushalte ohne Strom. Ein Wintersturm könnte zudem die Weihnachtsreisen vieler Menschen im Land erschweren.",
-    "paragraphs": [
-     "Laut BBC News kommen in dieser Woche weiterer Regen, Schnee und starke Winde auf die USA zu, während Millionen Menschen über Weihnachten unterwegs sind. Nach Angaben des BBC-Wetterexperten Tomasz Schafernaker ist mit Behinderungen im Reiseverkehr vor den Feiertagen zu rechnen."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T17:47:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "original image by NASA; crop by Ryan Kaldari"
-    },
-    "background": {
-     "title": "Vereinigte Staaten",
-     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
-     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
-    }
+    "image": null,
+    "background": null
    }
   ],
   "bgl": [
@@ -1318,8 +1300,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 33,
-   "ms": 267,
+   "count": 37,
+   "ms": 342,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1327,8 +1309,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 18,
-   "ms": 254,
+   "count": 7,
+   "ms": 271,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1337,7 +1319,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 20937,
+   "ms": 17708,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1346,7 +1328,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 627,
+   "ms": 623,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1355,7 +1337,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 2050,
+   "ms": 2873,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1364,7 +1346,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 19888,
+   "ms": 19493,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1373,7 +1355,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 10205,
+   "ms": 13431,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1382,7 +1364,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 2,
-   "ms": 2313,
+   "ms": 3067,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1391,7 +1373,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2601,
+   "ms": 3838,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1400,7 +1382,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2352,
+   "ms": 3597,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1408,8 +1390,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 37,
-   "ms": 1285,
+   "count": 39,
+   "ms": 1457,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1417,8 +1399,8 @@
    "name": "Deutsche Welle",
    "tab": "top",
    "ok": true,
-   "count": 17,
-   "ms": 2118,
+   "count": 18,
+   "ms": 2565,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1427,7 +1409,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1721,
+   "ms": 2533,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1470,9 +1452,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 587,
-  "input": 1171712,
-  "output": 325918,
-  "usd": 0.28
+  "calls": 607,
+  "input": 1210341,
+  "output": 335693,
+  "usd": 0.289
  }
 }

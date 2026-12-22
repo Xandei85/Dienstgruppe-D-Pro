@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T07:37:22.483Z",
+ "generated": "2026-12-22T15:19:50.885Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,76 +8,164 @@
  "tabs": {
   "top": [
    {
-    "id": "78f4747bd389",
-    "headline": "Iran: Folter und Hinrichtungen nehmen laut Berichten zu",
-    "teaser": "Menschenrechtsorganisationen werfen Iran vor, den Einsatz von Folter gegen Häftlinge seit dem Vorgehen im Januar verstärkt zu haben. Das berichtet die BBC unter Berufung auf Aussagen von Iranern.",
-    "paragraphs": [],
+    "id": "7ea68a3e4c7c",
+    "headline": "Eisenkot trifft Trump – Iran steht ganz oben",
+    "teaser": "Israels neuer Premierminister Gadi Eisenkot reist nach Florida, um erstmals Donald Trump zu treffen, wobei Iran ein zentrales Thema sein soll. Zugleich macht Benjamin Netanyahu neue Vorwürfe gegen seinen Nachfolger.",
+    "paragraphs": [
+     "Laut BBC soll das Treffen den Ton für das künftige Verhältnis zwischen Eisenkot und Trump setzen. Iran dürfte dabei eine große Rolle spielen. Gleichzeitig wirft Iran den USA vor, bei einem Drohnenangriff im Süden des Irak am Montag ein Auto getroffen zu haben, wobei drei Iraner und ein Iraker getötet worden seien. Die USA hatten sich dazu laut BBC bislang nicht geäußert.",
+     "Wie Wikipedia unter Berufung auf Medien wie die Jerusalem Post und International Business Times berichtet, bestätigt der frühere Premier Netanyahu, kurz vor dem Ende seiner Regierung einen neuen Angriff auf Iran angeordnet zu haben. Er beschuldigt Eisenkot und Verteidigungsminister Avigdor Lieberman, den Schlag gestoppt zu haben. Lieberman bezeichnet den Befehl als offensichtlich rechtswidrig und sagt, er hätte tausende Zivilisten und Soldaten das Leben kosten können."
+    ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T06:00:17.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T14:07:48.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "sourceCount": 3,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     {
+      "name": "International Business Times",
+      "url": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
+     },
+     {
+      "name": "The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
      }
     ],
     "importance": 8,
-    "breaking": false,
+    "breaking": true,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sea_of_Galilee_2008.JPG/500px-Sea_of_Galilee_2008.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Sea_of_Galilee_2008.JPG",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Pacman"
     },
     "background": {
-     "title": "Iran",
-     "url": "https://de.wikipedia.org/wiki/Iran",
-     "text": "Iran ( persisch ايران , DMG Īrān , .mw-parser-output .IPA a{text-decoration:none} [ ʔiːˈɾɒːn ] , amtlich seit 1979 Islamische Republik Iran ; auch der Iran; historisch als Exonym bis 1935 und teils darüber hinaus auch Persien ) ist ein Staat in Vorderasien . Er wird im Norden vom Kaspischen Meer und im Süden durch den Persischen Golf begrenzt. Im Westen grenzt er an den Irak , im Nordwesten an die Türkei , Armenien und Aserbaidschan . Im Nordosten grenzt er an Turkmenistan , im Osten an Afghanistan und Pakistan ."
+     "title": "Israel",
+     "url": "https://de.wikipedia.org/wiki/Israel",
+     "text": "Israel ( hebräisch יִשְׂרָאֵל .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Jisra'el ; arabisch إِسْرَائِيل ʾIsrāʾīl ), amtlich Staat Israel ( hebräisch {{#parsoid\\u0000fragment:23}} מדינת ישראל \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u05de\\u05d3\\u05d9\\u05e0\\u05ea \\u05d9\\u05e9\\u05e8\\u05d0\\u05dc \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"He-Medinat Israel.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> מדינת ישראל Medinat Jisra'el ), ist ein Staat in …"
     }
    },
    {
-    "id": "8b0225b6f0bc",
-    "headline": "US-Kongress beschließt Exportbeschränkungen für KI-Chips",
-    "teaser": "Der US-Kongress hat laut BBC News neue Exportbeschränkungen für KI-Chips verabschiedet, nachdem es einen Skandal um den Chiphersteller Nvidia gab.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
+    "id": "53c3fa672dd1",
+    "headline": "USA bremsen Chip-Exporte nach China – Peking droht mit Gegenmaßnahmen",
+    "teaser": "Der US-Kongress hat nach Angaben der Deutschen Welle neue Hürden für Chip-Exporte nach China beschlossen. Das Handelsministerium in Peking kündigt laut BBC Gegenmaßnahmen an, falls Washington nachlegt.",
+    "paragraphs": [
+     "Die Bundesregierung der USA hat laut Deutscher Welle über den Kongress neue Regeln gegen den Export von Computerchips nach China durchgesetzt. Ein führender Demokrat aus dem Repräsentantenhaus betont, die nationale Sicherheit der Vereinigten Staaten sei nicht verhandelbar. Außenpolitisch löst das Gesetz laut dem Bericht bereits Unmut aus.",
+     "Nach Angaben der BBC kritisieren sowohl China als auch die EU den Schritt. NPR berichtet, Analysten erwarteten, dass chinesische KI-Entwickler durch die strengeren Exportkontrollen bei der Einführung neuer KI-Modelle ausgebremst werden könnten. Die Quellen widersprechen sich allerdings beim Zeitpunkt: Während BBC und Deutsche Welle von bereits beschlossenen Gesetzen sprechen, beschreibt NPR die Kontrollen als etwas, das erst noch in Kraft gesetzt werden soll."
+    ],
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T06:54:51.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T14:38:28.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": true,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
     "importance": 6,
     "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg/500px-Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Anthony Maw, Vancouver, Canada"
+    },
+    "background": {
+     "title": "Volksrepublik China",
+     "url": "https://de.wikipedia.org/wiki/Volksrepublik_China",
+     "text": "Die Volksrepublik China ( chinesisch 中华人民共和国 , Pinyin Zhōnghuá Rénmín Gònghéguó .mw-parser-output .IPA a{text-decoration:none} [ tʂʊŋ˥xwa˧˥ ʐən˧˥min˧˥ kʊŋ˥˩xɤ˧˥kwɔ˧˥ ] ), allgemein als China ( bundesdeutsches Hochdeutsch [ ˈçiːna ], österreichisches Deutsch [ ˈkiːna ], chinesisch 中国 , Pinyin Zhōngguó [ tʂʊŋ˥kwɔ˧˥ ], historisch Sina ; in Abgrenzung bzw. zur Unterscheidung von Taiwan auch als Festlandchina oder (heute selten) als „Rotchina“) bezeichnet, ist ein Staat in Ostasien . Mit mehr als 1,4 Milliarden Einwohnern (2025) stellt China das nach Indien zweitbevölkerungsreichste und gemessen an seiner Gesamtfläche drittgrößte Land der Erde dar. Gemäß ihrer sozialistischen Verfassung steht …"
+    }
    },
    {
-    "id": "f3ac4b7b6dc2",
-    "headline": "UN-Sicherheitsrat: Übergangslösung für Generalsekretariat",
-    "teaser": "Der UN-Sicherheitsrat hat sich nicht auf einen Nachfolger für Generalsekretär António Guterres einigen können. Stattdessen soll ein Übergangsverantwortlicher die Weltorganisation ab dem 1. Januar führen.",
-    "paragraphs": [],
-    "category": "Politik",
+    "id": "652a8c12312f",
+    "headline": "Bangladesch: Zwei Tote bei Zusammenstößen in Gopalganj",
+    "teaser": "In Bangladesch sind bei Zusammenstößen von Anhängern der BNP und der Awami-Liga in Gopalganj zwei Menschen getötet und mindestens 30 verletzt worden. Die Gewalt ereignete sich im Distrikt Gopalganj.",
+    "paragraphs": [
+     "Am selben Tag wurden laut Wikipedia-Liste aktueller Ereignisse Benzinbomben auf Wohnhäuser der Nahrungsministerin Afroza Khanam Rita in Harirampur im Distrikt Manikganj sowie der früheren Beraterin der Übergangsregierung Rizwana Hasan in Dhaka geworfen. Die Angaben stützen sich auf Berichte von The Daily Star, Dhaka Tribune und The Business Standard."
+    ],
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T04:12:42.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     {
+      "name": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/2-killed-30-injured-gopalganj-factional-clash-4366961"
+     },
+     {
+      "name": "Dhaka Tribune in Bengali",
+      "url": "https://bangla.dhakatribune.com/bangladesh/115381/"
+     },
+     {
+      "name": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-food-ministers-ancestral-home-manikganj-1639931"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
+    },
+    "background": {
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+    }
+   },
+   {
+    "id": "ec14d31a8714",
+    "headline": "Im Südsudan droht eine Hungersnot – Hoffnung schwindet",
+    "teaser": "Im Südsudan droht laut NPR eine Hungersnot. Dürre, Konflikte und gekürzte Hilfen machen es den Menschen schwer, an Nahrung und medizinische Versorgung zu kommen.",
+    "paragraphs": [
+     "Nach Darstellung des Senders wird es für die Bevölkerung immer schwieriger, lebensnotwendige Dinge wie Essen und Gesundheitsversorgung zu finden. Die Menschen im jüngsten Staat der Welt verlieren dadurch zunehmend die Hoffnung."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T14:43:21.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -87,10 +175,296 @@
     "sources": [
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
+      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan"
+     }
+    ],
+    "importance": 7,
+    "breaking": true,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/27/Salva_Kiir_Mayardit.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Salva_Kiir_Mayardit.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Photo Credit: Jenny Rockett"
+    },
+    "background": {
+     "title": "Südsudan",
+     "url": "https://de.wikipedia.org/wiki/S%C3%BCdsudan",
+     "text": "Der Südsudan ( englisch South Sudan , in amtlicher Langform Republic of South Sudan (RoSS); deutsch Republik Südsudan ) ist ein Binnenstaat in Ostafrika . Er grenzt im Norden an den Sudan , im Osten an Äthiopien , im Südosten an Kenia , im Süden an Uganda , im Südwesten an die Demokratische Republik Kongo und im Westen an die Zentralafrikanische Republik . Seine Hauptstadt ist Juba . Aufgrund des von 2013 bis 2018 dauernden Bürgerkrieges und dessen andauernder politisch-gesellschaftlicher Verwerfungen gilt der Südsudan als sogenannter Gescheiterter Staat , nicht mehr existent als zusammengehöriges, souveränes Staatsgebilde."
+    }
+   },
+   {
+    "id": "4dacafcf8e00",
+    "headline": "Explosion in Serbien: Zahl der Toten steigt auf 20",
+    "teaser": "In Serbien ist die Zahl der Toten nach einer Explosion laut BBC auf 20 gestiegen. Die serbischen Behörden schließen Sabotage nicht aus.",
+    "paragraphs": [
+     "Russland weist eine Beteiligung zurück, wie der Kreml erklärt, und nennt die Vorwürfe unbegründet. Weitere Einzelheiten zur Ursache der Explosion nennt die Quelle nicht."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T12:57:35.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Serbien",
+     "url": "https://de.wikipedia.org/wiki/Serbien",
+     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+    }
+   },
+   {
+    "id": "dc3fa6c4ec35",
+    "headline": "Cyberangriffe in Australien: Kriminelle statt Staat?",
+    "teaser": "Australische Behörden sehen kriminelle Gruppen hinter einer Welle von Cyberangriffen auf Behörden, Unternehmen und Organisationen. Staatliche Akteure seien nach Angaben der Behörden nicht verantwortlich.",
+    "paragraphs": [
+     "Laut NPR gehen Verantwortliche davon aus, dass es den Hackern vor allem um finanziellen Gewinn geht und nicht um breit angelegte Störungen. Auch die Deutsche Welle berichtet, dass die Attacken nun von Kriminellen ausgeführt worden seien.",
+     "Zuvor waren in Australien zahlreiche Behörden, Unternehmen und Organisationen von Angriffen betroffen."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T13:10:33.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Australia_relief_map.jpg/960px-Australia_relief_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Australia_relief_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Виктор В"
+    },
+    "background": {
+     "title": "Australien",
+     "url": "https://de.wikipedia.org/wiki/Australien",
+     "text": "Australien (amtlicher deutscher Name; englisch Commonwealth of Australia , deutsch veraltet Australischer Bund ) ist ein Staat auf der Südhalbkugel der Erde , der das Festland des australischen Kontinents , die ihm südlich vorgelagerte Insel Tasmanien , die subantarktische Macquarieinsel mit ihren Nebeninseln und als Außengebiete die pazifische Norfolkinsel , die Kokosinseln , die Weihnachtsinsel , die Ashmore- und Cartierinseln sowie Heard und die McDonaldinseln im Indischen Ozean umfasst. Seit 1933 erhebt das Land auch Ansprüche auf das Australische Antarktis-Territorium . Mit dem Antarktis-Vertrag wurde die Geltendmachung für unbestimmte Zeit aufgeschoben. Die Nachbarstaaten Australiens …"
+    }
+   },
+   {
+    "id": "632f57cfe526",
+    "headline": "Zwei Letten wegen Terrorverdacht festgenommen",
+    "teaser": "In Deutschland sind zwei Männer aus Lettland unter Terrorverdacht festgenommen worden. Sie sollen einen Brandanschlag auf einen Rüstungshersteller im Südwesten vorbereitet haben.",
+    "paragraphs": [
+     "Nach Angaben der Ermittler soll sich der Anschlag gegen einen Rüstungshersteller im Südwesten des Landes gerichtet haben. Die beiden Männer stehen im Verdacht, die Tat vorbereitet zu haben.",
+     "Weitere Angaben zum Stand der Ermittlungen lagen in der Quelle nicht vor."
+    ],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T14:55:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/zwei-letten-in-deutschland-wegen-terrorverdacht-festgenommen/a-80279406?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "4fc46139fffe",
+    "headline": "Kim will Atomwaffen weiter ausbauen",
+    "teaser": "Nordkoreas Machthaber Kim hat auf einer Parteiversammlung zum Jahresende weitere Ausweitung seiner Nuklearstreitkräfte für 2027 gefordert. Die Meldung stammt von NPR.",
+    "paragraphs": [
+     "Das Treffen fand zum Abschluss eines Jahres statt, in dem Nordkorea laut NPR zahlreiche militärische Vorführungen durchführte. Dazu gehörten Tests von Mittelstreckenraketen, die nach Angaben des Senders Raketenabwehrsysteme in Südkorea und Japan überwinden sollen."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T13:13:23.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
      }
     ],
     "importance": 6,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Nordkorea",
+     "url": "https://de.wikipedia.org/wiki/Nordkorea",
+     "text": "Die Demokratische Volksrepublik Korea ( koreanisch 조선민주주의인민공화국 , [ .mw-parser-output .IPA a{text-decoration:none} t͡ɕo̞sʰʌ̹n mind͡ʑud͡ʑu(ɰ)i inmin ko̞ŋβwa̠ɡuk̚ ], Chosŏn Minjujuŭi Inmin Konghwaguk, kurz DVRK , seltener Koreanische Demokratische Volksrepublik oder KDVR ), bekannt als Nordkorea, ist ein Staat in Ostasien , der den nördlichen Teil der Koreanischen Halbinsel umfasst, im Süden entlang der Demilitarisierten Zone an Südkorea und im Norden entlang den Flüssen Amnok und Duman an China und Russland grenzt. Hauptstadt und größte Stadt des Landes ist Pjöngjang . Weitere Großstädte sind Nampo , Kaesong und Rason . In der Vergangenheit beanspruchte Nordkorea wie auch Südkorea die …"
+    }
+   },
+   {
+    "id": "15abd3888c3c",
+    "headline": "Nigeria macht Grenzübergänge dicht",
+    "teaser": "Nigeria hat seine Grenzübergänge geschlossen, nachdem viele Araber, die aus Niger ausgewiesen wurden, ins Land kamen. Die Behörden sprechen von einem starken Zustrom.",
+    "paragraphs": [
+     "Laut den Behörden führt Nigeria Gespräche mit dem Tschad über eine mögliche Umsiedlung von knapp 13.000 arabischen Migranten."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T11:40:09.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Nigeria",
+     "url": "https://de.wikipedia.org/wiki/Nigeria",
+     "text": "Nigeria [ .mw-parser-output .IPA a{text-decoration:none} niˈgeːʁi̯a ] (amtlich englisch Federal Republic of Nigeria [ naɪ̯ˈdʒɪ(ə)ɹɪ̯ə ], Bundesrepublik Nigeria , veraltet Nigerien ) ist ein Bundesstaat in Westafrika . Es ist mit etwa 230 Millionen Einwohnern (2024) mit Abstand das bevölkerungsreichste Land Afrikas und weltweit das Land mit der sechstgrößten Bevölkerung . Im Zeitraum von 1989 bis 2019 hat sich die Bevölkerungszahl des Landes verdoppelt; weiterhin steigt diese stark."
+    }
+   },
+   {
+    "id": "a8644c7964b7",
+    "headline": "Ebola-Ausbruch in der DR Kongo: Kampf gegen die Ausbreitung",
+    "teaser": "Ein Infektionsmediziner hilft laut BBC News, den Ebola-Ausbruch in der Demokratischen Republik Kongo einzudämmen.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T07:35:32.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Demokratische Republik Kongo",
+     "url": "https://de.wikipedia.org/wiki/Demokratische_Republik_Kongo",
+     "text": "Die Demokratische Republik Kongo ( deutsch [ .mw-parser-output .IPA a{text-decoration:none} ˈkʰɔŋgo ], französisch [ kɔ̃go ], abgekürzt DR Kongo oder DRK , insbesondere im anglophonen und frankophonen Sprachraum auch als Congo-Kinshasa bezeichnet, oder einfach Kongo mit bestimmtem männlichen Artikel der oder sächlich ohne Artikel) ist eine Republik in Zentralafrika . Sie ist nach Fläche der (nach Algerien ) zweitgrößte und nach Bevölkerungszahl der viertgrößte Staat Afrikas und grenzt (von Norden im Uhrzeigersinn) an die Zentralafrikanische Republik , den Südsudan , Uganda , Ruanda , Burundi , Tansania , Sambia , Angola , den Atlantik und die Republik Kongo ."
+    }
+   },
+   {
+    "id": "e841a5140d11",
+    "headline": "Trump will Kinderbetreuung ausweiten",
+    "teaser": "Der 119. Kongress der USA geht zu Ende, und Präsident Trump will ein staatliches Kinderbetreuungsprogramm für mehr Familien öffnen.",
+    "paragraphs": [
+     "Laut NPR blieb der Kongress in vielen Punkten hinter den Erwartungen der Republikaner zurück. Trump möchte nach Angaben des Senders auch Eltern einbeziehen, die zu Hause bleiben, während der Partner arbeitet. Das Programm richtet sich bislang an erwerbstätige Familien mit niedrigem Einkommen."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T12:16:06.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "f3ac4b7b6dc2",
+    "headline": "UN-Chefsuche stockt: Übergangslösung kommt",
+    "teaser": "Der UN-Sicherheitsrat hat sich nicht auf einen Nachfolger für Generalsekretär António Guterres einigen können. Stattdessen soll eine Übergangsverantwortliche die Weltorganisation führen.",
+    "paragraphs": [
+     "Laut NPR soll die Übergangslösung ab dem 1. Januar gelten. Nach Angaben der Deutschen Welle handelt es sich dabei um eine Frau. Die Suche nach einem dauerhaften Nachfolger ist laut DW weiterhin festgefahren."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T08:01:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
+     }
+    ],
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg/500px-United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
@@ -106,16 +480,80 @@
     }
    },
    {
-    "id": "216eba622ed4",
-    "headline": "Britischer Staat leiht sich im November weniger als erwartet",
-    "teaser": "Die britische Regierung hat im November 8,7 Milliarden Pfund neue Schulden aufgenommen, wie amtliche Daten zeigen. Die Zahl liegt unter den Erwartungen.",
-    "paragraphs": [
-     "Nach Angaben offizieller Daten lag die Kreditaufnahme des Staates im vergangenen Monat bei 8,7 Milliarden Pfund. Gleichzeitig wurde das Wirtschaftswachstum nach unten korrigiert."
+    "id": "0ae352620ff8",
+    "headline": "US-Handelsbehörde verklagt Roblox und Chef",
+    "teaser": "Die US-Bundeshandelsbehörde FTC hat die Gaming-Plattform Roblox und deren Chef verklagt. Laut Behörde setze Roblox Umsatz über den Kinderschutz.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T11:56:42.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+     }
     ],
+    "importance": 4,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Roblox",
+     "url": "https://de.wikipedia.org/wiki/Roblox",
+     "text": "Roblox ist eine Online- Spieleplattform , auf der Nutzer eigene Computerspiele erstellen und von anderen Nutzern erstellte Spiele spielen können. Sie wurde von den Entwicklern David Baszucki und Erik Cassel entwickelt und im Februar 2006 veröffentlicht."
+    }
+   },
+   {
+    "id": "cb065fe829c9",
+    "headline": "Mann verurteilt: Drohung gegen Andrew Mountbatten-Windsor",
+    "teaser": "Ein 39-Jähriger ist wegen einer Drohung gegen den früheren Prinzen Andrew Mountbatten-Windsor verurteilt worden.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T15:11:13.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sandringham_House_from_the_air_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sandringham_House_from_the_air_(cropped).jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "John Fielding"
+    },
+    "background": {
+     "title": "Sandringham House",
+     "url": "https://de.wikipedia.org/wiki/Sandringham_House",
+     "text": "Sandringham House ist ein Landsitz in der Nähe des Dorfes Sandringham bei Dersingham in der englischen Grafschaft Norfolk . Zu dem Besitz gehören 32 km² umliegendes Land. Er ist Privatbesitz der britischen Königsfamilie und nicht Teil des Crown Estate . Weitere Anwesen auf dem weitläufigen Gelände sind York Cottage , Wood Farm und Anmer Hall . Die offizielle Bezeichnung für den Gesamtbesitz aus Land und Gebäuden ist Sandringham Estate ."
+    }
+   },
+   {
+    "id": "43c931ea0d31",
+    "headline": "Bauern wütend über 1-Pence-Gemüse im Supermarkt",
+    "teaser": "Im Vereinigten Königreich sorgt eine Weihnachtsaktion eines Supermarkts für Ärger bei Landwirten. Laut BBC News werden Gemüsebeutel dort für einen Penny verkauft, während die Bauern mit steigenden Kosten zu kämpfen haben.",
+    "paragraphs": [],
     "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T07:24:58.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T15:02:11.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -125,405 +563,39 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Unload_wheat_by_the_combine_Claas_Lexion_584.jpg/1280px-Unload_wheat_by_the_combine_Claas_Lexion_584.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Unload_wheat_by_the_combine_Claas_Lexion_584.jpg",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
+     "author": "Michael Gäbler"
     },
     "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
+     "title": "Landwirtschaft",
+     "url": "https://de.wikipedia.org/wiki/Landwirtschaft",
+     "text": "Die Landwirtschaft (auch Agrikultur oder Agrarwesen ) ist ein zur Urproduktion gehörender Wirtschaftssektor , der die Herstellung von Agrarprodukten oder Tierprodukten auf einer hierfür vorgesehenen landwirtschaftlichen Nutzfläche betreibt."
     }
-   },
-   {
-    "id": "2784b16f8192",
-    "headline": "Winterersturm lässt Hunderttausende in den USA ohne Strom",
-    "teaser": "In den USA sind laut BBC Hunderttausende Haushalte ohne Strom, während ein Wintersturm die Weihnachtsreisen bedroht.",
-    "paragraphs": [
-     "Nach Angaben der BBC soll in dieser Woche weiterer Regen, Schnee und starker Wind über die USA ziehen, während Millionen Menschen zu Weihnachten unterwegs sind."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T03:36:05.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "original image by NASA; crop by Ryan Kaldari"
-    },
-    "background": {
-     "title": "Vereinigte Staaten",
-     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
-     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
-    }
-   },
-   {
-    "id": "89de6f8df2b8",
-    "headline": "Demokrat warnt vor US-Invasion auf Kuba",
-    "teaser": "Der künftige Vorsitzende des Senatsausschusses für die Streitkräfte nennt eine US-Invasion in Kuba laut BBC eine Einladung zur Katastrophe. Militärische Schritte könnten zu einer teuren Besetzung führen.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T01:42:32.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "d9a95b195e84",
-    "headline": "Wissenschaftler warnen vor neuen Einwanderungsregeln in Großbritannien",
-    "teaser": "Mehr als 100 Wissenschaftler haben sich in Großbritannien an die Innenministerin gewandt und fordern, geplante Änderungen bei der unbefristeten Aufenthaltserlaubnis zu überdenken.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T05:06:48.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
-    },
-    "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
-    }
-   },
-   {
-    "id": "174973be4d08",
-    "headline": "USA beschließen Verbot von Wetten auf Tod und Krieg",
-    "teaser": "In den USA wurde ein Gesetz verabschiedet, das Wetten auf Tod und Krieg auf Vorhersageplattformen untersagen soll.",
-    "paragraphs": [
-     "Die Plattformen für Vorhersagemärkte stehen laut BBC News zunehmend unter Beobachtung. Auslöser sind demnach Nutzer, die mit umstrittenen Wetten offenbar Geld verdient haben."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T02:55:57.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "original image by NASA; crop by Ryan Kaldari"
-    },
-    "background": {
-     "title": "Vereinigte Staaten",
-     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
-     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
-    }
-   },
-   {
-    "id": "97a09f76ecfa",
-    "headline": "14-Jähriger wegen Mordes verurteilt – Urteil im nächsten Jahr",
-    "teaser": "Ein 14-jähriger Junge ist laut BBC News des Mordes an der Teenagerin Lilly Jones schuldig gesprochen worden. Das Strafmaß soll im kommenden Jahr verkündet werden.",
-    "paragraphs": [
-     "Ein Video aus einer Körperkamera zeigt laut der Quelle, wie Eltern auf den Jungen einreden, über den Mord zu sprechen. Weitere Details zum Tathergang nennt der Bericht nicht."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T06:15:16.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "dd30bb914fca",
-    "headline": "Betrug erkannt: Frau stoppt Abzocke vor der Geldübergabe",
-    "teaser": "Eine Hörerin des BBC-Podcasts Scam Secrets erzählt, wie sie einen Betrug durchschaute, bevor sie Geld übergab.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-22T01:13:16.426Z",
-    "time": "2026-12-22T07:28:17.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "62c8464e1de2",
-    "headline": "Root vor Rekord? Wann er Tendulkar überholt",
-    "teaser": "Joe Root kommt Sachin Tendulkars Bestmarke bei den Test-Runs immer näher. Laut BBC Sport wird untersucht, wann der englische Kapitän den Rekord brechen könnte.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T07:15:36.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/2_05_Root_hundred.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2_05_Root_hundred.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Dave Morton"
-    },
-    "background": {
-     "title": "Joe Root",
-     "url": "https://de.wikipedia.org/wiki/Joe_Root",
-     "text": "Joseph Edward Root , MBE (* 30. Dezember 1990 in Sheffield , Vereinigtes Königreich ) ist ein englischer Cricketspieler , der seit 2012 für die englische Nationalmannschaft spielt."
-    }
-   },
-   {
-    "id": "353758aa2167",
-    "headline": "Israelische Angriffe im Gazastreifen: Sieben Tote laut Gesundheitsbehörden",
-    "teaser": "Bei israelischen Luftangriffen im Gazastreifen sind laut Gesundheitsbehörden sieben Menschen ums Leben gekommen. Nach Angaben der BBC ereignete sich das Ganze am Sonntagabend.",
-    "paragraphs": [
-     "Nach Angaben der israelischen Armee richteten sich die Angriffe gegen Kämpfer der Hamas. Einer der Angriffe traf laut BBC ein Gebäude des UN-Büros, in dem ein Kind Schutz gesucht hatte; das Kind starb dabei.",
-     "Die Meldung erschien zeitgleich mit einem Treffen von Eisenkot mit dem Board of Peace. Weitere Details zu diesem Treffen lagen in der Quelle nicht vor."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-22T01:13:16.426Z",
-    "time": "2026-12-21T22:44:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Gus at Dutch Wikipedia"
-    },
-    "background": {
-     "title": "Gazastreifen",
-     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
-     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
-    }
-   },
-   {
-    "id": "e0c15d79c612",
-    "headline": "Ex-Schwimmerin Amber Keegan spricht über schwierige Weihnachtszeit",
-    "teaser": "Die frühere britische Schwimmerin Amber Keegan erzählt der BBC Sport, warum Weihnachten für Athleten eine schwierige Zeit sein kann.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T06:31:41.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/swimming/articles/cmrlgwx55ey4o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2019-07-01_%28109%29_Tabanus_sudeticus_%28dark_giant_horsefly%29_at_Bichlh%C3%A4usl%2C_Tiefgrabenrotte%2C_Frankenfels%2C_Austria.jpg/500px-2019-07-01_%28109%29_Tabanus_sudeticus_%28dark_giant_horsefly%29_at_Bichlh%C3%A4usl%2C_Tiefgrabenrotte%2C_Frankenfels%2C_Austria.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2019-07-01_(109)_Tabanus_sudeticus_(dark_giant_horsefly)_at_Bichlh%C3%A4usl%2C_Tiefgrabenrotte%2C_Frankenfels%2C_Austria.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "GT1976"
-    },
-    "background": {
-     "title": "Schwimmen",
-     "url": "https://de.wikipedia.org/wiki/Schwimmen",
-     "text": "Schwimmen bezeichnet das Schweben eines Körpers in einer Flüssigkeit und die Fortbewegung von Lebewesen im Wasser ."
-    }
-   },
-   {
-    "id": "ade047249e52",
-    "headline": "Urteil gegen Ex-Mann von Joanne Young beherrscht Titelseiten",
-    "teaser": "Das Urteil gegen den Ex-Mann der Britin Joanne Young, die Opfer einer Drogen-Vergewaltigung wurde, dominiert laut BBC News die britischen Zeitungstitelseiten vom Dienstag.",
-    "paragraphs": [],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T06:10:14.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw077e72y5mxo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "96911b180d5f",
-    "headline": "Trauer zu Weihnachten: Wie Hoffnung wieder Raum findet",
-    "teaser": "Die BBC beschäftigt sich mit der Frage, wie Menschen in Trauer über die Weihnachtszeit Hoffnung finden können. Für Familien, die einen Verlust erlitten haben, kann das Fest besonders schmerzhaft sein.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T06:03:07.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmj44x02kz9xo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
    }
   ],
   "welt": [
    {
-    "id": "f2681c351196",
-    "headline": "US-Kongress beschließt Exportbeschränkungen für KI-Chips",
-    "teaser": "Der US-Kongress hat strengere Ausfuhrregeln für KI-Chips beschlossen, nachdem es einen Skandal um den Chiphersteller Nvidia gab. China droht laut Handelsministerium mit Gegenmaßnahmen, falls die USA den Kurs fortsetzen.",
+    "id": "2ec7397647a8",
+    "headline": "Iran wirft USA Drohnenangriff im Irak vor – vier Tote",
+    "teaser": "Iran beschuldigt die USA, im Süden des Irak ein Auto mit einer Drohne angegriffen zu haben, wobei vier Menschen getötet worden sein sollen. Die USA hatten sich zunächst nicht dazu geäußert.",
     "paragraphs": [
-     "Die EU-Kommission bedauert die Verabschiedung des sogenannten MATCH Act durch den US-Kongress, wie sie in einer Mitteilung vom 21. Dezember erklärt. Das Gesetz soll die Kontrollen für Technologie und Hardware mit anderen Staaten abstimmen.",
-     "Auch Peking kritisiert das Vorhaben scharf. Das chinesische Handelsministerium kündigte an, im Falle eines weiteren Vorgehens der USA Gegenmaßnahmen zu ergreifen."
+     "Den Angaben zufolge traf der Angriff am Montag ein Auto auf der Landstraße 6 im Süden des Irak, drei der Getöteten sollen Iraner gewesen sein, der vierte ein Iraker. Laut einem Eintrag der Wikipedia zur Lage wurde zudem eine weitere Person verletzt. Ein Bericht von tt.com nennt die USA als Urheber von Angriffen auf iranische Ziele im Irak, während die BBC betont, dass Washington den Vorwurf bislang nicht kommentiert hat. Außerdem behauptet Iran laut moneycontrol.com, eine US-Luftabwehr auf dem Stützpunkt Ali Al Salem in Kuwait getroffen zu haben, was sich nicht unabhängig bestätigen ließ."
     ],
-    "category": "Wirtschaft",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T06:54:51.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T12:47:13.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
+    "sourceCount": 5,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -531,34 +603,16 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "2ec7397647a8",
-    "headline": "Drohnenangriff auf Auto im Irak: vier Tote laut Berichten",
-    "teaser": "Im Irak sind nach Angaben, die auf einen mutmaßlichen Drohnenangriff der Vereinigten Staaten zurückgehen, vier Menschen getötet worden, darunter drei Iraner. Ein weiterer Insasse wurde verletzt.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-21T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
+      "name": "tt.com",
+      "url": "https://www.tt.com/artikel/30949636/usa-greifen-iranische-ziele-im-irak-an"
+     },
+     {
+      "name": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/world/iran-claims-strike-on-us-air-defence-system-at-kuwait-s-ali-al-salem-air-base-watch-article-14108815.html"
+     },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
@@ -588,52 +642,16 @@
     }
    },
    {
-    "id": "2f77d7165b99",
-    "headline": "Drohnenangriff in Nyala: Über 43 Tote, Ärzte ohne Grenzen verurteilt Attacke",
-    "teaser": "Bei einem Drohnenangriff auf einen belebten Markt und einen Fußballplatz im sudanesischen Nyala in Süd-Darfur sind laut Quelle mehr als 43 Menschen getötet worden. Die Hilfsorganisation Ärzte ohne Grenzen verurteilt den Angriff.",
+    "id": "8b7dadd92574",
+    "headline": "Eisenkot trifft erstmals Trump – Iran und Gaza auf der Agenda",
+    "teaser": "Israels neuer Ministerpräsident Eisenkot reist nach Florida, um erstmals mit US-Präsident Trump zusammenzukommen. Im Mittelpunkt dürften Iran und Gaza stehen.",
     "paragraphs": [],
-    "category": "Konflikte",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/msf-condemns-deadly-drone-attack-sudan-market-football-pitch-2026-12-21/"
-     },
-     {
-      "name": "MEO",
-      "url": "https://middle-east-online.com/en/msf-condemns-drone-attack-sudans-south-darfur-killed-least-43"
-     }
-    ],
-    "importance": 8,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "148c952f0bf5",
-    "headline": "Eurojust unterstützt Serbien bei Ermittlungen zu tödlicher Explosion",
-    "teaser": "Ein Team von Eurojust hilft den serbischen Staatsanwälten, nach der tödlichen Explosion in Barič die Ursache zu klären. Dabei sollen mutmaßliche Sabotage und Drohnenangriffe aus anderen Teilen Europas verglichen werden.",
-    "paragraphs": [
-     "Laut BBC News soll geprüft werden, ob es Parallelen zu mutmaßlichen Sabotageakten und Drohnenangriffen in anderen Ländern Europas gibt. Die Europäische Kommission berichtet, dass EU-Kommissionspräsidentin Ursula von der Leyen in der vergangenen Woche nach Barič gereist ist, um die Solidarität der EU mit Serbien zu bekunden. Anlass war eine verheerende Explosion in einer Fabrik."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T13:08:30.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T14:07:48.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
+    "sourceCount": 8,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -641,14 +659,97 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2890"
+      "name": "come-on.de",
+      "url": "https://www.come-on.de/politik/trump-trifft-erstmals-eisenkot-darum-duerfte-es-gehen-zr-94650053.html"
+     },
+     {
+      "name": "finanzen.net",
+      "url": "https://www.finanzen.net/nachricht/aktien/roundup-trump-trifft-erstmals-eisenkot-darum-duerfte-es-gehen-16128426"
+     },
+     {
+      "name": "gmx.ch",
+      "url": "https://www.gmx.ch/magazine/politik/us-politik/trump-trifft-erstmals-eisenkot-duerfte-43077434"
+     },
+     {
+      "name": "antenne.de",
+      "url": "https://www.antenne.de/nachrichten/welt/trump-trifft-erstmals-eisenkot-darum-duerfte-es-gehen"
+     },
+     {
+      "name": "tt.com",
+      "url": "https://www.tt.com/artikel/30949645/eisenkot-erstmals-bei-trump-iran-und-gaza-im-fokus"
+     },
+     {
+      "name": "wsvn.com",
+      "url": "https://wsvn.com/news/us-world/eisenkot-seeks-us-support-iran/"
+     },
+     {
+      "name": "rnz.co.nz",
+      "url": "https://www.rnz.co.nz/news/world/3313812/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting"
      }
     ],
     "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sea_of_Galilee_2008.JPG/500px-Sea_of_Galilee_2008.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Sea_of_Galilee_2008.JPG",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Pacman"
+    },
+    "background": {
+     "title": "Israel",
+     "url": "https://de.wikipedia.org/wiki/Israel",
+     "text": "Israel ( hebräisch יִשְׂרָאֵל .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Jisra'el ; arabisch إِسْرَائِيل ʾIsrāʾīl ), amtlich Staat Israel ( hebräisch {{#parsoid\\u0000fragment:23}} מדינת ישראל \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u05de\\u05d3\\u05d9\\u05e0\\u05ea \\u05d9\\u05e9\\u05e8\\u05d0\\u05dc \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"He-Medinat Israel.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> מדינת ישראל Medinat Jisra'el ), ist ein Staat in …"
+    }
+   },
+   {
+    "id": "bee40b6625b6",
+    "headline": "Explosion in Serbien: Zahl der Toten steigt auf 20",
+    "teaser": "Nach einer Explosion in Serbien ist die Zahl der Todesopfer laut BBC auf 20 gestiegen. Die serbischen Behörden schließen Sabotage nicht aus, Russland weist eine Beteiligung zurück.",
+    "paragraphs": [
+     "Nach Angaben der BBC hat die Explosion nahe Barič stattgefunden, bei der nach Berichten Menschen ums Leben kamen. Die serbischen Behörden haben nach eigenen Angaben eine Sabotage bisher nicht ausgeschlossen, während der Kreml Vorwürfe einer russischen Verwicklung als haltlos bezeichnet.",
+     "Bundeskanzler Merz geht laut mehreren deutschen Medien davon aus, dass die Explosion wohl mit dem Krieg in der Ukraine zu tun hat. Laut jowhar.com bietet Russland Serbien Unterstützung bei den Ermittlungen zu der Munitionsexplosion an. Die EU-Kommission teilte mit, Kommissionspräsidentin von der Leyen habe Barič in der vergangenen Woche besucht, um Solidarität zu bekunden."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T12:57:35.000Z",
+    "dateOnly": false,
+    "sourceCount": 6,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "antenne.de",
+      "url": "https://www.antenne.de/nachrichten/welt/merz-explosion-in-serbien-hat-wohl-mit-ukraine-krieg-zu-tun"
+     },
+     {
+      "name": "schwaebische.de",
+      "url": "https://www.schwaebische.de/politik/merz-explosion-in-serbien-hat-wohl-mit-ukraine-krieg-zu-tun-5104063"
+     },
+     {
+      "name": "zvw.de",
+      "url": "https://www.zvw.de/mehr-nachrichten/ausland/merz-explosion-in-serbien-hat-wohl-mit-ukraine-krieg-zu-tun_arid-1153849"
+     },
+     {
+      "name": "jowhar.com",
+      "url": "https://jowhar.com/russia-offers-assistance-in-serbias-investigation-into-munitions-explosion/"
+     },
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ac_26_2890"
+     }
+    ],
+    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
@@ -664,53 +765,170 @@
     }
    },
    {
-    "id": "2f3ef7ca81cf",
-    "headline": "Israelische Luftangriffe im Gazastreifen: Sieben Tote laut Gesundheitsbehörden",
-    "teaser": "Bei israelischen Angriffen im Gazastreifen sind nach Angaben von Gesundheitsbehörden sieben Menschen getötet worden. Das berichtet der britische Sender BBC.",
+    "id": "1176cbf8134e",
+    "headline": "Merz sieht vielleicht im Frühjahr Chance auf Frieden in der Ukraine",
+    "teaser": "Bundeskanzler Merz hält eine Friedenschance in der Ukraine für möglich, vielleicht im Frühjahr, wie mehrere Medien am 22.12.2026 berichten. Zugleich warnt Präsident Selenskyj vor einem neuen russischen Großangriff, und ein Experte bezweifelt laut einer Meldung Putins Friedensversprechen über die Feiertage.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T06:30:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 5,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": true,
+    "warning": false,
+    "sources": [
+     {
+      "name": "antenne.de",
+      "url": "https://www.antenne.de/nachrichten/welt/merz-vielleicht-im-fruehjahr-chance-auf-frieden-in-ukraine"
+     },
+     {
+      "name": "come-on.de",
+      "url": "https://www.come-on.de/politik/ukraine-news-selenskyj-warnt-vor-neuem-russischen-grossangriff-zr-94650071.html"
+     },
+     {
+      "name": "schwaebische.de",
+      "url": "https://www.schwaebische.de/politik/merz-vielleicht-im-fruehjahr-chance-auf-frieden-in-ukraine-5104066"
+     },
+     {
+      "name": "zvw.de",
+      "url": "https://www.zvw.de/mehr-nachrichten/ausland/merz-vielleicht-im-fr%C3%BChjahr-chance-auf-frieden-in-ukraine_arid-1153852"
+     },
+     {
+      "name": "derwesten.de",
+      "url": "https://www.derwesten.de/politik/putin-ukraine-krieg-feuerpause-weihnachten-experte-umland-frieden-id302218651.html"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+    },
+    "background": {
+     "title": "Ukraine",
+     "url": "https://de.wikipedia.org/wiki/Ukraine",
+     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
+    }
+   },
+   {
+    "id": "44be5de6ed21",
+    "headline": "Gewalt in Bangladesch: Zwei Tote bei Zusammenstößen in Gopalganj",
+    "teaser": "In Bangladesch sind bei Zusammenstößen zwischen Anhängern der BNP und der Awami League in Gopalganj zwei Menschen getötet und mindestens 30 weitere verletzt worden. Zugleich wurden Brandsätze auf Wohnhäuser bekannter Politiker geworfen.",
     "paragraphs": [
-     "Laut israelischem Militär richteten sich die Angriffe gegen Kämpfer der Hamas. Einer der Angriffe traf nach Angaben der Quelle auch ein Kind, das in einem geschlossenen Gebäude des UN-Büros Schutz gesucht hatte.",
-     "Die Meldung erschien zeitgleich mit einem Treffen von Eisenkot mit dem Board of Peace; einen Zusammenhang zwischen beiden Ereignissen nennt die Quelle nicht."
+     "Laut Wikipedia-Ticker, der sich auf The Daily Star und die Dhaka Tribune stützt, kam es im Distrikt Gopalganj zu den Auseinandersetzungen zwischen Unterstützern der Bangladesh Nationalist Party und der Awami League. Mindestens 30 weitere Menschen wurden verletzt.",
+     "Nach Angaben aus denselben Meldungen wurden außerdem Benzinbomben auf die Wohnsitze der Ernährungsministerin Afroza Khanam Rita im Upazila Harirampur sowie der früheren Beraterin der Übergangsregierung Rizwana Hasan in Dhaka geworfen. Berichte von Business Standard und Daily Star bestätigen diese Angriffe.",
+     "Laut Business Standard und oneindia.com kündigte die frühere Premierministerin Sheikh Hasina an, möglicherweise zwischen dem 25. und 27. Dezember nach Bangladesch zurückzukehren."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-22T01:13:16.426Z",
-    "time": "2026-12-21T22:44:35.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 5,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     {
+      "name": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/2-killed-30-injured-gopalganj-factional-clash-4366961"
+     },
+     {
+      "name": "Dhaka Tribune in Bengali",
+      "url": "https://bangla.dhakatribune.com/bangladesh/115381/"
+     },
+     {
+      "name": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-food-ministers-ancestral-home-manikganj-1639931"
+     },
+     {
+      "name": "business-standard.com",
+      "url": "https://www.business-standard.com/world-news/sheikh-hasina-announces-possible-return-to-bangladesh-between-dec-25-and-27-126122200203_1.html"
+     },
+     {
+      "name": "oneindia.com",
+      "url": "https://www.oneindia.com/international/sheikh-hasina-to-return-to-bangladesh-between-december-25-and-27-8296307.html"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
+    },
+    "background": {
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+    }
+   },
+   {
+    "id": "ce153f8ed38f",
+    "headline": "China und EU kritisieren US-Pläne zu Exportbeschränkungen für KI-Chips",
+    "teaser": "China und die EU kritisieren neue US-Gesetze, die Exporte von KI-Chips einschränken sollen. Der Kongress hatte die Beschränkungen laut Berichten gebilligt.",
+    "paragraphs": [
+     "Chinas Handelsministerium hat nach Angaben der BBC mit Gegenmaßnahmen gedroht, sollten die USA trotz der beschlossenen Gesetze weiter vorgehen. Laut Deutscher Welle hat der US-Kongress die Beschränkungen für Chip-Exporte zuvor gebilligt."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T14:38:28.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "dw.com",
+      "url": "https://www.dw.com/en/us-congress-approves-restrictions-on-chip-exports/a-80273290"
      }
     ],
-    "importance": 6,
+    "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Gus at Dutch Wikipedia"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/N-p-Leitung.jpg/500px-N-p-Leitung.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:N-p-Leitung.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Robert.Otto.Pohl"
     },
     "background": {
-     "title": "Gazastreifen",
-     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
-     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
+     "title": "Halbleiter",
+     "url": "https://de.wikipedia.org/wiki/Halbleiter",
+     "text": "Halbleiter sind Festkörper , deren elektrische Leitfähigkeit zwischen der von elektrischen Leitern (>10 S /cm) und der von Nichtleitern ( S/cm) liegt. Da sich die Grenzbereiche der drei Gruppen überschneiden, ist der negative Temperaturkoeffizient des spezifischen Widerstandes ein weiteres wichtiges Merkmal von Halbleitern, das heißt, ihre Leitfähigkeit nimmt mit steigender Temperatur zu, sie sind sogenannte Heißleiter . Ursache hierfür ist die sogenannte Bandlücke zwischen dem Valenz- und dem Leitungsband . Nah am absoluten Temperaturnullpunkt sind diese voll- bzw. unbesetzt und Halbleiter daher Nichtleiter. Es existieren im Gegensatz zu Metallen primär keine freien Ladungsträger, diese …"
     }
    },
    {
-    "id": "fb5c83a88fb3",
-    "headline": "Goldmine in Sudan eingestürzt – über 30 Tote laut Regierungsangaben",
-    "teaser": "In Sudan ist eine Goldmine eingestürzt, nach Angaben von Regierungsbeamten sind dabei mehr als 30 Menschen ums Leben gekommen.",
-    "paragraphs": [],
-    "category": "Unglück",
+    "id": "aaed18824a2a",
+    "headline": "Netanyahu bestätigt angeordneten Angriff auf Iran in letzten Regierungstagen",
+    "teaser": "Der frühere israelische Ministerpräsident Benjamin Netanyahu hat laut Wikipedia bestätigt, dass er in den letzten Tagen seiner Regierung einen neuen Angriff auf Iran angeordnet hat. Er wirft seinem Nachfolger Gadi Eisenkot und Verteidigungsminister Avigdor Lieberman vor, den Schlag gestoppt zu haben.",
+    "paragraphs": [
+     "Lieberman bezeichnet den Befehl nach den vorliegenden Angaben als eindeutig rechtswidrig. Hätte der Angriff stattgefunden, hätte er laut Lieberman den Tod von Tausenden Zivilisten und Soldaten der israelischen Armee zur Folge gehabt. Die Informationen stammen aus einem Wikipedia-Eintrag zu den Ereignissen des Tages, der unter anderem auf International Business Times und Jerusalem Post verweist."
+    ],
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T12:00:00.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 2,
     "singleSource": false,
@@ -720,73 +938,77 @@
     "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people"
+      "name": "International Business Times",
+      "url": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
      },
      {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/more-than-30-killed-gold-mine-collapse-sudan-two-government-officials-say-2026-12-21/"
+      "name": "The Jerusalem Post",
+      "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sea_of_Galilee_2008.JPG/500px-Sea_of_Galilee_2008.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Sea_of_Galilee_2008.JPG",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Pacman"
+    },
+    "background": {
+     "title": "Israel",
+     "url": "https://de.wikipedia.org/wiki/Israel",
+     "text": "Israel ( hebräisch יִשְׂרָאֵל .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Jisra'el ; arabisch إِسْرَائِيل ʾIsrāʾīl ), amtlich Staat Israel ( hebräisch {{#parsoid\\u0000fragment:23}} מדינת ישראל \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u05de\\u05d3\\u05d9\\u05e0\\u05ea \\u05d9\\u05e9\\u05e8\\u05d0\\u05dc \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"He-Medinat Israel.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> מדינת ישראל Medinat Jisra'el ), ist ein Staat in …"
+    }
+   },
+   {
+    "id": "1f853e972227",
+    "headline": "Ebola-Ausbruch in der Demokratischen Republik Kongo: Kampf gegen die Ausbreitung",
+    "teaser": "Die BBC berichtet über den Einsatz gegen die Ausbreitung von Ebola in der Demokratischen Republik Kongo. Im Mittelpunkt steht die Infektionsmedizinerin Geraldine O'Hara, die bei der Bekämpfung des Ausbruchs hilft.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T07:35:32.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
     },
     "background": {
-     "title": "Sudan",
-     "url": "https://de.wikipedia.org/wiki/Sudan",
-     "text": "Die Republik Sudan ([ .mw-parser-output .IPA a{text-decoration:none} zu’daːn ], auch [ ’zuːdan ], englisch Republic of the Sudan , arabisch جمهورية السودان , DMG Ǧumhūriyyat as-Sūdān ) ist ein Staat in Nordost- Afrika mit Zugang zum Roten Meer . Er grenzt im Norden an Ägypten , im Osten an Eritrea , im Südosten an Äthiopien , im Süden an den Südsudan , im Südwesten an die Zentralafrikanische Republik , im Westen an den Tschad und im Nordwesten an Libyen . Mit einer Fläche von mehr als 1,8 Millionen Quadratkilometern ist das Land etwa fünfmal so groß wie Deutschland und drittgrößter Flächenstaat des afrikanischen Kontinents. Aufgrund regionaler Separatistenbewegungen und regelmäßiger …"
+     "title": "Demokratische Republik Kongo",
+     "url": "https://de.wikipedia.org/wiki/Demokratische_Republik_Kongo",
+     "text": "Die Demokratische Republik Kongo ( deutsch [ .mw-parser-output .IPA a{text-decoration:none} ˈkʰɔŋgo ], französisch [ kɔ̃go ], abgekürzt DR Kongo oder DRK , insbesondere im anglophonen und frankophonen Sprachraum auch als Congo-Kinshasa bezeichnet, oder einfach Kongo mit bestimmtem männlichen Artikel der oder sächlich ohne Artikel) ist eine Republik in Zentralafrika . Sie ist nach Fläche der (nach Algerien ) zweitgrößte und nach Bevölkerungszahl der viertgrößte Staat Afrikas und grenzt (von Norden im Uhrzeigersinn) an die Zentralafrikanische Republik , den Südsudan , Uganda , Ruanda , Burundi , Tansania , Sambia , Angola , den Atlantik und die Republik Kongo ."
     }
    },
    {
-    "id": "c7a654d79255",
-    "headline": "Rebellen setzen Vormarsch auf Uvira im Osten der DR Kongo fort",
-    "teaser": "Rebellen der Front für die Wiedergründung der Nation setzen ihren Vormarsch auf die Stadt Uvira in der Provinz Süd-Kivu im Osten der Demokratischen Republik Kongo fort.",
+    "id": "2862913a44c0",
+    "headline": "Iran: Menschenrechtsgruppen berichten von zunehmender Folter und Hinrichtungen",
+    "teaser": "Laut Menschenrechtsgruppen hat Iran seit dem Vorgehen im Januar den Einsatz von Folter gegen Häftlinge verstärkt. Die BBC berichtet darüber unter Berufung auf Aussagen von Iranerinnen und Iranern.",
     "paragraphs": [],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/rwanda-backed-rebels-renew-push-towards-strategic-city-eastern-congo-2026-12-21/"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "95348097c0c9",
-    "headline": "Zaporizhzhia: Russische Angriffe verändern den Alltag der Menschen",
-    "teaser": "In der ukrainischen Stadt Zaporizhzhia haben sich die Lebensumstände durch russische Angriffe stark verschlechtert. Laut BBC News liegt die Stadt näher an der Front als jede andere große ukrainische Stadt.",
-    "paragraphs": [
-     "Nach Angaben der BBC hat die Zahl tödlicher Angriffe in der Stadt zuletzt deutlich zugenommen. Die Lage wird dort als sehr belastend beschrieben."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-22T01:13:16.426Z",
-    "time": "2026-12-21T18:35:49.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T06:00:17.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -796,106 +1018,80 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "Валерий Дед"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
     },
     "background": {
-     "title": "Saporischschja",
-     "url": "https://de.wikipedia.org/wiki/Saporischschja",
-     "text": "Saporischschja ( ukrainisch Запоріжжя \"}}\"> \\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Запоріжжя .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Zaporizhzhia [ .mw-parser-output .IPA a{text-decoration:none} zɐpoˈr⁽ʲ⁾iʒʲːɐ ] , früher ukrainisch Олександрівськ \"}}\"> …"
+     "title": "Iran",
+     "url": "https://de.wikipedia.org/wiki/Iran",
+     "text": "Iran ( persisch ايران , DMG Īrān , .mw-parser-output .IPA a{text-decoration:none} [ ʔiːˈɾɒːn ] , amtlich seit 1979 Islamische Republik Iran ; auch der Iran; historisch als Exonym bis 1935 und teils darüber hinaus auch Persien ) ist ein Staat in Vorderasien . Er wird im Norden vom Kaspischen Meer und im Süden durch den Persischen Golf begrenzt. Im Westen grenzt er an den Irak , im Nordwesten an die Türkei , Armenien und Aserbaidschan . Im Nordosten grenzt er an Turkmenistan , im Osten an Afghanistan und Pakistan ."
     }
    },
    {
-    "id": "6714811fcf80",
-    "headline": "Hunderttausende in den USA ohne Strom wegen Wintersturms",
-    "teaser": "In den USA sind laut BBC News Hunderttausende Haushalte ohne Strom, während ein Wintersturm die Reisen zu Weihnachten bedroht. Die Quelle berichtet zudem von weiterem Regen, Schnee und starken Winden in dieser Woche.",
+    "id": "3638afd2a9c6",
+    "headline": "Indien verbietet Ausländern die Teilnahme an regierungskritischen Protesten",
+    "teaser": "Indien hat laut Berichten eine Anordnung erlassen, nach der Ausländer nicht an regierungskritischen Protesten teilnehmen dürfen. Die Regelung sorgt bereits für Kritik aus der Opposition.",
     "paragraphs": [
-     "Für die Woche werden in den Vereinigten Staaten weitere Niederschläge in Form von Regen und Schnee sowie starke Winde erwartet. Gleichzeitig sind viele Millionen Menschen unterwegs, um Weihnachten zu feiern."
+     "Die BBC berichtet, die Anordnung folge wenige Wochen, nachdem ein Bollywood-Schauspieler namens Imran Khan nach seiner Teilnahme an einer Demonstration das Land verlassen musste. Laut moneycontrol.com wendet sich ein Abgeordneter der Congress-Partei gegen die Anordnung der Zentralregierung. Weitere Details zur Umsetzung nennen die vorliegenden Quellen nicht."
     ],
-    "category": "Wetter",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-22T07:37:22.483Z",
-    "time": "2026-12-22T03:36:05.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-22T07:46:08.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "moneycontrol.com",
+      "url": "https://www.moneycontrol.com/news/india/congress-mp-objects-to-centre-s-order-barring-foreigners-from-anti-govt-protests-surest-indicator-14109084.html"
      }
     ],
     "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "original image by NASA; crop by Ryan Kaldari"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kangchenjunga_from_Thangshing.jpg/500px-Kangchenjunga_from_Thangshing.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_from_Thangshing.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Carsten.nebel"
     },
     "background": {
-     "title": "Vereinigte Staaten",
-     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
-     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
+     "title": "Indien",
+     "url": "https://de.wikipedia.org/wiki/Indien",
+     "text": "Indien [ .mw-parser-output .IPA a{text-decoration:none} ˈɪndi̯ən ] (Eigennamen unter anderem Hindi भारत ISO15919 .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bhārat , englisch India ), amtlich Republik Indien , ist ein Staat in Südasien ."
     }
-   },
-   {
-    "id": "7f6f0f20e7ec",
-    "headline": "Khalifa Haftar übergibt Führung der Libyschen Nationalarmee an Sohn Saddam",
-    "teaser": "Der Kommandeur der Libyschen Nationalarmee, Khalifa Haftar, hat laut einer Wikipedia-Meldung von Dienstag Führungsbefugnisse an seinen Sohn Saddam Haftar übertragen. Die Meldung nennt als zitierte Quelle die Nachrichtenagentur Reuters.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-22T01:13:16.426Z",
-    "time": "2026-12-21T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-cements-family-rule-east-with-handover-son-2026-12-21/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
    }
   ],
   "bgl": [
    {
-    "id": "56d9200b9a03",
-    "headline": "Frostwarnung und Glättegefahr im Berchtesgadener Land",
-    "teaser": "Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing vor mäßigem Frost bis -6 °C sowie vor Glätte. Die Warnungen gelten von Dienstagabend, 22:00 Uhr, bis Mittwochvormittag, 10:00 Uhr.",
+    "id": "cdbfcc32f495",
+    "headline": "Wetterwarnungen für Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing",
+    "teaser": "Der Deutsche Wetterdienst hat für mehrere Orte im Berchtesgadener Land Warnungen vor Frost, Glätte und leichtem Schneefall herausgegeben.",
     "paragraphs": [
-     "Laut Deutschem Wetterdienst muss mit möglichen Frostschäden gerechnet werden. Empfohlen wird, gegebenenfalls Frostschutzmaßnahmen zu ergreifen.",
-     "Zugleich besteht nach Angaben des Wetterdienstes Glättegefahr mit erhöhter Rutschgefahr. Autofahrer und Fußgänger sollten ihr Verhalten im Straßenverkehr entsprechend anpassen."
+     "Laut Deutschem Wetterdienst wird es in Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing bis Mittwochmorgen um 10 Uhr leicht frostig, mit Temperaturen bis minus 5 Grad. Mögliche Frostschäden sollen durch Schutzmaßnahmen vermieden werden. Zusätzlich besteht Glättegefahr, weshalb Autofahrer ihr Verhalten im Straßenverkehr anpassen sollten.",
+     "Für Mittwoch warnt der Wetterdienst zwischen 9 und 20 Uhr vor leichtem Schneefall oberhalb von 1000 Metern mit Mengen bis 5 Zentimetern, in Staulagen bis 10 Zentimetern. Laut Wetterdienst wird es dabei verbreitet glatt, und es besteht Rutschgefahr sowie mögliche Sichtbehinderung."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
-    "time": "2026-12-21T21:00:00.000Z",
+    "aiAt": "2026-12-22T15:19:50.885Z",
+    "time": "2026-12-23T08:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -1300,8 +1496,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 37,
-   "ms": 175,
+   "count": 28,
+   "ms": 276,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1309,17 +1505,17 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 8,
-   "ms": 423,
+   "count": 20,
+   "ms": 125,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
    "id": "gdelt",
    "name": "GDELT Project",
    "tab": "welt",
-   "ok": false,
-   "error": "The operation was aborted due to timeout",
-   "ms": 23012,
+   "ok": true,
+   "count": 75,
+   "ms": 22906,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1328,7 +1524,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 774,
+   "ms": 435,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1336,8 +1532,8 @@
    "name": "Bayerische Staatsregierung",
    "tab": "welt",
    "ok": true,
-   "count": 8,
-   "ms": 4166,
+   "count": 7,
+   "ms": 1709,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1346,7 +1542,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18086,
+   "ms": 19407,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1355,7 +1551,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 19948,
+   "ms": 8578,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1363,8 +1559,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 2,
-   "ms": 4590,
+   "count": 3,
+   "ms": 1966,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1373,7 +1569,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 5115,
+   "ms": 2405,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1382,7 +1578,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 4957,
+   "ms": 2112,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1391,7 +1587,7 @@
    "tab": "top",
    "ok": true,
    "count": 36,
-   "ms": 2001,
+   "ms": 950,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1399,8 +1595,8 @@
    "name": "Deutsche Welle",
    "tab": "top",
    "ok": true,
-   "count": 18,
-   "ms": 4971,
+   "count": 20,
+   "ms": 3561,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1409,7 +1605,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 4492,
+   "ms": 1851,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1452,9 +1648,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 625,
-  "input": 1244556,
-  "output": 341986,
-  "usd": 0.295
+  "calls": 653,
+  "input": 1304590,
+  "output": 361151,
+  "usd": 0.311
  }
 }

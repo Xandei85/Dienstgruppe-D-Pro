@@ -1,66 +1,154 @@
 {
  "current": {
-  "key": "2026-12-23-morgen",
-  "slot": "morgen",
-  "label": "Morgen-Lagebericht",
-  "generated": "2026-12-23T07:25:22.462Z",
-  "from": "2026-12-22T19:25:22.462Z",
-  "to": "2026-12-23T07:25:22.462Z",
+  "key": "2026-12-23-abend",
+  "slot": "abend",
+  "label": "Abend-Lagebericht",
+  "generated": "2026-12-23T20:47:54.681Z",
+  "from": "2026-12-23T08:47:54.681Z",
+  "to": "2026-12-23T20:47:54.681Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Morgen des 23. Dezember",
-  "overall": "erhöht",
-  "intro": "Guten Morgen. Willkommen zum Lagebericht für Mittwoch, den 23. Dezember, 8 Uhr 25. Wir blicken auf die vergangenen zwölf Stunden und sprechen über Luftangriffe in der Ukraine, Trumps Aussagen zu Iran, Winterstürme in den USA und Wetterwarnungen im Berchtesgadener Land.",
-  "outro": "Das war die Lage am Morgen des 23. Dezember. Wir wünschen Ihnen einen guten Start in den Tag.",
+  "title": "Lage am Heiligabend-Vorabend: Angriffe und Warnungen",
+  "overall": "angespannt",
+  "intro": "Guten Abend, willkommen zum Abend-Lagebericht am Mittwoch, dem 23. Dezember, um 21:47 Uhr. Wir blicken auf die letzten zwölf Stunden und sprechen über Angriffe in der Ukraine, Zwischenfälle im Persischen Golf, eine Drohne über Finnland und eine Unwetterwarnung im Berchtesgadener Land.",
+  "outro": "Das war die Lage für den Abend. Wir wünschen Ihnen eine ruhige Nacht.",
   "segments": [
    {
     "region": "Europa",
-    "place": "Ukraine",
+    "place": "Ukraine, Kiew und Saporischschja",
     "lat": 50.45,
     "lon": 30.52,
     "zoom": 2,
-    "headline": "Luftangriffe in der Ukraine: mindestens zehn Tote",
+    "headline": "Mindestens 14 Tote bei russischen Angriffen",
     "facts": [
-     "Mindestens zehn Tote laut BBC",
-     "Kurz vor Waffenruhe zu Weihnachten",
-     "Beide Seiten verstärken Angriffe auf Brücken"
+     "Mindestens 14 Tote laut BBC",
+     "Mutter und zwei Töchter in Saporischschja",
+     "Stromausfälle für Tausende Haushalte in Kiew"
     ],
-    "narration": "Aus der Ukraine erreichen uns Berichte über russische Luftangriffe, bei denen nach Angaben der BBC mindestens zehn Menschen getötet worden sein sollen. Die Angriffe erfolgten kurz vor Beginn einer Waffenruhe zu Weihnachten. Laut BBC haben beide Seiten in den Stunden davor ihre Angriffe auf Brücken verstärkt.",
+    "narration": "Wir beginnen in der Ukraine. Nach Angaben der BBC sind bei russischen Angriffen mindestens 14 Menschen getötet worden, darunter eine Mutter und ihre beiden Töchter in Saporischschja. In Kiew hat ein anhaltender Angriff die Stromversorgung für Tausende Haushalte unterbrochen. Die Angriffe erfolgten kurz vor den vereinbarten Feuerpausen über die Feiertage, die Deutsche Welle meldet drei Waffenruhen.",
     "level": "hoch",
-    "time": "2026-12-23T07:21:26.000Z",
+    "time": "2026-12-23T18:43:15.000Z",
     "tab": "welt",
-    "storyId": "b7bb93b575a1",
+    "storyId": "a723104a00c5",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
     },
-    "sourceCount": 1,
+    "sourceCount": 2,
     "sources": [
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    },
    {
     "region": "Naher Osten",
-    "place": "Florida, USA",
-    "lat": 28,
-    "lon": -82,
-    "zoom": 3,
-    "headline": "Trump: Vorerst kein neuer Militärschlag gegen Iran",
+    "place": "Straße von Hormus, Basra und Sanaa",
+    "lat": 26.56,
+    "lon": 56.25,
+    "zoom": 2,
+    "headline": "Tanker in Brand, Luftangriffe im Jemen",
     "facts": [
-     "Treffen mit dem israelischen Ministerpräsidenten Eisenkot",
-     "Kein unmittelbarer Plan für neue Militäraktionen",
-     "Iran laut Trump militärisch geschwächt"
+     "Vier Öltanker nach Minentreffern in Brand",
+     "Drei Öltanker nahe Basra beschossen",
+     "156 saudische Angriffe laut Huthi-Sprecher"
     ],
-    "narration": "Nach einem Treffen mit dem neuen israelischen Ministerpräsidenten Gadi Eisenkot hat US-Präsident Donald Trump erklärt, dass derzeit keine neuen militärischen Schritte gegen Iran geplant sind. Nach seiner Darstellung ist Iran militärisch und wirtschaftlich geschwächt. Eisenkot lobte Trump dabei als Freund Israels.",
+    "narration": "Weiter in den Nahen Osten. Laut den iranischen Revolutionsgarden sind vier Öltanker nahe der Straße von Hormus nach dem Kontakt mit Seeminen in Brand geraten. Nahe der irakischen Stadt Basra wurden laut Angaben drei Öltanker von Projektilen getroffen. Im Jemen meldet der Huthi-Sprecher Yahya Saree 156 saudische Luftangriffe in 24 Stunden, mit nach seiner Darstellung Dutzenden Opfern.",
     "level": "hoch",
-    "time": "2026-12-23T06:15:28.000Z",
+    "time": "2026-12-23T12:00:00.000Z",
+    "tab": "welt",
+    "storyId": "9baeeca329ff",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/uocksi?update=5271828"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/uocksi?update=5271730"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/uocksi?update=5272045"
+     }
+    ]
+   },
+   {
+    "region": "Asien",
+    "place": "Departamento Puno, Peru",
+    "lat": -15.84,
+    "lon": -70.02,
+    "zoom": 3,
+    "headline": "Erdrutsch in Peru fordert mindestens 23 Tote",
+    "facts": [
+     "Mindestens 23 Tote nach Erdrutsch in Puno",
+     "Zweiter tödlicher Schlammrutsch in einer Woche",
+     "Weitere Menschen werden vermisst"
+    ],
+    "narration": "Nach Südamerika. In Peru sind bei einem Erdrutsch im Departamento Puno nach Angaben aus mehreren Quellen mindestens 23 Menschen ums Leben gekommen, weitere werden vermisst. Es ist bereits der zweite tödliche Schlammrutsch innerhalb einer Woche. Die BBC bringt die Regenfälle mit dem bislang stärksten jemals gemessenen El-Niño-Phänomen des Jahres in Verbindung.",
+    "level": "hoch",
+    "time": "2026-12-23T10:18:51.000Z",
+    "tab": "welt",
+    "storyId": "36f3a3465bba",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG/960px-Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "sourceCount": 3,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     {
+      "name": "UPI",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/22/1341797967657/"
+     }
+    ]
+   },
+   {
+    "region": "Naher Osten",
+    "place": "Mar-a-Lago, USA",
+    "lat": 26.69,
+    "lon": -80.04,
+    "zoom": 2,
+    "headline": "Trump und Eisenkot: keine baldigen Angriffe",
+    "facts": [
+     "Erstes Treffen Trump und Eisenkot am Dienstag",
+     "Kein unmittelbarer Plan für Militäraktionen",
+     "Eisenkot nennt Trump engen Freund Israels"
+    ],
+    "narration": "Auch in der Diplomatie gibt es eine Nachricht aus den Vereinigten Staaten. Nach dem ersten Treffen mit dem neuen israelischen Regierungschef Gadi Eisenkot in Mar-a-Lago erklärte US-Präsident Trump laut BBC, dass es derzeit keinen unmittelbaren Plan für weitere militärische Aktionen im Iran gibt. Beide Seiten sprechen laut Berichten davon, in nächster Zeit keine Militärschläge zu planen.",
+    "level": "hoch",
+    "time": "2026-12-23T15:26:37.000Z",
     "tab": "welt",
     "storyId": "0f090459b9a0",
     "image": {
@@ -70,7 +158,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
      "author": "Uwe Dedering"
     },
-    "sourceCount": 2,
+    "sourceCount": 3,
     "sources": [
      {
       "name": "BBC News",
@@ -78,153 +166,69 @@
      },
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-     }
-    ]
-   },
-   {
-    "region": "Nordamerika",
-    "place": "USA",
-    "lat": 39.8,
-    "lon": -98.6,
-    "zoom": 2,
-    "headline": "Winterstürme bedrohen Feiertagsreisen in den USA",
-    "facts": [
-     "Heftige Winterstürme in großen Teilen des Landes",
-     "Starkregen und Schnee vor Weihnachten",
-     "Gefahr für Feiertagsreisen"
-    ],
-    "narration": "In den USA ziehen laut BBC News kurz vor Weihnachten heftige Winterstürme über große Teile des Landes. Sie bringen Starkregen und Schnee. Damit sind die Feiertagsreisen vieler Menschen gefährdet.",
-    "level": "mittel",
-    "time": "2026-12-23T03:45:09.000Z",
-    "tab": "top",
-    "storyId": "79e07b24d728",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "original image by NASA; crop by Ryan Kaldari"
-    },
-    "sourceCount": 1,
-    "sources": [
+      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+     },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    },
    {
-    "region": "Südasien",
-    "place": "Bangladesch",
-    "lat": 23.7,
-    "lon": 90.4,
-    "zoom": 2,
-    "headline": "Ex-Premierministerin Hasina will nach Bangladesch",
+    "region": "Europa",
+    "place": "Pihtipudas, Mittelfinnland",
+    "lat": 62.75,
+    "lon": 25.58,
+    "zoom": 3,
+    "headline": "Finnland schießt unbemanntes Flugobjekt ab",
     "facts": [
-     "Rückkehr laut Ankündigung in wenigen Tagen",
-     "Zuvor Exil nach hartem Vorgehen gegen Proteste"
+     "Luftwaffe schoss Flugobjekt ab",
+     "Objekt kam aus Richtung Russland",
+     "Herkunft laut Behörden nicht bestätigt"
     ],
-    "narration": "Die frühere Regierungschefin Bangladeschs, Hasina, hat nach Angaben der BBC News ihre Rückkehr in wenigen Tagen angekündigt. Sie war nach einem harten Vorgehen gegen Proteste ins Exil gegangen.",
+    "narration": "In Europa hat die finnische Luftwaffe ein unbemanntes Flugobjekt abgeschossen. Laut BBC war es über die Grenze zu Russland gekommen. Nach Angaben von Yle schoss ein Kampfjet die Drohne nahe Pihtipudas in Mittelfinnland ab. Ob das Objekt aus Russland abgefeuert wurde, wollten die Behörden nicht sagen.",
     "level": "mittel",
-    "time": "2026-12-23T01:18:57.000Z",
-    "tab": "top",
-    "storyId": "313e06ff5d27",
+    "time": "2026-12-23T16:54:36.000Z",
+    "tab": "welt",
+    "storyId": "b573c7491493",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pihtipudas_Church.JPG/1280px-Pihtipudas_Church.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Pihtipudas_Church.JPG",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Eljas Waltari"
     },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Nordamerika",
-    "place": "Los Angeles, USA",
-    "lat": 34.05,
-    "lon": -118.24,
-    "zoom": 4,
-    "headline": "Hollywood-Legende Clint Eastwood ist tot",
-    "facts": [
-     "Im Alter von 96 Jahren gestorben",
-     "Filme wie Dirty Harry und Million Dollar Baby",
-     "Kollegen würdigen seine Karriere"
-    ],
-    "narration": "Der Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren gestorben. Das berichten mehrere internationale Medien übereinstimmend. Kollegen würdigen seine über sieben Jahrzehnte reichende Karriere.",
-    "level": "mittel",
-    "time": "2026-12-23T06:13:00.000Z",
-    "tab": "top",
-    "storyId": "4c85127fc4ba",
-    "image": null,
     "sourceCount": 2,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/schauspieler-regisseur-hollywood-legende-clint-eastwood-ist-tot/a-80283101?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Südostasien",
-    "place": "Manila, Philippinen",
-    "lat": 14.6,
-    "lon": 121,
-    "zoom": 4,
-    "headline": "Tito Sotto neuer Vizepräsident der Philippinen",
-    "facts": [
-     "Kongress bestätigt Sotto als Vizepräsidenten",
-     "Folgt auf Sara Duterte nach Amtsenthebung"
-    ],
-    "narration": "Auf den Philippinen hat der Kongress Tito Sotto als neuen Vizepräsidenten bestätigt. Er folgt auf Sara Duterte, die per Amtsenthebungsverfahren aus dem Amt entfernt wurde.",
-    "level": "niedrig",
-    "time": "2026-12-23T07:22:40.999Z",
-    "tab": "welt",
-    "storyId": "5cb353e3b344",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Carport"
-    },
-    "sourceCount": 1,
-    "sources": [
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+     },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
      },
      {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+      "name": "Yle",
+      "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
      }
     ]
    },
    {
     "region": "Heimat",
-    "place": "Berchtesgaden",
+    "place": "Berchtesgaden, Bad Reichenhall, …",
     "lat": 47.63,
     "lon": 13,
-    "zoom": 4,
-    "headline": "Glätte und Frost im Berchtesgadener Land",
+    "zoom": 3,
+    "headline": "Wetterwarnung: Sturm, Dauerregen und Glätte",
     "facts": [
-     "Frost bis minus 5 Grad bis Mittwoch 10 Uhr",
-     "Mittwoch 9 bis 20 Uhr leichter Schneefall",
-     "Rutschgefahr und Sichtbehinderung auf Straßen"
+     "Windböen bis 55 km/h, Sturmböen in Lagen bis 65",
+     "Dauerregen 60 bis 90 Liter pro Quadratmeter",
+     "Glätte oberhalb von 800 Metern"
     ],
-    "narration": "Für das Berchtesgadener Land warnt der Deutsche Wetterdienst vor Frost, Glätte und leichtem Schneefall. In Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing wird es bis Mittwoch um 10 Uhr bis minus 5 Grad kalt. Am Mittwoch zwischen 9 und 20 Uhr muss oberhalb von 1000 Metern mit leichtem Schneefall gerechnet werden, und Autofahrer sollten ihr Verhalten anpassen.",
+    "narration": "Zum Schluss ein Blick in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau vor Sturmböen und Dauerregen. Am 24. Dezember gilt die Sturmwarnung von sechs bis 18 Uhr, der Regen soll bis zum 26. Dezember anhalten. Oberhalb von 800 Metern ist zudem mit Glätte zu rechnen.",
     "level": "mittel",
-    "time": "2026-12-23T08:00:00.000Z",
+    "time": "2026-12-24T05:00:00.000Z",
     "tab": "bgl",
     "storyId": "cdbfcc32f495",
     "image": {
@@ -244,55 +248,344 @@
    }
   ],
   "next": {
-   "label": "Abend-Lagebericht",
-   "at": "2026-12-23T20:00:00.000Z"
+   "label": "Morgen-Lagebericht",
+   "at": "2026-12-24T04:30:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-23-morgen-mxzt5sim.mp3",
-   "duration": 116.841,
+   "src": "data/audio/2026-12-23-abend-my0ltv09.mp3",
+   "duration": 138.588,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 15.58
+     "end": 16.4
     },
     {
-     "start": 16.28,
-     "end": 31.32
+     "start": 17.1,
+     "end": 36.92
     },
     {
-     "start": 32.02,
-     "end": 47.25
+     "start": 37.62,
+     "end": 59.46
     },
     {
-     "start": 47.95,
-     "end": 57.89
+     "start": 60.16,
+     "end": 78.87
     },
     {
-     "start": 58.59,
-     "end": 68.32
+     "start": 79.57,
+     "end": 98.76
     },
     {
-     "start": 69.02,
-     "end": 80.4
+     "start": 99.46,
+     "end": 114.7
     },
     {
-     "start": 81.1,
-     "end": 89.97
+     "start": 115.4,
+     "end": 134.21
     },
     {
-     "start": 90.67,
-     "end": 110
-    },
-    {
-     "start": 110.7,
-     "end": 116.14
+     "start": 134.91,
+     "end": 137.89
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-23-morgen",
+   "slot": "morgen",
+   "label": "Morgen-Lagebericht",
+   "generated": "2026-12-23T07:25:22.462Z",
+   "from": "2026-12-22T19:25:22.462Z",
+   "to": "2026-12-23T07:25:22.462Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Morgen des 23. Dezember",
+   "overall": "erhöht",
+   "intro": "Guten Morgen. Willkommen zum Lagebericht für Mittwoch, den 23. Dezember, 8 Uhr 25. Wir blicken auf die vergangenen zwölf Stunden und sprechen über Luftangriffe in der Ukraine, Trumps Aussagen zu Iran, Winterstürme in den USA und Wetterwarnungen im Berchtesgadener Land.",
+   "outro": "Das war die Lage am Morgen des 23. Dezember. Wir wünschen Ihnen einen guten Start in den Tag.",
+   "segments": [
+    {
+     "region": "Europa",
+     "place": "Ukraine",
+     "lat": 50.45,
+     "lon": 30.52,
+     "zoom": 2,
+     "headline": "Luftangriffe in der Ukraine: mindestens zehn Tote",
+     "facts": [
+      "Mindestens zehn Tote laut BBC",
+      "Kurz vor Waffenruhe zu Weihnachten",
+      "Beide Seiten verstärken Angriffe auf Brücken"
+     ],
+     "narration": "Aus der Ukraine erreichen uns Berichte über russische Luftangriffe, bei denen nach Angaben der BBC mindestens zehn Menschen getötet worden sein sollen. Die Angriffe erfolgten kurz vor Beginn einer Waffenruhe zu Weihnachten. Laut BBC haben beide Seiten in den Stunden davor ihre Angriffe auf Brücken verstärkt.",
+     "level": "hoch",
+     "time": "2026-12-23T07:21:26.000Z",
+     "tab": "welt",
+     "storyId": "b7bb93b575a1",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Florida, USA",
+     "lat": 28,
+     "lon": -82,
+     "zoom": 3,
+     "headline": "Trump: Vorerst kein neuer Militärschlag gegen Iran",
+     "facts": [
+      "Treffen mit dem israelischen Ministerpräsidenten Eisenkot",
+      "Kein unmittelbarer Plan für neue Militäraktionen",
+      "Iran laut Trump militärisch geschwächt"
+     ],
+     "narration": "Nach einem Treffen mit dem neuen israelischen Ministerpräsidenten Gadi Eisenkot hat US-Präsident Donald Trump erklärt, dass derzeit keine neuen militärischen Schritte gegen Iran geplant sind. Nach seiner Darstellung ist Iran militärisch und wirtschaftlich geschwächt. Eisenkot lobte Trump dabei als Freund Israels.",
+     "level": "hoch",
+     "time": "2026-12-23T06:15:28.000Z",
+     "tab": "welt",
+     "storyId": "0f090459b9a0",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Uwe Dedering"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+      }
+     ]
+    },
+    {
+     "region": "Nordamerika",
+     "place": "USA",
+     "lat": 39.8,
+     "lon": -98.6,
+     "zoom": 2,
+     "headline": "Winterstürme bedrohen Feiertagsreisen in den USA",
+     "facts": [
+      "Heftige Winterstürme in großen Teilen des Landes",
+      "Starkregen und Schnee vor Weihnachten",
+      "Gefahr für Feiertagsreisen"
+     ],
+     "narration": "In den USA ziehen laut BBC News kurz vor Weihnachten heftige Winterstürme über große Teile des Landes. Sie bringen Starkregen und Schnee. Damit sind die Feiertagsreisen vieler Menschen gefährdet.",
+     "level": "mittel",
+     "time": "2026-12-23T03:45:09.000Z",
+     "tab": "top",
+     "storyId": "79e07b24d728",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "original image by NASA; crop by Ryan Kaldari"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Südasien",
+     "place": "Bangladesch",
+     "lat": 23.7,
+     "lon": 90.4,
+     "zoom": 2,
+     "headline": "Ex-Premierministerin Hasina will nach Bangladesch",
+     "facts": [
+      "Rückkehr laut Ankündigung in wenigen Tagen",
+      "Zuvor Exil nach hartem Vorgehen gegen Proteste"
+     ],
+     "narration": "Die frühere Regierungschefin Bangladeschs, Hasina, hat nach Angaben der BBC News ihre Rückkehr in wenigen Tagen angekündigt. Sie war nach einem harten Vorgehen gegen Proteste ins Exil gegangen.",
+     "level": "mittel",
+     "time": "2026-12-23T01:18:57.000Z",
+     "tab": "top",
+     "storyId": "313e06ff5d27",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Faisal Akram from Dhaka, Bangladesh"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Nordamerika",
+     "place": "Los Angeles, USA",
+     "lat": 34.05,
+     "lon": -118.24,
+     "zoom": 4,
+     "headline": "Hollywood-Legende Clint Eastwood ist tot",
+     "facts": [
+      "Im Alter von 96 Jahren gestorben",
+      "Filme wie Dirty Harry und Million Dollar Baby",
+      "Kollegen würdigen seine Karriere"
+     ],
+     "narration": "Der Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren gestorben. Das berichten mehrere internationale Medien übereinstimmend. Kollegen würdigen seine über sieben Jahrzehnte reichende Karriere.",
+     "level": "mittel",
+     "time": "2026-12-23T06:13:00.000Z",
+     "tab": "top",
+     "storyId": "4c85127fc4ba",
+     "image": null,
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/schauspieler-regisseur-hollywood-legende-clint-eastwood-ist-tot/a-80283101?maca=de-rss-de-top-1016-xml-mrss"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Südostasien",
+     "place": "Manila, Philippinen",
+     "lat": 14.6,
+     "lon": 121,
+     "zoom": 4,
+     "headline": "Tito Sotto neuer Vizepräsident der Philippinen",
+     "facts": [
+      "Kongress bestätigt Sotto als Vizepräsidenten",
+      "Folgt auf Sara Duterte nach Amtsenthebung"
+     ],
+     "narration": "Auf den Philippinen hat der Kongress Tito Sotto als neuen Vizepräsidenten bestätigt. Er folgt auf Sara Duterte, die per Amtsenthebungsverfahren aus dem Amt entfernt wurde.",
+     "level": "niedrig",
+     "time": "2026-12-23T07:22:40.999Z",
+     "tab": "welt",
+     "storyId": "5cb353e3b344",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Carport"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgaden",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 4,
+     "headline": "Glätte und Frost im Berchtesgadener Land",
+     "facts": [
+      "Frost bis minus 5 Grad bis Mittwoch 10 Uhr",
+      "Mittwoch 9 bis 20 Uhr leichter Schneefall",
+      "Rutschgefahr und Sichtbehinderung auf Straßen"
+     ],
+     "narration": "Für das Berchtesgadener Land warnt der Deutsche Wetterdienst vor Frost, Glätte und leichtem Schneefall. In Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing wird es bis Mittwoch um 10 Uhr bis minus 5 Grad kalt. Am Mittwoch zwischen 9 und 20 Uhr muss oberhalb von 1000 Metern mit leichtem Schneefall gerechnet werden, und Autofahrer sollten ihr Verhalten anpassen.",
+     "level": "mittel",
+     "time": "2026-12-23T08:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "cdbfcc32f495",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Abend-Lagebericht",
+    "at": "2026-12-23T20:00:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-23-morgen-mxzt5sim.mp3",
+    "duration": 116.841,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 15.58
+     },
+     {
+      "start": 16.28,
+      "end": 31.32
+     },
+     {
+      "start": 32.02,
+      "end": 47.25
+     },
+     {
+      "start": 47.95,
+      "end": 57.89
+     },
+     {
+      "start": 58.59,
+      "end": 68.32
+     },
+     {
+      "start": 69.02,
+      "end": 80.4
+     },
+     {
+      "start": 81.1,
+      "end": 89.97
+     },
+     {
+      "start": 90.67,
+      "end": 110
+     },
+     {
+      "start": 110.7,
+      "end": 116.14
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-22-abend",
    "slot": "abend",
@@ -797,46 +1090,6 @@
    "next": {
     "label": "Abend-Lagebericht",
     "at": "2026-12-22T20:00:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-22-morgen-mxye7ug4.mp3",
-    "duration": 124.163,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 16.24
-     },
-     {
-      "start": 16.94,
-      "end": 36.95
-     },
-     {
-      "start": 37.65,
-      "end": 56.21
-     },
-     {
-      "start": 56.91,
-      "end": 70.52
-     },
-     {
-      "start": 71.22,
-      "end": 85.65
-     },
-     {
-      "start": 86.35,
-      "end": 98.26
-     },
-     {
-      "start": 98.96,
-      "end": 118.36
-     },
-     {
-      "start": 119.06,
-      "end": 123.46
-     }
-    ]
    }
   },
   {
@@ -1647,289 +1900,20 @@
     "label": "Morgen-Lagebericht",
     "at": "2026-12-21T04:30:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-20-morgen",
-   "slot": "morgen",
-   "label": "Morgen-Lagebericht",
-   "generated": "2026-12-20T05:05:38.933Z",
-   "from": "2026-12-19T17:05:38.933Z",
-   "to": "2026-12-20T05:05:38.933Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Sonntagmorgen: Angriffe und Unglücke",
-   "overall": "angespannt",
-   "intro": "Guten Morgen. Es ist Sonntag, der 20. Dezember, 06:05 Uhr. Im Blick stehen die vergangenen zwölf Stunden mit Angriffen im Nahen Osten, Zusammenstößen in Bangladesch, Vorwürfen gegen Russland im Schwarzen Meer und einer Fabrikexplosion in Serbien.",
-   "outro": "Das war die Lage am Sonntagmorgen. Wir wünschen Ihnen einen guten Start in den Tag.",
-   "segments": [
-    {
-     "region": "Naher Osten",
-     "place": "Khan Younis, Gazastreifen",
-     "lat": 31.35,
-     "lon": 34.3,
-     "zoom": 4,
-     "headline": "Acht Tote bei israelischen Angriffen im Gazastreifen",
-     "facts": [
-      "Acht Tote laut Wikipedia-Übersicht",
-      "Darunter ein Mädchen",
-      "Drei Tote bei Angriff auf Polizeistation"
-     ],
-     "narration": "Im Gazastreifen sind bei israelischen Angriffen laut einer Wikipedia-Übersicht acht Palästinenser ums Leben gekommen, darunter ein Mädchen. Drei weitere Menschen starben bei einem Angriff auf eine Polizeistation in Khan Younis. Die Angaben stammen aus Wikipedia, Anadolu Agency und Al Jazeera.",
-     "level": "hoch",
-     "time": "2026-12-19T12:00:00.000Z",
-     "tab": "welt",
-     "storyId": "f711e6ae8a8a",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "Gus at Dutch Wikipedia"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-      },
-      {
-       "name": "Anadolu Agency",
-       "url": "https://aa.com.tr/en/middle-east/israeli-attacks-kill-8-palestinians-including-girl-injure-at-least-8-others-in-gaza/4164386"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
-      }
-     ]
-    },
-    {
-     "region": "Naher Osten",
-     "place": "Sanaa, Jemen",
-     "lat": 15.37,
-     "lon": 44.19,
-     "zoom": 4,
-     "headline": "Sieben Tote bei saudischen Luftangriffen in Sanaa",
-     "facts": [
-      "Sieben Tote und 20 Verletzte",
-      "Angriffe auf die von den Huthi kontrollierte Hauptstadt",
-      "Weitere Details liegen nicht vor"
-     ],
-     "narration": "Weiter nach Jemen. In der von den Huthi kontrollierten Hauptstadt Sanaa sind bei saudischen Luftangriffen laut Wikipedia sieben Menschen getötet und 20 verletzt worden. Die Quelle beruft sich auf den Sender Al Jazeera. Zu Ablauf, Zielen und Hintergründen des Angriffs gibt es bislang keine weiteren Angaben.",
-     "level": "hoch",
-     "time": "2026-12-19T12:00:00.000Z",
-     "tab": "welt",
-     "storyId": "f1c8bc22bf4b",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Old_sanaa.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Old_sanaa.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Antti Salonen"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
-      }
-     ]
-    },
-    {
-     "region": "Asien",
-     "place": "Gopalganj und Madaripur, Bangladesch",
-     "lat": 23,
-     "lon": 89.83,
-     "zoom": 4,
-     "headline": "Sieben Tote und mindestens 62 Verletzte in Bangladesch",
-     "facts": [
-      "Zusammenstöße zwischen Anhängern und Sicherheitskräften",
-      "Mindestens sieben Tote laut Wikipedia",
-      "Mindestens 62 Verletzte"
-     ],
-     "narration": "In Bangladesch sind bei Zusammenstößen zwischen Anhängern der Awami-Liga und Sicherheitskräften mindestens sieben Menschen getötet worden. Laut Wikipedia wurden zudem mindestens 62 weitere verletzt. Die Auseinandersetzungen fanden in den Distrikten Gopalganj und Madaripur statt.",
-     "level": "hoch",
-     "time": "2026-12-19T12:00:00.000Z",
-     "tab": "welt",
-     "storyId": "cda2001e1520",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "author": "Faisal Akram from Dhaka, Bangladesh"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_19"
-      },
-      {
-       "name": "The Business Standard",
-       "url": "https://www.tbsnews.net/bangladesh/death-toll-rises-7-al-activists-law-enforcers-clash-gopalganj-madaripur-1637221"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/five-people-killed-scores-hurt-bangladesh-clashes-ap-reports-2026-12-19/"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Schwarzes Meer, Hoheitsgewässer …",
-     "lat": 44.17,
-     "lon": 28.65,
-     "zoom": 3,
-     "headline": "Rumänien beschuldigt Russland: Angriffe auf Frachtschiffe",
-     "facts": [
-      "Drei Handelsschiffe betroffen",
-      "Vorwürfe aus Bukarest, laut BBC",
-      "Europäische Kommission verurteilt Angriffe"
-     ],
-     "narration": "Rumänien beschuldigt Russland, drei Handelsschiffe in den Hoheitsgewässern des Nato-Landes im Schwarzen Meer angegriffen zu haben. Die Europäische Kommission verurteilt die Angriffe scharf. Sie sieht darin eine Gefahr für die Freiheit der Schifffahrt und für die Sicherheit Europas.",
-     "level": "hoch",
-     "time": "2026-12-19T17:22:40.000Z",
-     "tab": "welt",
-     "storyId": "ad7a8e57daf2",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Black_Sea_Nasa_May_25_2004.jpg/1280px-Black_Sea_Nasa_May_25_2004.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Black_Sea_Nasa_May_25_2004.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "Jeff Schmaltz, MODIS Rapid Response Team, NASA/GSFC"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Europäische Kommission",
-       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Serbien",
-     "lat": 44,
-     "lon": 21,
-     "zoom": 2,
-     "headline": "Serbien sucht Hilfe nach Fabrikexplosion mit 16 Toten",
-     "facts": [
-      "16 Menschen ums Leben gekommen",
-      "Regierung sucht internationale Unterstützung",
-      "Ursache laut Regierung noch offen"
-     ],
-     "narration": "In Serbien sind bei einer Explosion in einer Fabrik 16 Menschen ums Leben gekommen. Die Regierung sucht laut BBC internationale Unterstützung für die Ermittlungen und schließt nach eigenen Angaben keine mögliche Ursache aus. Die Quelle berichtet außerdem, US-Beamte machten Berichten zufolge russische Spione verantwortlich, Belege dafür nennt sie nicht.",
-     "level": "mittel",
-     "time": "2026-12-20T02:00:53.000Z",
-     "tab": "welt",
-     "storyId": "76e318f59925",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "NASA"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Nordamerika",
-     "place": "Washington",
-     "lat": 38.9,
-     "lon": -77.04,
-     "zoom": 4,
-     "headline": "USA planen Waffenverkäufe für 7,8 Milliarden Dollar",
-     "facts": [
-      "Vier Verbündete betroffen, laut BBC",
-      "Waffen im Wert von 7,8 Milliarden Dollar",
-      "Empörung eines ranghohen Demokraten"
-     ],
-     "narration": "Das US-Außenministerium will laut BBC Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen. Ein ranghoher Demokrat zeigt sich laut Überschrift über einen Plan zu Waffenlieferungen an Israel empört. Weitere Details zu diesem Plan enthält die Quelle nicht.",
-     "level": "mittel",
-     "time": "2026-12-19T19:12:38.000Z",
-     "tab": "welt",
-     "storyId": "29a4e0be7522",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/United_States_Department_of_State_headquarters.jpg/500px-United_States_Department_of_State_headquarters.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:United_States_Department_of_State_headquarters.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "AgnosticPreachersKid"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgaden, Bad Reichenhall, …",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 3,
-     "headline": "Frost, Glätte und Sturmböen im Berchtesgadener Land",
-     "facts": [
-      "Frost bis minus 2 Grad, Frostschäden möglich",
-      "Vereinzelt Glätte und Rutschgefahr",
-      "Sturmböen bis 85 km/h oberhalb 1500 Meter"
-     ],
-     "narration": "Für das Berchtesgadener Land hat der Deutsche Wetterdienst Warnungen herausgegeben. Betroffen sind Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau. Es wird leichter Frost bis minus 2 Grad erwartet, dazu besteht vereinzelt Rutschgefahr. Oberhalb von 1500 Metern können Sturmböen bis 85 Kilometer pro Stunde auftreten, die Sturmwarnung gilt bis Sonntag, 15:00 Uhr.",
-     "level": "mittel",
-     "time": "2026-12-19T17:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "db019ab9165f",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Abend-Lagebericht",
-    "at": "2026-12-20T20:00:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 15,
-   "input": 121570,
-   "output": 55307
+   "calls": 16,
+   "input": 130549,
+   "output": 57675
   }
  },
- "generated": "2026-12-23T07:25:22.462Z",
+ "generated": "2026-12-23T20:47:54.681Z",
  "costThisMonth": {
-  "calls": 15,
-  "input": 121570,
-  "output": 55307,
-  "usd": 0.04
+  "calls": 16,
+  "input": 130549,
+  "output": 57675,
+  "usd": 0.042
  }
 }

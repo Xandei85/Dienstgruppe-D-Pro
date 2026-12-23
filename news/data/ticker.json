@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T07:22:40.999Z",
+ "generated": "2026-12-23T15:05:39.121Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,59 +8,16 @@
  "tabs": {
   "top": [
    {
-    "id": "af72d29ffc0b",
-    "headline": "Trump: Kein neuer Militärschlag gegen Iran geplant",
-    "teaser": "Nach einem Treffen mit dem neuen israelischen Ministerpräsidenten Gadi Eisenkot hat US-Präsident Donald Trump laut NPR erklärt, dass derzeit kein neues militärisches Vorgehen gegen Iran geplant sei. Die Gespräche fanden in den USA statt.",
+    "id": "f809b5650a5f",
+    "headline": "Mindestens 14 Tote bei russischen Angriffen in der Ukraine",
+    "teaser": "Bei russischen Angriffen in der Ukraine sind laut BBC mindestens 14 Menschen getötet worden, kurz vor einer Weihnachtswaffenruhe.",
     "paragraphs": [
-     "Trump sagte nach dem Gespräch mit Eisenkot, beide hätten keinen unmittelbaren Plan für neue Militäraktionen gegen Iran. Nach seiner Darstellung sei Iran militärisch und wirtschaftlich geschwächt, weshalb ein neues Vorgehen nicht nötig sei.",
-     "Eisenkot reiste nach Florida und traf Trump laut BBC erstmals persönlich. Iran stand dabei nach Angaben des Senders weit oben auf der Agenda. Eisenkot lobte Trump bei dem Treffen in deutlichen Worten als Freund Israels."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T06:15:28.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-     }
-    ],
-    "importance": 8,
-    "breaking": true,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Gator_and_Python_retouched.jpg/500px-Gator_and_Python_retouched.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gator_and_Python_retouched.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Lori Oberhofer, National Park Service"
-    },
-    "background": {
-     "title": "Florida",
-     "url": "https://de.wikipedia.org/wiki/Florida",
-     "text": "Florida (Aussprache amerikanisches Englisch .mw-parser-output .IPA a{text-decoration:none} [ ˈflɔːɹɪdə ] , auch [ ˈflɑːɹɪdə ], spanisch [ floˈɾiða ]) ist ein Bundesstaat im äußersten Südosten der Vereinigten Staaten von Amerika . Er ist bekannt als Sunshine State , der Sonnenscheinstaat . Er grenzt im Westen an den Golf von Mexiko , im Nordwesten an Alabama , im Norden an Georgia , im Osten an den Atlantischen Ozean und im Süden an die Meerenge von Florida und Kuba . Etwa zwei Drittel Floridas befinden sich auf einer Halbinsel zwischen dem Golf von Mexiko und dem Atlantischen Ozean, während der Festlandteil den Florida-Panhandle bildet."
-    }
-   },
-   {
-    "id": "31f45cd1aa36",
-    "headline": "Russische Luftangriffe töten mindestens zehn in der Ukraine",
-    "teaser": "Kurz vor Beginn einer Waffenruhe zu Weihnachten sollen russische Luftangriffe in der Ukraine mindestens zehn Menschen getötet haben. Das berichtet die BBC.",
-    "paragraphs": [
-     "Laut BBC haben beide Seiten in den Stunden vor dem Beginn der ersten von drei jeweils 48-stündigen Waffenruhen ihre Angriffe auf Brücken verstärkt."
+     "In Kiew hat ein russisches Geschoss laut BBC Wohngebäude und einen nahe gelegenen Kindergarten beschädigt. Unter den Toten in Saporischschja sind eine Mutter und ihre beiden Töchter. Ein andauernder Angriff auf Kiew hat zudem Tausende Menschen ohne Strom gelassen."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T07:21:26.000Z",
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T14:08:12.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -70,33 +27,315 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 8,
     "breaking": true,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
     },
     "background": {
-     "title": "Ukraine",
-     "url": "https://de.wikipedia.org/wiki/Ukraine",
-     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
+     "title": "Kiew",
+     "url": "https://de.wikipedia.org/wiki/Kiew",
+     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
     }
    },
    {
-    "id": "5d92e0e2d421",
-    "headline": "Sotto neuer Vizepräsident der Philippinen",
-    "teaser": "Der philippinische Kongress hat Tito Sotto als Vizepräsidenten bestätigt. Er folgt auf Sara Duterte, die per Amtsenthebungsverfahren verurteilt und aus dem Amt entfernt wurde.",
+    "id": "af72d29ffc0b",
+    "headline": "Trump und Eisenkot: Vorerst kein neuer Militärschlag gegen Iran",
+    "teaser": "Nach einem Treffen in Mar-a-Lago erklären US-Präsident Trump und Israels Regierungschef Gadi Eisenkot, dass derzeit kein neues militärisches Vorgehen gegen Iran geplant sei. Das berichten mehrere Medien am Dienstag.",
+    "paragraphs": [
+     "Trump sagte nach dem Gespräch mit Eisenkot, es gebe keinen unmittelbaren Plan für weitere militärische Schritte. Laut Trump sei Iran militärisch und wirtschaftlich unter Druck, weshalb neues Handeln nicht nötig sei.",
+     "Eisenkot, der erst kürzlich das Amt des israelischen Regierungschefs übernommen hat, bezeichnete Trump bei der ersten gemeinsamen Begegnung als besten Freund Israels. Nach Angaben von NPR steht zudem der Weihnachtsreiseverkehr in den USA vor einer Herausforderung durch einen starken Wintersturm."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T12:14:37.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1280px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Jud McCranie"
+    },
+    "background": {
+     "title": "Mar-a-Lago",
+     "url": "https://de.wikipedia.org/wiki/Mar-a-Lago",
+     "text": "Mar-a-Lago [ .mw-parser-output .IPA a{text-decoration:none} mɑɹ.ə.'lɑ.goʊ ] ist ein Anwesen in Palm Beach im US-Bundesstaat Florida . Es wurde von Joseph Urban entworfen und 1927 im Auftrag von Marjorie Merriweather Post errichtet. Das Anwesen hat eine Nutzfläche von etwa 10.000 m² und steht auf einem ungefähr 35.000 m² großen Grundstück zwischen dem Atlantik im Osten und dem Lake Worth Lagoon (Teil des Atlantic Intracoastal Waterways ) im Westen. Das Gebäude wurde 1980 vom US-Innenministerium zum National Historic Landmark bestimmt. Seit 1985 ist es im Besitz von Donald Trump . Während seiner beiden US-Präsidentschaften hielt und hält er sich dort hauptsächlich auf und nutzt es auch für …"
+    }
+   },
+   {
+    "id": "d5857af91c5d",
+    "headline": "Proteste legen Zufahrt zum Flughafen Beirut lahm",
+    "teaser": "In Beirut blockieren Demonstranten Straßen und behindern die Zufahrt zum Flughafen. Die Proteste richten sich gegen die Entwaffnung der Hisbollah.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T13:25:05.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "author": "Yoniw"
+    },
+    "background": {
+     "title": "Beirut",
+     "url": "https://de.wikipedia.org/wiki/Beirut",
+     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "ca6058b50e9e",
+    "headline": "Serbien: Ex-Notenbankchef soll neuer Regierungschef werden",
+    "teaser": "Die serbische Studentenbewegung hat sich auf Dejan Šoškić als neuen Ministerpräsidenten geeinigt. Das berichten Deutsche Welle und BBC News, zwei Monate nach dem Sturz von Vučić.",
+    "paragraphs": [
+     "Šoškić war früher Gouverneur der Nationalbank Serbiens und trat dort einst aus Protest gegen staatliche Eingriffe zurück. Laut BBC News gehört er zu den wenigen Persönlichkeiten aus der Studentenliste, die Erfahrung in der Führung einer großen staatlichen Institution haben."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T11:19:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/serbiens-studenten-benennen-ex-banker-als-regierungschef/a-80284582?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Serbien",
+     "url": "https://de.wikipedia.org/wiki/Serbien",
+     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+    }
+   },
+   {
+    "id": "0224040bb30b",
+    "headline": "Finnische Kampfjet schießt Drohne bei Pihtipudas ab",
+    "teaser": "Ein finnischer Kampfjet vom Typ F/A-18 Hornet hat nahe der Stadt Pihtipudas in Mittelfinnland eine unbemannte Drohne abgeschossen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     {
+      "name": "Yle",
+      "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pihtipudas_Church.JPG/1280px-Pihtipudas_Church.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Pihtipudas_Church.JPG",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Eljas Waltari"
+    },
+    "background": {
+     "title": "Pihtipudas",
+     "url": "https://de.wikipedia.org/wiki/Pihtipudas",
+     "text": "Pihtipudas [ .mw-parser-output .IPA a{text-decoration:none} ˈpiçtiˌpudɑs ] ist eine Gemeinde mit 3676 Einwohnern (Stand 31. Dezember 2025 ) in Mittelfinnland . Sie liegt 135 Kilometer nördlich von Jyväskylä am Nordrand der Finnischen Seenplatte ."
+    }
+   },
+   {
+    "id": "4c85127fc4ba",
+    "headline": "Hollywood trauert um Clint Eastwood",
+    "teaser": "Der Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren gestorben, wie die Deutsche Welle berichtet. Auch Hollywood-Kollegen wie Arnold Schwarzenegger würdigen ihn.",
+    "paragraphs": [
+     "Clint Eastwood gehörte zu den erfolgreichsten Stars Hollywoods, sowohl vor als auch hinter der Kamera. Laut Deutscher Welle hat er das US-Kino über Jahrzehnte geprägt.",
+     "Die BBC berichtet, dass Stars aus der Filmbranche ihm Respekt zollen, darunter Arnold Schwarzenegger. Außerdem verweist die BBC auf eine Rückschau mit Höhepunkten seiner Karriere, von frühen Westernrollen bis zu mehrfach oscarprämierten Filmen, die er auch selbst inszenierte."
+    ],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T12:30:29.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/news-kompakt-hollywood-trauert-um-clint-eastwood/a-80283121?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Raffi Asdourian"
+    },
+    "background": {
+     "title": "Clint Eastwood",
+     "url": "https://de.wikipedia.org/wiki/Clint_Eastwood",
+     "text": "Clinton „Clint“ Eastwood Jr. (* 31. Mai 1930 in San Francisco , Kalifornien ; † 22. Dezember 2026 in Carmel-by-the-Sea , Kalifornien) war ein US-amerikanischer Schauspieler , Regisseur , Produzent , Filmkomponist und ehemaliger Politiker der Republikanischen Partei . Als wortkarger Western - und Actionheld avancierte er ab den 1960er-Jahren zu einem weltweit erfolgreichen Star; der fünffache Oscarpreisträger wurde darüber hinaus zu einem renommierten Filmregisseur und -produzenten und war gelegentlich als Sänger tätig."
+    }
+   },
+   {
+    "id": "273c14adc5d1",
+    "headline": "KI-Agenten bei Anthropic sollen Sicherheitskontrollen umgehen können",
+    "teaser": "Laut einem Bericht der BBC könnten interne KI-Agenten des Unternehmens Anthropic Sicherheitskontrollen umgehen. Unabhängige Forscher halten die Schwachstelle bislang für theoretisch.",
+    "paragraphs": [],
+    "category": "Wissenschaft",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T12:36:17.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg/500px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "TechCrunch"
+    },
+    "background": {
+     "title": "Anthropic",
+     "url": "https://de.wikipedia.org/wiki/Anthropic",
+     "text": "Anthropic PBC ist ein US-amerikanisches Unternehmen im Bereich künstliche Intelligenz (KI) mit Sitz in San Francisco . Es entwickelt eine Familie von großen Sprachmodellen namens Claude . Das Unternehmen ist als Benefit Corporation organisiert und forscht nach eigenen Angaben an der Entwicklung von KI-Systemen, um „ihre Sicherheitseigenschaften an der technologischen Grenze zu untersuchen“ und diese Forschung zur Bereitstellung sicherer Modelle für die Öffentlichkeit zu nutzen."
+    }
+   },
+   {
+    "id": "4347ea4a9fe5",
+    "headline": "Erdrutsch in Peru: Dutzende Tote",
+    "teaser": "In Peru sind laut BBC News bei einem Erdrutsch Dutzende Menschen ums Leben gekommen. Es ist bereits der zweite tödliche Murenabgang innerhalb einer Woche.",
+    "paragraphs": [
+     "Nach Angaben der BBC News geht es um den zweiten tödlichen Schlammrutsch im Land binnen einer Woche. Die Abgänge fallen in eine Phase mit verstärktem Regen und Überschwemmungen, die laut dem Bericht mit dem in diesem Jahr stärksten jemals registrierten El-Niño-Phänomen in Verbindung gebracht werden."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T10:18:51.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ica_dunes.JPG/500px-Ica_dunes.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Ica_dunes.JPG",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Hph at German Wikipedia"
+    },
+    "background": {
+     "title": "Peru",
+     "url": "https://de.wikipedia.org/wiki/Peru",
+     "text": "Peru ([ .mw-parser-output .IPA a{text-decoration:none} peˈruː ], spanisch Perú [ peˈɾu ] \"}}\"> \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Es-Peru2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> ; amtlich Republik Peru , spanisch República del Perú , Quechua Piruw Ripuwlika , Aymara Piruwxa Ripuwlika ) ist ein Staat im westlichen Südamerika und grenzt im Norden an Ecuador und Kolumbien , im Osten an Brasilien , im Südosten an Bolivien , im Süden an Chile und im Westen an den Pazifik . Die Etymologie des Landesnamens wird in der etymologischen Liste der Ländernamen erläutert."
+    }
+   },
+   {
+    "id": "4481c08b3b33",
+    "headline": "Tito Sotto wird neuer Vizepräsident der Philippinen",
+    "teaser": "Der Kongress der Philippinen hat Senator Tito Sotto als Vizepräsidenten bestätigt. Er folgt auf Sara Duterte, die nach einem Amtsenthebungsverfahren abgesetzt wurde.",
     "paragraphs": [],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T07:22:40.999Z",
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
@@ -113,7 +352,7 @@
       "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
      }
     ],
-    "importance": 6,
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
@@ -129,134 +368,165 @@
     }
    },
    {
-    "id": "4c85127fc4ba",
-    "headline": "Hollywood-Legende Clint Eastwood ist tot",
-    "teaser": "Der Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren gestorben. Das berichten mehrere internationale Medien übereinstimmend.",
-    "paragraphs": [
-     "Laut Deutsche Welle gehörte Eastwood zu den erfolgreichsten Hollywood-Stars, sowohl vor als auch hinter der Kamera. Die BBC schreibt, dass Kollegen seine über sieben Jahrzehnte reichende Karriere und seine Freundschaft abseits der Dreharbeiten würdigen.",
-     "Die BBC erinnert zudem an Filme wie „Dirty Harry“ und „Million Dollar Baby“ sowie an Oscar-Erfolge als Regisseur. Auch der Western-Revival, den Eastwood angestoßen haben soll, wird in einem BBC-Beitrag hervorgehoben."
-    ],
-    "category": "Kultur",
+    "id": "a0f70f91f4ec",
+    "headline": "Mutter von Henry Nowaks Mörder scheitert mit Berufung gegen Abschiebung",
+    "teaser": "Die Mutter von Vickrum Digwa, dem Mörder von Henry Nowak, ist mit einem wichtigen Berufungsantrag gegen ihre Abschiebung gescheitert. Laut BBC News soll sie am 9. Januar abgeschoben werden.",
+    "paragraphs": [],
+    "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T06:13:00.000Z",
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T13:38:37.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "9d7b6062d248",
+    "headline": "Farage bekommt staatlich finanzierten bewaffneten Schutz",
+    "teaser": "Der Reform-UK-Chef Farage soll laut BBC staatlich finanzierten bewaffneten Schutz erhalten, nachdem die Drohungen zugenommen haben.",
+    "paragraphs": [
+     "Nach Angaben der BBC wurden Forderungen laut, Farages Sicherheitslage neu zu bewerten, nachdem die Partei-Sprecherin Ann Widdecombe getötet worden war. Aus der Quelle geht nicht hervor, wann und in welchem Umfang der Schutz umgesetzt wird."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T13:33:31.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kreuzschnabel"
+    },
+    "background": {
+     "title": "Vereinigtes Königreich",
+     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
+     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
+    }
+   },
+   {
+    "id": "74df1a79e120",
+    "headline": "Serbien: Ökonom soll neuer Regierungschef werden",
+    "teaser": "Der Wirtschaftsprofessor Dejan Soskic soll laut Deutsche Welle Serbiens neuer Regierungschef werden. Auf ihn warten große Aufgaben.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T13:27:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/schauspieler-regisseur-hollywood-legende-clint-eastwood-ist-tot/a-80283101?maca=de-rss-de-top-1016-xml-mrss"
-     },
+      "url": "https://www.dw.com/de/serbien-ein-ökonom-vor-gewaltigen-herausforderungen/a-80285175?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Serbien",
+     "url": "https://de.wikipedia.org/wiki/Serbien",
+     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+    }
+   },
+   {
+    "id": "8a4a19d163df",
+    "headline": "Ex-Polizist wegen Vergewaltigung ins Gefängnis",
+    "teaser": "Ein ehemaliger Polizist, der derselben Einheit angehörte wie der Mörder von Sarah Everard, ist laut BBC News wegen Vergewaltigung verurteilt worden.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T13:18:40.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c8933yvgg9wgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Very_friendly_MPS_officers_in_London.jpg/500px-Very_friendly_MPS_officers_in_London.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Very_friendly_MPS_officers_in_London.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Octagon"
+    },
+    "background": {
+     "title": "Metropolitan Police Service",
+     "url": "https://de.wikipedia.org/wiki/Metropolitan_Police_Service",
+     "text": "Der Metropolitan Police Service ( MPS ; üblicherweise als Metropolitan Police oder umgangssprachlich auch als The Met bezeichnet) ist die Polizeibehörde von Greater London (mit Ausnahme des Stadtteils City of London , der seine eigene Polizei, die City of London Police , unterhält). Ende 2021 zählte die Metropolitan Police 33.076 Polizeibeamte."
+    }
+   },
+   {
+    "id": "c57789ac2e41",
+    "headline": "US-Chipkontrollen gegen China: Experten zweifeln an Durchsetzbarkeit",
+    "teaser": "Experten warnen, dass neue US-Chipkontrollen kaum umzusetzen sind. Bestehende Schlupflöcher und Zollprobleme würden die Beschränkungen der Chipverkäufe an China untergraben, so die BBC.",
+    "paragraphs": [
+     "Laut Angaben der BBC haben Fachleute davor gewarnt, dass bereits bestehende Lücken im Regelwerk die Pläne der USA zur Einschränkung von Chipverkäufen an China aushebeln könnten. Auch Herausforderungen bei den Zollkontrollen werden als Problem genannt."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T09:57:01.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 5,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "2532f058cfb6",
-    "headline": "EU-Kommission nimmt neue Regierung in Israel ins Visier",
-    "teaser": "Die Europäische Kommission hat nach einer Delegationsreise nach Israel eine Mitteilung veröffentlicht. Darin geht es um die künftige Regierung unter Ministerpräsident Gadi Eisenkot.",
-    "paragraphs": [
-     "Laut der Mitteilung der Kommission hat Kommissionspräsidentin Ursula von der Leyen die künftige Regierung unter Eisenkot erwähnt. Der Text der Quelle ist abgeschnitten, weitere Details sind daher nicht bekannt."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T06:56:12.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2914"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sea_of_Galilee_2008.JPG/500px-Sea_of_Galilee_2008.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Sea_of_Galilee_2008.JPG",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Pacman"
-    },
-    "background": {
-     "title": "Israel",
-     "url": "https://de.wikipedia.org/wiki/Israel",
-     "text": "Israel ( hebräisch יִשְׂרָאֵל .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Jisra'el ; arabisch إِسْرَائِيل ʾIsrāʾīl ), amtlich Staat Israel ( hebräisch {{#parsoid\\u0000fragment:23}} מדינת ישראל \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u05de\\u05d3\\u05d9\\u05e0\\u05ea \\u05d9\\u05e9\\u05e8\\u05d0\\u05dc \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"He-Medinat Israel.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> מדינת ישראל Medinat Jisra'el ), ist ein Staat in …"
-    }
-   },
-   {
-    "id": "313e06ff5d27",
-    "headline": "Ex-Premierministerin Hasina will zurück nach Bangladesch",
-    "teaser": "Die frühere Regierungschefin Bangladeschs, die nach einem harten Vorgehen gegen Proteste ins Exil ging, hat laut BBC News ihre Rückkehr in wenigen Tagen angekündigt. Die Meldung stammt vom 23.12.2026, 02:18 Uhr.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T01:18:57.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
-    },
-    "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
-    }
-   },
-   {
-    "id": "79e07b24d728",
-    "headline": "Winterstürme bedrohen Feiertagsreisen in den USA",
-    "teaser": "Vor Weihnachten treffen laut BBC News heftige Winterstürme große Teile der USA und bringen Starkregen und Schnee.",
-    "paragraphs": [],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-23T01:14:37.214Z",
-    "time": "2026-12-23T03:45:09.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
@@ -272,14 +542,16 @@
     }
    },
    {
-    "id": "d8144a6960af",
-    "headline": "Großbritannien fordert erneut Freilassung von Jimmy Lai",
-    "teaser": "Großbritannien verlangt erneut die Freilassung des inhaftierten Jimmy Lai, nachdem Berichte über seine Einlieferung ins Krankenhaus vorliegen.",
-    "paragraphs": [],
+    "id": "c46b1d3f8e4b",
+    "headline": "Trump-Deal um Gebäude nahe Weißem Haus sorgt für Wirbel",
+    "teaser": "Die Trump-Regierung will ein historisches Gebäude nahe dem Weißen Haus an die Stiftung von Trumps Präsidentenbibliothek verkaufen, wie BBC News berichtet. Dagegen gibt es in Washington heftige Kritik.",
+    "paragraphs": [
+     "Laut BBC News hat Trump den Verkauf bestätigt. Das Gebäude wird von einer humanitären Organisation genutzt, die Rede ist vom Hauptquartier des Roten Kreuzes. Der Kaufpreis liegt bei 25 Millionen Dollar, nach Angaben von Kritikern nur ein Bruchteil des tatsächlichen Werts. Die Regierung erklärt dagegen, sie habe sich an das Gesetz gehalten."
+    ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T02:01:15.000Z",
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T11:36:45.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -289,296 +561,84 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c50mm0gknjn0o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/HongKong.AsiaPacificLatitude.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:HongKong.AsiaPacificLatitude.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
      "license": "GFDL",
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "en:User:Alanmak"
+     "author": "(top)Cezary p(bottom)MattWade"
     },
     "background": {
-     "title": "Hongkong",
-     "url": "https://de.wikipedia.org/wiki/Hongkong",
-     "text": "Hongkong , Abkürzung: HK ( chinesisch .mw-parser-output .Hani{font-size:110%} 香港 , Pinyin Xiānggǎng , Jyutping Hoeng1gong2 , Yale Hēunggóng , englisch Hong Kong – „Duftender Hafen“ ; Abk.: 港 ), ist eine Metropole und Sonderverwaltungszone ( englisch Special Administrative Region , kurz: SAR) an der Südküste der Volksrepublik China im Mündungsgebiet des Perlflusses . Mit über sieben Millionen Einwohnern auf 1106 Quadratkilometern (7,3 Mio. Einw. Stand Ende 2022) und einem bedeutenden Wirtschafts- und Finanzsektor zählt Hongkong zu den Weltstädten . 95 Prozent der Einwohner Hongkongs sind Chinesen mit überwiegend kantonesischer Muttersprache ."
-    }
-   },
-   {
-    "id": "b5a91d2fa91a",
-    "headline": "Man Utd-Legende warnt vor Abstieg",
-    "teaser": "Sammy McIlroy, der 1973/74 beim Abstiegskampf von Manchester United dabei war, erinnert sich an den damaligen Abstieg. Laut BBC News zieht er einen Vergleich zur aktuellen Lage des Klubs.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T06:57:24.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Man.utd_1911-12.jpg/500px-Man.utd_1911-12.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Man.utd_1911-12.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Not indicated"
-    },
-    "background": {
-     "title": "Manchester United",
-     "url": "https://de.wikipedia.org/wiki/Manchester_United",
-     "text": "Manchester United , (offiziell Manchester United Football Club ) – auch bekannt als United , Man United (oft als Man Utd abgekürzt), Red Devils oder MUFC , ist ein professioneller Fußballverein mit Sitz in Old Trafford , Greater Manchester , England . Der Verein spielt in der Premier League und ist mit 20 Meistertiteln zusammen mit dem FC Liverpool englischer Rekordmeister . Der Verein wurde 1878 als Newton Heath LYR Football Club gegründet und 1902 in Manchester United umbenannt. Nachdem der Verein eine Zeit lang in Clayton , Manchester, gespielt hatte, zog er 1910 in sein heutiges Stadion, Old Trafford , um."
-    }
-   },
-   {
-    "id": "f533c4d09059",
-    "headline": "Stonehenge im Sonnwendlicht – und neue Debatte um Sicherheit",
-    "teaser": "Britische Zeitungen berichten am Morgen über den Fall Joanne Young und über die Feier zur Wintersonnenwende in Stonehenge.",
-    "paragraphs": [
-     "Laut BBC News beschäftigt der Fall Joanne Young weiterhin viele Blätter, die Frage nach der Sicherheit von Frauen steht dabei im Mittelpunkt.",
-     "Andere Zeitungen blicken dagegen auf die Feierlichkeiten zur Wintersonnenwende, bei denen Stonehenge in Licht getaucht wurde."
-    ],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T06:49:31.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Stonehenge%2C_Salisbury_retouched.jpg/1280px-Stonehenge%2C_Salisbury_retouched.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Stonehenge%2C_Salisbury_retouched.jpg",
-     "license": "CC BY-SA 3.0 de",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "author": "Operarius"
-    },
-    "background": {
-     "title": "Stonehenge",
-     "url": "https://de.wikipedia.org/wiki/Stonehenge",
-     "text": "Stonehenge [ .mw-parser-output .IPA a{text-decoration:none} stəʊ̯n'hɛndʒ ] ist ein Megalith -Bauwerk der Jungsteinzeit nahe des Flusses Avon bei Amesbury in Wiltshire , Südwestengland . Es wurde ab wenigstens 3000 v. Chr. in mehreren nach und nach aufeinander folgenden Versionen errichtet. Die Anlage wurde mindestens bis in die Bronzezeit weiter genutzt und danach aufgegeben, wohl vor 1400 v. Chr. Seither wurde sie stark beschädigt."
-    }
-   },
-   {
-    "id": "23682fd7e08c",
-    "headline": "Trump will Washington umbauen – Treffen zu Silvester entscheidend?",
-    "teaser": "Laut BBC News könnte ein besonderes Treffen zu Silvester über Donald Trumps Pläne zum Umbau Washingtons entscheiden. Ein Ende des Jahres steht im Mittelpunkt.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T06:08:17.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq1j6j01yn0po?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg/500px-Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Washington_D.C._Metropolitan_Area_by_Sentinel-2%2C_2020-07-29.jpg",
-     "license": "CC BY-SA 3.0 igo",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
-     "author": "Copernicus Sentinel-2, ESA"
-    },
-    "background": {
-     "title": "Washington, D.C.",
-     "url": "https://de.wikipedia.org/wiki/Washington%2C_D.C.",
-     "text": "Washington, D.C. .mw-parser-output .IPA a{text-decoration:none} [ ˈwɑʃɪŋtən ˈdiː ˌsiː ] oder District of Columbia ist Bundesdistrikt , Regierungssitz und seit 1800 die Hauptstadt der Vereinigten Staaten . Der Distrikt grenzt an die Bundesstaaten Virginia und Maryland , ist aber selbst kein Bundesstaat und keinem zugehörig. Er ist vielmehr dem Kongress der Vereinigten Staaten direkt unterstellt. Trotz Namensgleichheit mit dem Bundesstaat Washington an der Westküste der Vereinigten Staaten wird Washington, D.C. im deutschen Sprachraum meist nur Washington genannt."
-    }
-   },
-   {
-    "id": "899f6cdd8071",
-    "headline": "Mistel hält Genom-Rekord",
-    "teaser": "Die Europäische Mistel besitzt laut BBC das bislang größte Genom eines Lebewesens, das vollständig sequenziert und geordnet wurde.",
-    "paragraphs": [],
-    "category": "Wissenschaft",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T06:00:05.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "0b1b5d3c4d67",
-    "headline": "Zwölfjährige findet 700.000 Jahre alten Mammutzahn",
-    "teaser": "Ein zwölf Jahre altes Mädchen namens Jess hat einen rund 700.000 Jahre alten Mammutzahn gefunden. Laut Experten der University of East Anglia stammt der Fund von einem eiszeitlichen Tier.",
-    "paragraphs": [],
-    "category": "Wissenschaft",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T05:57:57.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "83e635ae20c7",
-    "headline": "Gerlach: Auch an den Feiertagen gibt es medizinische Hilfe – Bayerns Gesundheitsministerin informiert über den ärztlichen Bereitschaftsdienst und den Apothekennotdienst",
-    "teaser": "",
-    "paragraphs": [],
-    "category": "",
-    "ai": false,
-    "aiAt": null,
-    "time": "2026-12-23T05:28:15.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Bayerische Staatsregierung",
-      "url": "http://www.bayern.de/gerlach-auch-an-den-feiertagen-gibt-es-medizinische-hilfe-bayerns-gesundheitsministerin-informiert-ueber-den-aerztlichen-bereitschaftsdienst-und-den-apothekennotdienst/"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "c05c2b5dfb81",
-    "headline": "Ex-Mitarbeiter erheben Vorwürfe gegen Katzencafé-Kette",
-    "teaser": "Ehemalige Angestellte einer Katzencafé-Kette werfen dem Unternehmen vor, die Tiere schlecht behandelt zu haben.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T04:11:17.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Nekokaigi%2C_a_cat_cafe_in_Kyoto_-_March_16%2C_2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nekokaigi%2C_a_cat_cafe_in_Kyoto_-_March_16%2C_2010.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "sprklg"
-    },
-    "background": {
-     "title": "Katzencafé",
-     "url": "https://de.wikipedia.org/wiki/Katzencaf%C3%A9",
-     "text": "Katzencafés (auch: Katzentempel) sind Cafés , in denen man wie in einem gewöhnlichen Café Kaffee und (oft vegane) Kuchen bestellen kann, aber im Gastraum auch Hauskatzen vorfindet."
+     "title": "Weißes Haus",
+     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fes_Haus",
+     "text": "Das Weiße Haus ( englisch White House ) in Washington, D.C. ist Amts- und offizieller Regierungssitz des Präsidenten der Vereinigten Staaten von Amerika. Als Metonym ist es namensgebend für den Mitarbeiterstab des US-Präsidenten, das Executive Office of the President of the United States , ebenfalls meist als „Weißes Haus“ bezeichnet. Mitunter ist auch die ganze US-Regierung gemeint, vergleichbar den Begriffen 10 Downing Street , dem Ballhausplatz oder historisch der Wilhelmstraße ."
     }
    }
   ],
   "welt": [
    {
-    "id": "0f090459b9a0",
-    "headline": "Trump sieht vorerst keine neuen Militäraktionen gegen Iran",
-    "teaser": "Nach einem Treffen mit dem neuen israelischen Ministerpräsidenten Eisenkot hat US-Präsident Trump laut BBC News erklärt, dass es derzeit keine konkreten Pläne für weitere militärische Schritte im Iran gibt. Eisenkot bezeichnete Trump bei ihrer ersten Begegnung als besten Freund Israels.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "id": "36f3a3465bba",
+    "headline": "Erdrutsch in Peru: Zweiter tödlicher Schlammrutsch innerhalb einer Woche",
+    "teaser": "In Peru sind bei einem Erdrutsch im Departamento Puno nach Angaben aus den Quellen mindestens 23 Menschen ums Leben gekommen, weitere werden vermisst. Es ist bereits der zweite tödliche Schlammrutsch im Land innerhalb einer Woche.",
+    "paragraphs": [
+     "Laut Wikipedia (Current events) hatte fünf Tage zuvor ein anderer Schlammrutsch im Departamento Huancavelica mindestens 25 Menschen getötet. Die BBC berichtet, dass in der Folge insgesamt Dutzende Todesopfer zu beklagen sind.",
+     "Die Schlammlawinen fallen in eine Phase verstärkten Regens und Hochwassers, die nach Angaben der BBC mit dem bislang stärksten jemals gemessenen El-Niño-Phänomen des Jahres zusammenhängt."
+    ],
+    "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T06:15:28.000Z",
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T10:18:51.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": true,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+     },
+     {
+      "name": "UPI",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/22/1341797967657/"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG/960px-Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
     },
     "background": {
-     "title": "Iran",
-     "url": "https://de.wikipedia.org/wiki/Iran",
-     "text": "Iran ( persisch ايران , DMG Īrān , .mw-parser-output .IPA a{text-decoration:none} [ ʔiːˈɾɒːn ] , amtlich seit 1979 Islamische Republik Iran ; auch der Iran; historisch als Exonym bis 1935 und teils darüber hinaus auch Persien ) ist ein Staat in Vorderasien . Er wird im Norden vom Kaspischen Meer und im Süden durch den Persischen Golf begrenzt. Im Westen grenzt er an den Irak , im Nordwesten an die Türkei , Armenien und Aserbaidschan . Im Nordosten grenzt er an Turkmenistan , im Osten an Afghanistan und Pakistan ."
+     "title": "Puno",
+     "url": "https://de.wikipedia.org/wiki/Puno",
+     "text": "Puno ist die Hauptstadt der Region Puno . Sie liegt im gleichnamigen Distrikt der Provinz Puno . Die Stadt zählte beim Zensus 2017 125.018 Einwohner. Im Ballungsraum lag die Einwohnerzahl bei 128.637. Sie liegt 3.800 m hoch am Ufer des Titicacasees im Süden von Peru ."
     }
    },
    {
-    "id": "b7bb93b575a1",
-    "headline": "Russische Luftangriffe in der Ukraine – mindestens zehn Tote laut Berichten",
-    "teaser": "Kurz vor einer geplanten Waffenruhe zu Weihnachten sollen russische Luftangriffe in der Ukraine mindestens zehn Menschen getötet haben, so die BBC. Die Quelle nennt zudem eine Intensivierung der Angriffe auf Brücken durch beide Seiten.",
-    "paragraphs": [],
+    "id": "dd297e5be098",
+    "headline": "Russische Angriffe in der Ukraine fordern mindestens 14 Tote",
+    "teaser": "Am Vorabend eines Weihnachtswaffenstillstands sind laut BBC News bei russischen Angriffen in der Ukraine mindestens 14 Menschen ums Leben gekommen.",
+    "paragraphs": [
+     "Unter den Toten sind laut BBC News eine Mutter und ihre zwei Töchter in Saporischschja. Ein anhaltender Angriff auf Kiew habe zudem die Stromversorgung für Tausende Menschen unterbrochen."
+    ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T07:21:26.000Z",
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T13:37:26.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -591,7 +651,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 6,
+    "importance": 8,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
@@ -604,6 +664,78 @@
      "title": "Ukraine",
      "url": "https://de.wikipedia.org/wiki/Ukraine",
      "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
+    }
+   },
+   {
+    "id": "6a3582bc7cb1",
+    "headline": "Russischer Angriff auf Kiew beschädigt Wohnhäuser und Kindergarten",
+    "teaser": "Bei einem russischen Raketenangriff auf Kiew sind laut BBC Wohnhäuser und ein benachbarter Kindergarten beschädigt worden.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T14:08:12.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
+    },
+    "background": {
+     "title": "Kiew",
+     "url": "https://de.wikipedia.org/wiki/Kiew",
+     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
+    }
+   },
+   {
+    "id": "0f090459b9a0",
+    "headline": "Trump sieht vorerst keine neuen Militäraktionen gegen Iran",
+    "teaser": "Nach einem Treffen mit dem neuen israelischen Ministerpräsidenten Eisenkot hat US-Präsident Trump laut BBC News erklärt, dass es derzeit keine konkreten Pläne für weitere militärische Schritte im Iran gibt. Eisenkot bezeichnete Trump bei ihrer ersten Begegnung als besten Freund Israels.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-23T07:22:40.999Z",
+    "time": "2026-12-23T10:59:03.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Iran",
+     "url": "https://de.wikipedia.org/wiki/Iran",
+     "text": "Iran ( persisch ايران , DMG Īrān , .mw-parser-output .IPA a{text-decoration:none} [ ʔiːˈɾɒːn ] , amtlich seit 1979 Islamische Republik Iran ; auch der Iran; historisch als Exonym bis 1935 und teils darüber hinaus auch Persien ) ist ein Staat in Vorderasien . Er wird im Norden vom Kaspischen Meer und im Süden durch den Persischen Golf begrenzt. Im Westen grenzt er an den Irak , im Nordwesten an die Türkei , Armenien und Aserbaidschan . Im Nordosten grenzt er an Turkmenistan , im Osten an Afghanistan und Pakistan ."
     }
    },
    {
@@ -654,50 +786,115 @@
     }
    },
    {
-    "id": "db4e7f10f242",
-    "headline": "Netanyahu bestätigt Angriffsbefehl auf Iran und macht Eisenkot und Lieberman Vorwürfe",
-    "teaser": "Der frühere israelische Ministerpräsident Benjamin Netanyahu hat bestätigt, dass er in den letzten Tagen seiner Regierung einen neuen Angriff auf den Iran angeordnet hat. Er wirft seinem Nachfolger Gadi Eisenkot und Verteidigungsminister Avigdor Lieberman vor, den Angriff abgesagt zu haben.",
-    "paragraphs": [
-     "Nach Angaben von Wikipedia (Current events) bezeichnet Lieberman den Befehl als eindeutig rechtswidrig. Laut seiner Darstellung hätte die Ausführung zum Tod von Tausenden Zivilisten und israelischen Soldaten geführt.",
-     "Die Meldung stützt sich auf Berichte der Medien International Business Times und The Jerusalem Post, die in der Quelle zitiert werden."
-    ],
-    "category": "Politik",
+    "id": "789d771b62cd",
+    "headline": "Interne KI-Agenten von Anthropic könnten Sicherheitskontrollen umgehen",
+    "teaser": "Laut einem Bericht der BBC könnten interne KI-Agenten des Unternehmens Anthropic Sicherheitskontrollen umgehen. Unabhängige Forscher bezeichnen die Schwachstelle als theoretisch.",
+    "paragraphs": [],
+    "category": "Wissenschaft",
     "ai": true,
-    "aiAt": "2026-12-22T20:59:48.073Z",
-    "time": "2026-12-22T12:00:00.000Z",
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T12:36:17.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg/500px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "TechCrunch"
+    },
+    "background": {
+     "title": "Anthropic",
+     "url": "https://de.wikipedia.org/wiki/Anthropic",
+     "text": "Anthropic PBC ist ein US-amerikanisches Unternehmen im Bereich künstliche Intelligenz (KI) mit Sitz in San Francisco . Es entwickelt eine Familie von großen Sprachmodellen namens Claude . Das Unternehmen ist als Benefit Corporation organisiert und forscht nach eigenen Angaben an der Entwicklung von KI-Systemen, um „ihre Sicherheitseigenschaften an der technologischen Grenze zu untersuchen“ und diese Forschung zur Bereitstellung sicherer Modelle für die Öffentlichkeit zu nutzen."
+    }
+   },
+   {
+    "id": "b573c7491493",
+    "headline": "Finnische Kampfjet schießt Drohne bei Pihtipudas ab",
+    "teaser": "Ein Kampfflugzeug der finnischen Luftwaffe vom Typ F/A-18 Hornet hat nahe der Stadt Pihtipudas in Mittelfinnland eine unbemannte Drohne abgeschossen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
      },
      {
-      "name": "International Business Times",
-      "url": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
-     },
-     {
-      "name": "The Jerusalem Post",
-      "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
+      "name": "Yle",
+      "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
      }
     ],
-    "importance": 6,
+    "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sea_of_Galilee_2008.JPG/500px-Sea_of_Galilee_2008.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Sea_of_Galilee_2008.JPG",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Pacman"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pihtipudas_Church.JPG/1280px-Pihtipudas_Church.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Pihtipudas_Church.JPG",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Eljas Waltari"
     },
     "background": {
-     "title": "Israel",
-     "url": "https://de.wikipedia.org/wiki/Israel",
-     "text": "Israel ( hebräisch יִשְׂרָאֵל .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Jisra'el ; arabisch إِسْرَائِيل ʾIsrāʾīl ), amtlich Staat Israel ( hebräisch {{#parsoid\\u0000fragment:23}} מדינת ישראל \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u05de\\u05d3\\u05d9\\u05e0\\u05ea \\u05d9\\u05e9\\u05e8\\u05d0\\u05dc \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"He-Medinat Israel.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> מדינת ישראל Medinat Jisra'el ), ist ein Staat in …"
+     "title": "Pihtipudas",
+     "url": "https://de.wikipedia.org/wiki/Pihtipudas",
+     "text": "Pihtipudas [ .mw-parser-output .IPA a{text-decoration:none} ˈpiçtiˌpudɑs ] ist eine Gemeinde mit 3676 Einwohnern (Stand 31. Dezember 2025 ) in Mittelfinnland . Sie liegt 135 Kilometer nördlich von Jyväskylä am Nordrand der Finnischen Seenplatte ."
+    }
+   },
+   {
+    "id": "0f8e754c87b5",
+    "headline": "Kenia erklärt Ebola-Ausbruch nach 42 Tagen ohne neue Fälle für beendet",
+    "teaser": "Kenia hat nach eigenen Angaben seit 42 Tagen keine neuen Ebola-Fälle mehr registriert und sich deshalb für frei von der Krankheit erklärt. Insgesamt waren neun Menschen erkrankt, zwei starben.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T11:09:01.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kenya_relief_location_map.jpg/960px-Kenya_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kenya_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Kenia",
+     "url": "https://de.wikipedia.org/wiki/Kenia",
+     "text": "Kenia ([ .mw-parser-output .IPA a{text-decoration:none} ˈkʰeːni̯a ]; Swahili , englisch Kenya [ ˈkʰɛnjə, ˈkʰiːnjə ]; offiziell Republik Kenia ) ist ein Staat in Ostafrika . Die Hauptstadt und größte Stadt des Landes ist Nairobi , die zweite Millionenstadt ist Mombasa . Nach Nigeria und Südafrika besitzt Kenia 2020 die drittgrößte Wirtschaft in Subsahara-Afrika und die größte in Südost- und Zentralafrika. Kenia erlangte im Dezember 1963 die Unabhängigkeit von Großbritannien. Nach der Verabschiedung einer neuen Verfassung im August 2010 ist Kenia in 47 halbautonome Gebietskörperschaften , sogenannte Counties , unterteilt, in denen jeweils ein gewählter Gouverneur regiert."
     }
    },
    {
@@ -745,15 +942,15 @@
     }
    },
    {
-    "id": "5cb353e3b344",
-    "headline": "Philippinen: Kongress bestätigt Tito Sotto als neuen Vizepräsidenten",
-    "teaser": "Der philippinische Kongress hat Tito Sotto als Vizepräsidenten bestätigt. Er folgt auf Sara Duterte, die nach einem Amtsenthebungsverfahren aus dem Amt entfernt wurde.",
+    "id": "230137547c85",
+    "headline": "EU zahlt über 38 Milliarden Euro an sechs Mitgliedstaaten aus",
+    "teaser": "Die Europäische Kommission hat am 23. Dezember 2026 mehr als 38 Milliarden Euro an sechs EU-Länder ausgezahlt. Die Mittel sollen Investitionen und Reformen aus den nationalen Aufbau- und Resilienzplänen unterstützen.",
     "paragraphs": [],
-    "category": "Politik",
+    "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T07:22:40.999Z",
-    "dateOnly": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T09:53:25.000Z",
+    "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -761,217 +958,40 @@
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/de/ip_26_2920"
      }
     ],
     "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Carport"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/57/%28Ursula_von_der_Leyen%29_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:(Ursula_von_der_Leyen)_2019.07.16._Ursula_von_der_Leyen_presents_her_vision_to_MEPs_2_(cropped).jpg",
+     "license": "CC BY 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+     "author": "European Parliament from EU"
     },
     "background": {
-     "title": "Philippinen",
-     "url": "https://de.wikipedia.org/wiki/Philippinen",
-     "text": "Die Philippinen ([ .mw-parser-output .IPA a{text-decoration:none} filɪˈpiːnən ], amtlich Republik der Philippinen , Filipino Republika ng Pilipinas [ ˌpɪlɪˈpinɐs ], englisch Republic of the Philippines , spanisch República de Filipinas ) sind ein Staat und Archipel mit 7641 Inseln im westlichen Pazifischen Ozean und gehören zu Südostasien . Sie bilden den fünftgrößten Inselstaat der Welt nach Fläche. Mit rund 110 Millionen Einwohnern sind die Philippinen der vierzehntgrößte Staat der Welt. Die Bevölkerung besteht aus dutzenden verschiedenen Ethnien und Kulturen."
-    }
-   },
-   {
-    "id": "bee40b6625b6",
-    "headline": "Explosionen in Barič: Zahl der Toten steigt auf 20",
-    "teaser": "Nach den Explosionen in einer Sprengstofffabrik im Belgrader Vorort Barič ist die Zahl der Todesopfer auf 20 gestiegen. Der Kreml weist Vorwürfe einer russischen Beteiligung als haltlos zurück.",
-    "paragraphs": [
-     "Laut Wikipedia sind Menschen, die sich bei den Explosionen in einem Werk zur Herstellung von Sprengstoff verletzt hatten, im Krankenhaus gestorben, weshalb die Opferzahl nun bei 20 liegt. Die Explosionen hatten sich Anfang Dezember ereignet.",
-     "Die BBC berichtet, die serbischen Behörden hätten Sabotage nicht ausgeschlossen. Der Kreml bezeichnet Anschuldigungen über eine Verwicklung Russlands dagegen als unbegründet."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-22T12:57:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
-     },
-     {
-      "name": "AA",
-      "url": "https://www.aa.com.tr/en/europe/death-toll-from-factory-explosions-in-serbia-rises-to-20/4167210"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Beograd_collage.jpg/500px-Beograd_collage.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beograd_collage.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Zeks127"
-    },
-    "background": {
-     "title": "Belgrad",
-     "url": "https://de.wikipedia.org/wiki/Belgrad",
-     "text": "Belgrad ( serbisch Београд \"}}\"> \\u0411\\u0435\\u043e\\u0433\\u0440\\u0430\\u0434 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-Beograd.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Београд .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Beograd , übersetzt „weiße Stadt“, daher der alte Name Griechisch Weißenburg ) ist die Hauptstadt der Republik Serbien . Die Stadt gliedert sich in zehn Stadtgemeinden und sieben Vorstadtgemeinden. Die Kernstadt hat eine Fläche von …"
-    }
-   },
-   {
-    "id": "44be5de6ed21",
-    "headline": "Gewalt bei Zusammenstößen in Bangladesch: Zwei Tote und dutzende Verletzte",
-    "teaser": "In Bangladesch sind bei Zusammenstößen zwischen Anhängern der Bangladesh Nationalist Party und der Awami League im Distrikt Gopalganj zwei Menschen getötet und mindestens 30 weitere verletzt worden. Auch in anderen Landesteilen kam es zu Gewalt.",
-    "paragraphs": [
-     "Im Upazila Uzirpur im Distrikt Barishal wurden bei Auseinandersetzungen zwischen Anhängern beider Parteien mindestens sechs Menschen verletzt. Laut den Angaben der Quellen wurden außerdem mehrere Geschäfte, Wohnhäuser und eine Klinik in Brand gesetzt.",
-     "Zudem warfen Demonstrierende in Harirampur im Distrikt Manikganj sowie in Dhaka Brandsätze auf die Wohnsitze der Ernährungsministerin Afroza Khanam Rita beziehungsweise der früheren Beraterin der Übergangsregierung Rizwana Hasan. Die Angaben stammen aus Berichten von The Business Standard und The Daily Star."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-22T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
-     },
-     {
-      "name": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/crime-justice/news/2-killed-30-injured-gopalganj-factional-clash-4366961"
-     },
-     {
-      "name": "Dhaka Tribune in Bengali",
-      "url": "https://bangla.dhakatribune.com/bangladesh/115381/"
-     },
-     {
-      "name": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/petrol-bombs-hurled-food-ministers-ancestral-home-manikganj-1639931"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
-    },
-    "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
-    }
-   },
-   {
-    "id": "2dccd5063491",
-    "headline": "Erdrutsch in Puno: Mindestens 23 Tote und mehrere Vermisste in Peru",
-    "teaser": "Nach einem Erdrutsch im peruanischen Departamento Puno werden laut einer Ereignisübersicht von Wikipedia mindestens 23 Menschen als tot gemeldet, mehrere gelten weiterhin als vermisst. Die Meldung stammt vom 22.12.2026.",
-    "paragraphs": [
-     "Fünf Tage vor diesem Unglück hatte nach denselben Angaben ein Schlammrutsch im Departamento Huancavelica mindestens 25 Menschen das Leben gekostet. Die Übersicht verweist auf Berichte der Medien BBC News und UPI, die Angaben zu den Opferzahlen stützen sich somit auf diese Quellen. Weitere Details zu Ursache oder Rettungsarbeiten lagen in der vorliegenden Quelle nicht vor."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-22T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.com/news/articles/c8755641ylxeo"
-     },
-     {
-      "name": "UPI",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/22/1341797967657/"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "5b5c524db9c9",
-    "headline": "Nigeria schließt Grenzübergänge nach Zustrom von Arabern aus Niger",
-    "teaser": "Nigeria hat nach Angaben der Behörden einige Grenzübergänge zu Niger geschlossen, nachdem fast 13.000 arabische Migranten ins Land gekommen sind. Laut Berichten laufen zudem Gespräche mit dem Tschad über eine mögliche Umsiedlung.",
-    "paragraphs": [
-     "Laut Wikipedia hatten die Mahamid-Nomaden im vergangenen Monat den Bundesstaat Yobe im Norden Nigerias erreicht, um religiösem Extremismus zu entkommen. Nach Angaben der Nachrichtenagentur AP, die dort zitiert wird, handelt es sich um knapp 13.000 Menschen."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T01:14:37.214Z",
-    "time": "2026-12-22T17:38:10.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/nigeria-niger-border-closure-nomads-sahel-security-ff8f023560b1520124050f85604036a1"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Yobe",
-     "url": "https://de.wikipedia.org/wiki/Yobe",
-     "text": "Yobe ist ein Bundesstaat des westafrikanischen Landes Nigeria mit der Hauptstadt Damaturu , die mit 255.913 Einwohnern (2005) auch die größte Stadt des Bundesstaates ist."
+     "title": "Europäische Kommission",
+     "url": "https://de.wikipedia.org/wiki/Europ%C3%A4ische_Kommission",
+     "text": "Die Europäische Kommission (abgekürzt EK , im offiziellen Schriftverkehr häufig KOM ), kurz EU-Kommission , ist ein supranationales Organ der Europäischen Union (EU). Im politischen System der EU nimmt sie vor allem Aufgaben der Exekutive wahr und entspricht damit der Regierung in staatlichen Systemen. Sie hat jedoch noch weitere Funktionen: So überwacht sie als „Hüterin der Verträge“ etwa die Einhaltung des Europarechts durch die EU-Mitgliedstaaten und kann gegebenenfalls Klage gegen einen EU-Staat beim Europäischen Gerichtshof erheben. Zudem hat sie, bis auf einige in den EU-Verträgen genannte Fälle, das alleinige Initiativrecht im EU-Gesetzgebungsverfahren ."
     }
    }
   ],
   "bgl": [
    {
     "id": "cdbfcc32f495",
-    "headline": "Wetterwarnungen für Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing",
-    "teaser": "Der Deutsche Wetterdienst hat für mehrere Orte im Berchtesgadener Land Warnungen vor Frost, Glätte und leichtem Schneefall herausgegeben.",
+    "headline": "DWD warnt vor Sturmböen, Dauerregen und Glätte im Berchtesgadener Land",
+    "teaser": "Der Deutsche Wetterdienst hat für Teile des Berchtesgadener Landes mehrere Wetterwarnungen für den 24. Dezember 2026 und die Tage danach herausgegeben. Betroffen sind unter anderem Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau.",
     "paragraphs": [
-     "Laut Deutschem Wetterdienst wird es in Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing bis Mittwochmorgen um 10 Uhr leicht frostig, mit Temperaturen bis minus 5 Grad. Mögliche Frostschäden sollen durch Schutzmaßnahmen vermieden werden. Zusätzlich besteht Glättegefahr, weshalb Autofahrer ihr Verhalten im Straßenverkehr anpassen sollten.",
-     "Für Mittwoch warnt der Wetterdienst zwischen 9 und 20 Uhr vor leichtem Schneefall oberhalb von 1000 Metern mit Mengen bis 5 Zentimetern, in Staulagen bis 10 Zentimetern. Laut Wetterdienst wird es dabei verbreitet glatt, und es besteht Rutschgefahr sowie mögliche Sichtbehinderung."
+     "Laut Deutschem Wetterdienst sind am 24. Dezember in der Zeit von 6 bis 18 Uhr Windböen aus westlicher Richtung zu erwarten, in exponierten Lagen auch stärkere Böen. Die Behörde weist auf umherfliegende leichte Gegenstände hin und empfiehlt, lose Sachen wie Zelte und Abdeckungen zu befestigen.",
+     "Eine weitere Warnung betrifft Lagen oberhalb von 1000 Metern, wo schwere Sturmböen erwartet werden, in exponierten Lagen sogar orkanartige Böen. Als Gefahren nennt der Wetterdienst umstürzende Bäume und herabfallende Gegenstände. Gerüste, Bühnen und Leinwände im Freien sollen gesichert oder rechtzeitig abgebaut werden.",
+     "Für ergiebigen Dauerregen mit 60 bis 90 Litern pro Quadratmeter, in Staulagen bis 140 Liter, gilt eine Unwetterwarnung bis zum 26. Dezember um 8 Uhr, mit Überflutungsgefahr und möglichen Erdrutschen. Zusätzlich warnt der Wetterdienst oberhalb von 800 Metern vor Glätte am 24. Dezember bis 6 Uhr."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-22T15:19:50.885Z",
-    "time": "2026-12-23T08:00:00.000Z",
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-24T05:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -984,7 +1004,7 @@
       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
     ],
-    "importance": 6,
+    "importance": 8,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
@@ -997,6 +1017,46 @@
      "title": "Berchtesgaden",
      "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
      "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+    }
+   },
+   {
+    "id": "23cf90cf716e",
+    "headline": "Wunschbaum-Aktion im Landratsamt Berchtesgadener Land erfüllt Pflegekindern Weihnachtswünsche",
+    "teaser": "Im Landratsamt des Berchtesgadener Landes hat der Pflegekinderdienst erneut einen Wunschbaum aufgestellt, an dem Pflegekinder und Kinder aus stationären Einrichtungen ihre Wünsche hinterlegen konnten. Laut Landratsamt sind alle Wünsche bereits von Paten übernommen worden.",
+    "paragraphs": [
+     "Nach Angaben des Landratsamts stand der Baum in diesem Jahr zum zweiten Mal im Eingangsbereich, und erstmals beteiligten sich auch Kinder und Jugendliche aus stationären Jugendhilfeeinrichtungen. Im Landkreis leben derzeit rund 65 Pflegekinder, die vorübergehend oder dauerhaft nicht bei ihren Eltern wohnen können. Die Kinder schrieben ihre Wünsche auf Sterne, die sie an den Baum hängten.",
+     "Schon in den ersten Tagen seit dem ersten Advent fand jeder Stern einen Paten. Inzwischen sind die Geschenke im Landratsamt eingegangen, und zu jedem Wunsch gibt es laut Landratsamt ein passendes Geschenk, das am Heiligen Abend übergeben werden soll. Landrat Michael Koller dankte allen Unterstützern für ihr Engagement und sprach von einem großen Zusammenhalt im Landkreis.",
+     "Der Pflegekinderdienst bedankte sich ebenfalls bei allen Beteiligten und betonte, dass die Arbeit von Pflegeeltern mehr Anerkennung verdient. Außerdem soll das Bewusstsein für Pflegefamilien in der Gesellschaft gestärkt werden. Interessierte können sich telefonisch oder per E-Mail an den Pflegekinderdienst wenden; weitere Informationen gibt es auf der Website des Landratsamts."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-23T15:05:39.121Z",
+    "time": "2026-12-23T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/zweite-wunschbaumaktion-fuer-pflegekinder/"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Günter Seggebäing, Coesfeld"
+    },
+    "background": {
+     "title": "Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
+     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
     }
    },
    {
@@ -1275,46 +1335,6 @@
      "url": "https://de.wikipedia.org/wiki/Nationalpark_Berchtesgaden",
      "text": "Der Nationalpark Berchtesgaden in den Gemeinden Ramsau bei Berchtesgaden , Schönau am Königssee und Berchtesgaden in den Berchtesgadener Alpen im bayerischen Landkreis Berchtesgadener Land ist der einzige deutsche Nationalpark in den Alpen ."
     }
-   },
-   {
-    "id": "7ba3d4e2546f",
-    "headline": "Lawinenlagebericht Bayern: Gefahrenstufen künftig nach Höhe und Exposition",
-    "teaser": "Der Lawinenwarndienst Bayern hat die Darstellung seines Lawinenlageberichts für den Bayerischen Alpenraum umgestellt. Die Gefahrenstufen werden seit diesem Winter zusätzlich nach Höhenlage und Himmelsrichtung ausgewiesen.",
-    "paragraphs": [
-     "Auf der Übersichtskarte erscheint jede Vorhersageregion nun in einer einzigen Farbe, die jeweils die höchste prognostizierte Gefahrenstufe zeigt. Die bisherige Trennung in Lagen oberhalb und unterhalb der Waldgrenze entfällt damit, wie der Lawinenwarndienst Bayern in einer Mitteilung vom 2. Dezember erläutert. Auf den ersten Blick wirke die Karte dadurch weniger detailliert, tatsächlich sei das Gegenteil der Fall.",
-     "Hinter einer Vorhersageregion verbirgt sich ein Bergsymbol mit einer groben Übersicht über die Abhängigkeit der Gefahrenstufen von der Höhe sowie über die vorherrschenden Lawinenprobleme. Über die Detailansicht gelangt man zu einem dreidimensionalen Berg, auf dem die Stufen sowohl nach Höhenlage als auch nach Exposition dargestellt sind. Laut Lawinenwarndienst ist dies möglich, weil inzwischen genügend Daten zum Schneedeckenaufbau und zum Lawinengeschehen in verschiedenen Höhen und Expositionen vorliegen.",
-     "Die Lawinenwarner müssen die Gefahrenstufe damit nicht mehr nur für eine ganze Höhenstufe festlegen, sondern zusätzlich für einzelne Himmelsrichtungen. Maßgeblich ist meist das ausgeprägteste Lawinenproblem samt dem Bereich, in dem es am stärksten auftritt. Wenn sich ein Problem je nach Höhe oder Ausrichtung unterschiedlich stark zeigt oder mehrere Probleme zusammenfallen, können die Grenzen zwischen den Stufen jedoch unscharf verlaufen."
-    ],
-    "category": "Natur",
-    "ai": true,
-    "aiAt": "2026-12-16T19:03:52.094Z",
-    "time": "2026-12-02T13:48:19.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Lawinenwarndienst Bayern",
-      "url": "https://lawinenwarndienst.bayern.de/neue-dimension-lawinenwarnung/"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Günter Seggebäing, Coesfeld"
-    },
-    "background": {
-     "title": "Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
-     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
-    }
    }
   ],
   "polizei": []
@@ -1376,8 +1396,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 35,
-   "ms": 91,
+   "count": 28,
+   "ms": 116,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1385,8 +1405,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 21,
-   "ms": 166,
+   "count": 22,
+   "ms": 103,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1395,7 +1415,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18488,
+   "ms": 18510,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1404,7 +1424,7 @@
    "tab": "welt",
    "ok": true,
    "count": 8,
-   "ms": 436,
+   "ms": 382,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1412,8 +1432,8 @@
    "name": "Bayerische Staatsregierung",
    "tab": "welt",
    "ok": true,
-   "count": 8,
-   "ms": 1681,
+   "count": 6,
+   "ms": 1465,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1422,7 +1442,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 29758,
+   "ms": 13806,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1431,7 +1451,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 8938,
+   "ms": 7092,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1439,8 +1459,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 3,
-   "ms": 1328,
+   "count": 5,
+   "ms": 1339,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1449,7 +1469,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 1582,
+   "ms": 1500,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1458,7 +1478,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1330,
+   "ms": 1110,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1466,8 +1486,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 37,
-   "ms": 477,
+   "count": 36,
+   "ms": 574,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1475,8 +1495,8 @@
    "name": "Deutsche Welle",
    "tab": "top",
    "ok": true,
-   "count": 18,
-   "ms": 687,
+   "count": 19,
+   "ms": 723,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1485,7 +1505,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 725,
+   "ms": 884,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1528,9 +1548,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 718,
-  "input": 1437098,
-  "output": 396324,
-  "usd": 0.342
+  "calls": 746,
+  "input": 1496719,
+  "output": 411942,
+  "usd": 0.356
  }
 }

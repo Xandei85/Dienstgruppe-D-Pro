@@ -1,110 +1,118 @@
 {
  "current": {
-  "key": "2026-12-24-morgen",
-  "slot": "morgen",
-  "label": "Morgen-Lagebericht",
-  "generated": "2026-12-24T07:12:54.536Z",
-  "from": "2026-12-23T19:12:54.536Z",
-  "to": "2026-12-24T07:12:54.536Z",
+  "key": "2026-12-24-abend",
+  "slot": "abend",
+  "label": "Abend-Lagebericht",
+  "generated": "2026-12-24T20:31:53.752Z",
+  "from": "2026-12-24T08:31:53.752Z",
+  "to": "2026-12-24T20:31:53.752Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Heiligabend Morgen",
-  "overall": "erhöht",
-  "intro": "Guten Morgen, willkommen zum Lagebericht für Donnerstag, den 24. Dezember, um 8:12 Uhr. Im Zeitraum der vergangenen zwölf Stunden standen Handel zwischen den USA und China, eine Waffenruhe in der Ukraine, ein Erdrutsch in Peru und ein Unwetter in den USA im Mittelpunkt.",
-  "outro": "Das war die Lage am Morgen. Wir melden uns wieder mit den nächsten Entwicklungen.",
+  "title": "Lage am Heiligabend: Unwetter, Anschläge, Krisen",
+  "overall": "angespannt",
+  "intro": "Guten Abend. Hier ist der Lagebericht für Donnerstag, den 24. Dezember, 21:31 Uhr, mit Blick auf die vergangenen zwölf Stunden. Im Mittelpunkt stehen Überschwemmungen in Kinshasa, ein Anschlag in Pakistan, ein Erdrutsch in Peru, Kämpfe im Jemen, die Weihnachtswaffenruhe zwischen Russland und der Ukraine sowie eine Unwetterwarnung für das Berchtesgadener Land.",
+  "outro": "Das war die Lage am Abend des 24. Dezember. Wir wünschen Ihnen eine ruhige Nacht und frohe Weihnachten.",
   "segments": [
    {
-    "region": "Ostasien",
-    "place": "Peking",
-    "lat": 39.9,
-    "lon": 116.4,
-    "zoom": 2,
-    "headline": "USA und China verlängern Handelswaffenruhe",
+    "region": "Afrika",
+    "place": "Kinshasa, Demokratische Republik Kongo",
+    "lat": -4.44,
+    "lon": 15.27,
+    "zoom": 4,
+    "headline": "Überschwemmungen in Kinshasa: 115 Tote",
     "facts": [
-     "Verlängerung um sechs Monate",
-     "Zollsätze bleiben bis 10. Juli 2027",
-     "Erleichterung bei seltenen Erden"
+     "115 Todesopfer nach Überschwemmungen",
+     "Zwölf Menschen gelten als vermisst",
+     "Überschwemmungen im gesamten Stadtgebiet"
     ],
-    "narration": "Wir beginnen mit dem Handel zwischen den beiden größten Volkswirtschaften der Welt. Die USA und China haben ihre Handelswaffenruhe nach Angaben von Präsident Trump um sechs Monate verlängert. Die bestehenden Zollsätze bleiben demnach bis zum 10. Juli 2027 unverändert. Laut BBC fällt die Einigung in eine Zeit, in der Washington strengere Chip-Exportbeschränkungen erwägt, die Peking kritisiert.",
+    "narration": "Wir beginnen in Afrika. In Kinshasa, der Hauptstadt der Demokratischen Republik Kongo, steigt nach heftigen Überschwemmungen der vergangenen Tage die Zahl der Todesopfer laut einer Übersicht von Wikipedia auf 115. Zwölf weitere Menschen gelten als vermisst. Die Angaben stammen aus einer Meldung der Nachrichtenagentur Xinhua.",
     "level": "hoch",
-    "time": "2026-12-24T04:50:47.000Z",
-    "tab": "welt",
-    "storyId": "1886a8a11a1d",
+    "time": "2026-12-24T12:00:00.000Z",
+    "tab": "top",
+    "storyId": "6de7ab62504a",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Handelskrieg.jpg/500px-Handelskrieg.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Handelskrieg.jpg",
-     "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-     }
-    ]
-   },
-   {
-    "region": "Europa",
-    "place": "Ukraine und Russland",
-    "lat": 49,
-    "lon": 31,
-    "zoom": 2,
-    "headline": "Zweitägige Weihnachtswaffenruhe in Kraft",
-    "facts": [
-     "Landesweite Waffenruhe für zwei Tage",
-     "Zuvor heftiger Beschuss gemeldet",
-     "Hoffnung auf Entlastung"
-    ],
-    "narration": "Weiter nach Europa. Zwischen der Ukraine und Russland ist zu Weihnachten eine zweitägige landesweite Waffenruhe in Kraft getreten. Sie folgt auf heftige Bombardements. Laut BBC News erhoffen sich die Menschen in der Ukraine etwas Entlastung am Ende eines weiteren Kriegsjahres.",
-    "level": "hoch",
-    "time": "2026-12-24T07:09:37.000Z",
-    "tab": "welt",
-    "storyId": "3f9e8a5ad24a",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:La_Gombe%2C_Kinshasa%2C_RDC_(cropped).jpg",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
+     "author": "Francis Shok Mweze"
     },
     "sourceCount": 1,
     "sources": [
      {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     {
+      "name": "Xinhua",
+      "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
+     }
+    ]
+   },
+   {
+    "region": "Naher Osten und Südasien",
+    "place": "Qambar Khel, Khyber Pakhtunkhwa, …",
+    "lat": 34.2,
+    "lon": 71.5,
+    "zoom": 4,
+    "headline": "Selbstmordanschlag auf Beerdigung in Pakistan",
+    "facts": [
+     "Mindestens 27 Tote nach Anschlag",
+     "Attentäter sprengte sich unter Trauergästen in die Luft",
+     "Opferzahlen weichen zwischen Quellen ab"
+    ],
+    "narration": "Weiter nach Pakistan. Im Nordwesten des Landes hat sich ein Selbstmordattentäter bei einer Beerdigung in Qambar Khel in die Luft gesprengt. Mehrere Quellen melden 27 Tote, die Angaben zu den Verletzten schwanken. Nach Angaben von NPR gehört der Anschlag zu den tödlichsten im Land seit einigen Jahren.",
+    "level": "hoch",
+    "time": "2026-12-24T16:45:00.000Z",
+    "tab": "welt",
+    "storyId": "3f84d558fa90",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lake_Swatvalley_x100.JPG/500px-Lake_Swatvalley_x100.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Lake_Swatvalley_x100.JPG",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Isruma"
+    },
+    "sourceCount": 6,
+    "sources": [
+     {
+      "name": "thedailystar.net",
+      "url": "https://www.thedailystar.net/news/world/asia/news/suicide-bomber-kills-least-27-northwest-pakistan-4368791"
+     },
+     {
+      "name": "wdsu.com",
+      "url": "https://www.wdsu.com/article/suicide-bomber-kills-injures-dozens-funeral-northwestern-pakistan/74788860"
+     },
+     {
+      "name": "wsbt.com",
+      "url": "https://wsbt.com/news/nation-world/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan"
+     },
+     {
+      "name": "illawarramercury.com.au",
+      "url": "https://www.illawarramercury.com.au/story/9414027/death-toll-climbs-as-suicide-bomber-targets-funeral/"
+     },
+     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "region": "Südamerika",
     "place": "Peru",
-    "lat": -12,
-    "lon": -77,
+    "lat": -9.19,
+    "lon": -75.02,
     "zoom": 2,
-    "headline": "Erdrutsch in Peru: Zahl der Toten steigt",
+    "headline": "Erdrutsch in Peru: Dutzende Tote",
     "facts": [
-     "Zahl der Todesopfer gestiegen",
-     "Häuser zerstört, Straße verschüttet",
-     "Starke Regenfälle als Ursache"
+     "Mehrere Fahrzeuge verschüttet",
+     "Dutzende Menschen sollen gestorben sein",
+     "Angaben nach ersten Berichten"
     ],
-    "narration": "Nach Südamerika. In Peru ist die Zahl der Todesopfer nach einem Erdrutsch weiter gestiegen, die Rettungsarbeiten dauern an. Laut BBC wurden starke Regenfälle, die mit El Niño in Verbindung gebracht werden, als Auslöser genannt. Häuser wurden zerstört, mehrere Kilometer einer Straße und Fahrzeuge wurden unter Schlamm und Gestein begraben.",
+    "narration": "Nach Südamerika. In Peru sind nach übereinstimmenden Überschriften mehrere Fahrzeuge von einem Erdrutsch verschüttet worden. Nach ersten Angaben sollen dabei Dutzende Menschen ums Leben gekommen sein. Weitere Einzelheiten liegen bislang nicht vor.",
     "level": "hoch",
-    "time": "2026-12-24T03:38:18.000Z",
+    "time": "2026-12-24T16:45:00.000Z",
     "tab": "welt",
     "storyId": "d23747973ff7",
     "image": {
@@ -114,75 +122,140 @@
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
      "author": "Hph at German Wikipedia"
     },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
+    "sourceCount": 11,
+    "sources": []
    },
    {
-    "region": "Nordamerika",
-    "place": "Zentrum der USA",
-    "lat": 39,
-    "lon": -98,
-    "zoom": 2,
-    "headline": "Unwetter in den USA trifft Reisewelle",
-    "facts": [
-     "Blizzard-Warnungen im Zentrum",
-     "Sturzflut und Tornados im Süden",
-     "Heiligabend-Reisewelle betroffen"
-    ],
-    "narration": "Auch in den Vereinigten Staaten sorgt Wetter für Probleme. Laut BBC News gelten im Zentrum des Landes Blizzard-Warnungen. Im Süden droht Sturzflut und Tornados, betroffen ist die Heiligabend-Reisewelle.",
-    "level": "mittel",
-    "time": "2026-12-24T01:46:12.000Z",
-    "tab": "top",
-    "storyId": "d814e0abc5dc",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "original image by NASA; crop by Ryan Kaldari"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Asien",
-    "place": "Singapur",
-    "lat": 1.35,
-    "lon": 103.82,
+    "region": "Naher Osten",
+    "place": "Taiz, Jemen",
+    "lat": 13.58,
+    "lon": 44.02,
     "zoom": 4,
-    "headline": "Busfahrer nach Verfolgungsjagd erschossen",
+    "headline": "Huthi erobern Anhöhe über Taiz im Jemen",
     "facts": [
-     "Polizei erschießt Busfahrer",
-     "45 Fahrzeuge beschädigt",
-     "21 Menschen leicht verletzt"
+     "Mindestens 25 Soldaten getötet",
+     "Huthi nahmen Anhöhe über der Stadt ein",
+     "Angaben zu 92 getöteten Kämpfern"
     ],
-    "narration": "Aus Singapur wird ein dramatischer Vorfall gemeldet. Nach Angaben der Polizei wurde ein Busfahrer nach einer Verfolgungsjagd auf einer Schnellstraße erschossen. Dabei wurden 45 Fahrzeuge beschädigt, 21 Menschen wurden mit nicht lebensbedrohlichen Verletzungen behandelt.",
+    "narration": "Im Jemen haben die Huthi nach Medienberichten den höchsten Punkt nahe der belagerten Stadt Taiz eingenommen. Dabei sollen mindestens 25 Soldaten der Regierung getötet worden sein. Die Zahlen der Kämpfer weichen zwischen den Quellen deutlich voneinander ab und lassen sich nicht ohne Weiteres abgleichen.",
+    "level": "hoch",
+    "time": "2026-12-24T16:00:00.000Z",
+    "tab": "welt",
+    "storyId": "da823c1ce955",
+    "image": null,
+    "sourceCount": 5,
+    "sources": [
+     {
+      "name": "naharnet.com",
+      "url": "https://www.naharnet.com:443/stories/en/324653-yemen-s-houthis-seize-key-peak-overlooking-besieged-city"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     {
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
+     },
+     {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569"
+     },
+     {
+      "name": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "Ukraine und Russland",
+    "lat": 49,
+    "lon": 32,
+    "zoom": 2,
+    "headline": "Weihnachtswaffenruhe zwischen Ukraine und Russland",
+    "facts": [
+     "Zweitägige Feuerpause unter Vermittlung der USA",
+     "Beide Seiten werfen sich Verstöße vor",
+     "Ukraine und Verbündete fordern Verlängerung"
+    ],
+    "narration": "Auch in Europa steht die Weihnachtswaffenruhe zwischen der Ukraine und Russland im Fokus. Nach Angaben beider Seiten hält die Feuerpause weitgehend, doch beide werfen sich gegenseitig Verstöße vor. Selenskyj beschreibt die Lage als weitgehend ruhig, Putin spricht von kleineren Verstößen ohne größere Folgen.",
     "level": "mittel",
-    "time": "2026-12-24T04:06:39.000Z",
-    "tab": "top",
-    "storyId": "3a703477c4fd",
+    "time": "2026-12-24T17:14:35.000Z",
+    "tab": "welt",
+    "storyId": "c046f1d92064",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2005_Singapore_%2830849229036%29.jpg/500px-2005_Singapore_%2830849229036%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2005_Singapore_(30849229036).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
      "license": "Public domain",
      "licenseUrl": "",
-     "author": "Central Intelligence Agency from Washington, D.C."
+     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
     },
-    "sourceCount": 1,
+    "sourceCount": 10,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "kcci.com",
+      "url": "https://www.kcci.com/article/us-brokered-christmas-truce-begins-between-russia-ukraine/74789044"
+     },
+     {
+      "name": "vol.at",
+      "url": "https://www.vol.at/weihnachtswaffenruhe-in-der-ukraine-haelt-weitgehend/11699030"
+     },
+     {
+      "name": "sn.at",
+      "url": "https://www.sn.at/politik/weltpolitik/weihnachtswaffenruhe-in-der-ukraine-haelt-weitgehend-art-691027"
+     },
+     {
+      "name": "asiaone.com",
+      "url": "https://www.asiaone.com/world/us-brokered-christmas-truce-begins-between-russia-and-ukraine"
+     }
+    ]
+   },
+   {
+    "region": "Naher Osten",
+    "place": "Straße von Hormus",
+    "lat": 26.57,
+    "lon": 56.25,
+    "zoom": 3,
+    "headline": "Iran meldet Zerstörung in der Straße von Hormus",
+    "facts": [
+     "Revolutionsgarden melden Zerstörung eines US-Schiffs",
+     "Ein Tanker soll während der Durchfahrt angegriffen worden …",
+     "Unabhängige Bestätigung liegt nicht vor"
+    ],
+    "narration": "Zurück in den Nahen Osten, in die Straße von Hormus. Die iranische Revolutionsgarden-Marine teilt mit, ein unbemanntes Schiff der US-Marine zerstört zu haben. Zeitgleich soll ein Tanker auf der Durchfahrt angegriffen worden sein. Eine unabhängige Bestätigung liegt laut den vorliegenden Quellen nicht vor.",
+    "level": "mittel",
+    "time": "2026-12-24T12:00:00.000Z",
+    "tab": "welt",
+    "storyId": "0f090459b9a0",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+    },
+    "sourceCount": 3,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     {
+      "name": "Asharq al-Awsat",
+      "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
+     },
+     {
+      "name": "Iran International",
+      "url": "https://www.iranintl.com/en/202612241188"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/uocksi?update=5271828"
      }
     ]
    },
@@ -192,15 +265,15 @@
     "lat": 47.63,
     "lon": 13,
     "zoom": 3,
-    "headline": "Sturmböen und Dauerregen im Berchtesgadener Land",
+    "headline": "Schnee, Sturm und Dauerregen erwartet",
     "facts": [
-     "Windböen bis 65 km/h, Sturmböen oben",
-     "Dauerregen bis 140 Liter pro Quadratmeter",
-     "Gefahr von Überflutung und Erdrutsch"
+     "Warnung bis 26.12.2026, 08:00 Uhr",
+     "Schnee über 1000 Metern, Sturmböen bis 90",
+     "Gefahr durch umstürzende Bäume"
     ],
-    "narration": "Zum Schluss nach Hause. Der Deutsche Wetterdienst warnt für Heiligabend im Berchtesgadener Land vor Windböen und Dauerregen. Betroffen sind unter anderem Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau. Die Warnung gilt bis zum 26. Dezember um 8:00 Uhr, oberhalb von 1000 Metern ist außerdem mit Schnee und Glätte zu rechnen.",
+    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing vor Schneefall, Sturmböen und ergiebigem Dauerregen. Oberhalb von 1000 Metern werden 10 bis 20 Zentimeter Neuschnee erwartet, und es droht Glätte. Die Behörden empfehlen angepasste Fahrweise und den Verzicht auf unnötige Fahrten.",
     "level": "mittel",
-    "time": "2026-12-24T05:00:00.000Z",
+    "time": "2026-12-24T23:00:00.000Z",
     "tab": "bgl",
     "storyId": "cdbfcc32f495",
     "image": {
@@ -220,51 +293,320 @@
    }
   ],
   "next": {
-   "label": "Abend-Lagebericht",
-   "at": "2026-12-24T20:00:00.000Z"
+   "label": "Morgen-Lagebericht",
+   "at": "2026-12-25T04:30:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-24-morgen-my185m2w.mp3",
-   "duration": 122.846,
+   "src": "data/audio/2026-12-24-abend-my20p47s.mp3",
+   "duration": 141.876,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 15.27
+     "end": 20.16
     },
     {
-     "start": 15.97,
-     "end": 37.6
+     "start": 20.86,
+     "end": 37.77
     },
     {
-     "start": 38.3,
-     "end": 52.79
+     "start": 38.47,
+     "end": 54.7
     },
     {
-     "start": 53.49,
-     "end": 71.24
+     "start": 55.4,
+     "end": 67.88
     },
     {
-     "start": 71.94,
-     "end": 82.72
+     "start": 68.58,
+     "end": 82.94
     },
     {
-     "start": 83.42,
-     "end": 97.76
+     "start": 83.64,
+     "end": 99.28
     },
     {
-     "start": 98.46,
-     "end": 117.96
+     "start": 99.98,
+     "end": 115.12
     },
     {
-     "start": 118.66,
-     "end": 122.15
+     "start": 115.82,
+     "end": 134.24
+    },
+    {
+     "start": 134.94,
+     "end": 141.18
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-24-morgen",
+   "slot": "morgen",
+   "label": "Morgen-Lagebericht",
+   "generated": "2026-12-24T07:12:54.536Z",
+   "from": "2026-12-23T19:12:54.536Z",
+   "to": "2026-12-24T07:12:54.536Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Heiligabend Morgen",
+   "overall": "erhöht",
+   "intro": "Guten Morgen, willkommen zum Lagebericht für Donnerstag, den 24. Dezember, um 8:12 Uhr. Im Zeitraum der vergangenen zwölf Stunden standen Handel zwischen den USA und China, eine Waffenruhe in der Ukraine, ein Erdrutsch in Peru und ein Unwetter in den USA im Mittelpunkt.",
+   "outro": "Das war die Lage am Morgen. Wir melden uns wieder mit den nächsten Entwicklungen.",
+   "segments": [
+    {
+     "region": "Ostasien",
+     "place": "Peking",
+     "lat": 39.9,
+     "lon": 116.4,
+     "zoom": 2,
+     "headline": "USA und China verlängern Handelswaffenruhe",
+     "facts": [
+      "Verlängerung um sechs Monate",
+      "Zollsätze bleiben bis 10. Juli 2027",
+      "Erleichterung bei seltenen Erden"
+     ],
+     "narration": "Wir beginnen mit dem Handel zwischen den beiden größten Volkswirtschaften der Welt. Die USA und China haben ihre Handelswaffenruhe nach Angaben von Präsident Trump um sechs Monate verlängert. Die bestehenden Zollsätze bleiben demnach bis zum 10. Juli 2027 unverändert. Laut BBC fällt die Einigung in eine Zeit, in der Washington strengere Chip-Exportbeschränkungen erwägt, die Peking kritisiert.",
+     "level": "hoch",
+     "time": "2026-12-24T04:50:47.000Z",
+     "tab": "welt",
+     "storyId": "1886a8a11a1d",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Handelskrieg.jpg/500px-Handelskrieg.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Handelskrieg.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+      },
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Ukraine und Russland",
+     "lat": 49,
+     "lon": 31,
+     "zoom": 2,
+     "headline": "Zweitägige Weihnachtswaffenruhe in Kraft",
+     "facts": [
+      "Landesweite Waffenruhe für zwei Tage",
+      "Zuvor heftiger Beschuss gemeldet",
+      "Hoffnung auf Entlastung"
+     ],
+     "narration": "Weiter nach Europa. Zwischen der Ukraine und Russland ist zu Weihnachten eine zweitägige landesweite Waffenruhe in Kraft getreten. Sie folgt auf heftige Bombardements. Laut BBC News erhoffen sich die Menschen in der Ukraine etwas Entlastung am Ende eines weiteren Kriegsjahres.",
+     "level": "hoch",
+     "time": "2026-12-24T07:09:37.000Z",
+     "tab": "welt",
+     "storyId": "3f9e8a5ad24a",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Roman Naumov"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Südamerika",
+     "place": "Peru",
+     "lat": -12,
+     "lon": -77,
+     "zoom": 2,
+     "headline": "Erdrutsch in Peru: Zahl der Toten steigt",
+     "facts": [
+      "Zahl der Todesopfer gestiegen",
+      "Häuser zerstört, Straße verschüttet",
+      "Starke Regenfälle als Ursache"
+     ],
+     "narration": "Nach Südamerika. In Peru ist die Zahl der Todesopfer nach einem Erdrutsch weiter gestiegen, die Rettungsarbeiten dauern an. Laut BBC wurden starke Regenfälle, die mit El Niño in Verbindung gebracht werden, als Auslöser genannt. Häuser wurden zerstört, mehrere Kilometer einer Straße und Fahrzeuge wurden unter Schlamm und Gestein begraben.",
+     "level": "hoch",
+     "time": "2026-12-24T03:38:18.000Z",
+     "tab": "welt",
+     "storyId": "d23747973ff7",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ica_dunes.JPG/500px-Ica_dunes.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Ica_dunes.JPG",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "author": "Hph at German Wikipedia"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Nordamerika",
+     "place": "Zentrum der USA",
+     "lat": 39,
+     "lon": -98,
+     "zoom": 2,
+     "headline": "Unwetter in den USA trifft Reisewelle",
+     "facts": [
+      "Blizzard-Warnungen im Zentrum",
+      "Sturzflut und Tornados im Süden",
+      "Heiligabend-Reisewelle betroffen"
+     ],
+     "narration": "Auch in den Vereinigten Staaten sorgt Wetter für Probleme. Laut BBC News gelten im Zentrum des Landes Blizzard-Warnungen. Im Süden droht Sturzflut und Tornados, betroffen ist die Heiligabend-Reisewelle.",
+     "level": "mittel",
+     "time": "2026-12-24T01:46:12.000Z",
+     "tab": "top",
+     "storyId": "d814e0abc5dc",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "original image by NASA; crop by Ryan Kaldari"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Asien",
+     "place": "Singapur",
+     "lat": 1.35,
+     "lon": 103.82,
+     "zoom": 4,
+     "headline": "Busfahrer nach Verfolgungsjagd erschossen",
+     "facts": [
+      "Polizei erschießt Busfahrer",
+      "45 Fahrzeuge beschädigt",
+      "21 Menschen leicht verletzt"
+     ],
+     "narration": "Aus Singapur wird ein dramatischer Vorfall gemeldet. Nach Angaben der Polizei wurde ein Busfahrer nach einer Verfolgungsjagd auf einer Schnellstraße erschossen. Dabei wurden 45 Fahrzeuge beschädigt, 21 Menschen wurden mit nicht lebensbedrohlichen Verletzungen behandelt.",
+     "level": "mittel",
+     "time": "2026-12-24T04:06:39.000Z",
+     "tab": "top",
+     "storyId": "3a703477c4fd",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2005_Singapore_%2830849229036%29.jpg/500px-2005_Singapore_%2830849229036%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2005_Singapore_(30849229036).jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "Central Intelligence Agency from Washington, D.C."
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgadener Land",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 3,
+     "headline": "Sturmböen und Dauerregen im Berchtesgadener Land",
+     "facts": [
+      "Windböen bis 65 km/h, Sturmböen oben",
+      "Dauerregen bis 140 Liter pro Quadratmeter",
+      "Gefahr von Überflutung und Erdrutsch"
+     ],
+     "narration": "Zum Schluss nach Hause. Der Deutsche Wetterdienst warnt für Heiligabend im Berchtesgadener Land vor Windböen und Dauerregen. Betroffen sind unter anderem Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau. Die Warnung gilt bis zum 26. Dezember um 8:00 Uhr, oberhalb von 1000 Metern ist außerdem mit Schnee und Glätte zu rechnen.",
+     "level": "mittel",
+     "time": "2026-12-24T05:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "cdbfcc32f495",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Abend-Lagebericht",
+    "at": "2026-12-24T20:00:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-24-morgen-my185m2w.mp3",
+    "duration": 122.846,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 15.27
+     },
+     {
+      "start": 15.97,
+      "end": 37.6
+     },
+     {
+      "start": 38.3,
+      "end": 52.79
+     },
+     {
+      "start": 53.49,
+      "end": 71.24
+     },
+     {
+      "start": 71.94,
+      "end": 82.72
+     },
+     {
+      "start": 83.42,
+      "end": 97.76
+     },
+     {
+      "start": 98.46,
+      "end": 117.96
+     },
+     {
+      "start": 118.66,
+      "end": 122.15
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-23-abend",
    "slot": "abend",
@@ -805,50 +1147,6 @@
    "next": {
     "label": "Abend-Lagebericht",
     "at": "2026-12-23T20:00:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-23-morgen-mxzt5sim.mp3",
-    "duration": 116.841,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 15.58
-     },
-     {
-      "start": 16.28,
-      "end": 31.32
-     },
-     {
-      "start": 32.02,
-      "end": 47.25
-     },
-     {
-      "start": 47.95,
-      "end": 57.89
-     },
-     {
-      "start": 58.59,
-      "end": 68.32
-     },
-     {
-      "start": 69.02,
-      "end": 80.4
-     },
-     {
-      "start": 81.1,
-      "end": 89.97
-     },
-     {
-      "start": 90.67,
-      "end": 110
-     },
-     {
-      "start": 110.7,
-      "end": 116.14
-     }
-    ]
    }
   },
   {
@@ -1551,287 +1849,20 @@
     "label": "Morgen-Lagebericht",
     "at": "2026-12-22T04:30:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-21-morgen",
-   "slot": "morgen",
-   "label": "Morgen-Lagebericht",
-   "generated": "2026-12-21T08:58:41.165Z",
-   "from": "2026-12-20T20:58:41.165Z",
-   "to": "2026-12-21T08:58:41.165Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Montagmorgen: Krisen und Konflikte",
-   "overall": "angespannt",
-   "intro": "Guten Morgen, willkommen zum Lagebericht am Montag, 21. Dezember, 9 Uhr 58. Wir blicken auf die vergangenen zwölf Stunden, mit Protesten im Libanon, einem Machtwechsel auf den Philippinen und neuen Angriffen auf die Krim-Brücke.",
-   "outro": "Das war die Lage am Montagmorgen. Wir melden uns mit neuen Informationen zurück.",
-   "segments": [
-    {
-     "region": "Naher Osten",
-     "place": "Beirut, Libanon",
-     "lat": 33.89,
-     "lon": 35.5,
-     "zoom": 4,
-     "headline": "Großdemonstration der Hisbollah in Beirut",
-     "facts": [
-      "Schwerste Auseinandersetzung mit dem Staat seit fast zwei …",
-      "Laut AFP mehr als 150.000 Teilnehmer",
-      "Eine Person erschossen, 23 verletzt"
-     ],
-     "narration": "Wir beginnen im Libanon. In Beirut haben Anhänger der Hisbollah gegen die Regierung demonstriert, und laut BBC News ist es die schwerste Auseinandersetzung mit dem Staat seit fast zwei Jahrzehnten. Die Kundgebung richtete sich gegen Pläne zur Entwaffnung der Hisbollah. Nach Angaben der Nachrichtenagentur AFP nahmen mehr als 150.000 Menschen teil, diese Zahl stammt von einem nicht namentlich genannten Sicherheitsvertreter. Kurz nach dem Protest wurde im Stadtzentrum nach ersten Angaben eine Person erschossen, 23 weitere wurden verletzt, und laut Wikipedia nahm die Armee einen Tatverdächtigen fest.",
-     "level": "hoch",
-     "time": "2026-12-21T03:20:39.000Z",
-     "tab": "welt",
-     "storyId": "241849cc3891",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "author": "Yoniw"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_20"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
-      },
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/news-kompakt-papst-hofft-auf-längeren-frieden-in-der-ukraine/a-80268795?maca=de-rss-de-top-1016-xml-mrss"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Krim-Brücke",
-     "lat": 45.3,
-     "lon": 36.5,
-     "zoom": 3,
-     "headline": "Neue Angriffe auf Krim-Brücke, Bahnverkehr gestoppt",
-     "facts": [
-      "Ukraine meldet erneute Angriffe",
-      "Bahnverkehr über die Brücke eingestellt"
-     ],
-     "narration": "Weiter nach Europa. Auf der Krim-Brücke sind nach Angaben der Ukraine erneut Angriffe erfolgt. Der Bahnverkehr über die Brücke wurde daraufhin eingestellt. Weitere Angaben liegen derzeit nicht vor.",
-     "level": "hoch",
-     "time": "2026-12-21T06:32:34.000Z",
-     "tab": "welt",
-     "storyId": "8d52ee00dc44",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg/1280px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_21_%D0%B4%D0%B5%D0%BA%D0%B0%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0.jpg",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "author": "Росавтодор"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Ostasien",
-     "place": "Manila, Philippinen",
-     "lat": 14.6,
-     "lon": 120.98,
-     "zoom": 4,
-     "headline": "Marcos schlägt Tito Sotto als Vizepräsidenten vor",
-     "facts": [
-      "Nachfolger für Sara Duterte",
-      "Duterte nach Amtsenthebungsverfahren abgesetzt",
-      "Sotto ist Senatspräsident pro tempore"
-     ],
-     "narration": "Auf den Philippinen hat Präsident Bongbong Marcos den Senatspräsidenten Tito Sotto als neuen Vizepräsidenten vorgeschlagen. Er soll Sara Duterte im Amt nachfolgen. Duterte war zuvor nach einem Amtsenthebungsverfahren abgesetzt worden. Sotto ist derzeit Senatspräsident pro tempore.",
-     "level": "mittel",
-     "time": "2026-12-21T08:56:20.962Z",
-     "tab": "welt",
-     "storyId": "48db84eaaf9d",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Carport"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_21"
-      },
-      {
-       "name": "Rappler",
-       "url": "https://www.rappler.com/philippines/marcos-picks-vicente-tito-sotto-vice-president/"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/philippines-marcos-nominates-vicente-sotto-vice-president-2026-12-21/"
-      }
-     ]
-    },
-    {
-     "region": "Ostasien",
-     "place": "Harbin, China",
-     "lat": 45.8,
-     "lon": 126.53,
-     "zoom": 4,
-     "headline": "60 Festnahmen nach Skandal um kranke Schweine",
-     "facts": [
-      "60 Menschen festgenommen",
-      "Kranke Schweine an Schlachthöfe verkauft",
-      "Aufdeckung durch lokale Zeitung"
-     ],
-     "narration": "Aus China wird der Festnahme von 60 Menschen berichtet. Sie stehen im Zusammenhang mit einem Skandal um kranke Schweine, die in Harbin günstig an Schlachthöfe verkauft worden sein sollen. Nach Angaben der BBC hatte eine lokale Zeitung den Fall aufgedeckt.",
-     "level": "mittel",
-     "time": "2026-12-21T05:06:46.000Z",
-     "tab": "top",
-     "storyId": "9aba33a9e220",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Harbin_NASA.jpg/500px-Harbin_NASA.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Harbin_NASA.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "unbekannt"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Südasien",
-     "place": "Punjab, Indien",
-     "lat": 31.15,
-     "lon": 75.34,
-     "zoom": 3,
-     "headline": "Drogendrohnen aus Pakistan belasten Familien",
-     "facts": [
-      "Junge Menschen sterben an Überdosen",
-      "Heroin per Drohne über die Grenze"
-     ],
-     "narration": "Im indischen Punjab sterben laut BBC junge Menschen an Drogenüberdosen. Nach Angaben des Senders bringen Drohnen Heroin über die Grenze aus Pakistan. Familien berichten, sie verlieren ihre Kinder durch Überdosierungen.",
-     "level": "mittel",
-     "time": "2026-12-21T06:24:40.000Z",
-     "tab": "welt",
-     "storyId": "3ae07c365304",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Amritsar_Street_Scene.JPG/500px-Amritsar_Street_Scene.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Amritsar_Street_Scene.JPG",
-      "license": "GFDL",
-      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-      "author": "Julian Nyča"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Serbien",
-     "lat": 44.02,
-     "lon": 21.01,
-     "zoom": 2,
-     "headline": "Eurojust hilft bei Ermittlungen zu tödlicher Explosion",
-     "facts": [
-      "Eurojust-Team unterstützt serbische Staatsanwälte",
-      "Vergleich mit möglichen Sabotageakten",
-      "Weitere Details nicht genannt"
-     ],
-     "narration": "Auch in Europa, in Serbien, unterstützt ein Team der EU-Justizbehörde Eurojust die Staatsanwälte bei der Klärung einer tödlichen Explosion. Laut BBC News sollen mutmaßliche Sabotageakte mit Drohnenangriffen aus anderen Teilen Europas verglichen werden. Weitere Angaben zu Ort und Opfern liegen nicht vor.",
-     "level": "mittel",
-     "time": "2026-12-21T05:14:59.000Z",
-     "tab": "welt",
-     "storyId": "148c952f0bf5",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "NASA"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgadener Land",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 3,
-     "headline": "Glättewarnung und Lawinensperrung am Jenner",
-     "facts": [
-      "Glätte bis 10 Uhr in Berchtesgaden und Umgebung",
-      "Hohlweg am Jenner bis auf Weiteres gesperrt",
-      "Lawinengefahr laut Landratsamt"
-     ],
-     "narration": "Zum Schluss ins Berchtesgadener Land. Der Deutsche Wetterdienst warnt vor Glätte in Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau bis 10 Uhr. Außerdem hat die Gemeinde Schönau am Königssee den Hohlweg am Jenner wegen akuter Lawinengefahr bis auf Weiteres gesperrt. Passanten sollen den Bereich großräumig umgehen.",
-     "level": "mittel",
-     "time": "2026-12-20T23:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "896e559f5468",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      },
-      {
-       "name": "Landratsamt Berchtesgadener Land",
-       "url": "https://www.lra-bgl.de/aktuelles1/details/news/hohlweg-am-jenner-wegen-akuter-lawinengefahr-gesperrt/"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Abend-Lagebericht",
-    "at": "2026-12-21T20:00:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 17,
-   "input": 137063,
-   "output": 59710
+   "calls": 18,
+   "input": 147695,
+   "output": 63965
   }
  },
- "generated": "2026-12-24T07:12:54.536Z",
+ "generated": "2026-12-24T20:31:53.752Z",
  "costThisMonth": {
-  "calls": 17,
-  "input": 137063,
-  "output": 59710,
-  "usd": 0.044
+  "calls": 18,
+  "input": 147695,
+  "output": 63965,
+  "usd": 0.047
  }
 }

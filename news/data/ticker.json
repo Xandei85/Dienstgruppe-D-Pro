@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T00:55:56.630Z",
+ "generated": "2026-12-24T07:10:44.411Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,73 +8,35 @@
  "tabs": {
   "top": [
    {
-    "id": "318afa03d0a9",
-    "headline": "Weihnachts-Waffenruhe startet – Angriffe bis zuletzt",
-    "teaser": "Zwischen Russland und der Ukraine beginnt eine Waffenruhe über Weihnachten. Kurz vor deren Start gab es jedoch heftige Angriffe mit Toten.",
+    "id": "12ec89399a97",
+    "headline": "USA und China verlängern Handelsfrieden um sechs Monate",
+    "teaser": "Die USA und China haben ihren Handelswaffenstillstand um sechs Monate bis Juli verlängert. Beide Seiten wollen die Zölle niedrig halten und Exportbeschränkungen lockern.",
     "paragraphs": [
-     "Laut BBC News beginnt eine zweitägige Feuerpause zwischen der Ukraine und Russland, die erste landesweite seit dem Frühjahr. Die Menschen in der Ukraine erhoffen sich davon etwas Entlastung nach einem weiteren Kriegsjahr. Die Deutsche Welle meldet dagegen, dass über Weihnachten und den Jahreswechsel insgesamt drei Feuerpausen vereinbart wurden, die Quellen widersprechen sich hier also.",
-     "Kurz vor Beginn der Waffenruhe sollen russische Angriffe nach Angaben der BBC mindestens 14 Menschen getötet haben, darunter eine Mutter mit ihren zwei Töchtern in Saporischschja. In Kiew beschädigte ein Raketenangriff laut BBC Wohnhäuser und einen benachbarten Kindergarten. Ein anhaltender Angriff auf die Hauptstadt kappte zudem den Strom für Tausende Menschen."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T23:27:13.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 8,
-    "breaking": true,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
-    },
-    "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
-    }
-   },
-   {
-    "id": "b20aa7bf0eef",
-    "headline": "USA und China verlängern Handelswaffenstillstand",
-    "teaser": "Die USA und China verlängern ihre Handelswaffenruhe um sechs Monate, wie die BBC berichtet. Die Meldung erschien am 24.12.2026 um 01:39 Uhr.",
-    "paragraphs": [
-     "Laut BBC News reagiert die Verlängerung auf Überlegungen von Präsident Trump, die Chip-Beschränkungen der USA zu verschärfen. Peking hat solche Pläne nach Angaben des Senders bereits kritisiert."
+     "Laut NPR einigten sich die beiden größten Volkswirtschaften der Welt darauf, die Zollsätze niedrig zu halten. Außerdem sollen Exportbeschränkungen erleichtert werden, unter anderem für seltene Erden aus China, die unter anderem für Elektroautos, Kampfjets und Raketen gebraucht werden.",
+     "Laut BBC News fällt die Einigung in eine Zeit, in der Trump über strengere US-Beschränkungen für Chips nachdenkt. Peking kritisiert diese Überlegungen."
     ],
     "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-24T00:39:29.000Z",
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T06:33:05.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
+     },
+     {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
-    "breaking": true,
+    "importance": 6,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Handelskrieg.jpg/500px-Handelskrieg.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Handelskrieg.jpg",
@@ -89,6 +51,386 @@
     }
    },
    {
+    "id": "25f925382b17",
+    "headline": "Weihnachts-Waffenruhe zwischen Ukraine und Russland gilt",
+    "teaser": "Zwischen der Ukraine und Russland ist nach heftigem Beschuss eine zweitägige Feiertagspause der Kämpfe in Kraft getreten, berichtet die BBC.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T07:09:37.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": true,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+    },
+    "background": {
+     "title": "Ukraine",
+     "url": "https://de.wikipedia.org/wiki/Ukraine",
+     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
+    }
+   },
+   {
+    "id": "46ac4b498ecc",
+    "headline": "Hongkonger Berufungsgericht lässt Appell von elf Aktivisten zu",
+    "teaser": "Das oberste Gericht Hongkongs hat elf prodemokratischen Aktivisten erlaubt, ihre Verurteilungen von 2024 anzufechten.",
+    "paragraphs": [
+     "Es geht um die Verurteilungen wegen Verschwörung zur Untergrabung der Staatsgewalt, die im Zusammenhang mit einer inoffiziellen Vorwahl im Jahr 2020 ergingen. Die Angaben stammen aus einer Meldung der Nachrichtenagentur AFP, die über die Wikipedia-Seite zu aktuellen Ereignissen verbreitet wurde."
+    ],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T07:10:44.411Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     {
+      "name": "AFP",
+      "url": "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/HongKong.AsiaPacificLatitude.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:HongKong.AsiaPacificLatitude.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "en:User:Alanmak"
+    },
+    "background": {
+     "title": "Hongkong",
+     "url": "https://de.wikipedia.org/wiki/Hongkong",
+     "text": "Hongkong , Abkürzung: HK ( chinesisch .mw-parser-output .Hani{font-size:110%} 香港 , Pinyin Xiānggǎng , Jyutping Hoeng1gong2 , Yale Hēunggóng , englisch Hong Kong – „Duftender Hafen“ ; Abk.: 港 ), ist eine Metropole und Sonderverwaltungszone ( englisch Special Administrative Region , kurz: SAR) an der Südküste der Volksrepublik China im Mündungsgebiet des Perlflusses . Mit über sieben Millionen Einwohnern auf 1106 Quadratkilometern (7,3 Mio. Einw. Stand Ende 2022) und einem bedeutenden Wirtschafts- und Finanzsektor zählt Hongkong zu den Weltstädten . 95 Prozent der Einwohner Hongkongs sind Chinesen mit überwiegend kantonesischer Muttersprache ."
+    }
+   },
+   {
+    "id": "5305bf21726c",
+    "headline": "Erdrutsch in Peru: Zahl der Toten steigt",
+    "teaser": "In Peru ist die Zahl der Todesopfer nach einem Erdrutsch gestiegen, während die Rettungsarbeiten weitergehen.",
+    "paragraphs": [
+     "Starke Regenfälle, die laut BBC mit El Niño in Verbindung gebracht werden, lösten den Erdrutsch aus. Dabei wurden Häuser zerstört und ein Highway auf mehreren Kilometern verschüttet. Fahrzeuge wurden unter Schlamm und Gestein begraben."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T03:38:18.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ica_dunes.JPG/500px-Ica_dunes.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Ica_dunes.JPG",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Hph at German Wikipedia"
+    },
+    "background": {
+     "title": "Peru",
+     "url": "https://de.wikipedia.org/wiki/Peru",
+     "text": "Peru ([ .mw-parser-output .IPA a{text-decoration:none} peˈruː ], spanisch Perú [ peˈɾu ] \"}}\"> \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Es-Peru2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> ; amtlich Republik Peru , spanisch República del Perú , Quechua Piruw Ripuwlika , Aymara Piruwxa Ripuwlika ) ist ein Staat im westlichen Südamerika und grenzt im Norden an Ecuador und Kolumbien , im Osten an Brasilien , im Südosten an Bolivien , im Süden an Chile und im Westen an den Pazifik . Die Etymologie des Landesnamens wird in der etymologischen Liste der Ländernamen erläutert."
+    }
+   },
+   {
+    "id": "5e6f9ec39d3b",
+    "headline": "Steinmeier zieht Bilanz: Demokratie sei stärker, als manche glauben",
+    "teaser": "Bundespräsident Frank-Walter Steinmeier hat in seiner letzten Weihnachtsansprache im Amt vor Hass und Wut gewarnt. Zugleich zeigte er sich hoffnungsvoll, wie die Deutsche Welle berichtet.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T05:13:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/steinmeier-demokratie-ist-stärker-als-manche-glauben/a-80286670?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Zugspitze_Westansicht.JPG/500px-Zugspitze_Westansicht.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Zugspitze_Westansicht.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kauk0r"
+    },
+    "background": {
+     "title": "Deutschland",
+     "url": "https://de.wikipedia.org/wiki/Deutschland",
+     "text": "Deutschland ( anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Deutschland Pronunciation.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ; Vollform des Staatsnamens: Bundesrepublik Deutschland ) ist ein Bundesstaat in Mitteleuropa . Es besteht aus 16 Ländern und ist als freiheitlich-demokratischer und sozialer Rechtsstaat verfasst . Die 1949 gegründete Bundesrepublik Deutschland stellt die jüngste Ausprägung des 1871 erstmals gegründeten deutschen Nationalstaats dar. Im Rahmen der Wiedervereinigung Deutschlands wurde Berlin 1990 Bundeshauptstadt und 1991 zum Parlaments- und Regierungssitz bestimmt ."
+    }
+   },
+   {
+    "id": "6c3aac155129",
+    "headline": "Neue Markuspassion: Komponist wagt Bach-Nachfolge",
+    "teaser": "Der Komponist Nikolaus Matthes hat die Markuspassion neu komponiert. Die Aufführung ist im kommenden Jahr beim Bachfest in Leipzig geplant.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T06:21:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/markuspassion-eine-neukomposition-in-bachs-tradition/a-80277822?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Bachfest_Leipzig_2011_-_ensemble_amarcord.jpg/500px-Bachfest_Leipzig_2011_-_ensemble_amarcord.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bachfest_Leipzig_2011_-_ensemble_amarcord.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Derbrauni"
+    },
+    "background": {
+     "title": "Bachfest Leipzig",
+     "url": "https://de.wikipedia.org/wiki/Bachfest_Leipzig",
+     "text": "Das Bachfest Leipzig ist ein Musikfestival . Es fand in der Stadt Leipzig zum ersten Mal im Jahre 1908 statt."
+    }
+   },
+   {
+    "id": "22bfb8487ef5",
+    "headline": "Premier League: Kultfiguren gesucht, Fans sollen erzählen",
+    "teaser": "Die BBC fragt ihre Leserschaft nach Geschichten über Kultfiguren der Premier League. Zuvor hat der Sender zehn besonders beliebte Spieler vorgestellt.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T06:20:16.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Fulham_on_the_attack.jpg/500px-Fulham_on_the_attack.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fulham_on_the_attack.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "d.nuttall"
+    },
+    "background": {
+     "title": "Premier League",
+     "url": "https://de.wikipedia.org/wiki/Premier_League",
+     "text": "Die Premier League (außerhalb Englands auch English Premier League oder EPL ) ist die höchste Spielklasse im englischen Fußball und befindet sich damit auf der obersten Ebene des englischen Ligasystems . Derzeit nehmen 20 Vereine an einer Spielrunde, die zwischen August und Mai des Folgejahres ausgetragen wird, teil. Über eine Auf- und Abstiegsregelung mit dem darunter angesiedelten Football-League -Verband findet jährlich nach Ende der Saison ein Austausch von drei Klubs statt."
+    }
+   },
+   {
+    "id": "8f92cddb885c",
+    "headline": "Frauen im Sport: Weniger Werbewert als Männer?",
+    "teaser": "Laut einer Liste des Fachmagazins SportsPro sind nur 16 der 50 vermarktbarsten Sportler Frauen. BBC Sport geht den Gründen für diese Lücke nach.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T06:15:01.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "a677e3adc681",
+    "headline": "Ex-Minister: Orden gestohlen, 50.000 Pfund Belohnung",
+    "teaser": "Der frühere britische Minister Al Carns hat laut BBC News mitgeteilt, dass ihm mehrere Auszeichnungen gestohlen wurden. Für Hinweise wird eine Belohnung von 50.000 Pfund ausgesetzt.",
+    "paragraphs": [],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T06:08:43.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kreuzschnabel"
+    },
+    "background": {
+     "title": "Vereinigtes Königreich",
+     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
+     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
+    }
+   },
+   {
+    "id": "6a4f8e79998f",
+    "headline": "Geburtsgrotte in Bethlehem bekommt erste Renovierung seit 600 Jahren",
+    "teaser": "An einer der heiligsten Stätten des Christentums laufen Restaurierungsarbeiten, die laut Quelle bis Mitte 2027 abgeschlossen sein sollen.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T06:01:20.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "147f686627eb",
+    "headline": "Jeder vierte Spitzenposten der Church of England unbesetzt",
+    "teaser": "Zu Weihnachten ist laut BBC News ein Viertel der leitenden Bischofsposten der Church of England nicht besetzt.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T06:00:04.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Church of England",
+     "url": "https://de.wikipedia.org/wiki/Church_of_England",
+     "text": "Die Church of England ( englisch für Kirche von England ) ist die Mutterkirche der Anglikanischen Gemeinschaft , sodass sich ihre Geschichte weitestgehend mit dieser deckt. Sie ist innerhalb dieser Gemeinschaft die letzte eigentliche Landeskirche ( Staatskirche ) und untersteht der Autorität des Staatsoberhauptes."
+    }
+   },
+   {
+    "id": "3a703477c4fd",
+    "headline": "Busfahrer in Singapur nach Verfolgungsjagd erschossen",
+    "teaser": "In Singapur hat die Polizei einen Busfahrer nach einer dramatischen Verfolgungsjagd auf einer Schnellstraße erschossen.",
+    "paragraphs": [
+     "Nach Angaben der Polizei wurden bei dem Vorfall 45 Fahrzeuge beschädigt. 21 Menschen wurden mit nicht lebensbedrohlichen Verletzungen behandelt."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T04:06:39.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2005_Singapore_%2830849229036%29.jpg/500px-2005_Singapore_%2830849229036%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2005_Singapore_(30849229036).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Central Intelligence Agency from Washington, D.C."
+    },
+    "background": {
+     "title": "Singapur",
+     "url": "https://de.wikipedia.org/wiki/Singapur",
+     "text": "Singapur (amtlich Republik Singapur , malaiisch Republik Singapura , chinesisch .mw-parser-output .Hani{font-size:110%} 新加坡共和国 , Pinyin Xīnjiāpō Gònghéguó , meist: 新加坡 , Xīnjiāpō , IPA (hochchinesisch) .mw-parser-output .IPA a{text-decoration:none} [ɕin.tɕiɑ.pʰuɔ] , Tamil சிங்கப்பூர் குடியரசு Ciṅkappūr Kudiyarasu , englisch Republic of Singapore [ ɹɪˈpʰʌb.lɪkʰ.əv.ˈsɪŋ.(g)ə.pʰɔː ], Abkürzung: SG ) ist ein Insel- und Stadtstaat in Südostasien . Er liegt vor der Südspitze der Malaiischen Halbinsel und wird von dieser durch die Straße von Johor getrennt. Mit einer Fläche von 728,6 Quadratkilometern hat Singapur das kleinste Staatsgebiet Südostasiens. Mit sechs Millionen Einwohnern ist Singapur …"
+    }
+   },
+   {
     "id": "d814e0abc5dc",
     "headline": "Unwetter fegt über die USA – Heiligabend-Reisewelle betroffen",
     "teaser": "Im Zentrum der USA gelten Blizzard-Warnungen, im Süden droht laut BBC News Sturzflut und Tornados.",
@@ -96,7 +438,7 @@
     "category": "Wetter",
     "ai": true,
     "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T23:35:36.000Z",
+    "time": "2026-12-24T01:46:12.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -109,7 +451,7 @@
       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
@@ -125,16 +467,14 @@
     }
    },
    {
-    "id": "8827db221b4b",
-    "headline": "Drohnenverbot an über 150 britischen Militärstandorten",
-    "teaser": "Im Vereinigten Königreich gelten an mehr als 150 Verteidigungsstandorten neue Flugbeschränkungen für Drohnen. Das berichtet die BBC.",
-    "paragraphs": [
-     "Laut BBC folgen die Luftraumbeschränkungen auf eine Reihe von Vorfällen an Militärstützpunkten in den vergangenen Monaten. Weitere Details nennt die Quelle in ihrer Meldung nicht."
-    ],
-    "category": "Politik",
+    "id": "df3089cf03ea",
+    "headline": "Scheidung des Jahrhunderts in Südkorea beendet",
+    "teaser": "Ein Gericht in Südkorea hat einen Vergleich über rund 700 Millionen Dollar bestätigt. Damit endet der Rechtsstreit des SK-Group-Chefs mit seiner Ex-Frau.",
+    "paragraphs": [],
+    "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-24T00:00:08.000Z",
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T03:20:17.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -144,22 +484,22 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 3,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Aerial_view_of_Seoul_1.jpg/500px-Aerial_view_of_Seoul_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Seoul_1.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Brücke-Osteuropa"
     },
     "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
+     "title": "Seoul",
+     "url": "https://de.wikipedia.org/wiki/Seoul",
+     "text": "Seoul ( koreanisch 서울 \"}}\"> \\uc11c\\uc6b8 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ko-Seoul.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> 서울 [ .mw-parser-output .IPA a{text-decoration:none} sʌ.ul/sɔʊl ] ; siehe auch Namen Seouls ) ist die Hauptstadt Südkoreas . Der amtliche koreanische Name lautet „Besondere Stadt Seoul“ ( 서울특별시 Seoul Teukbyeolsi ). Diese Bezeichnung weist auf den Status als Hauptstadt und auf die verwaltungspolitische Gleichstellung gegenüber den Provinzen hin (siehe auch Verwaltungsgliederung Südkoreas )."
     }
    },
    {
@@ -183,7 +523,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg",
@@ -197,267 +537,96 @@
      "url": "https://de.wikipedia.org/wiki/Starlink",
      "text": "Starlink ist ein von dem US-Raumfahrtunternehmen SpaceX betriebenes Satellitennetzwerk , das seit 2020 in den USA Internetzugang bietet, seit 2023 weltweit. Zum Kerngeschäft von Starlink zählen die Bereitstellung von Internetzugängen mit besonders geringer Paketumlaufzeit und die Abdeckung von Gebieten, in denen zuvor keine oder eine nicht ausreichende Internetverbindung zur Verfügung stand."
     }
-   },
+   }
+  ],
+  "welt": [
    {
-    "id": "c1e091f1c6ce",
-    "headline": "Hasinas Rückkehr-Versprechen spaltet Bangladesch",
-    "teaser": "Die frühere Regierungschefin Sheikh Hasina hat angekündigt, nach Bangladesch zurückzukehren. Dort droht ihr laut BBC News ein Todesurteil.",
-    "paragraphs": [],
-    "category": "Politik",
+    "id": "1886a8a11a1d",
+    "headline": "USA und China verlängern Handelswaffenruhe um sechs Monate",
+    "teaser": "Die USA und China haben sich nach Angaben von Präsident Trump darauf verständigt, ihre Handelswaffenruhe um sechs Monate zu verlängern. Die bestehenden Zollsätze bleiben demnach bis zum 10. Juli 2027 unverändert.",
+    "paragraphs": [
+     "Die Verlängerung erfolgt im Rahmen des sogenannten Busan-Abkommens, wie aus einer Übersicht aktueller Ereignisse hervorgeht, die sich auf die Nachrichtenagentur AFP beruft. Die BBC berichtet zudem, dass die Einigung zeitlich mit Überlegungen der US-Regierung zu verschärften Chip-Exportbeschränkungen zusammenfällt, die in Peking kritisiert werden."
+    ],
+    "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T23:00:48.000Z",
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T04:50:47.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
-    },
-    "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
-    }
-   },
-   {
-    "id": "94aa997631d1",
-    "headline": "Die großen Namen, die 2026 gestorben sind",
-    "teaser": "Laut BBC News sind unter den Verstorbenen des Jahres 2026 ein Country-Superstar, eine britische Kino-Ikone und ein US-Bürgerrechtler.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-24T00:09:06.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+     },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     {
+      "name": "AFP",
+      "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
      }
     ],
-    "importance": 3,
+    "importance": 7,
     "breaking": false,
     "image": null,
     "background": null
    },
    {
-    "id": "0e3f751979c8",
-    "headline": "BBC fordert UN-Hilfe nach Drohungen aus dem Iran",
-    "teaser": "Der britische Sender BBC hat sich laut eigenen Angaben an die Vereinten Nationen gewandt, nachdem er vom Iran als militärisches Ziel bezeichnet wurde.",
+    "id": "3f9e8a5ad24a",
+    "headline": "Zweitägige Weihnachtswaffenruhe zwischen Ukraine und Russland in Kraft",
+    "teaser": "Zu Weihnachten ist eine zweitägige landesweite Waffenruhe zwischen der Ukraine und Russland in Kraft getreten, nachdem zuvor heftige Bombardements gemeldet worden waren. Laut BBC News erhoffen sich die Menschen in der Ukraine davon etwas Entlastung am Ende eines weiteren Kriegsjahres.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T07:09:37.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
+    },
+    "background": {
+     "title": "Kiew",
+     "url": "https://de.wikipedia.org/wiki/Kiew",
+     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
+    }
+   },
+   {
+    "id": "0f090459b9a0",
+    "headline": "Vier Öltanker nach Minenkontakt in Brand – Angriffe auch bei Basra",
+    "teaser": "Nach Angaben der iranischen Revolutionsgarde-Marine sind im Bereich der Straße von Hormus vier Öltanker nach Minentreffern in Brand geraten. Zugleich wurden drei Öltanker in irakischen Hoheitsgewässern nahe dem Ölterminal von Basra von Projektilen angegriffen.",
     "paragraphs": [
-     "Nach Angaben des Senders sehen sich Journalisten des persischsprachigen Dienstes sowie deren Familien zunehmenden Bedrohungen ausgesetzt. Die Quelle nennt keine weiteren Einzelheiten zu Art und Urheber der Drohungen."
+     "Laut Angaben der Marine der Islamischen Revolutionsgarde haben vier Öltanker nahe der Straße von Hormus Minen getroffen und stehen seitdem in Brand. Die Meldung wird über den Sender Al Jazeera verbreitet.",
+     "Im irakischen Küstenbereich wurden nach Darstellung des Provinzrats von Basra drei Öltanker durch Projektile attackiert. Der Provinzrat erklärte, die Angriffe seien nicht von irakischem Gebiet aus erfolgt. Auch diese Angaben stammen laut Al Jazeera."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T20:17:22.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/BBCBroadcastingHouse.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:BBCBroadcastingHouse.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Zizzu02"
-    },
-    "background": {
-     "title": "British Broadcasting Corporation",
-     "url": "https://de.wikipedia.org/wiki/British_Broadcasting_Corporation",
-     "text": "Die British Broadcasting Corporation , kurz BBC [ .mw-parser-output .IPA a{text-decoration:none} biːbiːˈsiː ], ist eine öffentlich-rechtliche Rundfunkanstalt des Vereinigten Königreichs , die mehrere Hörfunk - und Fernsehprogramme sowie einen Internet-Nachrichtendienst betreibt. Sie hat ihren Sitz im Broadcasting House in Westminster , London, und ist die älteste nationale Rundfunkanstalt der Welt."
-    }
-   },
-   {
-    "id": "cafcb0ff564c",
-    "headline": "Ägypten trainiert Rekruten für neue Gaza-Polizei",
-    "teaser": "Ägypten trainiert erste Anwärter aus den palästinensischen Gebieten für eine neue Polizeitruppe im Gazastreifen.",
-    "paragraphs": [
-     "Laut Deutsche Welle ist ungeklärt, wer überhaupt in diese Truppe aufgenommen werden darf. Zudem stellt sich die Frage, ob die Polizei unabhängig arbeiten kann, solange die Entwaffnung der Hamas nicht geklärt ist."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T19:38:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Gus at Dutch Wikipedia"
-    },
-    "background": {
-     "title": "Gazastreifen",
-     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
-     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
-    }
-   },
-   {
-    "id": "eafca4b7aa42",
-    "headline": "Hollywood trauert um Clint Eastwood",
-    "teaser": "Die Schauspiel-Legende Clint Eastwood ist im Alter von 96 Jahren gestorben, wie BBC News berichtet. Stars aus Hollywood würdigen ihn, unter anderem Arnold Schwarzenegger.",
-    "paragraphs": [
-     "Schwarzenegger gehört zu den Prominenten, die dem Schauspieler und Regisseur ihre Anerkennung ausdrücken. Die BBC beleuchtet zudem Eastwoods politisches Erbe und den Gegensatz zwischen seiner Leinwandfigur und seinen persönlichen politischen Ansichten."
-    ],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T22:56:45.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Hollywood_boulevard_from_kodak_theatre.jpg/1280px-Hollywood_boulevard_from_kodak_theatre.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Hollywood_boulevard_from_kodak_theatre.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Diliff"
-    },
-    "background": {
-     "title": "Hollywood",
-     "url": "https://de.wikipedia.org/wiki/Hollywood",
-     "text": "Hollywood ( Anhören \"}}\"> Anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT Hollywood.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Anhören ) [ .mw-parser-output .IPA a{text-decoration:none} ˈhɑːli.wʊd ] ( englisch für Stechpalmen wald ) ist ein Stadtteil von Los Angeles im US-Bundesstaat Kalifornien mit 153.627 Einwohnern (Stand: 2017). Weltbekannt wurde Hollywood als Zentrum der US-amerikanischen Filmindustrie , weshalb sein Name oft stellvertretend für die gesamte US-Filmbranche steht, deren Mythos zur Entstehung gebräuchlicher Synonyme wie Traumfabrik (englisch: dream factory ) oder Tinseltown (von englisch tinsel für Glitzerschmuck ) führte."
-    }
-   },
-   {
-    "id": "1ec4df375f13",
-    "headline": "Weihnachten auf Japanisch: Licht, Kuchen und oft ein Date",
-    "teaser": "In Japan wird Weihnachten laut BBC auf eine eigene Art gefeiert: mit Lichtern, Kuchen und häufig einem Date.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T23:00:52.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Alexrk2"
-    },
-    "background": {
-     "title": "Japan",
-     "url": "https://de.wikipedia.org/wiki/Japan",
-     "text": "Japan (amtlicher deutscher Name; japanisch 日本 , ausgesprochen als Nihon oder Nippon ; anhören \"}},\"i\":0}}]}\"> anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ja-nippon nihonkoku.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist ein 14.125 Inseln umfassender ostasiatischer Staat, angrenzend an den Pazifik , der indirekt im Norden und Nordwesten an Russland , im Westen an Nord- und Südkorea und im Südwesten an Taiwan und China grenzt. Er ist von der Fläche her der viertgrößte und von der Bevölkerung her der zweitgrößte Inselstaat der Welt. De-facto -Hauptstadt und größte urbane Siedlung ist das als politische Einheit im Zweiten …"
-    }
-   },
-   {
-    "id": "8f1726ccbf6a",
-    "headline": "Kinderarzt aus Indien stellt sich Pharmakonzernen entgegen",
-    "teaser": "Ein indischer Kinderarzt ist laut BBC News durch seinen Einsatz gegen mächtige Pharmakonzerne bekannt geworden.",
-    "paragraphs": [],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T22:54:43.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kangchenjunga_from_Thangshing.jpg/500px-Kangchenjunga_from_Thangshing.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_from_Thangshing.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Carsten.nebel"
-    },
-    "background": {
-     "title": "Indien",
-     "url": "https://de.wikipedia.org/wiki/Indien",
-     "text": "Indien [ .mw-parser-output .IPA a{text-decoration:none} ˈɪndi̯ən ] (Eigennamen unter anderem Hindi भारत ISO15919 .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bhārat , englisch India ), amtlich Republik Indien , ist ein Staat in Südasien ."
-    }
-   },
-   {
-    "id": "af72d29ffc0b",
-    "headline": "Trump: Kein unmittelbarer Plan für weiteres Militär im Iran",
-    "teaser": "US-Präsident Trump hat nach einem Treffen mit Eisenkot erklärt, es gebe keinen unmittelbaren Plan für weitere militärische Schritte im Iran.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
+    "aiAt": "2026-12-24T07:10:44.411Z",
     "time": "2026-12-23T15:26:37.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
@@ -465,94 +634,120 @@
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/uocksi?update=5271828"
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC"
+    },
+    "background": {
+     "title": "Straße von Hormus",
+     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
+     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
+    }
+   },
+   {
+    "id": "da823c1ce955",
+    "headline": "Kämpfe im Jemen: Regierung meldet Verluste der Huthi, Angriffe auf Sanaa und Riad",
+    "teaser": "Im Jemen und im Grenzgebiet zu Saudi-Arabien gehen die Kämpfe weiter. Die jemenitische Regierung meldet 649 getötete Huthi-Kämpfer und 116 zerstörte Fahrzeuge oder Geräte, vor allem in Taiz.",
+    "paragraphs": [
+     "Laut der international anerkannten jemenitischen Regierung wurden bei jüngsten Einsätzen im ganzen Land 649 Huthi-Kämpfer ausgeschaltet und 116 Ausrüstungsgegenstände zerstört. Die meisten Verluste sollen sich in der Stadt Taiz ereignet haben.",
+     "In Taiz wurden außerdem fünf Zivilisten durch Beschuss verletzt, wie Al Jazeera berichtet. Ein Sprecher der von den Huthi geführten Regierung, Yahya Saree, spricht von 156 Luftangriffen und Raketenangriffen saudischer Kampfflugzeuge innerhalb von 24 Stunden, auch auf Sanaa, mit nach seinen Angaben „dutzenden“ Opfern. Saudi-Arabien teilte zudem mit, vier von den Huthi in Richtung der Provinz Riad gestartete Drohnen abgefangen zu haben."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-23T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     {
+      "name": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569"
+     },
+     {
+      "name": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://aje.news/uocksi?update=5271627"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Yemen_relief_location_map.jpg/960px-Yemen_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Yemen_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
+    },
+    "background": {
+     "title": "Jemen",
+     "url": "https://de.wikipedia.org/wiki/Jemen",
+     "text": "Der Jemen bzw. Yemen (amtlich Jemenitische Republik , arabisch الجمهورية اليمنية , DMG al-Ǧumhūrija al-Yamanija ) ist ein Staat in Vorderasien , im Süden der Arabischen Halbinsel . Jemen grenzt im Norden an Saudi-Arabien , im Osten an Oman , im Süden an den Golf von Aden und das Arabische Meer , im Westen an das Rote Meer . Die Staaten Dschibuti und Eritrea liegen etwa 20 bzw. 30 Kilometer entfernt jenseits des Roten Meeres. Zum Jemen gehören auch die Inselgruppe Sokotra sowie zahlreiche kleinere Inseln im Bab al-Mandab im Roten Meer und im Arabischen Meer. Der Staat Jemen ist aufgrund des Bürgerkrieges allerdings gescheitert ; auf dem beschriebenen ehemaligen Staatsgebiet existieren …"
+    }
+   },
+   {
+    "id": "d23747973ff7",
+    "headline": "Erdrutsch in Peru: Zahl der Todesopfer steigt weiter",
+    "teaser": "Nach einem Erdrutsch in Peru ist die Zahl der Todesopfer laut BBC News gestiegen, während die Rettungsarbeiten weitergehen.",
+    "paragraphs": [
+     "Starke Regenfälle, die mit El Niño in Verbindung gebracht werden, lösten den Erdrutsch aus. Dabei wurden Häuser zerstört, mehrere Kilometer einer Straße unter Schlamm und Geröll begraben und Fahrzeuge verschüttet."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T03:38:18.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ica_dunes.JPG/500px-Ica_dunes.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Ica_dunes.JPG",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Hph at German Wikipedia"
     },
     "background": {
-     "title": "Donald Trump",
-     "url": "https://de.wikipedia.org/wiki/Donald_Trump",
-     "text": "Donald John Trump [ .mw-parser-output .IPA a{text-decoration:none} ˈdɑn.əld dʒɑn tɹɐmp ] (* 14. Juni 1946 in Queens , New York City ) ist ein US-amerikanischer Politiker der Republikanischen Partei . Er war von 2017 bis 2021 der 45. und ist seit dem 20. Januar 2025 der 47. Präsident der Vereinigten Staaten . Außerdem ist er Unternehmer und ehemaliger Showmaster . Er gilt als einer der umstrittensten Politiker der US-Geschichte und ist der erste Präsident, gegen den zwei Amtsenthebungsverfahren angestrengt wurden und der sich nach seiner ersten Präsidentschaft mit mehreren Strafprozessen konfrontiert sieht – unter anderem wegen Verschwörung gegen die USA. Er ist der erste strafrechtlich …"
+     "title": "Peru",
+     "url": "https://de.wikipedia.org/wiki/Peru",
+     "text": "Peru ([ .mw-parser-output .IPA a{text-decoration:none} peˈruː ], spanisch Perú [ peˈɾu ] \"}}\"> \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Es-Peru2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> ; amtlich Republik Peru , spanisch República del Perú , Quechua Piruw Ripuwlika , Aymara Piruwxa Ripuwlika ) ist ein Staat im westlichen Südamerika und grenzt im Norden an Ecuador und Kolumbien , im Osten an Brasilien , im Südosten an Bolivien , im Süden an Chile und im Westen an den Pazifik . Die Etymologie des Landesnamens wird in der etymologischen Liste der Ländernamen erläutert."
     }
    },
-   {
-    "id": "48c3cfeebf3a",
-    "headline": "König nimmt Weihnachtsbotschaft aus Highgrove auf",
-    "teaser": "Der britische König wird seine Weihnachtsbotschaft laut BBC News aus Highgrove übertragen. Inhalt bleibt geheim.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T22:00:01.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Highgrove House",
-     "url": "https://de.wikipedia.org/wiki/Highgrove_House",
-     "text": "Highgrove House ist der Landsitz von Charles III. , bei Tetbury in Gloucestershire , Vereinigtes Königreich . Besitzer ist das Herzogtum Cornwall ."
-    }
-   },
-   {
-    "id": "2698f8039ddd",
-    "headline": "Van Gerwen weiter, Setzlisten purzeln bei der WM",
-    "teaser": "Der dreifache Weltmeister Michael van Gerwen hat bei der PDC-Darts-WM im Alexandra Palace das Achtelfinale erreicht. Zugleich sind mehrere gesetzte Spieler ausgeschieden.",
-    "paragraphs": [
-     "Laut BBC News zeigte van Gerwen eine souveräne Vorstellung und zog in die letzte 32 ein. Auch bei den Gesetzten gab es einige überraschende Niederlagen.",
-     "Die Meldung stammt von einer einzigen Quelle, weitere Angaben zu den Ergebnissen liegen nicht vor."
-    ],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T21:57:25.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/APalace_1.jpg/1280px-APalace_1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:APalace_1.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Jack Rose"
-    },
-    "background": {
-     "title": "Alexandra Palace",
-     "url": "https://de.wikipedia.org/wiki/Alexandra_Palace",
-     "text": "Der Alexandra Palace (auch bekannt unter dem Spitznamen Ally Pally ) wurde 1873 als Freizeit- und Erholungspark The People’s Palace auf einer Anhöhe im Norden des Londoner Stadtbezirks Haringey eröffnet. Benannt wurden das Gebäude und der umliegende Park nach der damaligen Prinzessin von Wales und späteren Queen Consort Alexandra von Dänemark ."
-    }
-   }
-  ],
-  "welt": [
    {
     "id": "0f8e754c87b5",
     "headline": "Kenia erklärt Ebola-Ausbruch nach 42 Tagen ohne Neuinfektion für beendet",
@@ -565,7 +760,7 @@
     "aiAt": "2026-12-24T00:55:56.630Z",
     "time": "2026-12-23T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 4,
+    "sourceCount": 3,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -576,11 +771,7 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
      },
      {
-      "name": "BBC",
-      "url": "https://www.bbc.com/news/articles/cqm22902kn23o"
-     },
-     {
-      "name": "Deutsche Welle",
+      "name": "DW",
       "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
      },
      {
@@ -605,46 +796,6 @@
      "title": "Kenia",
      "url": "https://de.wikipedia.org/wiki/Kenia",
      "text": "Kenia ([ .mw-parser-output .IPA a{text-decoration:none} ˈkʰeːni̯a ]; Swahili , englisch Kenya [ ˈkʰɛnjə, ˈkʰiːnjə ]; offiziell Republik Kenia ) ist ein Staat in Ostafrika . Die Hauptstadt und größte Stadt des Landes ist Nairobi , die zweite Millionenstadt ist Mombasa . Nach Nigeria und Südafrika besitzt Kenia 2020 die drittgrößte Wirtschaft in Subsahara-Afrika und die größte in Südost- und Zentralafrika. Kenia erlangte im Dezember 1963 die Unabhängigkeit von Großbritannien. Nach der Verabschiedung einer neuen Verfassung im August 2010 ist Kenia in 47 halbautonome Gebietskörperschaften , sogenannte Counties , unterteilt, in denen jeweils ein gewählter Gouverneur regiert."
-    }
-   },
-   {
-    "id": "9baeeca329ff",
-    "headline": "Vier Öltanker nach Minentreffern vor der Straße von Hormus in Brand",
-    "teaser": "Laut den Revolutionsgarden der iranischen Marine haben vier Öltanker nahe der Straße von Hormus nach dem Auflaufen auf Seeminen Feuer gefangen.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/uocksi?update=5271828"
-     }
-    ],
-    "importance": 8,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "MODIS Land Rapid Response Team, NASA GSFC"
-    },
-    "background": {
-     "title": "Straße von Hormus",
-     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
-     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
     }
    },
    {
@@ -694,42 +845,6 @@
     }
    },
    {
-    "id": "a723104a00c5",
-    "headline": "Russische Angriffe in der Ukraine fordern mindestens 14 Tote",
-    "teaser": "Bei russischen Angriffen in der Ukraine sind laut BBC News mindestens 14 Menschen ums Leben gekommen. Unter den Toten sind eine Mutter und ihre zwei Töchter in Saporischschja.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T18:43:15.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
-    },
-    "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
-    }
-   },
-   {
     "id": "70999cb0fc3a",
     "headline": "Pakistanischer Luftangriff in Afghanistan: Mindestens acht Zivilisten getötet",
     "teaser": "Bei einem pakistanischen Luftangriff in Afghanistan sind laut den Vereinten Nationen mindestens acht Zivilisten getötet und 19 verletzt worden. Pakistan gibt an, Milizionäre ins Visier genommen zu haben.",
@@ -772,15 +887,15 @@
     }
    },
    {
-    "id": "0f090459b9a0",
-    "headline": "Trump sieht vorerst keine neuen Militäraktionen gegen Iran",
-    "teaser": "Nach einem Treffen mit dem neuen israelischen Ministerpräsidenten Eisenkot hat US-Präsident Trump laut BBC News erklärt, dass es derzeit keine konkreten Pläne für weitere militärische Schritte im Iran gibt. Eisenkot bezeichnete Trump bei ihrer ersten Begegnung als besten Freund Israels.",
+    "id": "c417136de43c",
+    "headline": "Hongkonger Berufungsgericht lässt Berufung von elf Demokratie-Aktivisten zu",
+    "teaser": "Das Court of Final Appeal in Hongkong hat elf prodemokratischen Aktivisten die Berufung gegen ihre Verurteilungen von 2024 erlaubt. Die Verurteilungen betreffen die Verschwörung zur Untergrabung der Staatsgewalt im Zusammenhang mit einer inoffiziellen Vorwahl im Jahr 2020.",
     "paragraphs": [],
-    "category": "Konflikte",
+    "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T15:26:37.000Z",
-    "dateOnly": false,
+    "aiAt": "2026-12-24T07:10:44.411Z",
+    "time": "2026-12-24T07:10:44.411Z",
+    "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -788,62 +903,27 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "background": {
-     "title": "Iran",
-     "url": "https://de.wikipedia.org/wiki/Iran",
-     "text": "Iran ( persisch ايران , DMG Īrān , .mw-parser-output .IPA a{text-decoration:none} [ ʔiːˈɾɒːn ] , amtlich seit 1979 Islamische Republik Iran ; auch der Iran; historisch als Exonym bis 1935 und teils darüber hinaus auch Persien ) ist ein Staat in Vorderasien . Er wird im Norden vom Kaspischen Meer und im Süden durch den Persischen Golf begrenzt. Im Westen grenzt er an den Irak , im Nordwesten an die Türkei , Armenien und Aserbaidschan . Im Nordosten grenzt er an Turkmenistan , im Osten an Afghanistan und Pakistan ."
-    }
-   },
-   {
-    "id": "3f9e8a5ad24a",
-    "headline": "Raketenangriff auf Kiew beschädigt Wohnhäuser und Kindergarten",
-    "teaser": "Bei einem russischen Raketenangriff auf Kiew sind laut BBC News Wohngebäude und ein nahegelegener Kindergarten beschädigt worden. Der Angriff ereignete sich kurz vor einer geplanten Waffenruhe.",
-    "paragraphs": [
-     "Der BBC-Reporter Paul Adams berichtet aus der ukrainischen Hauptstadt, dass eine russische Rakete mehrere Wohnhäuser getroffen hat. Auch ein Kindergarten in der Nähe wurde dabei in Mitleidenschaft gezogen.",
-     "Weitere Angaben zu Opfern oder Schäden lagen in der Quelle nicht vor."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T14:08:12.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+      "name": "AFP",
+      "url": "https://www.afp.com/en/11-hong-kong-democracy-activists-cleared-appeal-convictions"
      }
     ],
-    "importance": 6,
+    "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/HongKong.AsiaPacificLatitude.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:HongKong.AsiaPacificLatitude.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "en:User:Alanmak"
     },
     "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
+     "title": "Hongkong",
+     "url": "https://de.wikipedia.org/wiki/Hongkong",
+     "text": "Hongkong , Abkürzung: HK ( chinesisch .mw-parser-output .Hani{font-size:110%} 香港 , Pinyin Xiānggǎng , Jyutping Hoeng1gong2 , Yale Hēunggóng , englisch Hong Kong – „Duftender Hafen“ ; Abk.: 港 ), ist eine Metropole und Sonderverwaltungszone ( englisch Special Administrative Region , kurz: SAR) an der Südküste der Volksrepublik China im Mündungsgebiet des Perlflusses . Mit über sieben Millionen Einwohnern auf 1106 Quadratkilometern (7,3 Mio. Einw. Stand Ende 2022) und einem bedeutenden Wirtschafts- und Finanzsektor zählt Hongkong zu den Weltstädten . 95 Prozent der Einwohner Hongkongs sind Chinesen mit überwiegend kantonesischer Muttersprache ."
     }
    },
    {
@@ -887,103 +967,21 @@
      "url": "https://de.wikipedia.org/wiki/Gazastreifen",
      "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
     }
-   },
-   {
-    "id": "da823c1ce955",
-    "headline": "Huthis melden 156 saudische Angriffe binnen 24 Stunden, auch auf Sanaa",
-    "teaser": "Der Sprecher der von den Huthis geführten Regierung, Yahya Saree, berichtet von 156 Luftangriffen und Raketenangriffen Saudi-Arabiens innerhalb von 24 Stunden, darunter auf die Hauptstadt Sanaa.",
-    "paragraphs": [
-     "Nach Angaben Sarees hätten saudische Kampfflugzeuge in den vergangenen 24 Stunden insgesamt 156 Luftangriffe und Raketenangriffe ausgeführt. Dabei sei auch Sanaa getroffen worden. Laut Saree gibt es dadurch mehrere Dutzend Opfer. Die Angaben stammen aus einer Wikipedia-Übersicht zum Konflikt, die sich auf Al Jazeera beruft."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/uocksi?update=5272045"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Old_sanaa.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Old_sanaa.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Antti Salonen"
-    },
-    "background": {
-     "title": "Sanaa",
-     "url": "https://de.wikipedia.org/wiki/Sanaa",
-     "text": "Sanaa ( arabisch صنعاء , DMG Ṣanʿāʾ [ .mw-parser-output .IPA a{text-decoration:none} sˤɑnʕaːʔ ], manchmal auch Sana’a geschrieben, veraltet Sana ) ist die Hauptstadt des Jemen mit 2.545.000 Einwohnern (Stand: 2017)."
-    }
-   },
-   {
-    "id": "c103cc4a670f",
-    "headline": "Drei Öltanker in irakischen Hoheitsgewässern unter Beschuss",
-    "teaser": "Vor dem Ölterminal von Basra sind laut Wikipedia-Eintrag zum aktuellen Geschehen drei Öltanker in irakischen Hoheitsgewässern von Projektilen getroffen worden.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-24T00:55:56.630Z",
-    "time": "2026-12-23T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/uocksi?update=5271730"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Basrah_2003.jpg/1280px-Basrah_2003.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Basrah_2003.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "National Imagery and Mapping Agency (NIMA"
-    },
-    "background": {
-     "title": "Basra",
-     "url": "https://de.wikipedia.org/wiki/Basra",
-     "text": "Basra ( arabisch البصرة , DMG al-Baṣra ; auch Basrah oder Bassora ) ist eine Stadt im Süden des Irak . Sie liegt am Schatt al-Arab etwa 100 Kilometer entfernt von dessen Mündung in den Persischen Golf und ist die wichtigste Hafenstadt des Landes. Basra ist Hauptstadt der an die iranische Provinz Chuzestan grenzenden Provinz Basra und nicht zuletzt wegen der Erdölindustrie die bedeutendste Stadt im mehrheitlich von Schiiten bewohnten Südirak. Sie ist eine der ersten Städte, die von den Arabern nach der Eroberung des Vorderen Orients gegründet wurden."
-    }
    }
   ],
   "bgl": [
    {
     "id": "cdbfcc32f495",
-    "headline": "Wetterdienst warnt im Berchtesgadener Land vor Sturm, Dauerregen und Glätte",
-    "teaser": "Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau mehrere Wetterwarnungen herausgegeben. Betroffen sind Windböen, Dauerregen, Schneefall und Glätte, die Warnungen gelten zum Teil ab dem 24.12.2026.",
+    "headline": "Wetterwarnungen im Berchtesgadener Land: Sturmböen, Dauerregen und Schneefall",
+    "teaser": "Der Deutsche Wetterdienst warnt für den Heiligabend im Berchtesgadener Land vor Windböen, Dauerregen und Schneefall. Betroffen sind unter anderem Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau.",
     "paragraphs": [
-     "Nach Angaben des Deutschen Wetterdienstes sind für den 24.12.2026 zunächst Windböen aus westlicher Richtung mit etwa 55 km/h zu erwarten, in exponierten Lagen auch Sturmböen um 65 km/h. Die Warnung gilt von 06:00 bis 18:00 Uhr für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau, und es wird davor gewarnt, dass leichte Gegenstände umherfliegen können.",
-     "Eine weitere Warnung des Wetterdienstes betrifft ergiebigen Dauerregen mit 60 bis 90 Litern pro Quadratmeter, in Staulagen bis 140 Liter. Laut Wetterdienst besteht die Gefahr von überfluteten Straßen und Unterführungen, gewässernahen Gebäuden und möglichen Erdrutschen; die Warnung gilt vom 24.12.2026, 00:00 Uhr bis zum 26.12.2026, 08:00 Uhr.",
-     "Oberhalb von 1000 Metern warnt der Wetterdienst zudem vor schweren Sturmböen mit 75 bis 90 km/h, in exponierten Lagen sogar vor orkanartigen Böen bis 105 km/h, gültig bis 25.12.2026, 00:00 Uhr. Außerdem sind leichter Schneefall, Glätte oberhalb von 800 Metern und Rutschgefahr angekündigt, wobei die Schneefallgrenze laut Wetterdienst auf 1500 Meter steigt."
+     "Laut Deutschem Wetterdienst treten am 24.12. zwischen 6:00 und 18:00 Uhr Windböen um 55 km/h aus westlicher Richtung auf. In exponierten Lagen seien Sturmböen um 65 km/h möglich, weshalb vor umherfliegenden leichten Gegenständen gewarnt wird. Empfohlen wird, lose Gegenstände wie Zelte und Abdeckungen zu sichern.",
+     "Für Ober- und Staulagen warnt der Wetterdienst zusätzlich vor schweren Sturmböen zwischen 75 und 90 km/h oberhalb von 1000 Metern, die bis 105 km/h erreichen können. Gefahren gehen laut Warnung von umstürzenden Bäumen und herabfallenden Gegenständen aus. Veranstaltungsaufbauten und Bühnen sollen gesichert oder rechtzeitig abgebaut werden.",
+     "Außerdem wird ergiebiger Dauerregen mit 60 bis 90 Litern pro Quadratmeter erwartet, in Staulagen bis 140 Litern, gültig bis 26.12. um 8:00 Uhr. Dabei droht laut Wetterdienst Überflutung von Straßen, Unterführungen und gewässernahen Gebäuden sowie möglicherweise Erdrutsche. Zudem fällt oberhalb 1000 Metern leichter Schnee mit 5 bis 10 Zentimetern, die Schneefallgrenze steigt auf 1500 Meter, und es droht Glätte."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
+    "aiAt": "2026-12-24T07:10:44.411Z",
     "time": "2026-12-24T05:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1389,8 +1387,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 28,
-   "ms": 287,
+   "count": 29,
+   "ms": 239,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1398,8 +1396,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 14,
-   "ms": 311,
+   "count": 18,
+   "ms": 121,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1408,7 +1406,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 20173,
+   "ms": 20617,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1417,7 +1415,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 825,
+   "ms": 908,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1426,7 +1424,7 @@
    "tab": "welt",
    "ok": true,
    "count": 6,
-   "ms": 2008,
+   "ms": 1573,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1435,7 +1433,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18901,
+   "ms": 22553,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1444,7 +1442,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 10890,
+   "ms": 8443,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1452,8 +1450,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 5,
-   "ms": 2341,
+   "count": 4,
+   "ms": 1790,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1462,7 +1460,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2534,
+   "ms": 2261,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1471,7 +1469,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2426,
+   "ms": 1800,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1479,8 +1477,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 39,
-   "ms": 1320,
+   "count": 36,
+   "ms": 986,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1488,8 +1486,8 @@
    "name": "Deutsche Welle",
    "tab": "top",
    "ok": true,
-   "count": 18,
-   "ms": 1764,
+   "count": 16,
+   "ms": 1174,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1498,7 +1496,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2161,
+   "ms": 1509,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1541,9 +1539,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 791,
-  "input": 1587783,
-  "output": 435214,
-  "usd": 0.376
+  "calls": 813,
+  "input": 1632375,
+  "output": 443978,
+  "usd": 0.385
  }
 }

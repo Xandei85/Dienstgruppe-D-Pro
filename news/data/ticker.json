@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T20:43:12.066Z",
+ "generated": "2026-12-24T00:55:56.630Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -9,26 +9,26 @@
   "top": [
    {
     "id": "318afa03d0a9",
-    "headline": "Krieg: Tote bei Angriffen vor der Feuerpause",
-    "teaser": "Vor Beginn der geplanten Feuerpausen über die Feiertage sind in der Ukraine laut BBC mindestens 14 Menschen durch russische Angriffe getötet worden. Auch Kiew war erneut betroffen.",
+    "headline": "Weihnachts-Waffenruhe startet – Angriffe bis zuletzt",
+    "teaser": "Zwischen Russland und der Ukraine beginnt eine Waffenruhe über Weihnachten. Kurz vor deren Start gab es jedoch heftige Angriffe mit Toten.",
     "paragraphs": [
-     "Nach Angaben der BBC gehörten zu den Toten eine Mutter und ihre beiden Töchter in Saporischschja. Ein anhaltender Angriff auf Kiew hat zudem die Stromversorgung für Tausende Menschen unterbrochen.",
-     "Bereits am Nachmittag berichtete die BBC von einem Raketeneinschlag in Kiew, bei dem Wohnhäuser und ein nahegelegener Kindergarten beschädigt wurden. Die Deutsche Welle meldet, dass Russland und die Ukraine für die Feiertage und den Jahreswechsel drei Waffenruhen vereinbart haben. Kurz vor deren Beginn kam es jedoch zu heftigen gegenseitigen Angriffen."
+     "Laut BBC News beginnt eine zweitägige Feuerpause zwischen der Ukraine und Russland, die erste landesweite seit dem Frühjahr. Die Menschen in der Ukraine erhoffen sich davon etwas Entlastung nach einem weiteren Kriegsjahr. Die Deutsche Welle meldet dagegen, dass über Weihnachten und den Jahreswechsel insgesamt drei Feuerpausen vereinbart wurden, die Quellen widersprechen sich hier also.",
+     "Kurz vor Beginn der Waffenruhe sollen russische Angriffe nach Angaben der BBC mindestens 14 Menschen getötet haben, darunter eine Mutter mit ihren zwei Töchtern in Saporischschja. In Kiew beschädigte ein Raketenangriff laut BBC Wohnhäuser und einen benachbarten Kindergarten. Ein anhaltender Angriff auf die Hauptstadt kappte zudem den Strom für Tausende Menschen."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T18:43:15.000Z",
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T23:27:13.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
-    "contradiction": false,
+    "contradiction": true,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Deutsche Welle",
@@ -36,7 +36,7 @@
      }
     ],
     "importance": 8,
-    "breaking": false,
+    "breaking": true,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
@@ -49,6 +49,216 @@
      "url": "https://de.wikipedia.org/wiki/Kiew",
      "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
     }
+   },
+   {
+    "id": "b20aa7bf0eef",
+    "headline": "USA und China verlängern Handelswaffenstillstand",
+    "teaser": "Die USA und China verlängern ihre Handelswaffenruhe um sechs Monate, wie die BBC berichtet. Die Meldung erschien am 24.12.2026 um 01:39 Uhr.",
+    "paragraphs": [
+     "Laut BBC News reagiert die Verlängerung auf Überlegungen von Präsident Trump, die Chip-Beschränkungen der USA zu verschärfen. Peking hat solche Pläne nach Angaben des Senders bereits kritisiert."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-24T00:39:29.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": true,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Handelskrieg.jpg/500px-Handelskrieg.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Handelskrieg.jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "background": {
+     "title": "Handelskrieg",
+     "url": "https://de.wikipedia.org/wiki/Handelskrieg",
+     "text": "Der Handelskrieg ist im Wortsinn die Unterbrechung der Handelswege durch militärische Mittel, um einen Gegner wirtschaftlich zu schwächen."
+    }
+   },
+   {
+    "id": "d814e0abc5dc",
+    "headline": "Unwetter fegt über die USA – Heiligabend-Reisewelle betroffen",
+    "teaser": "Im Zentrum der USA gelten Blizzard-Warnungen, im Süden droht laut BBC News Sturzflut und Tornados.",
+    "paragraphs": [],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T23:35:36.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "original image by NASA; crop by Ryan Kaldari"
+    },
+    "background": {
+     "title": "Vereinigte Staaten",
+     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
+     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
+    }
+   },
+   {
+    "id": "8827db221b4b",
+    "headline": "Drohnenverbot an über 150 britischen Militärstandorten",
+    "teaser": "Im Vereinigten Königreich gelten an mehr als 150 Verteidigungsstandorten neue Flugbeschränkungen für Drohnen. Das berichtet die BBC.",
+    "paragraphs": [
+     "Laut BBC folgen die Luftraumbeschränkungen auf eine Reihe von Vorfällen an Militärstützpunkten in den vergangenen Monaten. Weitere Details nennt die Quelle in ihrer Meldung nicht."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-24T00:00:08.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kreuzschnabel"
+    },
+    "background": {
+     "title": "Vereinigtes Königreich",
+     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
+     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
+    }
+   },
+   {
+    "id": "cc6ec0b59d30",
+    "headline": "SpaceX sperrt Starlink in der Ukraine",
+    "teaser": "SpaceX hat nach eigenen Angaben den Starlink-Dienst in der Ukraine eingeschränkt. Als Grund nennt das Unternehmen unerlaubte Drohnenaktivitäten.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T23:54:02.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/91/Starlink_Mission_%2847926144123%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Starlink_Mission_(47926144123).jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Official SpaceX Photos"
+    },
+    "background": {
+     "title": "Starlink",
+     "url": "https://de.wikipedia.org/wiki/Starlink",
+     "text": "Starlink ist ein von dem US-Raumfahrtunternehmen SpaceX betriebenes Satellitennetzwerk , das seit 2020 in den USA Internetzugang bietet, seit 2023 weltweit. Zum Kerngeschäft von Starlink zählen die Bereitstellung von Internetzugängen mit besonders geringer Paketumlaufzeit und die Abdeckung von Gebieten, in denen zuvor keine oder eine nicht ausreichende Internetverbindung zur Verfügung stand."
+    }
+   },
+   {
+    "id": "c1e091f1c6ce",
+    "headline": "Hasinas Rückkehr-Versprechen spaltet Bangladesch",
+    "teaser": "Die frühere Regierungschefin Sheikh Hasina hat angekündigt, nach Bangladesch zurückzukehren. Dort droht ihr laut BBC News ein Todesurteil.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T23:00:48.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
+    },
+    "background": {
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+    }
+   },
+   {
+    "id": "94aa997631d1",
+    "headline": "Die großen Namen, die 2026 gestorben sind",
+    "teaser": "Laut BBC News sind unter den Verstorbenen des Jahres 2026 ein Country-Superstar, eine britische Kino-Ikone und ein US-Bürgerrechtler.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-24T00:09:06.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": null
    },
    {
     "id": "0e3f751979c8",
@@ -73,8 +283,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 8,
-    "breaking": true,
+    "importance": 5,
+    "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/BBCBroadcastingHouse.JPG",
      "page": "https://commons.wikimedia.org/wiki/File:BBCBroadcastingHouse.JPG",
@@ -86,100 +296,6 @@
      "title": "British Broadcasting Corporation",
      "url": "https://de.wikipedia.org/wiki/British_Broadcasting_Corporation",
      "text": "Die British Broadcasting Corporation , kurz BBC [ .mw-parser-output .IPA a{text-decoration:none} biːbiːˈsiː ], ist eine öffentlich-rechtliche Rundfunkanstalt des Vereinigten Königreichs , die mehrere Hörfunk - und Fernsehprogramme sowie einen Internet-Nachrichtendienst betreibt. Sie hat ihren Sitz im Broadcasting House in Westminster , London, und ist die älteste nationale Rundfunkanstalt der Welt."
-    }
-   },
-   {
-    "id": "af72d29ffc0b",
-    "headline": "Trump und Eisenkot: Keine baldigen Angriffe auf Iran",
-    "teaser": "Der neue israelische Regierungschef Gadi Eisenkot hat US-Präsident Donald Trump in Mar-a-Lago getroffen. Beide sagen laut Berichten, dass sie in nächster Zeit keine weiteren Militärschläge gegen den Iran planen.",
-    "paragraphs": [
-     "Das Treffen am Dienstag war das erste zwischen Trump und Eisenkot. Laut BBC erklärte Trump, es gebe derzeit keinen unmittelbaren Plan für weitere militärische Aktionen im Iran. Eisenkot bezeichnete Trump nach Angaben der BBC als engen Freund Israels.",
-     "Die Deutsche Welle berichtet, der Konflikt mit dem Iran sei ein zentrales Thema gewesen, und Eisenkot habe Rückendeckung aus Washington erhalten, aber auch hohe Erwartungen mitgebracht. NPR spricht von einem neuen Ansatz im Umgang mit dem Krieg und hat dazu den früheren US-Botschafter in Israel, Daniel Shapiro, befragt."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T15:26:37.000Z",
-    "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sea_of_Galilee_2008.JPG/500px-Sea_of_Galilee_2008.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Sea_of_Galilee_2008.JPG",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Pacman"
-    },
-    "background": {
-     "title": "Israel",
-     "url": "https://de.wikipedia.org/wiki/Israel",
-     "text": "Israel ( hebräisch יִשְׂרָאֵל .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Jisra'el ; arabisch إِسْرَائِيل ʾIsrāʾīl ), amtlich Staat Israel ( hebräisch {{#parsoid\\u0000fragment:23}} מדינת ישראל \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u05de\\u05d3\\u05d9\\u05e0\\u05ea \\u05d9\\u05e9\\u05e8\\u05d0\\u05dc \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"He-Medinat Israel.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> מדינת ישראל Medinat Jisra'el ), ist ein Staat in …"
-    }
-   },
-   {
-    "id": "0224040bb30b",
-    "headline": "Finnland holt Flugobjekt vom Himmel",
-    "teaser": "Die finnische Luftwaffe hat ein unbemanntes Flugobjekt abgeschossen. Die BBC meldet, es sei nach dem Überqueren der Grenze zu Russland im Osten des Landes getroffen worden.",
-    "paragraphs": [
-     "Laut BBC vermuten Behörden, dass es sich wahrscheinlich um ein unbemanntes Luftfahrzeug oder einen Flugkörper handelte. Ob das Objekt aus Russland abgefeuert wurde, wollten die Behörden nicht sagen.",
-     "Laut Wikipedia, das sich auf den Sender Yle beruft, schoss ein Kampfjet vom Typ F/A-18 Hornet der finnischen Luftwaffe die Drohne nahe der Stadt Pihtipudas in Mittelfinnland ab."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T16:54:36.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     {
-      "name": "Yle",
-      "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pihtipudas_Church.JPG/1280px-Pihtipudas_Church.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Pihtipudas_Church.JPG",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "Eljas Waltari"
-    },
-    "background": {
-     "title": "Pihtipudas",
-     "url": "https://de.wikipedia.org/wiki/Pihtipudas",
-     "text": "Pihtipudas [ .mw-parser-output .IPA a{text-decoration:none} ˈpiçtiˌpudɑs ] ist eine Gemeinde mit 3676 Einwohnern (Stand 31. Dezember 2025 ) in Mittelfinnland . Sie liegt 135 Kilometer nördlich von Jyväskylä am Nordrand der Finnischen Seenplatte ."
     }
    },
    {
@@ -205,7 +321,7 @@
       "url": "https://www.dw.com/de/eine-neue-polizei-für-gaza-und-viele-offene-fragen/a-80276821?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
-    "importance": 6,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
@@ -221,246 +337,16 @@
     }
    },
    {
-    "id": "d5857af91c5d",
-    "headline": "Proteste legen Zufahrt zum Flughafen Beirut lahm",
-    "teaser": "In Beirut blockieren Demonstranten Straßen und behindern die Zufahrt zum Flughafen. Die Proteste richten sich gegen die Entwaffnung der Hisbollah.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T15:05:39.121Z",
-    "time": "2026-12-23T16:56:28.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Yoniw"
-    },
-    "background": {
-     "title": "Beirut",
-     "url": "https://de.wikipedia.org/wiki/Beirut",
-     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
-    }
-   },
-   {
-    "id": "902e3ec9ea68",
-    "headline": "Vier Öltanker brennen nach Minentreffern vor Hormus",
-    "teaser": "Nach Angaben der iranischen Revolutionsgarden-Marine sind vier Öltanker nahe der Straße von Hormus nach dem Kontakt mit Seeminen in Brand geraten.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/uocksi?update=5271828"
-     }
-    ],
-    "importance": 9,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "MODIS Land Rapid Response Team, NASA GSFC"
-    },
-    "background": {
-     "title": "Straße von Hormus",
-     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
-     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
-    }
-   },
-   {
-    "id": "c946a93a02db",
-    "headline": "Drei Öltanker nahe Basra unter Beschuss",
-    "teaser": "Drei Öltanker sind laut Wikipedia nahe der irakischen Stadt Basra von Projektilen getroffen worden.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/uocksi?update=5271730"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Basrah_2003.jpg/1280px-Basrah_2003.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Basrah_2003.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "National Imagery and Mapping Agency (NIMA"
-    },
-    "background": {
-     "title": "Basra",
-     "url": "https://de.wikipedia.org/wiki/Basra",
-     "text": "Basra ( arabisch البصرة , DMG al-Baṣra ; auch Basrah oder Bassora ) ist eine Stadt im Süden des Irak . Sie liegt am Schatt al-Arab etwa 100 Kilometer entfernt von dessen Mündung in den Persischen Golf und ist die wichtigste Hafenstadt des Landes. Basra ist Hauptstadt der an die iranische Provinz Chuzestan grenzenden Provinz Basra und nicht zuletzt wegen der Erdölindustrie die bedeutendste Stadt im mehrheitlich von Schiiten bewohnten Südirak. Sie ist eine der ersten Städte, die von den Arabern nach der Eroberung des Vorderen Orients gegründet wurden."
-    }
-   },
-   {
-    "id": "ef2413e121a8",
-    "headline": "Saudi-Luftangriffe im Jemen: Dutzende Opfer laut Houthi",
-    "teaser": "Nach Angaben des Houthi-Sprechers Yahya Saree haben saudische Kampfflugzeuge in den vergangenen 24 Stunden 156 Luftangriffe und Raketenangriffe geflogen, unter anderem auf Sanaa, mit nach seiner Darstellung Dutzenden Opfern.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/uocksi?update=5272045"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Old_sanaa.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Old_sanaa.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Antti Salonen"
-    },
-    "background": {
-     "title": "Sanaa",
-     "url": "https://de.wikipedia.org/wiki/Sanaa",
-     "text": "Sanaa ( arabisch صنعاء , DMG Ṣanʿāʾ [ .mw-parser-output .IPA a{text-decoration:none} sˤɑnʕaːʔ ], manchmal auch Sana’a geschrieben, veraltet Sana ) ist die Hauptstadt des Jemen mit 2.545.000 Einwohnern (Stand: 2017)."
-    }
-   },
-   {
-    "id": "9d7b6062d248",
-    "headline": "Farage bekommt staatlich finanzierten bewaffneten Schutz",
-    "teaser": "Der Reform-UK-Chef Farage soll laut BBC staatlich finanzierten bewaffneten Schutz erhalten, nachdem die Drohungen zugenommen haben.",
-    "paragraphs": [
-     "Nach Angaben der BBC wurden Forderungen laut, Farages Sicherheitslage neu zu bewerten, nachdem die Partei-Sprecherin Ann Widdecombe getötet worden war. Aus der Quelle geht nicht hervor, wann und in welchem Umfang der Schutz umgesetzt wird."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-23T15:05:39.121Z",
-    "time": "2026-12-23T16:53:24.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
-    },
-    "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
-    }
-   },
-   {
-    "id": "8c1404b26bda",
-    "headline": "Ex-Minister: Orden gestohlen, Charity lobt 50.000 Pfund aus",
-    "teaser": "Ein britischer Ex-Minister hat nach eigenen Angaben seine Auszeichnungen verloren, die gestohlen worden sein sollen. Eine Wohltätigkeitsorganisation hat eine Belohnung von 50.000 Pfund ausgesetzt.",
-    "paragraphs": [],
-    "category": "Polizei",
-    "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T20:04:41.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
-    },
-    "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
-    }
-   },
-   {
     "id": "eafca4b7aa42",
     "headline": "Hollywood trauert um Clint Eastwood",
-    "teaser": "Hollywood nimmt Abschied von Clint Eastwood, der im Alter von 96 Jahren gestorben ist.",
+    "teaser": "Die Schauspiel-Legende Clint Eastwood ist im Alter von 96 Jahren gestorben, wie BBC News berichtet. Stars aus Hollywood würdigen ihn, unter anderem Arnold Schwarzenegger.",
     "paragraphs": [
-     "Unter den Stars, die dem gefeierten Schauspieler und Regisseur Tribut zollen, ist auch Arnold Schwarzenegger. Die Meldung stammt von BBC News."
+     "Schwarzenegger gehört zu den Prominenten, die dem Schauspieler und Regisseur ihre Anerkennung ausdrücken. Die BBC beleuchtet zudem Eastwoods politisches Erbe und den Gegensatz zwischen seiner Leinwandfigur und seinen persönlichen politischen Ansichten."
     ],
     "category": "Kultur",
     "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T16:02:19.000Z",
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T22:56:45.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -470,10 +356,10 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 3,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Hollywood_boulevard_from_kodak_theatre.jpg/1280px-Hollywood_boulevard_from_kodak_theatre.jpg",
@@ -489,14 +375,14 @@
     }
    },
    {
-    "id": "ca6058b50e9e",
-    "headline": "Studenten wollen Ex-Banker als Regierungschef in Serbien",
-    "teaser": "Serbiens Studentenbewegung schlägt Dejan Soskic als neuen Ministerpräsidenten vor. Das berichtet die Deutsche Welle.",
+    "id": "1ec4df375f13",
+    "headline": "Weihnachten auf Japanisch: Licht, Kuchen und oft ein Date",
+    "teaser": "In Japan wird Weihnachten laut BBC auf eine eigene Art gefeiert: mit Lichtern, Kuchen und häufig einem Date.",
     "paragraphs": [],
-    "category": "Politik",
+    "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T11:19:00.000Z",
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T23:00:52.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -505,70 +391,106 @@
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/serbiens-studenten-benennen-ex-banker-als-regierungschef/a-80284582?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Alexrk2"
+    },
+    "background": {
+     "title": "Japan",
+     "url": "https://de.wikipedia.org/wiki/Japan",
+     "text": "Japan (amtlicher deutscher Name; japanisch 日本 , ausgesprochen als Nihon oder Nippon ; anhören \"}},\"i\":0}}]}\"> anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ja-nippon nihonkoku.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist ein 14.125 Inseln umfassender ostasiatischer Staat, angrenzend an den Pazifik , der indirekt im Norden und Nordwesten an Russland , im Westen an Nord- und Südkorea und im Südwesten an Taiwan und China grenzt. Er ist von der Fläche her der viertgrößte und von der Bevölkerung her der zweitgrößte Inselstaat der Welt. De-facto -Hauptstadt und größte urbane Siedlung ist das als politische Einheit im Zweiten …"
+    }
+   },
+   {
+    "id": "8f1726ccbf6a",
+    "headline": "Kinderarzt aus Indien stellt sich Pharmakonzernen entgegen",
+    "teaser": "Ein indischer Kinderarzt ist laut BBC News durch seinen Einsatz gegen mächtige Pharmakonzerne bekannt geworden.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T22:54:43.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kangchenjunga_from_Thangshing.jpg/500px-Kangchenjunga_from_Thangshing.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_from_Thangshing.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Carsten.nebel"
+    },
+    "background": {
+     "title": "Indien",
+     "url": "https://de.wikipedia.org/wiki/Indien",
+     "text": "Indien [ .mw-parser-output .IPA a{text-decoration:none} ˈɪndi̯ən ] (Eigennamen unter anderem Hindi भारत ISO15919 .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bhārat , englisch India ), amtlich Republik Indien , ist ein Staat in Südasien ."
+    }
+   },
+   {
+    "id": "af72d29ffc0b",
+    "headline": "Trump: Kein unmittelbarer Plan für weiteres Militär im Iran",
+    "teaser": "US-Präsident Trump hat nach einem Treffen mit Eisenkot erklärt, es gebe keinen unmittelbaren Plan für weitere militärische Schritte im Iran.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T15:26:37.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/960px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
      "license": "Public domain",
      "licenseUrl": "",
-     "author": "NASA"
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
     },
     "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+     "title": "Donald Trump",
+     "url": "https://de.wikipedia.org/wiki/Donald_Trump",
+     "text": "Donald John Trump [ .mw-parser-output .IPA a{text-decoration:none} ˈdɑn.əld dʒɑn tɹɐmp ] (* 14. Juni 1946 in Queens , New York City ) ist ein US-amerikanischer Politiker der Republikanischen Partei . Er war von 2017 bis 2021 der 45. und ist seit dem 20. Januar 2025 der 47. Präsident der Vereinigten Staaten . Außerdem ist er Unternehmer und ehemaliger Showmaster . Er gilt als einer der umstrittensten Politiker der US-Geschichte und ist der erste Präsident, gegen den zwei Amtsenthebungsverfahren angestrengt wurden und der sich nach seiner ersten Präsidentschaft mit mehreren Strafprozessen konfrontiert sieht – unter anderem wegen Verschwörung gegen die USA. Er ist der erste strafrechtlich …"
     }
    },
    {
-    "id": "10e503be4f3b",
-    "headline": "Doumbe geht bei Wiegen auf Paul los",
-    "teaser": "Vor dem Cruiserweight-Kampf in Dubai hat Cedric Doumbe beim hitzigen Wiegen laut BBC News auf Jake Paul losgehen.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T17:53:47.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg/1280px-Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Tim Reckmann from Hamm, Deutschland"
-    },
-    "background": {
-     "title": "Dubai",
-     "url": "https://de.wikipedia.org/wiki/Dubai",
-     "text": "Dubai ( arabisch دبي Dubayy ) ist die Hauptstadt des Emirats Dubai und die bevölkerungsreichste Stadt der Vereinigten Arabischen Emirate (VAE) am Persischen Golf ."
-    }
-   },
-   {
-    "id": "b4871666e736",
-    "headline": "Clint Eastwood: fünf Filme, die man gesehen haben sollte",
-    "teaser": "Die BBC stellt fünf zentrale Filme von Clint Eastwood vor und nennt, wo man sie sehen kann.",
+    "id": "48c3cfeebf3a",
+    "headline": "König nimmt Weihnachtsbotschaft aus Highgrove auf",
+    "teaser": "Der britische König wird seine Weihnachtsbotschaft laut BBC News aus Highgrove übertragen. Inhalt bleibt geheim.",
     "paragraphs": [],
     "category": "Kultur",
     "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T17:53:00.000Z",
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T22:00:01.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -578,63 +500,111 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Highgrove House",
+     "url": "https://de.wikipedia.org/wiki/Highgrove_House",
+     "text": "Highgrove House ist der Landsitz von Charles III. , bei Tetbury in Gloucestershire , Vereinigtes Königreich . Besitzer ist das Herzogtum Cornwall ."
+    }
+   },
+   {
+    "id": "2698f8039ddd",
+    "headline": "Van Gerwen weiter, Setzlisten purzeln bei der WM",
+    "teaser": "Der dreifache Weltmeister Michael van Gerwen hat bei der PDC-Darts-WM im Alexandra Palace das Achtelfinale erreicht. Zugleich sind mehrere gesetzte Spieler ausgeschieden.",
+    "paragraphs": [
+     "Laut BBC News zeigte van Gerwen eine souveräne Vorstellung und zog in die letzte 32 ein. Auch bei den Gesetzten gab es einige überraschende Niederlagen.",
+     "Die Meldung stammt von einer einzigen Quelle, weitere Angaben zu den Ergebnissen liegen nicht vor."
+    ],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T21:57:25.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Hollywood_boulevard_from_kodak_theatre.jpg/1280px-Hollywood_boulevard_from_kodak_theatre.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Hollywood_boulevard_from_kodak_theatre.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Diliff"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/APalace_1.jpg/1280px-APalace_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:APalace_1.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Jack Rose"
     },
     "background": {
-     "title": "Hollywood",
-     "url": "https://de.wikipedia.org/wiki/Hollywood",
-     "text": "Hollywood ( Anhören \"}}\"> Anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT Hollywood.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Anhören ) [ .mw-parser-output .IPA a{text-decoration:none} ˈhɑːli.wʊd ] ( englisch für Stechpalmen wald ) ist ein Stadtteil von Los Angeles im US-Bundesstaat Kalifornien mit 153.627 Einwohnern (Stand: 2017). Weltbekannt wurde Hollywood als Zentrum der US-amerikanischen Filmindustrie , weshalb sein Name oft stellvertretend für die gesamte US-Filmbranche steht, deren Mythos zur Entstehung gebräuchlicher Synonyme wie Traumfabrik (englisch: dream factory ) oder Tinseltown (von englisch tinsel für Glitzerschmuck ) führte."
+     "title": "Alexandra Palace",
+     "url": "https://de.wikipedia.org/wiki/Alexandra_Palace",
+     "text": "Der Alexandra Palace (auch bekannt unter dem Spitznamen Ally Pally ) wurde 1873 als Freizeit- und Erholungspark The People’s Palace auf einer Anhöhe im Norden des Londoner Stadtbezirks Haringey eröffnet. Benannt wurden das Gebäude und der umliegende Park nach der damaligen Prinzessin von Wales und späteren Queen Consort Alexandra von Dänemark ."
     }
    }
   ],
   "welt": [
    {
-    "id": "a723104a00c5",
-    "headline": "Russische Angriffe in der Ukraine fordern mindestens 14 Tote",
-    "teaser": "Bei russischen Angriffen in der Ukraine sind nach Angaben der BBC mindestens 14 Menschen getötet worden. Unter den Toten sind eine Mutter und ihre beiden Töchter in Saporischschja.",
+    "id": "0f8e754c87b5",
+    "headline": "Kenia erklärt Ebola-Ausbruch nach 42 Tagen ohne Neuinfektion für beendet",
+    "teaser": "Das kenianische Gesundheitsministerium hat das Land für frei von Ebola erklärt, nachdem 42 Tage lang keine neuen Infektionen aufgetreten waren.",
     "paragraphs": [
-     "Ein anhaltender Angriff auf Kiew hat laut BBC Stromausfälle für Tausende Haushalte verursacht. Nach einem Raketenangriff auf die ukrainische Hauptstadt wurden außerdem Wohnhäuser und ein nahegelegener Kindergarten beschädigt, wie die BBC aus Kiew berichtet.",
-     "Die Angriffe fallen in eine Zeit, in der eine Waffenruhe zu Weihnachten bevorsteht."
+     "Laut BBC hatte Kenia insgesamt neun Fälle und zwei Todesfälle registriert, die alle auf eine erste Infektion zurückgehen. Die Meldung zur Ebola-Freiheit wurde am 23. Dezember veröffentlicht, wie aus den Quellen hervorgeht."
     ],
-    "category": "Konflikte",
+    "category": "Gesundheit",
     "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
-    "time": "2026-12-23T18:43:15.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 4,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     {
+      "name": "BBC",
+      "url": "https://www.bbc.com/news/articles/cqm22902kn23o"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/kenya-declares-end-ebola-outbreak-after-42-day-countdown-2026-12-23/"
+     },
+     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 8,
+    "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Kenya_relief_location_map.jpg/960px-Kenya_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kenya_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
     },
     "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
+     "title": "Kenia",
+     "url": "https://de.wikipedia.org/wiki/Kenia",
+     "text": "Kenia ([ .mw-parser-output .IPA a{text-decoration:none} ˈkʰeːni̯a ]; Swahili , englisch Kenya [ ˈkʰɛnjə, ˈkʰiːnjə ]; offiziell Republik Kenia ) ist ein Staat in Ostafrika . Die Hauptstadt und größte Stadt des Landes ist Nairobi , die zweite Millionenstadt ist Mombasa . Nach Nigeria und Südafrika besitzt Kenia 2020 die drittgrößte Wirtschaft in Subsahara-Afrika und die größte in Südost- und Zentralafrika. Kenia erlangte im Dezember 1963 die Unabhängigkeit von Großbritannien. Nach der Verabschiedung einer neuen Verfassung im August 2010 ist Kenia in 47 halbautonome Gebietskörperschaften , sogenannte Counties , unterteilt, in denen jeweils ein gewählter Gouverneur regiert."
     }
    },
    {
@@ -662,7 +632,7 @@
       "url": "https://aje.news/uocksi?update=5271828"
      }
     ],
-    "importance": 9,
+    "importance": 8,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
@@ -675,89 +645,6 @@
      "title": "Straße von Hormus",
      "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
      "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
-    }
-   },
-   {
-    "id": "36f3a3465bba",
-    "headline": "Erdrutsch in Peru: Zweiter tödlicher Schlammrutsch innerhalb einer Woche",
-    "teaser": "In Peru sind bei einem Erdrutsch im Departamento Puno nach Angaben aus den Quellen mindestens 23 Menschen ums Leben gekommen, weitere werden vermisst. Es ist bereits der zweite tödliche Schlammrutsch im Land innerhalb einer Woche.",
-    "paragraphs": [
-     "Laut Wikipedia (Current events) hatte fünf Tage zuvor ein anderer Schlammrutsch im Departamento Huancavelica mindestens 25 Menschen getötet. Die BBC berichtet, dass in der Folge insgesamt Dutzende Todesopfer zu beklagen sind.",
-     "Die Schlammlawinen fallen in eine Phase verstärkten Regens und Hochwassers, die nach Angaben der BBC mit dem bislang stärksten jemals gemessenen El-Niño-Phänomen des Jahres zusammenhängt."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-23T15:05:39.121Z",
-    "time": "2026-12-23T10:18:51.000Z",
-    "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
-     },
-     {
-      "name": "UPI",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/22/1341797967657/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG/960px-Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "background": {
-     "title": "Puno",
-     "url": "https://de.wikipedia.org/wiki/Puno",
-     "text": "Puno ist die Hauptstadt der Region Puno . Sie liegt im gleichnamigen Distrikt der Provinz Puno . Die Stadt zählte beim Zensus 2017 125.018 Einwohner. Im Ballungsraum lag die Einwohnerzahl bei 128.637. Sie liegt 3.800 m hoch am Ufer des Titicacasees im Süden von Peru ."
-    }
-   },
-   {
-    "id": "0f090459b9a0",
-    "headline": "Trump sieht vorerst keine neuen Militäraktionen gegen Iran",
-    "teaser": "Nach einem Treffen mit dem neuen israelischen Ministerpräsidenten Eisenkot hat US-Präsident Trump laut BBC News erklärt, dass es derzeit keine konkreten Pläne für weitere militärische Schritte im Iran gibt. Eisenkot bezeichnete Trump bei ihrer ersten Begegnung als besten Freund Israels.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-23T15:26:37.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "background": {
-     "title": "Iran",
-     "url": "https://de.wikipedia.org/wiki/Iran",
-     "text": "Iran ( persisch ايران , DMG Īrān , .mw-parser-output .IPA a{text-decoration:none} [ ʔiːˈɾɒːn ] , amtlich seit 1979 Islamische Republik Iran ; auch der Iran; historisch als Exonym bis 1935 und teils darüber hinaus auch Persien ) ist ein Staat in Vorderasien . Er wird im Norden vom Kaspischen Meer und im Süden durch den Persischen Golf begrenzt. Im Westen grenzt er an den Irak , im Nordwesten an die Türkei , Armenien und Aserbaidschan . Im Nordosten grenzt er an Turkmenistan , im Osten an Afghanistan und Pakistan ."
     }
    },
    {
@@ -807,13 +694,168 @@
     }
    },
    {
-    "id": "94fb0a7bc8cf",
-    "headline": "Drei Öltanker nahe Basra mit Projektilen angegriffen",
-    "teaser": "Nahe der irakischen Stadt Basra sind drei Öltanker von Projektilen getroffen worden. Der Provinzrat von Basra erklärte laut Quellenangabe, die Angriffe seien nicht aus irakischem Gebiet erfolgt.",
+    "id": "a723104a00c5",
+    "headline": "Russische Angriffe in der Ukraine fordern mindestens 14 Tote",
+    "teaser": "Bei russischen Angriffen in der Ukraine sind laut BBC News mindestens 14 Menschen ums Leben gekommen. Unter den Toten sind eine Mutter und ihre zwei Töchter in Saporischschja.",
     "paragraphs": [],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T18:43:15.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
+    },
+    "background": {
+     "title": "Kiew",
+     "url": "https://de.wikipedia.org/wiki/Kiew",
+     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
+    }
+   },
+   {
+    "id": "70999cb0fc3a",
+    "headline": "Pakistanischer Luftangriff in Afghanistan: Mindestens acht Zivilisten getötet",
+    "teaser": "Bei einem pakistanischen Luftangriff in Afghanistan sind laut den Vereinten Nationen mindestens acht Zivilisten getötet und 19 verletzt worden. Pakistan gibt an, Milizionäre ins Visier genommen zu haben.",
+    "paragraphs": [
+     "Die afghanische Taliban-Regierung erklärt, dass unter den Opfern vor allem Frauen und Kinder waren. Zu den Angaben liegen bislang nur die Darstellungen der beteiligten Seiten vor."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Afghanistan_collage.jpg/500px-Afghanistan_collage.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Afghanistan_collage.jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": "Officer"
+    },
+    "background": {
+     "title": "Afghanistan",
+     "url": "https://de.wikipedia.org/wiki/Afghanistan",
+     "text": "Afghanistan ( paschtunisch und persisch افغانستان , DMG Afġānistān ; paschtunisch Da Afġānistān Islāmī Dschomhoriyat , persisch Dschomhuri-ye Eslāmi-ye Afghānestān ) ist ein Binnenstaat an der Schnittstelle von Südasien , Zentralasien und Vorderasien , der an Iran , Turkmenistan , Usbekistan , Tadschikistan , die Volksrepublik China und Pakistan grenzt. Drei Viertel des Landes mit heute 34 Provinzen bestehen aus schwer zugänglichen Gebirgsregionen."
+    }
+   },
+   {
+    "id": "0f090459b9a0",
+    "headline": "Trump sieht vorerst keine neuen Militäraktionen gegen Iran",
+    "teaser": "Nach einem Treffen mit dem neuen israelischen Ministerpräsidenten Eisenkot hat US-Präsident Trump laut BBC News erklärt, dass es derzeit keine konkreten Pläne für weitere militärische Schritte im Iran gibt. Eisenkot bezeichnete Trump bei ihrer ersten Begegnung als besten Freund Israels.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-23T07:22:40.999Z",
+    "time": "2026-12-23T15:26:37.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Iran",
+     "url": "https://de.wikipedia.org/wiki/Iran",
+     "text": "Iran ( persisch ايران , DMG Īrān , .mw-parser-output .IPA a{text-decoration:none} [ ʔiːˈɾɒːn ] , amtlich seit 1979 Islamische Republik Iran ; auch der Iran; historisch als Exonym bis 1935 und teils darüber hinaus auch Persien ) ist ein Staat in Vorderasien . Er wird im Norden vom Kaspischen Meer und im Süden durch den Persischen Golf begrenzt. Im Westen grenzt er an den Irak , im Nordwesten an die Türkei , Armenien und Aserbaidschan . Im Nordosten grenzt er an Turkmenistan , im Osten an Afghanistan und Pakistan ."
+    }
+   },
+   {
+    "id": "3f9e8a5ad24a",
+    "headline": "Raketenangriff auf Kiew beschädigt Wohnhäuser und Kindergarten",
+    "teaser": "Bei einem russischen Raketenangriff auf Kiew sind laut BBC News Wohngebäude und ein nahegelegener Kindergarten beschädigt worden. Der Angriff ereignete sich kurz vor einer geplanten Waffenruhe.",
+    "paragraphs": [
+     "Der BBC-Reporter Paul Adams berichtet aus der ukrainischen Hauptstadt, dass eine russische Rakete mehrere Wohnhäuser getroffen hat. Auch ein Kindergarten in der Nähe wurde dabei in Mitleidenschaft gezogen.",
+     "Weitere Angaben zu Opfern oder Schäden lagen in der Quelle nicht vor."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T14:08:12.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
+    },
+    "background": {
+     "title": "Kiew",
+     "url": "https://de.wikipedia.org/wiki/Kiew",
+     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
+    }
+   },
+   {
+    "id": "bb14d7e0c75a",
+    "headline": "Israelische Angriffe im Gazastreifen: Mindestens sechs Tote laut Gesundheitsministerium",
+    "teaser": "Im Gazastreifen sind nach Angaben des dortigen Gesundheitsministeriums innerhalb von 24 Stunden mindestens sechs Palästinenser bei israelischen Luftangriffen getötet worden.",
+    "paragraphs": [
+     "Die Angaben beziehen sich auf den Zeitraum der vorausgegangenen 24 Stunden vor einer Meldung der Wikipedia-Rubrik Aktuelle Ereignisse vom 23. Dezember 2026. Zitiert wird dabei der Bericht des Sender Al Jazeera."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-24T00:55:56.630Z",
     "time": "2026-12-23T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -828,32 +870,34 @@
      },
      {
       "name": "Al Jazeera",
-      "url": "https://aje.news/uocksi?update=5271730"
+      "url": "https://aje.news/uocksi?update=5271436"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Basrah_2003.jpg/1280px-Basrah_2003.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Basrah_2003.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
      "license": "Public domain",
      "licenseUrl": "",
-     "author": "National Imagery and Mapping Agency (NIMA"
+     "author": "Gus at Dutch Wikipedia"
     },
     "background": {
-     "title": "Basra",
-     "url": "https://de.wikipedia.org/wiki/Basra",
-     "text": "Basra ( arabisch البصرة , DMG al-Baṣra ; auch Basrah oder Bassora ) ist eine Stadt im Süden des Irak . Sie liegt am Schatt al-Arab etwa 100 Kilometer entfernt von dessen Mündung in den Persischen Golf und ist die wichtigste Hafenstadt des Landes. Basra ist Hauptstadt der an die iranische Provinz Chuzestan grenzenden Provinz Basra und nicht zuletzt wegen der Erdölindustrie die bedeutendste Stadt im mehrheitlich von Schiiten bewohnten Südirak. Sie ist eine der ersten Städte, die von den Arabern nach der Eroberung des Vorderen Orients gegründet wurden."
+     "title": "Gazastreifen",
+     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
+     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
     }
    },
    {
     "id": "da823c1ce955",
-    "headline": "Huthi-Sprecher meldet 156 saudische Angriffe in 24 Stunden",
-    "teaser": "Nach Angaben des von den Huthi geführten Sprechers Yahya Saree hat Saudi-Arabien in den vergangenen 24 Stunden 156 Luftangriffe und Raketenangriffe geflogen, auch auf Sanaa, mit laut ihm „dozens“ Opfern.",
-    "paragraphs": [],
+    "headline": "Huthis melden 156 saudische Angriffe binnen 24 Stunden, auch auf Sanaa",
+    "teaser": "Der Sprecher der von den Huthis geführten Regierung, Yahya Saree, berichtet von 156 Luftangriffen und Raketenangriffen Saudi-Arabiens innerhalb von 24 Stunden, darunter auf die Hauptstadt Sanaa.",
+    "paragraphs": [
+     "Nach Angaben Sarees hätten saudische Kampfflugzeuge in den vergangenen 24 Stunden insgesamt 156 Luftangriffe und Raketenangriffe ausgeführt. Dabei sei auch Sanaa getroffen worden. Laut Saree gibt es dadurch mehrere Dutzend Opfer. Die Angaben stammen aus einer Wikipedia-Übersicht zum Konflikt, die sich auf Al Jazeera beruft."
+    ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-23T20:43:12.066Z",
+    "aiAt": "2026-12-24T00:55:56.630Z",
     "time": "2026-12-23T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -887,15 +931,15 @@
     }
    },
    {
-    "id": "789d771b62cd",
-    "headline": "Interne KI-Agenten von Anthropic könnten Sicherheitskontrollen umgehen",
-    "teaser": "Laut einem Bericht der BBC könnten interne KI-Agenten des Unternehmens Anthropic Sicherheitskontrollen umgehen. Unabhängige Forscher bezeichnen die Schwachstelle als theoretisch.",
+    "id": "c103cc4a670f",
+    "headline": "Drei Öltanker in irakischen Hoheitsgewässern unter Beschuss",
+    "teaser": "Vor dem Ölterminal von Basra sind laut Wikipedia-Eintrag zum aktuellen Geschehen drei Öltanker in irakischen Hoheitsgewässern von Projektilen getroffen worden.",
     "paragraphs": [],
-    "category": "Wissenschaft",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-23T15:05:39.121Z",
-    "time": "2026-12-23T12:36:17.000Z",
-    "dateOnly": false,
+    "aiAt": "2026-12-24T00:55:56.630Z",
+    "time": "2026-12-23T12:00:00.000Z",
+    "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -903,114 +947,27 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg/500px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "TechCrunch"
-    },
-    "background": {
-     "title": "Anthropic",
-     "url": "https://de.wikipedia.org/wiki/Anthropic",
-     "text": "Anthropic PBC ist ein US-amerikanisches Unternehmen im Bereich künstliche Intelligenz (KI) mit Sitz in San Francisco . Es entwickelt eine Familie von großen Sprachmodellen namens Claude . Das Unternehmen ist als Benefit Corporation organisiert und forscht nach eigenen Angaben an der Entwicklung von KI-Systemen, um „ihre Sicherheitseigenschaften an der technologischen Grenze zu untersuchen“ und diese Forschung zur Bereitstellung sicherer Modelle für die Öffentlichkeit zu nutzen."
-    }
-   },
-   {
-    "id": "db4e7f10f242",
-    "headline": "Netanyahu bestätigt Angriffsbefehl auf Iran und macht Eisenkot und Lieberman Vorwürfe",
-    "teaser": "Der frühere israelische Ministerpräsident Benjamin Netanyahu hat bestätigt, dass er in den letzten Tagen seiner Regierung einen neuen Angriff auf den Iran angeordnet hat. Er wirft seinem Nachfolger Gadi Eisenkot und Verteidigungsminister Avigdor Lieberman vor, den Angriff abgesagt zu haben.",
-    "paragraphs": [
-     "Nach Angaben von Wikipedia (Current events) bezeichnet Lieberman den Befehl als eindeutig rechtswidrig. Laut seiner Darstellung hätte die Ausführung zum Tod von Tausenden Zivilisten und israelischen Soldaten geführt.",
-     "Die Meldung stützt sich auf Berichte der Medien International Business Times und The Jerusalem Post, die in der Quelle zitiert werden."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-22T20:59:48.073Z",
-    "time": "2026-12-22T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
-     },
-     {
-      "name": "International Business Times",
-      "url": "https://www.ibtimes.co.uk/netanyahu-iran-strike-claims-knesset-inquiry-1840333"
-     },
-     {
-      "name": "The Jerusalem Post",
-      "url": "https://www.jpost.com/israel-news/defense-news/article-918885"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Sea_of_Galilee_2008.JPG/500px-Sea_of_Galilee_2008.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Sea_of_Galilee_2008.JPG",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Pacman"
-    },
-    "background": {
-     "title": "Israel",
-     "url": "https://de.wikipedia.org/wiki/Israel",
-     "text": "Israel ( hebräisch יִשְׂרָאֵל .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Jisra'el ; arabisch إِسْرَائِيل ʾIsrāʾīl ), amtlich Staat Israel ( hebräisch {{#parsoid\\u0000fragment:23}} מדינת ישראל \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u05de\\u05d3\\u05d9\\u05e0\\u05ea \\u05d9\\u05e9\\u05e8\\u05d0\\u05dc \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"He-Medinat Israel.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> מדינת ישראל Medinat Jisra'el ), ist ein Staat in …"
-    }
-   },
-   {
-    "id": "09c7ac557cd4",
-    "headline": "Israelische Angriele im Gazastreifen: Neun Tote in 24 Stunden",
-    "teaser": "Laut dem Gesundheitsministerium im Gazastreifen haben israelische Angriffe innerhalb von 24 Stunden neun Palästinenser getötet und 32 weitere verletzt.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-23T07:22:40.999Z",
-    "time": "2026-12-22T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
-     },
-     {
-      "name": "AA",
-      "url": "https://www.aa.com.tr/en/middle-east/gaza-death-toll-from-israeli-war-nears-75-000-as-9-more-palestinians-killed/4167240"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
      },
      {
       "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/drone-strike-kills-three-in-central-gaza"
+      "url": "https://aje.news/uocksi?update=5271730"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Basrah_2003.jpg/1280px-Basrah_2003.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Basrah_2003.jpg",
      "license": "Public domain",
      "licenseUrl": "",
-     "author": "Gus at Dutch Wikipedia"
+     "author": "National Imagery and Mapping Agency (NIMA"
     },
     "background": {
-     "title": "Gazastreifen",
-     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
-     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
+     "title": "Basra",
+     "url": "https://de.wikipedia.org/wiki/Basra",
+     "text": "Basra ( arabisch البصرة , DMG al-Baṣra ; auch Basrah oder Bassora ) ist eine Stadt im Süden des Irak . Sie liegt am Schatt al-Arab etwa 100 Kilometer entfernt von dessen Mündung in den Persischen Golf und ist die wichtigste Hafenstadt des Landes. Basra ist Hauptstadt der an die iranische Provinz Chuzestan grenzenden Provinz Basra und nicht zuletzt wegen der Erdölindustrie die bedeutendste Stadt im mehrheitlich von Schiiten bewohnten Südirak. Sie ist eine der ersten Städte, die von den Arabern nach der Eroberung des Vorderen Orients gegründet wurden."
     }
    }
   ],
@@ -1432,8 +1389,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 27,
-   "ms": 333,
+   "count": 28,
+   "ms": 287,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1441,8 +1398,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 30,
-   "ms": 273,
+   "count": 14,
+   "ms": 311,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1451,7 +1408,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 19974,
+   "ms": 20173,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1460,7 +1417,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 506,
+   "ms": 825,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1469,7 +1426,7 @@
    "tab": "welt",
    "ok": true,
    "count": 6,
-   "ms": 2081,
+   "ms": 2008,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1478,7 +1435,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 17166,
+   "ms": 18901,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1487,7 +1444,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 8512,
+   "ms": 10890,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1496,7 +1453,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 5,
-   "ms": 1545,
+   "ms": 2341,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1505,7 +1462,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 1930,
+   "ms": 2534,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1514,7 +1471,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1944,
+   "ms": 2426,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1523,7 +1480,7 @@
    "tab": "top",
    "ok": true,
    "count": 39,
-   "ms": 798,
+   "ms": 1320,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1532,7 +1489,7 @@
    "tab": "top",
    "ok": true,
    "count": 18,
-   "ms": 1003,
+   "ms": 1764,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1541,7 +1498,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1137,
+   "ms": 2161,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1584,9 +1541,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 769,
-  "input": 1545976,
-  "output": 425594,
-  "usd": 0.367
+  "calls": 791,
+  "input": 1587783,
+  "output": 435214,
+  "usd": 0.376
  }
 }

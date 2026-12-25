@@ -962,7 +962,7 @@
   // =====================================================================
   function renderLogin() {
     document.body.classList.add("login-mode");
-    view.innerHTML = `<div class="login card"><img src="icons/icon.svg" width="64" height="64" alt=""/>
+    view.innerHTML = `<div class="login card"><img src="icons/logo.png" width="120" alt=""/>
       <h2>Anmelden</h2><p class="muted">Gemeinsamer Zugang der Dienstgruppe</p>
       <form id="loginForm"><label>E-Mail<input name="email" type="email" autocomplete="username" required/></label>
       <label>Passwort<input name="pw" type="password" autocomplete="current-password" required/></label>

@@ -9,14 +9,14 @@
   <title>PI Berchtesgaden – Dienstgruppe D</title>
   <meta name="claude:search" content="Schichtplan-App für eine Polizei-Dienstgruppe im 4-Schicht-Modell. Man sieht pro Tag die Besetzung von Früh-, Spät- und Nachtdienst, trägt Urlaub oder Arbeitszeitausgleich ein, führt eine Wachhänger-Liste und sieht sein Stundenkonto mit Zulagen. Blau-weiße Oberfläche mit Monatsraster wie eine Excel-Tabelle." />
   <link rel="manifest" href="manifest.json" />
-  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="icon" href="icons/icon-192.png" type="image/png" />
   <link rel="apple-touch-icon" href="icons/icon-180.png" />
-  <link rel="stylesheet" href="css/app.css?v=4" />
+  <link rel="stylesheet" href="css/app.css?v=5" />
 </head>
 <body>
   <header class="topbar">
     <div class="brand">
-      <img src="icons/icon.svg" alt="" width="40" height="40" />
+      <img class="brand-logo" src="icons/logo.png" alt="Dienstgruppe D" width="80" height="43" />
       <div>
         <div class="brand-unit" id="unitName">Polizeiinspektion Berchtesgaden</div>
         <div class="brand-title"><span id="groupName">Dienstgruppe D</span> <span class="brand-sub">· Schichtplan</span> <span id="modeBadge" class="badge"></span></div>
@@ -46,9 +46,9 @@
 
   <!-- Supabase nur nötig, wenn in js/config.js eingetragen -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="js/config.js?v=4"></script>
-  <script src="js/calc.js?v=4"></script>
-  <script src="js/store.js?v=4"></script>
-  <script src="js/app.js?v=4"></script>
+  <script src="js/config.js?v=5"></script>
+  <script src="js/calc.js?v=5"></script>
+  <script src="js/store.js?v=5"></script>
+  <script src="js/app.js?v=5"></script>
 </body>
 </html>

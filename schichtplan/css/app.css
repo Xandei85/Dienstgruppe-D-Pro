@@ -298,3 +298,5 @@ label.inline > input, label.inline > select { margin-top: 0; width: auto; }
 @media (max-width: 760px) { .cal { gap: 4px; } .cal-d { min-height: 54px; } .pick { min-width: 64px; padding: 6px 9px; } }
 
 .legend-fer { display: inline-block; background: #2e9e44; color: #fff; border-radius: 999px; padding: 0 8px; font-weight: 700; }
+.brand img.brand-logo { width: 96px; height: auto; filter: drop-shadow(0 2px 3px rgba(0,0,0,.45)); }
+@media (max-width: 760px) { .brand img.brand-logo { width: 62px; } }

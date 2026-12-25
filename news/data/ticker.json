@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T20:29:30.988Z",
+ "generated": "2026-12-25T00:38:50.454Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -9,100 +9,105 @@
   "top": [
    {
     "id": "8cf10c365da9",
-    "headline": "Weihnachts-Waffenruhe wackelt – Vorwürfe auf beiden Seiten",
-    "teaser": "Russland und die Ukraine haben eine zweitägige Feuerpause über Weihnachten vereinbart. Beide Seiten werfen sich nun gegenseitig Verstöße vor, während Kiew und Verbündete eine Verlängerung fordern.",
+    "headline": "Waffenruhe an Weihnachten: Angespannte Ruhe bei Sumy",
+    "teaser": "Zwischen Ukraine und Russland gilt zu Weihnachten eine Waffenruhe, die laut BBC weitgehend hält. Nahe Sumy herrscht angespannte Stille.",
     "paragraphs": [
-     "Die 48-stündige Feuerpause ist laut NPR die erste von drei geplanten Waffenruhen dieser Art, weitere sind zu Neujahr und zum orthodoxen Weihnachtsfest vorgesehen. Vor Beginn der Pause hatte Russland nach Angaben von NPR noch tödliche Angriffe gestartet. Laut BBC scheint die Waffenruhe zu halten, wie Behörden mitteilen.",
-     "Der ukrainische Präsident Selenskyj sprach laut BBC von einer weitgehend ruhigen Lage in den meisten Abschnitten, Putin sprach von geringfügigen Verstößen ohne nennenswerte Folgen. Die Ukraine und ihre Verbündeten fordern laut BBC eine Verlängerung, auch europäische Spitzenpolitiker wollen laut Deutsche Welle mehr, darunter Kanzler Merz. Im Widerspruch dazu berichtet NPR, dass Russland und die Ukraine einander vorwerfen, die Feuerpause verletzt zu haben."
+     "Soldaten nahe Sumy sagten der BBC, sie seien in ständiger Gefechtsbereitschaft und würden handeln, falls russische Truppen einen Angriff vorzubereiten scheinen. Eine Familie aus der Stadt berichtete, die Ruhe mache ihr eher Angst als Erleichterung.",
+     "Ukrainische Präsident Selenskyj und der russische Präsident Putin sprachen laut BBC davon, dass die Waffenruhe weitgehend halte. Kleinere Verstöße hätten laut Moskau keine größere Bedeutung. Die Ukraine und ihre Verbündeten fordern eine Verlängerung der Waffenruhe."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T17:14:35.000Z",
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T20:56:02.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-top-1016-xml-mrss"
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 8,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg/1280px-%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
     },
     "background": {
-     "title": "Ukraine",
-     "url": "https://de.wikipedia.org/wiki/Ukraine",
-     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
+     "title": "Sumy",
+     "url": "https://de.wikipedia.org/wiki/Sumy",
+     "text": "Sumy ( ukrainisch Суми anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0421\\u0443\\u043c\\u0438.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ; russisch Сумы ) ist eine Stadt in der Oblast Sumy im Nordosten der Ukraine . Die Stadt hat 268.409 Einwohner (2025) und ist der Verwaltungssitz der Oblast sowie des sie umgebenden Rajon Sumy ."
     }
    },
    {
-    "id": "b9811e048fcb",
-    "headline": "Selbstmordanschlag auf Beerdigung in Pakistan",
-    "teaser": "Bei einem Selbstmordanschlag auf eine Beerdigung in Qambar Khel in der Provinz Khyber Pakhtunkhwa im Nordwesten Pakistans sind laut mehreren Berichten 27 Menschen ums Leben gekommen. Der Attentäter sprengte sich unter den Trauergästen in die Luft.",
-    "paragraphs": [
-     "Der Attentäter zündete seine Sprengstoffweste laut NPR unter Trauergästen, die an der Beerdigung eines Einheimischen teilnahmen. Nach Angaben von NPR unter Berufung auf Behördenvertreter gehört der Anschlag zu den tödlichsten Angriffen im Land seit einigen Jahren.",
-     "Die Zahl der Toten und Verletzten variiert zwischen den Quellen. Während die BBC zunächst von mindestens 19 Toten berichtete und auf lokale Medien verwies, die einen weiteren Anstieg für möglich hielten, nennen Wikipedia unter Berufung auf Al Jazeera 27 Tote und 52 Verletzte. NPR spricht ebenfalls von 27 Toten, gibt aber rund 20 Verletzte an."
-    ],
-    "category": "Konflikte",
+    "id": "869dacbcdd47",
+    "headline": "Sind Weltmächte doch verwundbarer als gedacht?",
+    "teaser": "Laut BBC könnte sich die Lage der scheinbar unerschütterlichen Großmächte schneller ändern, als viele erwarten.",
+    "paragraphs": [],
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T15:31:12.000Z",
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-25T00:02:53.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 8,
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "414629dd3bec",
+    "headline": "Sturm sorgt für Flugchaos und Hochwasserwarnungen in USA",
+    "teaser": "Ein Sturm hat in den USA zu Flugchaos geführt. Für Küstenregionen wurden Hochwasserwarnungen ausgegeben.",
+    "paragraphs": [
+     "Neben den Reiseeinschränkungen galten Hochwasserwarnungen für Küstengebiete der USA und Kanadas, darunter Teile des Bundesstaats Connecticut. Die Angaben stammen aus einer Meldung von BBC News."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T23:14:29.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lake_Swatvalley_x100.JPG/500px-Lake_Swatvalley_x100.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Lake_Swatvalley_x100.JPG",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "Isruma"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Connecticut_State_Capitol%2C_February_24%2C_2008.jpg/960px-Connecticut_State_Capitol%2C_February_24%2C_2008.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Connecticut_State_Capitol%2C_February_24%2C_2008.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Ragesoss"
     },
     "background": {
-     "title": "Khyber Pakhtunkhwa",
-     "url": "https://de.wikipedia.org/wiki/Khyber_Pakhtunkhwa",
-     "text": "Khyber Pakhtunkhwa ( Urdu خیبر پختونخوا ; paschtunisch خیبر پښتونخوا ), transkribiert Chaibar Pachtunchwa , von 1901 bis 2010 Nordwestliche Grenzprovinz (englisch North Western Frontier Province , NWFP) ist eine Provinz Pakistans . Sie ist überwiegend von Paschtunen bevölkert und hatte 2023 knapp 40,9 Millionen Einwohner. Große Teile der Provinz gehörten einst zu Afghanistan . Die Hauptstadt von Khyber Pakhtunkhwa ist Peschawar . Zum 31. Mai 2018 wurden die bisherigen Stammesgebiete unter Bundesverwaltung (FATA) in die Provinz Khyber Pakhtunkhwa eingegliedert. Khyber Pakhtunkhwa wird von den Afghanen auch Ost-Afghanistan oder Paschtunistan genannt."
+     "title": "Connecticut",
+     "url": "https://de.wikipedia.org/wiki/Connecticut",
+     "text": "Connecticut ( englisch ''Connecticut'' \"}}\"> Connecticut \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"En-us-Connecticut.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Connecticut [ tɪkət\"}},\"i\":0}}]}\">.mw-parser-output .IPA a{text-decoration:none} kəˈnetɪkət ]) ist ein Bundesstaat im Nordosten der Vereinigten Staaten und Teil der Region Neuengland . Connecticut war eine der dreizehn Kolonien , die während des Amerikanischen Unabhängigkeitskrieges gegen das Königreich Großbritannien rebellierten. Der Name entstand aus der französischen Verballhornung des moheganischen Wortes quinnehtukqut , das so viel wie „langer Fluss (der Gezeiten)“ bedeutet."
     }
    },
    {
@@ -127,7 +132,7 @@
      }
     ],
     "importance": 7,
-    "breaking": true,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
@@ -142,107 +147,14 @@
     }
    },
    {
-    "id": "fbcb77b3bdf4",
-    "headline": "Iran meldet Zerstörung einer US-Drohne in der Straße von Hormus",
-    "teaser": "Die Revolutionsgarden-Marine teilt mit, sie habe ein unbemanntes Überwasserfahrzeug der US-Marine in der Straße von Hormus zerstört. Zeitgleich wird ein Tanker auf der Durchfahrt angegriffen.",
-    "paragraphs": [
-     "Laut Wikipedia-Aktualisierung vom Mittag des 24. Dezember bezieht sich die Meldung auf die Angabe der iranischen Revolutionsgarden-Marine, die nach Berichten der Nachrichtenagentur Asharq al-Awsat ein autonomes Schiff der US-Marine vernichtet haben soll. Eine unabhängige Bestätigung liegt in den Quellen nicht vor.",
-     "Ebenfalls in der Straße von Hormus soll ein Tanker während der Durchfahrt angegriffen worden sein, berichtet der Sender Iran International. Weitere Angaben zu Schäden, Opfern oder Urhebern des Angriffs enthalten die Quellen nicht."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-     },
-     {
-      "name": "Asharq al-Awsat",
-      "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
-     },
-     {
-      "name": "Iran International",
-      "url": "https://www.iranintl.com/en/202612241188"
-     }
-    ],
-    "importance": 8,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "MODIS Land Rapid Response Team, NASA GSFC"
-    },
-    "background": {
-     "title": "Straße von Hormus",
-     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
-     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
-    }
-   },
-   {
-    "id": "85e24917c20c",
-    "headline": "Niederlande verbieten Verkauf von Meta-Smart-Brillen",
-    "teaser": "Ein Gericht in Amsterdam hat den Verkauf der Smart-Brillen von Meta in den Niederlanden untersagt. Der Konzern kündigt Widerspruch an.",
+    "id": "ff2a3bd3112c",
+    "headline": "Weihnachten in Großbritannien: Arzt, Läden und Feiertage im Überblick",
+    "teaser": "Die BBC erklärt, wie man über Weihnachten einen Arzt erreicht und welche Geschäfte am zweiten Weihnachtsfeiertag öffnen.",
     "paragraphs": [],
-    "category": "Justiz",
+    "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T16:40:54.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-     },
-     {
-      "name": "CNN",
-      "url": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Rijksmuseum_in_Amsterdam.jpg/500px-Rijksmuseum_in_Amsterdam.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Rijksmuseum_in_Amsterdam.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Marco Almbauer"
-    },
-    "background": {
-     "title": "Amsterdam",
-     "url": "https://de.wikipedia.org/wiki/Amsterdam",
-     "text": "Amsterdam ( niederländisch Amsterdam \"}}\"> Amsterdam \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"378 Amsterdam.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Amsterdam ) ist die niederländische Hauptstadt und zugleich die bevölkerungsreichste Stadt des Königreichs der Niederlande . Die Stadt-Gemeinde Amsterdam liegt in der niederländischen Provinz Nordholland Noord-Holland , am kanalisierten Fluss Amstel und am früheren Meeresarm IJ . Das IJ ist seit dem Jahr 1932 aber Bestandteil der damals eingedeichten ehemaligen Zuiderzee als heutigem IJsselmeer und heutzutage wichtigem Süßwasser -Speicher. Der weiterhin bedeutende Hafen der Stadt ist durch den …"
-    }
-   },
-   {
-    "id": "12ec89399a97",
-    "headline": "USA und China verlängern Handelsfrieden um sechs Monate",
-    "teaser": "Die USA und China haben sich laut BBC News auf eine Verlängerung ihres Handelsfriedens um sechs Monate geeinigt.",
-    "paragraphs": [
-     "Nach Angaben der BBC stehen die strengeren US-Beschränkungen für Chips im Raum, die Trump derzeit prüft. Peking kritisiert diesen Schritt."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T14:25:11.000Z",
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-25T00:27:01.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -252,23 +164,327 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "b9811e048fcb",
+    "headline": "Anschlag bei Beerdigung in Pakistan: mindestens 19 Tote",
+    "teaser": "Bei einem Selbstmordanschlag auf eine Beerdigung in Pakistan sind laut BBC mindestens 19 Menschen getötet worden. Die Explosion ereignete sich in der Provinz Khyber Pakhtunkhwa.",
+    "paragraphs": [
+     "Lokalen Medienberichten zufolge könnte die Zahl der Toten noch steigen. Die Quelle nennt keine weiteren Details zu Ablauf, Tätern oder Hintergründen der Tat."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T15:31:12.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 8,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Handelskrieg.jpg/500px-Handelskrieg.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Handelskrieg.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lake_Swatvalley_x100.JPG/500px-Lake_Swatvalley_x100.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Lake_Swatvalley_x100.JPG",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Isruma"
+    },
+    "background": {
+     "title": "Khyber Pakhtunkhwa",
+     "url": "https://de.wikipedia.org/wiki/Khyber_Pakhtunkhwa",
+     "text": "Khyber Pakhtunkhwa ( Urdu خیبر پختونخوا ; paschtunisch خیبر پښتونخوا ), transkribiert Chaibar Pachtunchwa , von 1901 bis 2010 Nordwestliche Grenzprovinz (englisch North Western Frontier Province , NWFP) ist eine Provinz Pakistans . Sie ist überwiegend von Paschtunen bevölkert und hatte 2023 knapp 40,9 Millionen Einwohner. Große Teile der Provinz gehörten einst zu Afghanistan . Die Hauptstadt von Khyber Pakhtunkhwa ist Peschawar . Zum 31. Mai 2018 wurden die bisherigen Stammesgebiete unter Bundesverwaltung (FATA) in die Provinz Khyber Pakhtunkhwa eingegliedert. Khyber Pakhtunkhwa wird von den Afghanen auch Ost-Afghanistan oder Paschtunistan genannt."
+    }
+   },
+   {
+    "id": "eefb838b6ec5",
+    "headline": "Seltener Weihnachtsschnee in Australien",
+    "teaser": "In Teilen Australiens fällt zu Weihnachten Schnee im Sommer, und das Festland steuert laut BBC News auf die erste weiße Weihnacht seit 20 Jahren zu. Gleichzeitig droht in Großbritannien ein über hundert Jahre alter Temperaturrekord zu fallen.",
+    "paragraphs": [
+     "Im Bundesstaat New South Wales gab es vereinzelt Schneegestöber, wodurch eine seltene verschneite Weihnacht möglich wird. Nach BBC-Angaben zeigten Australier Videos vom Schneefall in den Snowy Mountains, dem Gebiet mit den Skiorten der Region. In Großbritannien könnten am Heiligabend und am ersten Weihnachtstag wegen außergewöhnlich milden Wetters Temperaturrekorde aus dem vergangenen Jahrhundert gebrochen werden."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T23:45:25.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Jagungal.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Jagungal.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Jerry Nockles"
+    },
+    "background": {
+     "title": "Snowy Mountains",
+     "url": "https://de.wikipedia.org/wiki/Snowy_Mountains",
+     "text": "Die Snowy Mountains (dt. „Schneeberge“), umgangssprachlich auch als Snowies bezeichnet, bilden das höchste Gebirge Australiens , nicht jedoch des australischen Kontinentalblocks , und ihre höchsten Berge Mount Kosciuszko ( 2228 m ) und Mount Townsend ( 2209 m ) im Kosciuszko-Nationalpark sind die höchsten Berge des Landes."
+    }
+   },
+   {
+    "id": "5798b40b13a0",
+    "headline": "Weihnachtsschicht im NHS: Was Pflegekräfte erzählen",
+    "teaser": "Die BBC hat mit Gesundheitsfachkräften in ganz Großbritannien über ihre Weihnachtsschicht gesprochen. Laut BBC News schätzen sie diesen Dienst für ihre Patientinnen und Patienten.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-25T00:06:55.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/BevanMP.jpg/500px-BevanMP.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:BevanMP.jpg",
      "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "licenseUrl": "",
      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
     },
     "background": {
-     "title": "Handelskrieg",
-     "url": "https://de.wikipedia.org/wiki/Handelskrieg",
-     "text": "Der Handelskrieg ist im Wortsinn die Unterbrechung der Handelswege durch militärische Mittel, um einen Gegner wirtschaftlich zu schwächen."
+     "title": "National Health Service",
+     "url": "https://de.wikipedia.org/wiki/National_Health_Service",
+     "text": "National Health Service ( NHS ; deutsch Nationaler Gesundheitsdienst ) bezeichnet das staatliche Gesundheitssystem im Vereinigten Königreich ."
     }
+   },
+   {
+    "id": "aa81d3facc46",
+    "headline": "Jake Paul k.o. – danach Duell mit KSI",
+    "teaser": "In Dubai wird Jake Paul vom früheren Kickbox-Weltmeister Cedric Doumbe k.o. geschlagen. Anschließend tritt er dem YouTuber KSI gegenüber.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T23:52:31.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg/1280px-Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Tim Reckmann from Hamm, Deutschland"
+    },
+    "background": {
+     "title": "Dubai",
+     "url": "https://de.wikipedia.org/wiki/Dubai",
+     "text": "Dubai ( arabisch دبي Dubayy ) ist die Hauptstadt des Emirats Dubai und die bevölkerungsreichste Stadt der Vereinigten Arabischen Emirate (VAE) am Persischen Golf ."
+    }
+   },
+   {
+    "id": "7bf2d56b0944",
+    "headline": "Wer gewinnt, wer verliert 2027? BBC sagt voraus",
+    "teaser": "Die BBC Sport hat Prognosen veröffentlicht, wer im Fußball 2027 zu den großen Gewinnern und Verlierern zählen könnte.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T23:02:45.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/BBCBroadcastingHouse.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:BBCBroadcastingHouse.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Zizzu02"
+    },
+    "background": {
+     "title": "British Broadcasting Corporation",
+     "url": "https://de.wikipedia.org/wiki/British_Broadcasting_Corporation",
+     "text": "Die British Broadcasting Corporation , kurz BBC [ .mw-parser-output .IPA a{text-decoration:none} biːbiːˈsiː ], ist eine öffentlich-rechtliche Rundfunkanstalt des Vereinigten Königreichs , die mehrere Hörfunk - und Fernsehprogramme sowie einen Internet-Nachrichtendienst betreibt. Sie hat ihren Sitz im Broadcasting House in Westminster , London, und ist die älteste nationale Rundfunkanstalt der Welt."
+    }
+   },
+   {
+    "id": "8a510a74e50d",
+    "headline": "Trump meldet sich beim Weihnachtsmann-Tracker",
+    "teaser": "US-Präsident Trump hat laut BBC Anrufe von Kindern bei der Norad-Tracking-Hotline beantwortet, bei der der Weihnachtsmann verfolgt werden kann.",
+    "paragraphs": [
+     "Der Weihnachtsbrauch von Norad geht auf einen Vorfall vor 71 Jahren zurück: Ein Kind rief versehentlich eine militärische Hotline an, nachdem es eine fehlerhaft gedruckte Werbeanzeige eines Kaufhauses mit dem Weihnachtsmann gesehen hatte."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T22:55:49.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "e20bd1316a6a",
+    "headline": "Kanadier greifen nach Cyber-Warnung zum Bargeld",
+    "teaser": "In Kanada steigt die Nachfrage nach Bargeld, nachdem die Regierung in Ottawa zur Vorsorge geraten hat. Einige Menschen berichten inzwischen von Problemen beim Geldabheben.",
+    "paragraphs": [
+     "Ottawa hatte die Bevölkerung aufgefordert, etwas Bargeld griffbereit zu haben, falls ein Cyberangriff oder ein digitaler Ausfall das Online-Banking lahmlegt. Nach Angaben der BBC berichten manche Kanadier seither, dass sie Bargeld nur schwer abheben können."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T19:16:27.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Borealforest.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Borealforest.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Kanada",
+     "url": "https://de.wikipedia.org/wiki/Kanada",
+     "text": "Kanada ( englisch und französisch Canada , Aussprache: [ˈkænədə] bzw. [kanaˈda]) ist ein föderaler Staat in Nordamerika , der zwischen dem Atlantik im Osten und dem Pazifik im Westen liegt und nordwärts bis zum Arktischen Ozean reicht. Bundeshauptstadt ist Ottawa , die bevölkerungsreichste Stadt ist Toronto , das zugleich die größte englischsprachige Stadt des Landes und kulturelles und wirtschaftliches Zentrum des anglophonen Kanadas ist. Die an ihrer Einwohnerzahl gemessen zweitgrößte Stadt des Landes und zugleich seine größte französischsprachige Stadt ist Montreal , das ebenfalls, nicht nur für das frankophone Kanada, ein wichtiges Zentrum darstellt."
+    }
+   },
+   {
+    "id": "0bdc390c428e",
+    "headline": "Weltraum-Panne an Heiligabend: Kühlleitung klemmt",
+    "teaser": "Zwei Astronauten der Internationalen Raumstation ISS sind am Heiligabend zu einem Außeneinsatz ausgerückt, konnten aber eine von vier Ammoniakleitungen nicht lösen. Der Einsatz galt einer ausgefallenen Kühlpumpe.",
+    "paragraphs": [
+     "Laut BBC News handelte es sich um einen dringenden Auftrag, doch der Anschluss ließ sich nicht trennen. Weitere Details zum Ablauf nennt die Quelle nicht."
+    ],
+    "category": "Wissenschaft",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T20:54:43.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg/1280px-The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Internationale Raumstation",
+     "url": "https://de.wikipedia.org/wiki/Internationale_Raumstation",
+     "text": "Die Internationale Raumstation ( englisch International Space Station , kurz ISS , russisch Междунаро́дная косми́ческая ста́нция (МКС) , Meschdunarodnaja kosmitscheskaja stanzija (MKS) ) ist die bislang größte und langlebigste Raumstation der Menschheit. Zunächst als militärische Station von den USA geplant, wird sie seit Beginn ihres Aufbaus 1998 in internationaler Kooperation von 16 Staaten bzw. 5 Raumfahrtagenturen betrieben und weiterentwickelt. Sie ist der größte künstliche Satellit im Erdorbit und das größte menschengemachte Objekt im All. Die Kosten für Bau und Betrieb beliefen sich bis 2018 auf mehr als 100 Milliarden Euro."
+    }
+   },
+   {
+    "id": "2f07db05b79c",
+    "headline": "Stiefsohn besucht Ranulph Fiennes nach Gerichtsurteil",
+    "teaser": "Der Stiefsohn des Abenteurers Sir Ranulph Fiennes hat ihn nach einem Gerichtsurteil erstmals seit zwei Jahren besucht, berichtet BBC News.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T22:28:24.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
    },
    {
     "id": "1065c80cf751",
@@ -305,450 +521,121 @@
      "url": "https://de.wikipedia.org/wiki/Horn_von_Afrika",
      "text": "Horn von Afrika bezeichnet den östlichsten Teil des afrikanischen Kontinents , der keilförmig in den Indischen Ozean ragt und an seiner Nordseite den Golf von Aden einschließt. Zum Horn gehören die Staaten Somalia , Äthiopien , Dschibuti und Eritrea . Seit dem 1988 begonnenen somalischen Bürgerkrieg haben sich von Somalia die direkt an der Spitze des Horns gelegene autonome Region Puntland und das De-facto-Regime Somaliland abgespalten. Die Küstenregion dieser Landzunge wird Somali-Halbinsel genannt."
     }
-   },
-   {
-    "id": "0266ce35663e",
-    "headline": "Kanadier melden Probleme beim Bargeldabheben",
-    "teaser": "In Kanada berichten einige Menschen von Schwierigkeiten, Bargeld abzuheben. Nach Angaben der BBC News wollen die Banken die Sorgen über einen Engpass entschärfen.",
-    "paragraphs": [
-     "Hintergrund ist ein Hinweis aus Ottawa, dass die Bevölkerung etwas Bargeld zu Hause haben sollte, falls ein Cyberangriff oder ein digitaler Ausfall das Online-Banking stört. Laut BBC News wurde dieser Hinweis nun von einigen Kanadiern mit Problemen am Geldautomaten in Verbindung gebracht. Die kanadischen Banken versuchen laut dem Bericht, die Befürchtungen zu zerstreuen."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T19:16:27.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Ottawa_Montage_2020.jpg/960px-Ottawa_Montage_2020.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ottawa_Montage_2020.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Allice Hunter"
-    },
-    "background": {
-     "title": "Ottawa",
-     "url": "https://de.wikipedia.org/wiki/Ottawa",
-     "text": "Ottawa ( englisch [ .mw-parser-output .IPA a{text-decoration:none} ˈɒtəwə ], französisch [ ɔtaˈwa ] oder [ ɔ.ta.wɔ ] ) ist die Bundeshauptstadt Kanadas . Sie liegt im östlichen Teil der Provinz Ontario am Fluss Ottawa , unmittelbar an der Grenze zur Provinz Québec . Ottawa bedeutet „Händler“ in der Sprache der Algonkin , eines Volkes, das zur Zeit der Besiedlung am Fluss Handel trieb. Am anderen Ufer des Flusses liegt die Zwillingsstadt Gatineau . Ottawa selbst zählt 1.068.821 Einwohner ( Zensus 2021) und ist damit die sechstgrößte Stadt Kanadas, der Großraum Ottawa-Gatineau ist mit 1.488.307 Einwohnern (Zensus 2021) die viertgrößte Metropolregion Kanadas ."
-    }
-   },
-   {
-    "id": "8cf8a076f098",
-    "headline": "Arsenal will Vinicius Jr. – Transfergerüchte zum Jahresende",
-    "teaser": "Laut BBC News soll Arsenal im Januar einen Wechsel von Vinicius Jr. anstreben, nachdem ein Sommerdeal gescheitert war.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T18:59:18.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "7112af4d6145",
-    "headline": "Tabakriese Imperial Brands verlässt die Londoner Börse",
-    "teaser": "Der Tabakkonzern Imperial Brands soll im Zuge einer Übernahme im Wert von 30 Milliarden Pfund die Londoner Börse verlassen. Das berichtet die BBC.",
-    "paragraphs": [
-     "Laut BBC wäre Imperial Brands, zu dessen Marken Davidoff-Zigaretten und Blu-Vapes gehören, das jüngste große britische Unternehmen, das den FTSE 100 verlässt."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-24T14:52:31.988Z",
-    "time": "2026-12-24T15:28:06.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Imperial Brands",
-     "url": "https://de.wikipedia.org/wiki/Imperial_Brands",
-     "text": "Die Imperial Brands plc. (bis 2016: Imperial Tobacco Group PLC ) ist der fünftgrößte Anbieter im internationalen Tabakmarkt nach China National Tobacco , Philip Morris , British American Tobacco und Japan Tobacco . Sitz der Gesellschaft ist Bristol , Großbritannien . Im Februar hat sich das Unternehmen von Imperial Tobacco Group in Imperial Brands umbenannt. 70 % des Umsatzes wird in den Ländern USA, Deutschland, UK, Spanien und Australien erzielt."
-    }
-   },
-   {
-    "id": "84825e5550ce",
-    "headline": "Draper verzichtet auf Comeback bei den Australian Open",
-    "teaser": "Tennisprofi Jack Draper verzichtet laut BBC auf ein Comeback nach seiner Verletzung bei den Australian Open im Januar.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T18:41:07.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Australian Open",
-     "url": "https://de.wikipedia.org/wiki/Australian_Open",
-     "text": "Die Australian Open (kurz AusOpen oder AO ; auch bekannt als Happy Slam ) sind das erste der vier Grand-Slam -Turniere des Jahres. Das Tennisturnier wird seit 1987 jeweils im Januar in Melbourne , der zweitgrößten Stadt Australiens (Stand 2026), ausgetragen. Die Australian Open sind das größte regelmäßige Sportereignis auf dem australischen Kontinent . Turnierdirektor ist Craig Tiley, gleichzeitig CEO von Tennis Australia , dem Dachverband des australischen Tennissports."
-    }
-   },
-   {
-    "id": "6de7ab62504a",
-    "headline": "Überschwemmungen in Kinshasa: 115 Tote",
-    "teaser": "Nach heftigen Überschwemmungen in Kinshasa, der Hauptstadt der Demokratischen Republik Kongo, steigt die Zahl der Todesopfer auf 115. Zwölf weitere Menschen gelten als vermisst.",
-    "paragraphs": [
-     "Die Angaben stammen aus einer Wikipedia-Übersicht aktueller Ereignisse, die sich auf die Nachrichtenagentur Xinhua beruft. Demnach handelt es sich um Überschwemmungen der vergangenen Tage im gesamten Stadtgebiet."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-     },
-     {
-      "name": "Xinhua",
-      "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:La_Gombe%2C_Kinshasa%2C_RDC_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Francis Shok Mweze"
-    },
-    "background": {
-     "title": "Kinshasa",
-     "url": "https://de.wikipedia.org/wiki/Kinshasa",
-     "text": "Kinshasa .mw-parser-output .IPA a{text-decoration:none} [ kɪnˈʃaːza ] , französisch [ kinʃaˈsa ] (bis 3. Mai 1966 französisch Léopoldville – Kurzform Léoville , niederländisch Leopoldstad ) ist die Hauptstadt der Demokratischen Republik Kongo ."
-    }
-   },
-   {
-    "id": "07963492efd2",
-    "headline": "Huthi-Angriff auf Taiz: Mindestens 25 Soldaten tot",
-    "teaser": "Im Jemen haben die Huthis laut einer Wikipedia-Nachrichtenübersicht versucht, die Stadt Taiz zu stürmen, nachdem sie den höchsten Punkt in der Nähe erobert hatten. Dabei sollen mindestens 25 Soldaten der international anerkannten Regierung getötet worden sein.",
-    "paragraphs": [
-     "Nach Angaben der Quelle sollen auch 92 Huthi-Kämpfer ums Leben gekommen sein, die meisten davon durch Luftangriffe einer von Saudi-Arabien angeführten Koalition.",
-     "Die Angaben stammen aus einer Zusammenstellung der Wikipedia zu aktuellen Ereignissen, die sich auf die Times of Israel beruft. Weitere unabhängige Bestätigung lag nicht vor."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-     },
-     {
-      "name": "Times of Israel",
-      "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "225249581db6",
-    "headline": "Belgiens König fordert Ende der politischen Krise",
-    "teaser": "König Philippe hat in seiner Weihnachtsansprache ein Ende der politischen Krise in Belgien gefordert. Der Regierungschef war zuvor zurückgetreten.",
-    "paragraphs": [
-     "Laut BBC kritisierte der König in seiner Rede, dass Parteiinteressen über das Gemeinwohl gestellt würden. Die Ansprache folgte auf den Rücktritt des belgischen Premierministers."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T16:58:08.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/De_Panne_Dunes_R01.jpg/500px-De_Panne_Dunes_R01.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:De_Panne_Dunes_R01.jpg",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "Marc Ryckaert"
-    },
-    "background": {
-     "title": "Belgien",
-     "url": "https://de.wikipedia.org/wiki/Belgien",
-     "text": "Belgien (amtlich Königreich Belgien , niederländisch Koninkrijk België \"}}\"> Koninkrijk Belgi\\u00eb \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Nl-Koninkrijk Belgi\\u00eb.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Koninkrijk België , französisch Royaume de Belgique \"}}\"> Royaume de Belgique \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q150 (fra)-GrandCelinien-Royaume de Belgique.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Royaume de Belgique ) ist ein föderaler Staat in Westeuropa . Es reicht von der Nordseeküste bis in die Ardennen und grenzt im Norden an die Niederlande , im Osten an Deutschland und Luxemburg und im …"
-    }
-   },
-   {
-    "id": "ff71b67103d3",
-    "headline": "Vorsicht beim Weihnachtsbad: Hohe Wellen erwartet",
-    "teaser": "Die Seenotrettungsorganisation RNLI warnt Schwimmer vor möglicherweise schwierigen Bedingungen bei einigen der diesjährigen organisierten Weihnachtsschwimmen am 25. Dezember.",
-    "paragraphs": [
-     "Laut BBC News werden für den Weihnachtstag große Wellen und hohe Gezeiten vorhergesagt. Die Warnung richtet sich an alle, die an den organisierten Festtagsschwimmen teilnehmen, zu denen sich traditionell viele Menschen gemeinsam ins Wasser begeben."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T18:10:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/RNLI-Logo_20140606_Chatham.jpg/1280px-RNLI-Logo_20140606_Chatham.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:RNLI-Logo_20140606_Chatham.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Helmut Seger"
-    },
-    "background": {
-     "title": "Royal National Lifeboat Institution",
-     "url": "https://de.wikipedia.org/wiki/Royal_National_Lifeboat_Institution",
-     "text": "Die Royal National Lifeboat Institution ( RNLI ) ist eine britische Seenotrettungsorganisation. Als gemeinnützige Freiwilligenorganisation betreibt die RNLI über 400 Rettungsboote, welche im Jahr 2009 mehr als 9000 Einsätze hatten. Einsatzgebiet der RNLI sind die Küsten Großbritanniens und Irlands sowie einige Binnengewässer des Vereinigten Königreiches und Jersey."
-    }
    }
   ],
   "welt": [
    {
-    "id": "d23747973ff7",
-    "headline": "Dutzende Tote nach Erdrutsch in Peru",
-    "teaser": "In Peru sind laut übereinstimmenden Überschriften mehrere Fahrzeuge von einem Erdrutsch verschüttet worden, dabei sollen Dutzende Menschen ums Leben gekommen sein.",
-    "paragraphs": [],
-    "category": "Unglück",
+    "id": "0f090459b9a0",
+    "headline": "Strasse von Hormus: Mehrere Angriffe und Zerstörung eines unbemannten Schiffs gemeldet",
+    "teaser": "Im Bereich der Straße von Hormus gibt es laut mehreren Berichten neue Zwischenfälle: Die iranischen Revolutionsgarden sagen, sie hätten ein unbemanntes Schiff der US-Marine zerstört, und ein Tanker sei angegriffen worden. Zudem seien im Irak fünf Menschen bei Luftangriffen getötet worden.",
+    "paragraphs": [
+     "Die Revolutionsgarden-Marine teilte mit, ein autonomes unbemanntes Überwasserfahrzeug der US-Marine in der Meerenge zerstört zu haben. Eine weitere Meldung, die sich auf den Sender Iran International stützt, berichtet von einem Angriff auf einen Tanker, der die Straße von Hormus passierte.",
+     "Nach Angaben des Senders Al Jazeera wurden in Jurf al-Sakhar im Irak fünf Menschen getötet, als zwei Fahrzeuge bei Luftangriffen getroffen wurden. Die Angriffe galten laut diesen Berichten Kämpfern der Miliz Kata'ib Hezbollah."
+    ],
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T16:45:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 11,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
     "singleSource": false,
     "contradiction": false,
-    "headlineOnly": true,
+    "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "milwaukeesun.com",
-      "url": "http://www.milwaukeesun.com/news/279521203/dozens-killed-as-landslide-buries-vehicles-in-peru"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
      },
      {
-      "name": "irishsun.com",
-      "url": "http://www.irishsun.com/news/279521203/dozens-killed-as-landslide-buries-vehicles-in-peru"
+      "name": "Asharq al-Awsat",
+      "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
      },
      {
-      "name": "parisguardian.com",
-      "url": "http://www.parisguardian.com/news/279521203/dozens-killed-as-landslide-buries-vehicles-in-peru"
+      "name": "Iran International",
+      "url": "https://www.iranintl.com/en/202612241188"
      },
      {
-      "name": "indiagazette.com",
-      "url": "http://www.indiagazette.com/news/279521203/dozens-killed-as-landslide-buries-vehicles-in-peru"
-     },
-     {
-      "name": "argentinastar.com",
-      "url": "http://www.argentinastar.com/news/279521203/dozens-killed-as-landslide-buries-vehicles-in-peru"
-     },
-     {
-      "name": "arabherald.com",
-      "url": "http://www.arabherald.com/news/279521203/dozens-killed-as-landslide-buries-vehicles-in-peru"
-     },
-     {
-      "name": "iranherald.com",
-      "url": "http://www.iranherald.com/news/279521203/dozens-killed-as-landslide-buries-vehicles-in-peru"
-     },
-     {
-      "name": "russiaherald.com",
-      "url": "http://www.russiaherald.com/news/279521203/dozens-killed-as-landslide-buries-vehicles-in-peru"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
      }
     ],
-    "importance": 7,
+    "importance": 9,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ica_dunes.JPG/500px-Ica_dunes.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Ica_dunes.JPG",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Hph at German Wikipedia"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "MODIS Land Rapid Response Team, NASA GSFC"
     },
     "background": {
-     "title": "Peru",
-     "url": "https://de.wikipedia.org/wiki/Peru",
-     "text": "Peru ([ .mw-parser-output .IPA a{text-decoration:none} peˈruː ], spanisch Perú [ peˈɾu ] \"}}\"> \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Es-Peru2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> ; amtlich Republik Peru , spanisch República del Perú , Quechua Piruw Ripuwlika , Aymara Piruwxa Ripuwlika ) ist ein Staat im westlichen Südamerika und grenzt im Norden an Ecuador und Kolumbien , im Osten an Brasilien , im Südosten an Bolivien , im Süden an Chile und im Westen an den Pazifik . Die Etymologie des Landesnamens wird in der etymologischen Liste der Ländernamen erläutert."
+     "title": "Straße von Hormus",
+     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
+     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
     }
    },
    {
     "id": "c046f1d92064",
-    "headline": "Weihnachtswaffenruhe zwischen Russland und Ukraine hält laut beiden Seiten weitgehend",
-    "teaser": "Russland und die Ukraine haben sich gegenseitig Verstöße gegen die Weihnachtswaffenruhe vorgeworfen, die laut beiden Seiten weitgehend hält. Die Feuerpause wurde unter Vermittlung der USA vereinbart.",
+    "headline": "Waffenruhe in der Ukraine: Ruhige Weihnachten nahe der Front",
+    "teaser": "Die Waffenruhe über die Feiertage hält nach Angaben von Kiew und Moskau weitgehend, berichtet die BBC. Nahe der Front bei Sumy bleibt die Lage trotz Stille angespannt.",
     "paragraphs": [
-     "Der ukrainische Präsident Selenskyj beschrieb die Lage laut BBC News als weitgehend ruhig, während der russische Präsident Putin von kleineren Verstößen sprach, die nach seinen Worten keine größeren Folgen hätten. Laut mehreren Berichten werfen sich beide Seiten gegenseitig Verletzungen der Waffenruhe vor. Die Feuerpause begann nach einer Serie tödlicher russischer Angriffe, wie wsbt.com berichtete, und ein Ende der Verstöße wird von Ukraine und Verbündeten gefordert, wobei eine Verlängerung gefordert wird."
+     "Laut Präsident Selenskyj sei die Lage \"in den meisten Abschnitten ruhig\". Der russische Präsident Putin sprach von \"geringfügigen Verstößen\" ohne \"nennenswerte Folgen\", wie die BBC unter Berufung auf beide Seiten schreibt.",
+     "Soldaten nahe Sumy erklärten gegenüber der BBC, sie seien in ständiger Gefechtsbereitschaft und würden handeln, falls russische Truppen einen Angriff vorzubereiten scheinen. Eine Familie aus der Stadt beschreibt die Ruhe laut BBC als beunruhigend. Die Europäische Kommission begrüßt die von Präsident Trump angekündigten Feiertagswaffenruhen und hat sich mit führenden europäischen Politikern für eine Verlängerung ausgesprochen."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T17:14:35.000Z",
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T20:56:02.000Z",
     "dateOnly": false,
-    "sourceCount": 10,
+    "sourceCount": 2,
     "singleSource": false,
-    "contradiction": true,
+    "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "kcci.com",
-      "url": "https://www.kcci.com/article/us-brokered-christmas-truce-begins-between-russia-ukraine/74789044"
-     },
-     {
-      "name": "vol.at",
-      "url": "https://www.vol.at/weihnachtswaffenruhe-in-der-ukraine-haelt-weitgehend/11699030"
-     },
-     {
-      "name": "sn.at",
-      "url": "https://www.sn.at/politik/weltpolitik/weihnachtswaffenruhe-in-der-ukraine-haelt-weitgehend-art-691027"
-     },
-     {
-      "name": "asiaone.com",
-      "url": "https://www.asiaone.com/world/us-brokered-christmas-truce-begins-between-russia-and-ukraine"
-     },
-     {
-      "name": "yahoo.com",
-      "url": "https://www.yahoo.com/news/articles/us-monitor-christmas-ceasefire-ukraine-075154359.html"
-     },
-     {
-      "name": "wsbt.com",
-      "url": "https://wsbt.com/news/nation-world/russia-and-ukraine-begin-christmas-ceasefire-after-deadly-wave-of-russian-strikes-president-putin-trump-zelenskyy-united-states-brokered-truce"
-     },
-     {
-      "name": "illawarramercury.com.au",
-      "url": "https://www.illawarramercury.com.au/story/9414037/russia-ukraine-accuse-each-other-of-violating-truce/"
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
      }
     ],
-    "importance": 7,
+    "importance": 8,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg/1280px-%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
     },
     "background": {
-     "title": "Ukraine",
-     "url": "https://de.wikipedia.org/wiki/Ukraine",
-     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
+     "title": "Sumy",
+     "url": "https://de.wikipedia.org/wiki/Sumy",
+     "text": "Sumy ( ukrainisch Суми anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0421\\u0443\\u043c\\u0438.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ; russisch Сумы ) ist eine Stadt in der Oblast Sumy im Nordosten der Ukraine . Die Stadt hat 268.409 Einwohner (2025) und ist der Verwaltungssitz der Oblast sowie des sie umgebenden Rajon Sumy ."
     }
    },
    {
     "id": "3f84d558fa90",
-    "headline": "Selbstmordanschlag auf Beerdigung in Pakistan fordert mindestens 27 Tote",
-    "teaser": "Im Nordwesten Pakistans hat sich ein Selbstmordattentäter bei einer Beerdigung in Qambar Khel in der Provinz Khyber Pakhtunkhwa in die Luft gesprengt. Mehrere Medien melden mindestens 27 Tote.",
+    "headline": "Selbstmordattentat auf Beerdigung in Pakistan fordert zahlreiche Todesopfer",
+    "teaser": "In Qambar Khel in der Provinz Khyber Pakhtunkhwa in Pakistan hat sich ein Selbstmordattentäter bei einer Beerdigung in die Luft gesprengt. Die Angaben zur Zahl der Toten gehen auseinander.",
     "paragraphs": [
-     "Die Angaben zu den Opfern weichen voneinander ab: Laut BBC News lag die Zahl der Toten zunächst bei 19, während Wikipedia 27 Tote und 52 Verletzte nennt. Wdsu.com und wsbt.com sprechen von etwa 20 Verletzten, und lokale Medien rechnen laut BBC News mit einem weiteren Anstieg der Opferzahl. Illawarra Mercury und thedailystar.net berichten ebenfalls über eine steigende Zahl von Toten."
+     "Laut BBC News wurden mindestens 19 Menschen getötet, lokale Medien deuten an, dass die Zahl noch steigen könnte. Die Wikipedia-Seite zu den aktuellen Ereignissen nennt dagegen 27 Tote und 52 Verletzte und beruft sich dabei auf Al Jazeera. Die Quellen widersprechen sich somit bei der Zahl der Opfer."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T16:45:00.000Z",
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T15:31:12.000Z",
     "dateOnly": false,
-    "sourceCount": 6,
+    "sourceCount": 2,
     "singleSource": false,
     "contradiction": true,
     "headlineOnly": false,
     "warning": false,
     "sources": [
-     {
-      "name": "thedailystar.net",
-      "url": "https://www.thedailystar.net/news/world/asia/news/suicide-bomber-kills-least-27-northwest-pakistan-4368791"
-     },
-     {
-      "name": "wdsu.com",
-      "url": "https://www.wdsu.com/article/suicide-bomber-kills-injures-dozens-funeral-northwestern-pakistan/74788860"
-     },
-     {
-      "name": "wsbt.com",
-      "url": "https://wsbt.com/news/nation-world/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan"
-     },
-     {
-      "name": "illawarramercury.com.au",
-      "url": "https://www.illawarramercury.com.au/story/9414027/death-toll-climbs-as-suicide-bomber-targets-funeral/"
-     },
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
@@ -778,156 +665,57 @@
     }
    },
    {
-    "id": "da823c1ce955",
-    "headline": "Huthi erobern Anhöhe über der belagerten Stadt Taiz im Jemen",
-    "teaser": "Im Jemen haben die Huthi nach Medienberichten den höchsten Punkt nahe der Stadt Taiz eingenommen und versucht, die Stadt zu stürmen. Dabei sollen mindestens 25 Soldaten der international anerkannten Regierung getötet worden sein.",
-    "paragraphs": [
-     "Laut einer Meldung, die sich auf Times of Israel beruft, nahmen die Huthi die Anhöhe ein, die über Taiz liegt, und versuchten anschließend, in die Stadt vorzudringen. Dabei sollen 92 Huthi-Kämpfer gestorben sein, die meisten davon durch Luftangriffe der von Saudi-Arabien geführten Koalition. Auch Naharnet berichtete über die Eroberung des Bergs, der die belagerte Stadt überblickt.",
-     "Die Regierung des Jemen teilte laut Arab News und Middle East Eye mit, in jüngsten Einsätzen im ganzen Land seien 649 Huthi-Kämpfer ausgeschaltet und 116 Ausrüstungsgegenstände zerstört worden, der größte Teil davon in Taiz. Diese Zahlen weichen deutlich von den 92 Toten ab, die in der anderen Quelle genannt werden, und lassen sich nicht ohne Weiteres abgleichen. Ein Sprecher der Huthi-Seite, Yahya Saree, gab an, Saudi-Arabien habe in den vergangenen 24 Stunden 156 Luftangriffe und Raketenangriffe geflogen, auch auf Sanaa, mit Dutzenden Opfern."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T16:00:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 5,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "naharnet.com",
-      "url": "https://www.naharnet.com:443/stories/en/324653-yemen-s-houthis-seize-key-peak-overlooking-besieged-city"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-     },
-     {
-      "name": "Times of Israel",
-      "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
-     },
-     {
-      "name": "Arab News",
-      "url": "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569"
-     },
-     {
-      "name": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/uocksi?update=5272045"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "0f090459b9a0",
-    "headline": "Iran meldet Zerstörung eines US-Schiffs in der Straße von Hormus",
-    "teaser": "Die Revolutionsgarden-Marine teilt mit, in der Straße von Hormus ein unbemanntes Überwasserfahrzeug der US-Marine zerstört zu haben. Zeitgleich wird ein Tanker auf der Durchfahrt angegriffen.",
-    "paragraphs": [
-     "Laut der iranischen Revolutionsgarden-Marine wurde das autonome, unbemannte Schiff der US-Marine in der Meerenge zerstört, wie das Medium Asharq al-Awsat berichtet. Ein Tanker wurde nach Angaben von Iran International auf seiner Durchfahrt durch die Straße von Hormus angegriffen. Am Vortag hatte die Revolutionsgarden-Marine nach Darstellung von Al Jazeera erklärt, dass vier Öltanker nahe der Meerenge nach Minenkontakt in Brand geraten seien. Weitere unabhängige Bestätigungen liegen in den vorliegenden Quellen nicht vor."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-     },
-     {
-      "name": "Asharq al-Awsat",
-      "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
-     },
-     {
-      "name": "Iran International",
-      "url": "https://www.iranintl.com/en/202612241188"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/uocksi?update=5271828"
-     }
-    ],
-    "importance": 8,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "MODIS Land Rapid Response Team, NASA GSFC"
-    },
-    "background": {
-     "title": "Straße von Hormus",
-     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
-     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
-    }
-   },
-   {
     "id": "1886a8a11a1d",
     "headline": "USA und China verlängern Handelswaffenruhe um sechs Monate",
-    "teaser": "Die USA und China haben sich darauf verständigt, ihre Handelswaffenruhe um sechs Monate zu verlängern. Bestehende Zollsätze bleiben demnach bis zum 10. Juli 2027 erhalten.",
+    "teaser": "Die USA und China haben sich laut BBC News darauf geeinigt, die Handelswaffenruhe um sechs Monate zu verlängern. Der Schritt fällt in eine Phase, in der US-Präsident Trump strengere Chip-Beschränkungen erwägt.",
     "paragraphs": [
-     "Laut Angaben von US-Präsident Donald Trump gilt die Vereinbarung als Verlängerung des Abkommens von Busan. Nach Darstellung der BBC fällt die Einigung in eine Phase, in der Trump über strengere US-Beschränkungen für Chips nachdenkt, was in Peking kritisiert wird. Wikipedia verweist auf die Meldung der Nachrichtenagentur AFP."
+     "Nach Angaben der BBC News kommt die Verlängerung zu einem Zeitpunkt, an dem Trump verschärfte US-Beschränkungen für Computerchips in Betracht zieht. Peking kritisiert diese Überlegungen laut dem Bericht."
     ],
     "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T16:45:00.000Z",
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T14:25:11.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "jdnews.com",
-      "url": "https://www.jdnews.com/us-and-china-agree-to-extend-their-trade-truce-for-6-months/article_f589e5cd-55d6-5dc1-ad36-af5802768acd.html"
-     },
-     {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-     },
-     {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
      }
     ],
-    "importance": 6,
+    "importance": 7,
     "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg/500px-Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Anthony Maw, Vancouver, Canada"
+    },
+    "background": {
+     "title": "Volksrepublik China",
+     "url": "https://de.wikipedia.org/wiki/Volksrepublik_China",
+     "text": "Die Volksrepublik China ( chinesisch 中华人民共和国 , Pinyin Zhōnghuá Rénmín Gònghéguó .mw-parser-output .IPA a{text-decoration:none} [ tʂʊŋ˥xwa˧˥ ʐən˧˥min˧˥ kʊŋ˥˩xɤ˧˥kwɔ˧˥ ] ), allgemein als China ( bundesdeutsches Hochdeutsch [ ˈçiːna ], österreichisches Deutsch [ ˈkiːna ], chinesisch 中国 , Pinyin Zhōngguó [ tʂʊŋ˥kwɔ˧˥ ], historisch Sina ; in Abgrenzung bzw. zur Unterscheidung von Taiwan auch als Festlandchina oder (heute selten) als „Rotchina“) bezeichnet, ist ein Staat in Ostasien . Mit mehr als 1,4 Milliarden Einwohnern (2025) stellt China das nach Indien zweitbevölkerungsreichste und gemessen an seiner Gesamtfläche drittgrößte Land der Erde dar. Gemäß ihrer sozialistischen Verfassung steht …"
+    }
    },
    {
     "id": "acb8aa96560b",
-    "headline": "Spekulationen über mögliches US-Militärvorgehen gegen Kuba nehmen zu",
-    "teaser": "Über ein mögliches militärisches Vorgehen der USA gegen Kuba wird zunehmend spekuliert. Laut BBC News nennt die Redakteurin Ione Wells drei Gründe für die wachsende Diskussion.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "headline": "Warum über mögliche US-Militäraktionen gegen Kuba gesprochen wird",
+    "teaser": "Die BBC erklärt, warum Spekulationen über mögliche militärische Schritte der USA gegen Kuba zunehmen.",
+    "paragraphs": [
+     "Laut einem Bericht der BBC, der am 24.12.2026 veröffentlicht wurde, nennt die Reporterin Ione Wells drei Gründe für die wachsenden Spekulationen über ein mögliches militärisches Vorgehen der Vereinigten Staaten gegen Kuba. Weitere Details zu diesen Gründen werden in den vorliegenden Angaben nicht genannt."
+    ],
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
+    "aiAt": "2026-12-25T00:38:50.454Z",
     "time": "2026-12-24T19:30:36.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
@@ -935,10 +723,6 @@
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "wsvn.com",
-      "url": "https://wsvn.com/news/us-world/us-cuba-relations-trump-era/"
      }
     ],
     "importance": 6,
@@ -957,169 +741,212 @@
     }
    },
    {
-    "id": "70999cb0fc3a",
-    "headline": "Pakistan weist Vorwürfe der Taliban über Luftangriffe zurück",
-    "teaser": "Pakistan hat einen Vorwurf der afghanischen Taliban zurückgewiesen, wonach es in der Provinz Khyber Pakhtunkhwa zu Luftangriffen gekommen sei. Die Angaben beider Seiten stehen sich weiterhin unvereinbar gegenüber.",
-    "paragraphs": [
-     "Laut einem Bericht von thehindu.com bezeichnete Pakistan die Behauptung der afghanischen Taliban über Luftangriffe in der Provinz Khyber Pakhtunkhwa als haltlos. Nach Angaben der Vereinten Nationen sollen bei einem pakistanischen Luftangriff in Afghanistan mindestens acht Zivilisten getötet und 19 verletzt worden sein. Pakistan erklärte, der Angriff habe Milizionäre ins Visier genommen, während die Taliban-Regierung laut Wikipedia-Eintrag zu den Ereignissen überwiegend Frauen und Kinder unter den Opfern nannte, wie Reuters berichtete."
-    ],
+    "id": "da823c1ce955",
+    "headline": "Huthi-Angriff auf Taiz: Mindestens 25 Soldaten der Regierung getötet",
+    "teaser": "Im Jemen haben die Huthi-Rebellen laut einer Wikipedia-Ereignisübersicht versucht, die Stadt Taiz zu stürmen, nachdem sie den höchsten Punkt in der Nähe der Stadt eingenommen hatten. Dabei sollen mindestens 25 Soldaten der international anerkannten Regierung ums Leben gekommen sein.",
+    "paragraphs": [],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T16:45:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "thehindu.com",
-      "url": "https://www.thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
      },
+     {
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "6626f4630db2",
+    "headline": "Überschwemmungen in Kinshasa fordern 115 Todesopfer",
+    "teaser": "In der Hauptstadt der Demokratischen Republik Kongo sind nach heftigen Überschwemmungen der vergangenen Tage laut Wikipedia-Eintrag zu aktuellen Ereignissen 115 Menschen ums Leben gekommen. Zwölf weitere gelten als vermisst.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
      },
      {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/asia-pacific/pakistani-airstrike-afghanistan-kills-12-taliban-government-says-2026-12-23/"
+      "name": "Xinhua",
+      "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:La_Gombe%2C_Kinshasa%2C_RDC_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Francis Shok Mweze"
+    },
+    "background": {
+     "title": "Kinshasa",
+     "url": "https://de.wikipedia.org/wiki/Kinshasa",
+     "text": "Kinshasa .mw-parser-output .IPA a{text-decoration:none} [ kɪnˈʃaːza ] , französisch [ kinʃaˈsa ] (bis 3. Mai 1966 französisch Léopoldville – Kurzform Léoville , niederländisch Leopoldstad ) ist die Hauptstadt der Demokratischen Republik Kongo ."
+    }
+   },
+   {
+    "id": "d23747973ff7",
+    "headline": "Erdrutsch in Peru: Zahl der Toten steigt weiter",
+    "teaser": "In Peru ist die Zahl der Todesopfer nach einem Erdrutsch gestiegen, während die Rettungsarbeiten weitergehen. Laut BBC News hatten starke Regenfälle den Hang ins Rutschen gebracht.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T13:07:54.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Afghanistan_collage.jpg/500px-Afghanistan_collage.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Afghanistan_collage.jpg",
-     "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": "Officer"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ica_dunes.JPG/500px-Ica_dunes.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Ica_dunes.JPG",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Hph at German Wikipedia"
     },
     "background": {
-     "title": "Afghanistan",
-     "url": "https://de.wikipedia.org/wiki/Afghanistan",
-     "text": "Afghanistan ( paschtunisch und persisch افغانستان , DMG Afġānistān ; paschtunisch Da Afġānistān Islāmī Dschomhoriyat , persisch Dschomhuri-ye Eslāmi-ye Afghānestān ) ist ein Binnenstaat an der Schnittstelle von Südasien , Zentralasien und Vorderasien , der an Iran , Turkmenistan , Usbekistan , Tadschikistan , die Volksrepublik China und Pakistan grenzt. Drei Viertel des Landes mit heute 34 Provinzen bestehen aus schwer zugänglichen Gebirgsregionen."
+     "title": "Peru",
+     "url": "https://de.wikipedia.org/wiki/Peru",
+     "text": "Peru ([ .mw-parser-output .IPA a{text-decoration:none} peˈruː ], spanisch Perú [ peˈɾu ] \"}}\"> \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Es-Peru2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> ; amtlich Republik Peru , spanisch República del Perú , Quechua Piruw Ripuwlika , Aymara Piruwxa Ripuwlika ) ist ein Staat im westlichen Südamerika und grenzt im Norden an Ecuador und Kolumbien , im Osten an Brasilien , im Südosten an Bolivien , im Süden an Chile und im Westen an den Pazifik . Die Etymologie des Landesnamens wird in der etymologischen Liste der Ländernamen erläutert."
     }
    },
    {
-    "id": "95cf317f6fda",
-    "headline": "Nach tödlichen Explosionen in Serbien wird russische Sabotage vermutet",
-    "teaser": "In einem Werk in Serbien hat es tödliche Explosionen gegeben, und als mögliche Ursache wird laut den vorliegenden Überschriften russische Sabotage vermutet.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "id": "92cda86fe3a2",
+    "headline": "Niederlande verbieten Verkauf von Meta-Smart-Brillen",
+    "teaser": "Ein Gericht in Amsterdam hat den Verkauf von Smart-Brillen des Meta-Konzerns in den Niederlanden untersagt. Das Unternehmen kündigte an, dagegen Berufung einzulegen.",
+    "paragraphs": [
+     "Das Bezirksgericht in Amsterdam begründet das Verbot mit Bedenken beim Datenschutz. Zusätzlich darf Meta nach der Entscheidung Aufnahmen von Einwohnern der Niederlande nicht mehr für das Training von Modellen der künstlichen Intelligenz verwenden.",
+     "Meta selbst teilte mit, die Entscheidung beruhe auf einer falschen Einschätzung der Produkte und der eingebauten Datenschutzmaßnahmen."
+    ],
+    "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T16:00:00.000Z",
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T16:40:54.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
+    "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
-    "headlineOnly": true,
+    "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "kmbc.com",
-      "url": "https://www.kmbc.com/article/russian-sabotage-suspected-to-be-behind-deadly-blasts-at-serbian-explosives-plant-reports-say/74789841"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "wdsu.com",
-      "url": "https://www.wdsu.com/article/russian-sabotage-suspected-to-be-behind-deadly-blasts-at-serbian-explosives-plant-reports-say/74789841"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
      },
      {
-      "name": "sn.at",
-      "url": "https://www.sn.at/politik/weltpolitik/lopatka-explosion-in-serbien-verdraengt-praesidentenwahl-art-691028"
+      "name": "CNN",
+      "url": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Rijksmuseum_in_Amsterdam.jpg/500px-Rijksmuseum_in_Amsterdam.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rijksmuseum_in_Amsterdam.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Marco Almbauer"
+    },
+    "background": {
+     "title": "Amsterdam",
+     "url": "https://de.wikipedia.org/wiki/Amsterdam",
+     "text": "Amsterdam ( niederländisch Amsterdam \"}}\"> Amsterdam \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"378 Amsterdam.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Amsterdam ) ist die niederländische Hauptstadt und zugleich die bevölkerungsreichste Stadt des Königreichs der Niederlande . Die Stadt-Gemeinde Amsterdam liegt in der niederländischen Provinz Nordholland Noord-Holland , am kanalisierten Fluss Amstel und am früheren Meeresarm IJ . Das IJ ist seit dem Jahr 1932 aber Bestandteil der damals eingedeichten ehemaligen Zuiderzee als heutigem IJsselmeer und heutzutage wichtigem Süßwasser -Speicher. Der weiterhin bedeutende Hafen der Stadt ist durch den …"
+    }
+   },
+   {
+    "id": "330a2ad41bf2",
+    "headline": "Autobombe in Damaskus fordert mindestens drei Todesopfer",
+    "teaser": "In Mezzeh, einem Stadtteil von Damaskus in Syrien, sind laut Wikipedia bei einem Autobombenanschlag mindestens drei Menschen getötet und sieben weitere verletzt worden.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-24T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
      }
     ],
     "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Damascus_coll.jpg/960px-Damascus_coll.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Damascus_coll.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "See above."
     },
     "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
-    }
-   },
-   {
-    "id": "3ad1b127a443",
-    "headline": "Tausende feiern Weihnachten in Bethlehem mit vorsichtiger Hoffnung",
-    "teaser": "In Bethlehem haben sich laut mehreren Berichten Tausende Menschen zum Weihnachtsfest versammelt, die Stimmung wird als vorsichtig hoffnungsvoll beschrieben.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T16:45:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 7,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": true,
-    "warning": false,
-    "sources": [
-     {
-      "name": "rewind943.com",
-      "url": "https://rewind943.com/news/030030-thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/"
-     },
-     {
-      "name": "toronto.citynews.ca",
-      "url": "https://toronto.citynews.ca/2026/12/24/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/"
-     },
-     {
-      "name": "asiaone.com",
-      "url": "https://www.asiaone.com/asia/thousands-gather-christmas-bethlehem-cautious-hope"
-     },
-     {
-      "name": "kmbc.com",
-      "url": "https://www.kmbc.com/article/thousands-gather-christmas-bethlehem-hope/74789643"
-     },
-     {
-      "name": "wdsu.com",
-      "url": "https://www.wdsu.com/article/thousands-gather-christmas-bethlehem-hope/74789643"
-     },
-     {
-      "name": "manilatimes.net",
-      "url": "https://www.manilatimes.net/2026/12/24/world/americas-emea/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope/2497335"
-     },
-     {
-      "name": "wsbt.com",
-      "url": "https://wsbt.com/news/nation-world/thousands-gather-for-christmas-in-bethlehem-with-cautious-hope"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Church_of_the_Nativity_%28Bethlehem%2C_2008%29.jpg/1280px-Church_of_the_Nativity_%28Bethlehem%2C_2008%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Church_of_the_Nativity_(Bethlehem%2C_2008).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Berthold Werner"
-    },
-    "background": {
-     "title": "Bethlehem",
-     "url": "https://de.wikipedia.org/wiki/Bethlehem",
-     "text": "Bethlehem oder Betlehem ( hebräisch בֵּית לֶחֶם .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bejt Leḥem , arabisch بيت لحم&lrm; \"}}\"> \\u0628\\u064a\\u062a \\u0644\\u062d\\u0645‎ \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"ArBethlehem.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> بيت لحم‎ Bait Lahm , DMG Bayt Laḥm ; biblisch auch Efrata ) ist eine Stadt im Westjordanland in den Palästinensischen Autonomiegebieten . Sie liegt im Judäischen Bergland südlich von …"
+     "title": "Damaskus",
+     "url": "https://de.wikipedia.org/wiki/Damaskus",
+     "text": "Damaskus [ .mw-parser-output .IPA a{text-decoration:none} daˈmaskʊs ] ( arabisch دمشق Dimaschq , DMG Dimašq , türkisch , osmanisch , kurdisch Şam , auch Dimaşk , französisch Damas ) ist die Hauptstadt von Syrien und des Gouvernements Rif Dimaschq (Umgebung von Damaskus). Die Stadt hatte (Stand 1. Januar 2010) offiziell 1.834.741 Einwohner, in der Agglomeration lebten 2.831.738 Menschen. Inoffizielle Schätzungen gehen von einer wesentlich höheren Einwohnerzahl aus. Die Hauptstadt bildet ein eigenständiges Gouvernement. Es wird von einem Gouverneur regiert, der vom Innenminister ernannt wird."
     }
    }
   ],
   "bgl": [
    {
     "id": "cdbfcc32f495",
-    "headline": "DWD warnt im Berchtesgadener Land vor Schnee, Sturm und Dauerregen",
-    "teaser": "Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall und Ramsau mehrere amtliche Warnungen herausgegeben. Erwartet werden Schneefall, Sturmböen und ergiebiger Dauerregen.",
+    "headline": "DWD warnt im Berchtesgadener Land vor Sturm, Schnee und Dauerregen",
+    "teaser": "Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall und Ramsau mehrere Wetterwarnungen herausgegeben, darunter vor Sturmböen, Schneefall und ergiebigem Dauerregen. Die Warnungen gelten zu unterschiedlichen Zeiten bis zum 26. Dezember.",
     "paragraphs": [
-     "Nach Angaben des Deutschen Wetterdienstes fällt oberhalb von 1000 Metern Schnee mit Mengen zwischen 10 und 20 Zentimetern, in Staulagen sogar über 20 Zentimeter. Verbreitet droht Glätte, zudem ist die Sichtweite eingeschränkt. Die Warnung gilt bis 25.12.2026, 12:00 Uhr; empfohlen werden angepasste Fahrweise und der Verzicht auf unnötige Fahrten.",
-     "Für den Berchtesgadener Raum gelten außerdem Sturmwarnungen: Oberhalb von 1500 Metern werden Böen zwischen 70 und 85 km/h erwartet, oberhalb von 1000 Metern schwere Sturmböen von 75 bis 90 km/h. In exponierten Lagen sind laut Wetterdienst orkanartige Böen bis 105 km/h möglich. Die Gefahr geht vor allem von umstürzenden Bäumen und herabfallenden Gegenständen aus, weshalb Gerüste, Zelte und Abdeckungen gesichert werden sollen.",
-     "Zusätzlich warnt der Wetterdienst vor ergiebigem Dauerregen mit 60 bis 90 Litern pro Quadratmeter, in Staulagen bis 140 Litern. Die Warnung gilt von 24.12.2026, 00:00 Uhr bis 26.12.2026, 08:00 Uhr und umfasst auch Freilassing. Als Gefahren werden Überflutungen von Straßen, Unterführungen und gewässernahen Gebäuden sowie mögliche Erdrutsche genannt."
+     "Für Höhenlagen oberhalb von 1500 Metern warnt der Deutsche Wetterdienst vor Sturmböen mit Geschwindigkeiten von etwa 70 bis 85 Kilometern pro Stunde. Der Wind dreht im Lauf des Tages von West auf Nordwest, und es besteht die Gefahr, dass einzelne Äste herabstürzen oder Gegenstände umhergeweht werden. Die Warnung gilt bis 15:00 Uhr am 25. Dezember.",
+     "Oberhalb von 1000 Metern sind laut Deutschem Wetterdienst Neuschneemengen von 10 bis 20 Zentimetern zu erwarten, in Staulagen sogar mehr als 20 Zentimeter. Stellenweise bildet sich Glätte, außerdem kann die Sicht eingeschränkt sein. Die Schneefall-Warnung läuft bis 12:00 Uhr am 25. Dezember.",
+     "Zusätzlich warnt der Wetterdienst vor ergiebigem Dauerregen mit Niederschlagsmengen von 60 bis 90 Litern pro Quadratmeter, in Staulagen bis zu 140 Litern. Als große Gefahr werden Überflutungen von Straßen, Unterführungen und gewässernahen Gebäuden sowie mögliche Erdrutsche genannt. Die Warnung gilt bis 26. Dezember, 08:00 Uhr, und betrifft auch Freilassing."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
+    "aiAt": "2026-12-25T00:38:50.454Z",
     "time": "2026-12-24T23:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1565,7 +1392,7 @@
    "tab": "welt",
    "ok": true,
    "count": 25,
-   "ms": 138,
+   "ms": 122,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1573,17 +1400,17 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 30,
-   "ms": 219,
+   "count": 12,
+   "ms": 81,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
    "id": "gdelt",
    "name": "GDELT Project",
    "tab": "welt",
-   "ok": true,
-   "count": 75,
-   "ms": 21368,
+   "ok": false,
+   "error": "HTTP 429",
+   "ms": 19275,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1592,7 +1419,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 635,
+   "ms": 497,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1601,7 +1428,7 @@
    "tab": "welt",
    "ok": true,
    "count": 3,
-   "ms": 2491,
+   "ms": 1699,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1610,7 +1437,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18365,
+   "ms": 18917,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1619,7 +1446,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 12300,
+   "ms": 8465,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1627,8 +1454,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 5,
-   "ms": 2524,
+   "count": 4,
+   "ms": 1987,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1637,7 +1464,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3595,
+   "ms": 2560,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1646,7 +1473,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2623,
+   "ms": 2435,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1655,7 +1482,7 @@
    "tab": "top",
    "ok": true,
    "count": 32,
-   "ms": 1632,
+   "ms": 994,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1664,7 +1491,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 2046,
+   "ms": 1389,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1673,7 +1500,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1841,
+   "ms": 1456,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1716,9 +1543,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 864,
-  "input": 1742318,
-  "output": 474410,
-  "usd": 0.411
+  "calls": 890,
+  "input": 1792423,
+  "output": 488874,
+  "usd": 0.424
  }
 }

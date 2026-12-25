@@ -393,12 +393,15 @@
     const n = C.daysInMonth(y, m);
     const mine = me();
     const mem = activeMembers();
+    if (!ui.monthMode) ui.monthMode = window.innerWidth <= 760 ? "liste" : "tabelle";
+    const listMode = ui.monthMode === "liste";
     let h = monthNav(y, m) + `
       <div class="row wrap between">
         <details class="legend-box"><summary>Legende der Kürzel</summary><div class="legend">${st.settings.codes.map((c) => `${codeChip(c.code, true)}<small>${esc(c.label.split(" (")[0])}</small>`).join(" ")} <span class="legend-fer">12</span><small>grünes Datum = Schulferien Bayern</small></div></details>
-        <label class="pill"><input type="checkbox" id="editAll" ${ui.editAll ? "checked" : ""}/> alle Zeilen bearbeiten</label>
+        <div class="seg" role="group" aria-label="Ansicht"><button data-mmode="liste" class="${listMode ? "on" : ""}">☰ Liste</button><button data-mmode="tabelle" class="${listMode ? "" : "on"}">▦ Tabelle</button></div>
+        <label class="pill"><input type="checkbox" id="editAll" ${ui.editAll ? "checked" : ""}/> alle bearbeiten</label>
       </div>
-      <p class="hint">Tippe auf ein Feld in <b>deiner</b> Zeile, um U, AZA usw. einzutragen. Tippe auf ein <b>Datum</b>, um den ganzen Tag zu sehen (Besetzung, Bemerkung, Wache, Termine).</p>
+      <p class="hint">${listMode ? "Tippe auf ein Feld in <b>deiner</b> Spalte, um U, AZA usw. einzutragen. Tippe auf das <b>Datum</b> für den ganzen Tag." : "Tippe auf ein Feld in <b>deiner</b> Zeile, um U, AZA usw. einzutragen. Tippe auf ein <b>Datum</b>, um den ganzen Tag zu sehen (Besetzung, Bemerkung, Wache, Termine)."}</p>
       <div class="grid-wrap"><table class="grid"><thead><tr><th class="name">Name</th>`;
     const days = [];
     for (let d = 1; d <= n; d++) {
@@ -434,6 +437,7 @@
     h += extraRow("📝 Bem.", (x) => (st.notes[x.iso] ? `<span title="${esc(st.notes[x.iso])}">📝</span>` : ""));
     h += extraRow("📅 Termin", (x) => (st.events.some((e) => e.date === x.iso) ? "📅" : "") + (st.helpers.some((e) => e.date === x.iso) ? "🤝" : ""));
     h += `</tbody></table></div>`;
+    if (listMode) h = h.slice(0, h.indexOf('<div class="grid-wrap">')) + monthList(days, mem, mine);
 
     // Tagesbemerkungen des Monats als Liste
     const notes = days.filter((x) => st.notes[x.iso] || st.events.some((e) => e.date === x.iso) || st.helpers.some((e) => e.date === x.iso));
@@ -449,6 +453,11 @@
     const tcol = $("thead th.today", view);
     if (tcol) { const gw = $(".grid-wrap", view); gw.scrollLeft = Math.max(0, tcol.offsetLeft - 160); }
     $("#editAll").addEventListener("change", (e) => { ui.editAll = e.target.checked; });
+    $$("[data-mmode]", view).forEach((b) => b.addEventListener("click", () => { ui.monthMode = b.dataset.mmode; renderMonat(); }));
+    if (listMode && ui.ym.y === new Date().getFullYear() && ui.ym.m === new Date().getMonth()) {
+      const tr = $(".mlist tr.today", view);
+      if (tr && !ui.mlistScrolled) { ui.mlistScrolled = true; setTimeout(() => tr.scrollIntoView({ block: "center" }), 50); }
+    }
     $$("[data-open-day]", view).forEach((el) => el.addEventListener("click", (e) => {
       e.preventDefault();
       const iso = el.dataset.openDay;
@@ -465,6 +474,36 @@
     }));
     $("#csvMonth").addEventListener("click", () => exportMonthCSV(y, m));
     $("#printMonth").addEventListener("click", () => window.print());
+  }
+
+  // Handy-Ansicht: ein Tag pro Zeile, eine Spalte pro Person
+  function monthList(days, mem, mine) {
+    const y = ui.ym.y, m = ui.ym.m;
+    let h = `<div class="mlist-wrap"><table class="mlist"><thead><tr><th class="d">Tag</th>${mem.map((mb) => `<th class="${mine && mine.id === mb.id ? "mine" : ""}">${esc(mb.short || mb.name.slice(0, 2))}</th>`).join("")}<th class="i">Info</th></tr></thead><tbody>`;
+    days.forEach((x) => {
+      const wd = x.dt.getDay();
+      const info = dayInfo(x.iso);
+      const low = Object.keys(info.shifts).some((k) => { const z = info.shifts[k]; return z.min && z.count < z.min; });
+      const w = st.watch[x.iso], wm = w && memberById(w);
+      const rc = [x.base.length ? "duty" : "", wd === 0 || x.hol ? "sun" : "", wd === 6 ? "sat" : "", x.iso === todayISO() ? "today" : "", wd === 1 ? "wk" : ""].join(" ");
+      h += `<tr class="${rc}"><th class="d ${x.fer ? "fer" : ""}" data-open-day="${x.iso}" title="${esc(x.hol || x.fer || "")}"><b>${x.dt.getDate()}</b><small>${C.WD[wd]}</small>${x.base.length ? `<span class="sh">${x.base.join("")}</span>` : ""}</th>`;
+      mem.forEach((mb) => {
+        const e = st.entries[mb.id + "|" + x.iso];
+        const md = C.memberDay(mb, x.dt, e, st.settings, st.codesMap);
+        const c = e && st.codesMap[e.code];
+        h += `<td class="${mine && mine.id === mb.id ? "mine" : ""}" data-cell="${mb.id}|${x.iso}">${c ? `<span class="cc" style="--c:${c.color}">${esc(e.code)}</span>` : md.eff.length ? `<span class="on">${md.eff.join("")}</span>` : ""}${e && e.note ? `<i class="n"></i>` : ""}</td>`;
+      });
+      const bits = [];
+      if (x.hol) bits.push(`<span class="hol">🎉</span>`);
+      if (wm) bits.push(`🛡<b>${esc(wm.short || wm.name.slice(0, 2))}</b>`); else if (x.base.includes("N")) bits.push(`<span class="muted">🛡?</span>`);
+      if (low) bits.push(`<span class="low">⚠️</span>`);
+      if (st.notes[x.iso]) bits.push("📝");
+      if (st.events.some((e) => e.date === x.iso)) bits.push("📅");
+      if (st.helpers.some((e) => e.date === x.iso)) bits.push("🤝");
+      h += `<td class="i" data-open-day="${x.iso}">${bits.join(" ")}</td></tr>`;
+    });
+    h += `</tbody><tfoot><tr><th class="d">Std.</th>${mem.map((mb) => `<td class="${mine && mine.id === mb.id ? "mine" : ""}">${C.fmtH(C.monthStats(mb, y, m, st).worked).replace(" h", "")}</td>`).join("")}<td class="i"></td></tr></tfoot></table></div>`;
+    return h;
   }
 
   function monthNav(y, m) {

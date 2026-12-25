@@ -360,7 +360,7 @@
       const iso = C.iso(x);
       const b = C.baseShifts(x, st.settings);
       const myMd = mine ? C.memberDay(mine, x, st.entries[mine.id + "|" + iso], st.settings, st.codesMap) : null;
-      h += `<button class="wday ${iso === ui.day ? "sel" : ""} ${b.length ? "duty" : ""} ${C.holidayName(x, st.settings) || x.getDay() === 0 ? "sun" : ""}" data-day="${iso}">
+      h += `<button class="wday ${iso === ui.day ? "sel" : ""} ${b.length ? "duty" : ""} ${C.holidayName(x, st.settings) || x.getDay() === 0 ? "sun" : ""} ${C.ferienName(x, st.settings.ferien) ? "fer" : ""}" data-day="${iso}" title="${esc(C.ferienName(x, st.settings.ferien) || "")}">
         <small>${C.WD[x.getDay()]}</small><b>${x.getDate()}</b><span>${b.join("") || "·"}</span>
         ${myMd && myMd.code ? codeChip(myMd.code.code, true) : ""}${st.notes[iso] ? `<i class="dot" title="Bemerkung"></i>` : ""}</button>`;
     }
@@ -395,7 +395,7 @@
     const mem = activeMembers();
     let h = monthNav(y, m) + `
       <div class="row wrap between">
-        <details class="legend-box"><summary>Legende der Kürzel</summary><div class="legend">${st.settings.codes.map((c) => `${codeChip(c.code, true)}<small>${esc(c.label.split(" (")[0])}</small>`).join(" ")}</div></details>
+        <details class="legend-box"><summary>Legende der Kürzel</summary><div class="legend">${st.settings.codes.map((c) => `${codeChip(c.code, true)}<small>${esc(c.label.split(" (")[0])}</small>`).join(" ")} <span class="legend-fer">12</span><small>grünes Datum = Schulferien Bayern</small></div></details>
         <label class="pill"><input type="checkbox" id="editAll" ${ui.editAll ? "checked" : ""}/> alle Zeilen bearbeiten</label>
       </div>
       <p class="hint">Tippe auf ein Feld in <b>deiner</b> Zeile, um U, AZA usw. einzutragen. Tippe auf ein <b>Datum</b>, um den ganzen Tag zu sehen (Besetzung, Bemerkung, Wache, Termine).</p>
@@ -568,7 +568,8 @@
       const md = C.memberDay(sel, dt, e, st.settings, st.codesMap);
       const c = e && st.codesMap[e.code];
       const hol = C.holidayName(dt, st.settings);
-      h += `<button class="cal-d ${md.base.length ? "duty" : ""} ${iso === today ? "today" : ""} ${dt.getDay() === 0 || hol ? "sun" : ""}" data-cal="${iso}" ${isMe ? "" : "disabled"} title="${esc(hol || "")}">
+      const fer = C.ferienName(dt, st.settings.ferien);
+      h += `<button class="cal-d ${md.base.length ? "duty" : ""} ${iso === today ? "today" : ""} ${dt.getDay() === 0 || hol ? "sun" : ""} ${fer ? "fer" : ""}" data-cal="${iso}" ${isMe ? "" : "disabled"} title="${esc(hol || fer || "")}">
         <span class="n">${d}</span><span class="b">${md.base.join("") || ""}</span>
         ${c ? `<span class="cc" style="--c:${c.color}">${esc(e.code)}</span>` : ""}</button>`;
     }

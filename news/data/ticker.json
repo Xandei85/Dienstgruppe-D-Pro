@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:38:50.454Z",
+ "generated": "2026-12-25T07:01:36.026Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -9,16 +9,16 @@
   "top": [
    {
     "id": "8cf10c365da9",
-    "headline": "Waffenruhe an Weihnachten: Angespannte Ruhe bei Sumy",
-    "teaser": "Zwischen Ukraine und Russland gilt zu Weihnachten eine Waffenruhe, die laut BBC weitgehend hält. Nahe Sumy herrscht angespannte Stille.",
+    "headline": "Weihnachtswaffenruhe zwischen Russland und Ukraine hält offenbar",
+    "teaser": "Die 48-stündige Weihnachtswaffenruhe zwischen Russland und der Ukraine scheint laut BBC weitgehend zu halten. Papst Leo betet für den Frieden zu Weihnachten.",
     "paragraphs": [
-     "Soldaten nahe Sumy sagten der BBC, sie seien in ständiger Gefechtsbereitschaft und würden handeln, falls russische Truppen einen Angriff vorzubereiten scheinen. Eine Familie aus der Stadt berichtete, die Ruhe mache ihr eher Angst als Erleichterung.",
-     "Ukrainische Präsident Selenskyj und der russische Präsident Putin sprachen laut BBC davon, dass die Waffenruhe weitgehend halte. Kleinere Verstöße hätten laut Moskau keine größere Bedeutung. Die Ukraine und ihre Verbündeten fordern eine Verlängerung der Waffenruhe."
+     "Nach Angaben der BBC wirkt die Waffenruhe an den Feiertagen bislang weitgehend stabil. Die Lage bleibt jedoch angespannt, besonders im Frontgebiet nahe der Stadt Sumy.",
+     "Soldaten dort sagen der BBC, sie seien in ständiger Alarmbereitschaft und würden handeln, falls russische Truppen einen Angriff vorbereiten. Eine Familie aus Sumy berichtet, die Stille mache den Menschen Angst und bringe kaum Erleichterung."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T20:56:02.000Z",
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T05:56:40.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -28,11 +28,11 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 8,
-    "breaking": false,
+    "importance": 7,
+    "breaking": true,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg/1280px-%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
@@ -47,14 +47,59 @@
     }
    },
    {
-    "id": "869dacbcdd47",
-    "headline": "Sind Weltmächte doch verwundbarer als gedacht?",
-    "teaser": "Laut BBC könnte sich die Lage der scheinbar unerschütterlichen Großmächte schneller ändern, als viele erwarten.",
-    "paragraphs": [],
+    "id": "a617db4a7dcf",
+    "headline": "Buschfeuer bedroht Ort bei Christchurch – Notstand ausgerufen",
+    "teaser": "In Christchurch und dem angrenzenden Selwyn District in Neuseeland wurde der Notstand ausgerufen, nachdem ein Buschfeuer den Ort West Melton erreicht hat.",
+    "paragraphs": [
+     "Laut Wikipedia-Eintrag zu aktuellen Ereignissen brennt das Feuer inzwischen auf rund 2.300 Hektar Fläche. Dabei seien Häuser zerstört worden.",
+     "Die Angaben stammen aus einer Meldung des Senders One News New Zealand, die in der Quelle zitiert wird."
+    ],
+    "category": "Natur",
+    "ai": true,
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T07:01:36.026Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     {
+      "name": "One News New Zealand",
+      "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Christchurch_City.jpg/960px-Christchurch_City.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Christchurch_City.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Photographer: P. Stalder (English user page) / P. Stalder (deutsche Benutzerseit"
+    },
+    "background": {
+     "title": "Christchurch",
+     "url": "https://de.wikipedia.org/wiki/Christchurch",
+     "text": "Christchurch [ .mw-parser-output .IPA a{text-decoration:none} ˈkɹʌɪsttʃɜːɹtʃ ] ( Māori : Ōtautahi ), offiziell Christchurch City , ist die größte Stadt auf der Südinsel von Neuseeland und zugleich eine eigenständige Gebietskörperschaft in der Region Canterbury . Christchurch trägt wegen seiner zahlreichen Parks und langen Gartentradition nach dem Modell der Gartenstadt den Beinamen Garden City ."
+    }
+   },
+   {
+    "id": "a1b7d2e30f97",
+    "headline": "Abgesetzte Regierungschefin Hasina will zurück",
+    "teaser": "Die in Bangladesch abgesetzte Regierungschefin Sheikh Hasina will laut BBC jederzeit zurückkehren. Im Land fürchten Menschen deshalb Gewalt.",
+    "paragraphs": [
+     "Nach Angaben der BBC wurde Hasina zum Tode verurteilt, nachdem sie für schuldig befunden worden war, Verbrechen gegen die Menschlichkeit begangen zu haben. Dennoch besteht sie darauf, in ihre Heimat zurückzukehren."
+    ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-25T00:02:53.000Z",
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T00:22:28.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -64,25 +109,97 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
+    },
+    "background": {
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+    }
+   },
+   {
+    "id": "8aabd4895ae3",
+    "headline": "Russland-Korrespondent spielt Weihnachtslied",
+    "teaser": "BBC-Russland-Korrespondent Steve Rosenberg hat zusammen mit Cellist und Channel-4-Moderator Ciaran Jenkins ein österreichisches Weihnachtslied aufgeführt.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T06:03:59.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
     "breaking": false,
     "image": null,
     "background": null
    },
    {
-    "id": "414629dd3bec",
-    "headline": "Sturm sorgt für Flugchaos und Hochwasserwarnungen in USA",
-    "teaser": "Ein Sturm hat in den USA zu Flugchaos geführt. Für Küstenregionen wurden Hochwasserwarnungen ausgegeben.",
+    "id": "142d2fe4cf9b",
+    "headline": "Fluten am Kongo-Fluss: Dutzende Tote in Kinshasa",
+    "teaser": "In Kinshasa sind nach Behördenangaben Dutzende Menschen bei Überschwemmungen durch den Kongo-Fluss ums Leben gekommen.",
     "paragraphs": [
-     "Neben den Reiseeinschränkungen galten Hochwasserwarnungen für Küstengebiete der USA und Kanadas, darunter Teile des Bundesstaats Connecticut. Die Angaben stammen aus einer Meldung von BBC News."
+     "Laut Behörden ertranken einige Opfer in dieser Woche, andere starben durch Stromschläge oder beim Einsturz von Gebäuden."
     ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-24T23:14:26.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:La_Gombe%2C_Kinshasa%2C_RDC_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Francis Shok Mweze"
+    },
+    "background": {
+     "title": "Kinshasa",
+     "url": "https://de.wikipedia.org/wiki/Kinshasa",
+     "text": "Kinshasa .mw-parser-output .IPA a{text-decoration:none} [ kɪnˈʃaːza ] , französisch [ kinʃaˈsa ] (bis 3. Mai 1966 französisch Léopoldville – Kurzform Léoville , niederländisch Leopoldstad ) ist die Hauptstadt der Demokratischen Republik Kongo ."
+    }
+   },
+   {
+    "id": "414629dd3bec",
+    "headline": "Sturm sorgt für Flugchaos und Hochwasserwarnungen in den USA",
+    "teaser": "An Heiligabend haben Stürme in den USA für Flugchaos gesorgt. Für Küstengebiete der USA und Kanadas, darunter Teile von Connecticut, galten Hochwasserwarnungen.",
+    "paragraphs": [],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T23:14:29.000Z",
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T01:21:15.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -95,7 +212,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Connecticut_State_Capitol%2C_February_24%2C_2008.jpg/960px-Connecticut_State_Capitol%2C_February_24%2C_2008.jpg",
@@ -147,6 +264,162 @@
     }
    },
    {
+    "id": "36276928becf",
+    "headline": "720.000 Euro für Pflege-WG in Fridolfing",
+    "teaser": "In Fridolfing im Landkreis Traunstein fördert der Freistaat Bayern eine ambulant betreute Wohngemeinschaft mit 720.000 Euro. Das teilte die bayerische Gesundheits- und Pflegeministerin Judith Gerlach mit.",
+    "paragraphs": [
+     "Die Wohngemeinschaft soll im Erdgeschoss eines von zwei neuen Wohngebäuden entstehen, die insgesamt 31 Wohnungen umfassen. Vorgesehen sind zwölf Einzelzimmer sowie ein Gemeinschaftsbereich mit Wohnküche und Wohnzimmer, der mehr als 100 Quadratmeter groß sein soll.",
+     "Ein Gremium der Selbstbestimmung soll die Bewohner unter anderem bei gemeinschaftlichen Angelegenheiten und bei der Auswahl von Dienstleistern einbinden. Zum Angebot gehören außerdem ein Gemeinschaftsgarten, ein Sinnes- und Küchengarten sowie eine Terrasse.",
+     "Laut Angaben der Staatsregierung liegt das Projekt im Ortskern, wo Geschäfte und medizinische Angebote schnell erreichbar sind. Träger ist die Gemeinde Fridolfing."
+    ],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T04:28:17.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Bayerische Staatsregierung",
+      "url": "http://www.bayern.de/gerlach-bayern-staerkt-wohnortnahe-pflege-und-selbstbestimmtes-wohnen-bayerns-gesundheits-und-pflegeministerin-720-000-euro-aus-dem-programm-pflegesonah-fuer-ambulant-be/"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Fridolfing_Eugen_Felle_1907.jpg/500px-Fridolfing_Eugen_Felle_1907.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fridolfing_Eugen_Felle_1907.jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "background": {
+     "title": "Fridolfing",
+     "url": "https://de.wikipedia.org/wiki/Fridolfing",
+     "text": "Fridolfing ist eine Gemeinde im oberbayerischen Landkreis Traunstein . Sie liegt im Salzachtal . Die Gemeinde ist Mitglied in der Euregio Salzburg – Berchtesgadener Land – Traunstein ."
+    }
+   },
+   {
+    "id": "c1a1549c53e9",
+    "headline": "Weihnachten in der Antarktis: Forscherin feiert auf Station",
+    "teaser": "Die 28-jährige Milly Dunne verbringt Weihnachten auf der Rothera-Forschungsstation in der Antarktis, wie die BBC berichtet.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T02:05:23.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "de908fd089a4",
+    "headline": "Royals besuchen Gottesdienst in Sandringham",
+    "teaser": "Die britische Königsfamilie nimmt laut BBC am traditionellen Gottesdienst auf dem Anwesen Sandringham in Norfolk teil.",
+    "paragraphs": [
+     "Nach Angaben der BBC will die Königsfamilie dort die Menschen begrüßen, die sich zu dem jährlichen Gottesdienst versammeln."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T01:59:32.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sandringham_House_from_the_air_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sandringham_House_from_the_air_(cropped).jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "John Fielding"
+    },
+    "background": {
+     "title": "Sandringham House",
+     "url": "https://de.wikipedia.org/wiki/Sandringham_House",
+     "text": "Sandringham House ist ein Landsitz in der Nähe des Dorfes Sandringham bei Dersingham in der englischen Grafschaft Norfolk . Zu dem Besitz gehören 32 km² umliegendes Land. Er ist Privatbesitz der britischen Königsfamilie und nicht Teil des Crown Estate . Weitere Anwesen auf dem weitläufigen Gelände sind York Cottage , Wood Farm und Anmer Hall . Die offizielle Bezeichnung für den Gesamtbesitz aus Land und Gebäuden ist Sandringham Estate ."
+    }
+   },
+   {
+    "id": "869dacbcdd47",
+    "headline": "Sind Weltmächte doch verwundbarer als gedacht?",
+    "teaser": "Laut BBC könnte sich die Lage der scheinbar unerschütterlichen Großmächte schneller ändern, als viele erwarten.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-25T00:38:50.454Z",
+    "time": "2026-12-25T00:02:53.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "0b0af29184b3",
+    "headline": "Quiz zum Jahr 2026: Warum verlor ein Boxer mitten im Kampf seine Haare?",
+    "teaser": "Die BBC startet ein Jahresquiz für 2026 mit einer Frage zu einem Boxer, der mitten im Kampf seine Haare verloren haben soll.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T01:25:04.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
     "id": "ff2a3bd3112c",
     "headline": "Weihnachten in Großbritannien: Arzt, Läden und Feiertage im Überblick",
     "teaser": "Die BBC erklärt, wie man über Weihnachten einen Arzt erreicht und welche Geschäfte am zweiten Weihnachtsfeiertag öffnen.",
@@ -167,86 +440,10 @@
       "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 3,
+    "importance": 2,
     "breaking": false,
     "image": null,
     "background": null
-   },
-   {
-    "id": "b9811e048fcb",
-    "headline": "Anschlag bei Beerdigung in Pakistan: mindestens 19 Tote",
-    "teaser": "Bei einem Selbstmordanschlag auf eine Beerdigung in Pakistan sind laut BBC mindestens 19 Menschen getötet worden. Die Explosion ereignete sich in der Provinz Khyber Pakhtunkhwa.",
-    "paragraphs": [
-     "Lokalen Medienberichten zufolge könnte die Zahl der Toten noch steigen. Die Quelle nennt keine weiteren Details zu Ablauf, Tätern oder Hintergründen der Tat."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T15:31:12.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 8,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lake_Swatvalley_x100.JPG/500px-Lake_Swatvalley_x100.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Lake_Swatvalley_x100.JPG",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "Isruma"
-    },
-    "background": {
-     "title": "Khyber Pakhtunkhwa",
-     "url": "https://de.wikipedia.org/wiki/Khyber_Pakhtunkhwa",
-     "text": "Khyber Pakhtunkhwa ( Urdu خیبر پختونخوا ; paschtunisch خیبر پښتونخوا ), transkribiert Chaibar Pachtunchwa , von 1901 bis 2010 Nordwestliche Grenzprovinz (englisch North Western Frontier Province , NWFP) ist eine Provinz Pakistans . Sie ist überwiegend von Paschtunen bevölkert und hatte 2023 knapp 40,9 Millionen Einwohner. Große Teile der Provinz gehörten einst zu Afghanistan . Die Hauptstadt von Khyber Pakhtunkhwa ist Peschawar . Zum 31. Mai 2018 wurden die bisherigen Stammesgebiete unter Bundesverwaltung (FATA) in die Provinz Khyber Pakhtunkhwa eingegliedert. Khyber Pakhtunkhwa wird von den Afghanen auch Ost-Afghanistan oder Paschtunistan genannt."
-    }
-   },
-   {
-    "id": "eefb838b6ec5",
-    "headline": "Seltener Weihnachtsschnee in Australien",
-    "teaser": "In Teilen Australiens fällt zu Weihnachten Schnee im Sommer, und das Festland steuert laut BBC News auf die erste weiße Weihnacht seit 20 Jahren zu. Gleichzeitig droht in Großbritannien ein über hundert Jahre alter Temperaturrekord zu fallen.",
-    "paragraphs": [
-     "Im Bundesstaat New South Wales gab es vereinzelt Schneegestöber, wodurch eine seltene verschneite Weihnacht möglich wird. Nach BBC-Angaben zeigten Australier Videos vom Schneefall in den Snowy Mountains, dem Gebiet mit den Skiorten der Region. In Großbritannien könnten am Heiligabend und am ersten Weihnachtstag wegen außergewöhnlich milden Wetters Temperaturrekorde aus dem vergangenen Jahrhundert gebrochen werden."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T23:45:25.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Jagungal.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Jagungal.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Jerry Nockles"
-    },
-    "background": {
-     "title": "Snowy Mountains",
-     "url": "https://de.wikipedia.org/wiki/Snowy_Mountains",
-     "text": "Die Snowy Mountains (dt. „Schneeberge“), umgangssprachlich auch als Snowies bezeichnet, bilden das höchste Gebirge Australiens , nicht jedoch des australischen Kontinentalblocks , und ihre höchsten Berge Mount Kosciuszko ( 2228 m ) und Mount Townsend ( 2209 m ) im Kosciuszko-Nationalpark sind die höchsten Berge des Landes."
-    }
    },
    {
     "id": "5798b40b13a0",
@@ -285,88 +482,16 @@
     }
    },
    {
-    "id": "aa81d3facc46",
-    "headline": "Jake Paul k.o. – danach Duell mit KSI",
-    "teaser": "In Dubai wird Jake Paul vom früheren Kickbox-Weltmeister Cedric Doumbe k.o. geschlagen. Anschließend tritt er dem YouTuber KSI gegenüber.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T23:52:31.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg/1280px-Dubai_Skyline_mit_Burj_Khalifa_%2818241030269%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dubai_Skyline_mit_Burj_Khalifa_(18241030269).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "Tim Reckmann from Hamm, Deutschland"
-    },
-    "background": {
-     "title": "Dubai",
-     "url": "https://de.wikipedia.org/wiki/Dubai",
-     "text": "Dubai ( arabisch دبي Dubayy ) ist die Hauptstadt des Emirats Dubai und die bevölkerungsreichste Stadt der Vereinigten Arabischen Emirate (VAE) am Persischen Golf ."
-    }
-   },
-   {
-    "id": "7bf2d56b0944",
-    "headline": "Wer gewinnt, wer verliert 2027? BBC sagt voraus",
-    "teaser": "Die BBC Sport hat Prognosen veröffentlicht, wer im Fußball 2027 zu den großen Gewinnern und Verlierern zählen könnte.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T23:02:45.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/77/BBCBroadcastingHouse.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:BBCBroadcastingHouse.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Zizzu02"
-    },
-    "background": {
-     "title": "British Broadcasting Corporation",
-     "url": "https://de.wikipedia.org/wiki/British_Broadcasting_Corporation",
-     "text": "Die British Broadcasting Corporation , kurz BBC [ .mw-parser-output .IPA a{text-decoration:none} biːbiːˈsiː ], ist eine öffentlich-rechtliche Rundfunkanstalt des Vereinigten Königreichs , die mehrere Hörfunk - und Fernsehprogramme sowie einen Internet-Nachrichtendienst betreibt. Sie hat ihren Sitz im Broadcasting House in Westminster , London, und ist die älteste nationale Rundfunkanstalt der Welt."
-    }
-   },
-   {
-    "id": "8a510a74e50d",
-    "headline": "Trump meldet sich beim Weihnachtsmann-Tracker",
-    "teaser": "US-Präsident Trump hat laut BBC Anrufe von Kindern bei der Norad-Tracking-Hotline beantwortet, bei der der Weihnachtsmann verfolgt werden kann.",
+    "id": "eefb838b6ec5",
+    "headline": "Schnee zu Weihnachten in Australien? Erstmals seit 20 Jahren möglich",
+    "teaser": "Auf dem australischen Festland könnte es erstmals seit 20 Jahren weiße Weihnachten geben. Laut BBC News sorgen Schneeschauer im Sommer in Teilen von New South Wales für die seltene Aussicht auf ein verschneites Fest.",
     "paragraphs": [
-     "Der Weihnachtsbrauch von Norad geht auf einen Vorfall vor 71 Jahren zurück: Ein Kind rief versehentlich eine militärische Hotline an, nachdem es eine fehlerhaft gedruckte Werbeanzeige eines Kaufhauses mit dem Weihnachtsmann gesehen hatte."
+     "Nach Angaben von BBC News wurden in Teilen von New South Wales sommerliche Schneeschauer registriert, die eine seltene Chance auf ein verschneites Weihnachtsfest eröffnen. Weitere Details nennt die Quelle nicht."
     ],
-    "category": "Gesellschaft",
+    "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T22:55:49.000Z",
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-24T23:45:25.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -376,168 +501,72 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": null,
-    "background": null
-   },
-   {
-    "id": "e20bd1316a6a",
-    "headline": "Kanadier greifen nach Cyber-Warnung zum Bargeld",
-    "teaser": "In Kanada steigt die Nachfrage nach Bargeld, nachdem die Regierung in Ottawa zur Vorsorge geraten hat. Einige Menschen berichten inzwischen von Problemen beim Geldabheben.",
-    "paragraphs": [
-     "Ottawa hatte die Bevölkerung aufgefordert, etwas Bargeld griffbereit zu haben, falls ein Cyberangriff oder ein digitaler Ausfall das Online-Banking lahmlegt. Nach Angaben der BBC berichten manche Kanadier seither, dass sie Bargeld nur schwer abheben können."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T19:16:27.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Borealforest.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Borealforest.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
     "background": {
-     "title": "Kanada",
-     "url": "https://de.wikipedia.org/wiki/Kanada",
-     "text": "Kanada ( englisch und französisch Canada , Aussprache: [ˈkænədə] bzw. [kanaˈda]) ist ein föderaler Staat in Nordamerika , der zwischen dem Atlantik im Osten und dem Pazifik im Westen liegt und nordwärts bis zum Arktischen Ozean reicht. Bundeshauptstadt ist Ottawa , die bevölkerungsreichste Stadt ist Toronto , das zugleich die größte englischsprachige Stadt des Landes und kulturelles und wirtschaftliches Zentrum des anglophonen Kanadas ist. Die an ihrer Einwohnerzahl gemessen zweitgrößte Stadt des Landes und zugleich seine größte französischsprachige Stadt ist Montreal , das ebenfalls, nicht nur für das frankophone Kanada, ein wichtiges Zentrum darstellt."
-    }
-   },
-   {
-    "id": "0bdc390c428e",
-    "headline": "Weltraum-Panne an Heiligabend: Kühlleitung klemmt",
-    "teaser": "Zwei Astronauten der Internationalen Raumstation ISS sind am Heiligabend zu einem Außeneinsatz ausgerückt, konnten aber eine von vier Ammoniakleitungen nicht lösen. Der Einsatz galt einer ausgefallenen Kühlpumpe.",
-    "paragraphs": [
-     "Laut BBC News handelte es sich um einen dringenden Auftrag, doch der Anschluss ließ sich nicht trennen. Weitere Details zum Ablauf nennt die Quelle nicht."
-    ],
-    "category": "Wissenschaft",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T20:54:43.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg/1280px-The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Internationale Raumstation",
-     "url": "https://de.wikipedia.org/wiki/Internationale_Raumstation",
-     "text": "Die Internationale Raumstation ( englisch International Space Station , kurz ISS , russisch Междунаро́дная косми́ческая ста́нция (МКС) , Meschdunarodnaja kosmitscheskaja stanzija (MKS) ) ist die bislang größte und langlebigste Raumstation der Menschheit. Zunächst als militärische Station von den USA geplant, wird sie seit Beginn ihres Aufbaus 1998 in internationaler Kooperation von 16 Staaten bzw. 5 Raumfahrtagenturen betrieben und weiterentwickelt. Sie ist der größte künstliche Satellit im Erdorbit und das größte menschengemachte Objekt im All. Die Kosten für Bau und Betrieb beliefen sich bis 2018 auf mehr als 100 Milliarden Euro."
-    }
-   },
-   {
-    "id": "2f07db05b79c",
-    "headline": "Stiefsohn besucht Ranulph Fiennes nach Gerichtsurteil",
-    "teaser": "Der Stiefsohn des Abenteurers Sir Ranulph Fiennes hat ihn nach einem Gerichtsurteil erstmals seit zwei Jahren besucht, berichtet BBC News.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T22:28:24.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "1065c80cf751",
-    "headline": "Droht am Horn von Afrika ein neuer Krieg?",
-    "teaser": "Machtkämpfe am Horn von Afrika könnten die ganze Region erschüttern, so die Deutsche Welle. Der Krieg im Sudan zieht laut Bericht auch den Nachbarstaat Äthiopien in einen größeren Konflikt hinein.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T15:28:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/sudan-und-äthiopien-droht-am-horn-von-afrika-ein-neuer-krieg/a-80281085?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Ethiopia_hornafrica.jpg/500px-Ethiopia_hornafrica.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ethiopia_hornafrica.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Sansculotte at German Wikipedia"
-    },
-    "background": {
-     "title": "Horn von Afrika",
-     "url": "https://de.wikipedia.org/wiki/Horn_von_Afrika",
-     "text": "Horn von Afrika bezeichnet den östlichsten Teil des afrikanischen Kontinents , der keilförmig in den Indischen Ozean ragt und an seiner Nordseite den Golf von Aden einschließt. Zum Horn gehören die Staaten Somalia , Äthiopien , Dschibuti und Eritrea . Seit dem 1988 begonnenen somalischen Bürgerkrieg haben sich von Somalia die direkt an der Spitze des Horns gelegene autonome Region Puntland und das De-facto-Regime Somaliland abgespalten. Die Küstenregion dieser Landzunge wird Somali-Halbinsel genannt."
+     "title": "New South Wales",
+     "url": "https://de.wikipedia.org/wiki/New_South_Wales",
+     "text": "New South Wales [ .mw-parser-output .IPA a{text-decoration:none} ˈnjuː ˌsaʊθ ˈweɪlz ] ( deutsch Neusüdwales , seltener Neu-Süd-Wales , Abkürzung: NSW ) ist ein Bundesstaat im Südosten Australiens mit Sydney als Hauptstadt. Er grenzt an Victoria im Süden, South Australia im Westen und Queensland im Norden. Im südöstlichen Teil umschließt New South Wales das Australian Capital Territory . Mit rund 8,2 Millionen Einwohnern, knapp einem Drittel der Bevölkerung Australiens, ist er der bevölkerungsreichste Bundesstaat Australiens."
     }
    }
   ],
   "welt": [
    {
-    "id": "0f090459b9a0",
-    "headline": "Strasse von Hormus: Mehrere Angriffe und Zerstörung eines unbemannten Schiffs gemeldet",
-    "teaser": "Im Bereich der Straße von Hormus gibt es laut mehreren Berichten neue Zwischenfälle: Die iranischen Revolutionsgarden sagen, sie hätten ein unbemanntes Schiff der US-Marine zerstört, und ein Tanker sei angegriffen worden. Zudem seien im Irak fünf Menschen bei Luftangriffen getötet worden.",
+    "id": "c046f1d92064",
+    "headline": "Waffenruhe zu Weihnachten zwischen Russland und Ukraine hält weitgehend",
+    "teaser": "Die 48-stündige Weihnachtswaffenruhe zwischen Russland und der Ukraine hält nach Angaben der BBC weitgehend. Papst Leo äußerte sich dazu mit einem Gebet für Frieden.",
     "paragraphs": [
-     "Die Revolutionsgarden-Marine teilte mit, ein autonomes unbemanntes Überwasserfahrzeug der US-Marine in der Meerenge zerstört zu haben. Eine weitere Meldung, die sich auf den Sender Iran International stützt, berichtet von einem Angriff auf einen Tanker, der die Straße von Hormus passierte.",
-     "Nach Angaben des Senders Al Jazeera wurden in Jurf al-Sakhar im Irak fünf Menschen getötet, als zwei Fahrzeuge bei Luftangriffen getroffen wurden. Die Angriffe galten laut diesen Berichten Kämpfern der Miliz Kata'ib Hezbollah."
+     "Nach Berichten der BBC sieht es laut einer Quelle so aus, dass die Feuerpause über die Feiertage bisher größtenteils eingehalten wird. In der Region Sumy zeigen sich Soldaten nahe der Front jedoch wachsam und erklären, dass sie bei Anzeichen eines russischen Angriffs sofort reagieren würden. Eine Familie aus der Stadt schildert, dass die Ruhe für die vom Krieg gezeichnete Bevölkerung wenig Erleichterung bringe."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T05:56:40.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg/1280px-%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
+    },
+    "background": {
+     "title": "Sumy",
+     "url": "https://de.wikipedia.org/wiki/Sumy",
+     "text": "Sumy ( ukrainisch Суми anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0421\\u0443\\u043c\\u0438.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ; russisch Сумы ) ist eine Stadt in der Oblast Sumy im Nordosten der Ukraine . Die Stadt hat 268.409 Einwohner (2025) und ist der Verwaltungssitz der Oblast sowie des sie umgebenden Rajon Sumy ."
+    }
+   },
+   {
+    "id": "0f090459b9a0",
+    "headline": "Iranische Revolutionsgarden melden Zerstörung einer US-Drohne in der Straße von Hormus",
+    "teaser": "Die Revolutionsgarde-Marine im Iran gibt an, im Golf von Oman in der Straße von Hormus ein unbemanntes Überwasserfahrzeug der US-Marine zerstört zu haben. Zeitgleich wird ein Tanker beim Durchfahren der Meerenge angegriffen.",
+    "paragraphs": [
+     "Nach Angaben der iranischen Revolutionsgarde-Marine wurde ein autonomes, unbemanntes Überwasserfahrzeug der US-Marine in der Straße von Hormus zerstört. Die Meldung wurde über Wikipedia (Current events) mit Verweis auf die Nachrichtenagentur Asharq al-Awsat verbreitet.",
+     "Ebenfalls laut Berichten wurde ein Tanker während der Durchfahrt durch die Straße von Hormus angegriffen. Die Angaben dazu stammen aus einer Meldung, die auf Iran International zurückgeht; weitere Einzelheiten zu dem Angriff liegen nicht vor."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-25T07:01:36.026Z",
     "time": "2026-12-24T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 3,
+    "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -554,13 +583,9 @@
      {
       "name": "Iran International",
       "url": "https://www.iranintl.com/en/202612241188"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
      }
     ],
-    "importance": 9,
+    "importance": 8,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
@@ -573,49 +598,6 @@
      "title": "Straße von Hormus",
      "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
      "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
-    }
-   },
-   {
-    "id": "c046f1d92064",
-    "headline": "Waffenruhe in der Ukraine: Ruhige Weihnachten nahe der Front",
-    "teaser": "Die Waffenruhe über die Feiertage hält nach Angaben von Kiew und Moskau weitgehend, berichtet die BBC. Nahe der Front bei Sumy bleibt die Lage trotz Stille angespannt.",
-    "paragraphs": [
-     "Laut Präsident Selenskyj sei die Lage \"in den meisten Abschnitten ruhig\". Der russische Präsident Putin sprach von \"geringfügigen Verstößen\" ohne \"nennenswerte Folgen\", wie die BBC unter Berufung auf beide Seiten schreibt.",
-     "Soldaten nahe Sumy erklärten gegenüber der BBC, sie seien in ständiger Gefechtsbereitschaft und würden handeln, falls russische Truppen einen Angriff vorzubereiten scheinen. Eine Familie aus der Stadt beschreibt die Ruhe laut BBC als beunruhigend. Die Europäische Kommission begrüßt die von Präsident Trump angekündigten Feiertagswaffenruhen und hat sich mit führenden europäischen Politikern für eine Verlängerung ausgesprochen."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T20:56:02.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2925"
-     }
-    ],
-    "importance": 8,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg/1280px-%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
-    },
-    "background": {
-     "title": "Sumy",
-     "url": "https://de.wikipedia.org/wiki/Sumy",
-     "text": "Sumy ( ukrainisch Суми anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0421\\u0443\\u043c\\u0438.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ; russisch Сумы ) ist eine Stadt in der Oblast Sumy im Nordosten der Ukraine . Die Stadt hat 268.409 Einwohner (2025) und ist der Verwaltungssitz der Oblast sowie des sie umgebenden Rajon Sumy ."
     }
    },
    {
@@ -662,6 +644,87 @@
      "title": "Khyber Pakhtunkhwa",
      "url": "https://de.wikipedia.org/wiki/Khyber_Pakhtunkhwa",
      "text": "Khyber Pakhtunkhwa ( Urdu خیبر پختونخوا ; paschtunisch خیبر پښتونخوا ), transkribiert Chaibar Pachtunchwa , von 1901 bis 2010 Nordwestliche Grenzprovinz (englisch North Western Frontier Province , NWFP) ist eine Provinz Pakistans . Sie ist überwiegend von Paschtunen bevölkert und hatte 2023 knapp 40,9 Millionen Einwohner. Große Teile der Provinz gehörten einst zu Afghanistan . Die Hauptstadt von Khyber Pakhtunkhwa ist Peschawar . Zum 31. Mai 2018 wurden die bisherigen Stammesgebiete unter Bundesverwaltung (FATA) in die Provinz Khyber Pakhtunkhwa eingegliedert. Khyber Pakhtunkhwa wird von den Afghanen auch Ost-Afghanistan oder Paschtunistan genannt."
+    }
+   },
+   {
+    "id": "958d8b203d11",
+    "headline": "Bangladesh: Ex-Premierministerin Hasina kündigt Rückkehr an, Sorge vor Gewalt wächst",
+    "teaser": "Die gestürzte bangladeschische Regierungschefin Sheikh Hasina besteht laut BBC darauf, bald in das Land zurückzukehren. Nach einem Todesurteil wegen Verbrechen gegen die Menschlichkeit fürchten Menschen in Bangladesch Gewalt.",
+    "paragraphs": [
+     "Laut einem Bericht der BBC hält Hasina trotz des gegen sie verhängten Todesurteils an ihrer Ankündigung fest, zurückzukehren. Das Urteil war ergangen, nachdem sie für schuldig befunden worden war, Verbrechen gegen die Menschlichkeit begangen zu haben.",
+     "Die Rückkehrankündigung spaltet nach Angaben der BBC das Land, weshalb viele Menschen mit gewaltsamen Auseinandersetzungen rechnen."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T00:22:28.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
+    },
+    "background": {
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+    }
+   },
+   {
+    "id": "e3ba1b21e499",
+    "headline": "Notstand nach Buschfeuer bei Christchurch in Neuseeland ausgerufen",
+    "teaser": "In Christchurch und dem angrenzenden Selwyn District auf Neuseeland wurde ein Notstand ausgerufen, weil ein Buschfeuer die Ortschaft West Melton bedroht.",
+    "paragraphs": [
+     "Laut Wikipedia-Eintrag zu aktuellen Ereignissen brennen im Feuer bereits rund 2.300 Hektar Fläche, und es sind Häuser zerstört worden. Die Angaben stammen aus einer Meldung des Senders One News New Zealand."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-25T07:01:36.026Z",
+    "time": "2026-12-25T07:01:36.026Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     {
+      "name": "One News New Zealand",
+      "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Christchurch_City.jpg/960px-Christchurch_City.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Christchurch_City.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Photographer: P. Stalder (English user page) / P. Stalder (deutsche Benutzerseit"
+    },
+    "background": {
+     "title": "Christchurch",
+     "url": "https://de.wikipedia.org/wiki/Christchurch",
+     "text": "Christchurch [ .mw-parser-output .IPA a{text-decoration:none} ˈkɹʌɪsttʃɜːɹtʃ ] ( Māori : Ōtautahi ), offiziell Christchurch City , ist die größte Stadt auf der Südinsel von Neuseeland und zugleich eine eigenständige Gebietskörperschaft in der Region Canterbury . Christchurch trägt wegen seiner zahlreichen Parks und langen Gartentradition nach dem Modell der Gartenstadt den Beinamen Garden City ."
     }
    },
    {
@@ -845,93 +908,6 @@
      "url": "https://de.wikipedia.org/wiki/Peru",
      "text": "Peru ([ .mw-parser-output .IPA a{text-decoration:none} peˈruː ], spanisch Perú [ peˈɾu ] \"}}\"> \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Es-Peru2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> ; amtlich Republik Peru , spanisch República del Perú , Quechua Piruw Ripuwlika , Aymara Piruwxa Ripuwlika ) ist ein Staat im westlichen Südamerika und grenzt im Norden an Ecuador und Kolumbien , im Osten an Brasilien , im Südosten an Bolivien , im Süden an Chile und im Westen an den Pazifik . Die Etymologie des Landesnamens wird in der etymologischen Liste der Ländernamen erläutert."
     }
-   },
-   {
-    "id": "92cda86fe3a2",
-    "headline": "Niederlande verbieten Verkauf von Meta-Smart-Brillen",
-    "teaser": "Ein Gericht in Amsterdam hat den Verkauf von Smart-Brillen des Meta-Konzerns in den Niederlanden untersagt. Das Unternehmen kündigte an, dagegen Berufung einzulegen.",
-    "paragraphs": [
-     "Das Bezirksgericht in Amsterdam begründet das Verbot mit Bedenken beim Datenschutz. Zusätzlich darf Meta nach der Entscheidung Aufnahmen von Einwohnern der Niederlande nicht mehr für das Training von Modellen der künstlichen Intelligenz verwenden.",
-     "Meta selbst teilte mit, die Entscheidung beruhe auf einer falschen Einschätzung der Produkte und der eingebauten Datenschutzmaßnahmen."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T16:40:54.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-     },
-     {
-      "name": "CNN",
-      "url": "https://edition.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Rijksmuseum_in_Amsterdam.jpg/500px-Rijksmuseum_in_Amsterdam.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Rijksmuseum_in_Amsterdam.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Marco Almbauer"
-    },
-    "background": {
-     "title": "Amsterdam",
-     "url": "https://de.wikipedia.org/wiki/Amsterdam",
-     "text": "Amsterdam ( niederländisch Amsterdam \"}}\"> Amsterdam \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"378 Amsterdam.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Amsterdam ) ist die niederländische Hauptstadt und zugleich die bevölkerungsreichste Stadt des Königreichs der Niederlande . Die Stadt-Gemeinde Amsterdam liegt in der niederländischen Provinz Nordholland Noord-Holland , am kanalisierten Fluss Amstel und am früheren Meeresarm IJ . Das IJ ist seit dem Jahr 1932 aber Bestandteil der damals eingedeichten ehemaligen Zuiderzee als heutigem IJsselmeer und heutzutage wichtigem Süßwasser -Speicher. Der weiterhin bedeutende Hafen der Stadt ist durch den …"
-    }
-   },
-   {
-    "id": "330a2ad41bf2",
-    "headline": "Autobombe in Damaskus fordert mindestens drei Todesopfer",
-    "teaser": "In Mezzeh, einem Stadtteil von Damaskus in Syrien, sind laut Wikipedia bei einem Autobombenanschlag mindestens drei Menschen getötet und sieben weitere verletzt worden.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Damascus_coll.jpg/960px-Damascus_coll.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Damascus_coll.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "See above."
-    },
-    "background": {
-     "title": "Damaskus",
-     "url": "https://de.wikipedia.org/wiki/Damaskus",
-     "text": "Damaskus [ .mw-parser-output .IPA a{text-decoration:none} daˈmaskʊs ] ( arabisch دمشق Dimaschq , DMG Dimašq , türkisch , osmanisch , kurdisch Şam , auch Dimaşk , französisch Damas ) ist die Hauptstadt von Syrien und des Gouvernements Rif Dimaschq (Umgebung von Damaskus). Die Stadt hatte (Stand 1. Januar 2010) offiziell 1.834.741 Einwohner, in der Agglomeration lebten 2.831.738 Menschen. Inoffizielle Schätzungen gehen von einer wesentlich höheren Einwohnerzahl aus. Die Hauptstadt bildet ein eigenständiges Gouvernement. Es wird von einem Gouverneur regiert, der vom Innenminister ernannt wird."
-    }
    }
   ],
   "bgl": [
@@ -973,45 +949,6 @@
      "title": "Berchtesgaden",
      "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
      "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
-    }
-   },
-   {
-    "id": "4d426dd61aa5",
-    "headline": "Windböen-Warnung für Freilassing bis Weihnachtsfrüh",
-    "teaser": "Der Deutsche Wetterdienst warnt für Freilassing vor Windböen bis 60 km/h, in exponierten Lagen sind Sturmböen bis 70 km/h möglich. Die Warnung gilt von Heiligabend 18:00 Uhr bis 25.12.2026, 06:00 Uhr.",
-    "paragraphs": [
-     "Laut Deutschem Wetterdienst treten die Böen aus westlicher Richtung auf. In exponierten Lagen müsse mit Sturmböen gerechnet werden, die Stärke wird mit Bft 8 angegeben.",
-     "Der Wetterdienst weist darauf hin, dass leichte Gegenstände umherfliegen können. Empfohlen wird, lose Gegenstände zu sichern, etwa Zelte und Abdeckungen zu befestigen."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-24T20:29:30.988Z",
-    "time": "2026-12-24T17:00:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": true,
-    "sources": [
-     {
-      "name": "Deutscher Wetterdienst",
-      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Freilassing_-_Salzburger_Pl_-_M%C3%BCnchener_Str_Ri_W.jpg/500px-Freilassing_-_Salzburger_Pl_-_M%C3%BCnchener_Str_Ri_W.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Freilassing_-_Salzburger_Pl_-_M%C3%BCnchener_Str_Ri_W.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Flodur63"
-    },
-    "background": {
-     "title": "Freilassing",
-     "url": "https://de.wikipedia.org/wiki/Freilassing",
-     "text": "Freilassing [ .mw-parser-output .IPA a{text-decoration:none} fra͜iˈlasɪŋ ], bis 1923 Salzburghofen , ist eine Stadt im oberbayerischen Landkreis Berchtesgadener Land . Früher größte Stadt des damaligen Landkreises Laufen , bildet sie heute zusammen mit Bad Reichenhall das gemeinsame Oberzentrum Bad Reichenhall/Freilassing. Der Ort entwickelte sich nach Eröffnung der Bahnstrecke Rosenheim–Salzburg mit seinem großen Grenz- und Knotenbahnhof zur Eisenbahnerstadt und ist heute die wirtschaftsstärkste Kommune des Landkreises mit enger Verflechtung zur benachbarten österreichischen Landeshauptstadt Salzburg . Freilassing gehört zum Kulturraum Rupertiwinkel und liegt im Salzburger Becken ."
     }
    },
    {
@@ -1391,8 +1328,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 25,
-   "ms": 122,
+   "count": 26,
+   "ms": 336,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1400,8 +1337,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 12,
-   "ms": 81,
+   "count": 13,
+   "ms": 146,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1409,8 +1346,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "HTTP 429",
-   "ms": 19275,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18486,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1419,7 +1356,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 497,
+   "ms": 482,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1428,7 +1365,7 @@
    "tab": "welt",
    "ok": true,
    "count": 3,
-   "ms": 1699,
+   "ms": 2276,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1437,7 +1374,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18917,
+   "ms": 18405,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1446,7 +1383,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 8465,
+   "ms": 9284,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1454,8 +1391,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 4,
-   "ms": 1987,
+   "count": 3,
+   "ms": 2171,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1464,7 +1401,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2560,
+   "ms": 2820,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1473,7 +1410,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2435,
+   "ms": 2446,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1481,8 +1418,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 32,
-   "ms": 994,
+   "count": 27,
+   "ms": 1010,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1491,7 +1428,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 1389,
+   "ms": 3446,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1500,7 +1437,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1456,
+   "ms": 2081,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1543,9 +1480,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 890,
-  "input": 1792423,
-  "output": 488874,
-  "usd": 0.424
+  "calls": 908,
+  "input": 1829410,
+  "output": 496651,
+  "usd": 0.431
  }
 }

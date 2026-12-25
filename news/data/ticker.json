@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:47:56.817Z",
+ "generated": "2026-12-25T20:26:21.145Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -35,8 +35,8 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
      }
     ],
-    "importance": 8,
-    "breaking": true,
+    "importance": 7,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
@@ -77,8 +77,8 @@
       "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
      }
     ],
-    "importance": 8,
-    "breaking": true,
+    "importance": 6,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg/500px-Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
@@ -93,16 +93,14 @@
     }
    },
    {
-    "id": "46cd775c5610",
-    "headline": "Weihnachtswaffenruhe zwischen Russland und Ukraine hält",
-    "teaser": "Die Waffenruhe zum Weihnachtsfest zwischen Russland und der Ukraine hält laut BBC News bisher, der Kreml lehnt eine Verlängerung ab.",
-    "paragraphs": [
-     "Beide Seiten werfen sich laut BBC News gegenseitig Verstöße vor. Trotzdem meldete keine der beiden Seiten größere Angriffe während der zweiten von drei kurzen Feuerpausen."
-    ],
-    "category": "Konflikte",
+    "id": "7a2b23f08a81",
+    "headline": "Sturm in den USA: Über 200.000 ohne Strom",
+    "teaser": "Am Weihnachtstag haben schwere Unwetter in den USA laut BBC News rund 239.000 Kunden den Strom gekostet. Vor allem an der Ostküste sind Reise- und Flugverkehr gestört.",
+    "paragraphs": [],
+    "category": "Wetter",
     "ai": true,
     "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T13:03:48.000Z",
+    "time": "2026-12-25T17:30:13.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -112,22 +110,129 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "f99b198daeb9",
+    "headline": "Papst Leo denkt an leidende Kinder in Ukraine, Gaza, Sudan",
+    "teaser": "Papst Leo XIV. hat in seiner traditionellen Weihnachtsbotschaft an Kinder in der Ukraine, im Gazastreifen und im Sudan erinnert. Er appellierte an das Gewissen der Welt.",
+    "paragraphs": [
+     "Laut BBC sprach der Papst in seiner Weihnachtsbotschaft von der Dunkelheit andauernder Konflikte sowie von der Not Einsamer und Obdachloser.",
+     "Nach Angaben von NPR beklagte er das Leid der Kinder in den genannten Regionen und sprach von Kälte und Finsternis, die sie erleben."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T16:09:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+     }
+    ],
+    "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/View_from_Stpeters_bottomcropped.jpg/1920px-View_from_Stpeters_bottomcropped.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:View_from_Stpeters_bottomcropped.jpg",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "View from Stpeters.jpg: William Hall Derivative work including cropping the bott"
     },
     "background": {
-     "title": "Ukraine",
-     "url": "https://de.wikipedia.org/wiki/Ukraine",
-     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
+     "title": "Vatikanstadt",
+     "url": "https://de.wikipedia.org/wiki/Vatikanstadt",
+     "text": "Die Vatikanstadt (amtlich in Deutschland und der Schweiz Staat Vatikanstadt , in Österreich Staat der Vatikanstadt , italienisch Stato della Città del Vaticano ( IPA .mw-parser-output .IPA a{text-decoration:none} ['staːto della tʃitˈta del vatiˈkaːno] ), lateinisch Status Civitatis Vaticanae ) ist sowohl nach Fläche als auch nach Bevölkerungszahl der kleinste allgemein anerkannte Staat der Erde und der einzige mit Latein als Amtssprache. Der Stadtstaat liegt innerhalb der italienischen Hauptstadt Rom und ist damit als Enklave vollständig von Italien sowie als einziger Staat der Erde vollständig von einer Stadt (Rom) umgeben. Aufgrund ihrer geringen Fläche von 0,44 km² und ihren insgesamt …"
+    }
+   },
+   {
+    "id": "c68fe2646cbc",
+    "headline": "USA und Kuba: Spannungen auf neuem Hoch",
+    "teaser": "Laut BBC News haben wirtschaftliche Sanktionen und wachsende Drohungen von Trump mit militärischem Vorgehen die Spannungen mit Kuba auf ein neues Hoch getrieben.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-23T01:14:37.214Z",
+    "time": "2026-12-25T14:55:53.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "a9eb4b60071f",
+    "headline": "AfD übernimmt Regierung in Sachsen-Anhalt",
+    "teaser": "Laut Deutscher Welle übernimmt die AfD in Sachsen-Anhalt erstmals die Regierung eines deutschen Bundeslandes. Der Sender fragt, welche Möglichkeiten dagegen bestehen.",
+    "paragraphs": [
+     "Die Deutsche Welle bezeichnet die Partei als rechtsextrem. Der Beitrag beleuchtet außerdem, welche Rolle unabhängige Medien, Kirchen und lokale Gruppen angesichts eines als autoritär beschriebenen Kurses spielen können."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T17:53:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-widerstand-gegen-den-rechtsruck/a-80254653?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Blick_zum_Schloss_Wernigerode_und_zum_Brocken_vom_Agnesberg.jpg/500px-Blick_zum_Schloss_Wernigerode_und_zum_Brocken_vom_Agnesberg.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Blick_zum_Schloss_Wernigerode_und_zum_Brocken_vom_Agnesberg.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "HarzerJunge"
+    },
+    "background": {
+     "title": "Sachsen-Anhalt",
+     "url": "https://de.wikipedia.org/wiki/Sachsen-Anhalt",
+     "text": "Sachsen-Anhalt ( IPA : [ .mw-parser-output .IPA a{text-decoration:none} ˌzaksn̩ˈʔanhalt ], anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"De-Sachsen-Anhalt2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ; niederdeutsch Sassen-Anholt , Landescode ST , geläufige Abkürzung LSA ) ist eine parlamentarische Republik und als Land ein teilsouveräner Gliedstaat der Bundesrepublik Deutschland . Das Flächenland hat etwa 2,12 Millionen Einwohner. Die beiden größten Städte sind die Landeshauptstadt Magdeburg und Halle (Saale) , ein weiteres Oberzentrum ist Dessau-Roßlau ."
     }
    },
    {
@@ -169,14 +274,16 @@
     }
    },
    {
-    "id": "7a2b23f08a81",
-    "headline": "Sturm in den USA: Über 200.000 ohne Strom",
-    "teaser": "Am Weihnachtstag haben schwere Unwetter in den USA laut BBC News rund 239.000 Kunden den Strom gekostet. Vor allem an der Ostküste sind Reise- und Flugverkehr gestört.",
-    "paragraphs": [],
-    "category": "Wetter",
+    "id": "46cd775c5610",
+    "headline": "Weihnachtswaffenruhe zwischen Russland und Ukraine hält",
+    "teaser": "Die Waffenruhe zum Weihnachtsfest zwischen Russland und der Ukraine hält laut BBC News bisher, der Kreml lehnt eine Verlängerung ab.",
+    "paragraphs": [
+     "Beide Seiten werfen sich laut BBC News gegenseitig Verstöße vor. Trotzdem meldete keine der beiden Seiten größere Angriffe während der zweiten von drei kurzen Feuerpausen."
+    ],
+    "category": "Konflikte",
     "ai": true,
     "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T13:26:26.000Z",
+    "time": "2026-12-25T13:03:48.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -186,7 +293,149 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+    },
+    "background": {
+     "title": "Ukraine",
+     "url": "https://de.wikipedia.org/wiki/Ukraine",
+     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
+    }
+   },
+   {
+    "id": "a22aa99ccb7c",
+    "headline": "Saudi-Arabiens Musikszene boomt – doch wem nützt es?",
+    "teaser": "Saudi-Arabien fördert im Rahmen der Vision 2030 laut Deutsche Welle Indie, Pop und Hip-Hop mit Milliarden.",
+    "paragraphs": [
+     "Für viele Musiker eröffnen sich dadurch neue Möglichkeiten. Die Deutsche Welle wirft jedoch die Frage auf, wie stark der Erfolg der Szene die autoritäre Herrschaft im Königreich stützt. Eine abschließende Antwort liefert der vorliegende Text nicht."
+    ],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T19:40:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Saudi_Arabia_relief_location_map.jpg/960px-Saudi_Arabia_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Saudi_Arabia_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
+    },
+    "background": {
+     "title": "Saudi-Arabien",
+     "url": "https://de.wikipedia.org/wiki/Saudi-Arabien",
+     "text": "Saudi-Arabien (veraltet auch Saudisch-Arabien , arabisch المملكة العربية السعودية al-Mamlaka al-ʿarabīya as-saʿūdīya , Königreich Saudi-Arabien ) ist eine absolute Monarchie in Vorderasien . Es liegt auf der Arabischen Halbinsel und grenzt an deren Anrainerstaaten (siehe Abschnitt „Landesgrenze“ unten), an das Rote Meer und den Persischen Golf . Das Land besteht in seinen heutigen Grenzen seit 1932. Hauptstadt und größte Stadt des Landes ist Riad , die zweitgrößte ist die Hafenstadt Dschidda ."
+    }
+   },
+   {
+    "id": "379157c5b812",
+    "headline": "Influencerin in Johannesburg tot aufgefunden",
+    "teaser": "Die südafrikanische Fitness-Influencerin Sbahle Mpisane (33) ist in Johannesburg tot gefunden worden.",
+    "paragraphs": [
+     "Nach Angaben der Polizei war die Fitnessinfluencerin und Reality-TV-Darstellerin niedergestochen worden."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T19:26:38.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Joburg_top.jpg/500px-Joburg_top.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Joburg_top.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "de:user:Zakysan and the only one ☝️ of their life is that he is not a good 😊 an"
+    },
+    "background": {
+     "title": "Johannesburg",
+     "url": "https://de.wikipedia.org/wiki/Johannesburg",
+     "text": "Johannesburg , auch iGoli/eGoli ( isiZulu für ‚Ort des Goldes‘) oder iRhawutini ( isiXhosa ), umgangssprachlich oft Joburg oder Jozi , ist die Hauptstadt der Provinz Gauteng in Südafrika ."
+    }
+   },
+   {
+    "id": "e837cb5fa11d",
+    "headline": "Seltenes Zwergflusspferd im Zoo geboren",
+    "teaser": "Im Metro Richmond Zoo in Virginia (USA) ist am 21. Dezember ein Zwergflusspferd-Jungtier zur Welt gekommen. Die Eltern Iris und Corwin gelten als stark gefährdet.",
+    "paragraphs": [],
+    "category": "Natur",
+    "ai": true,
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T19:25:43.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "74e2a920eca6",
+    "headline": "Sudan: Armee wehrt Angriff aus Äthiopien ab",
+    "teaser": "Die sudanesische Armee hat nach eigenen Angaben einen grenzüberschreitenden Angriff der Rapid Support Forces aus Äthiopien zurückgeschlagen. Dabei sollen Dutzende Kämpfer getötet oder verletzt worden sein.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
      }
     ],
     "importance": 6,
@@ -195,17 +444,121 @@
     "background": null
    },
    {
-    "id": "f99b198daeb9",
-    "headline": "Papst Leo mahnt zu Weihnachten: Kinder leiden unter Krieg",
-    "teaser": "Papst Leo XIV. hat an Weihnachten die Kriege in der Welt und die Risiken der Technik beklagt. Er rief die Menschheit auf, ihr Gewissen zu schärfen.",
+    "id": "290d71ea824e",
+    "headline": "Massengedränge in Calabar: 19 Tote bei Reisverteilung",
+    "teaser": "In der nigerianischen Stadt Calabar sind laut Wikipedia bei einem Gedränge 19 Menschen ums Leben gekommen, 12 weitere wurden verletzt.",
     "paragraphs": [
-     "Mit dem traditionellen Weihnachtssegen wandte sich das Kirchenoberhaupt am Weihnachtstag an alle Menschen. Laut Deutsche Welle sprach er die Lage in Krisengebieten an und warnte vor den Gefahren neuer Technik. Auch Stimmen deutscher Kirchen wurden in diesem Zusammenhang berichtet.",
-     "Laut NPR beklagte der Papst das Leid von Kindern in der Ukraine, im Gazastreifen und im Sudan. Er sprach von Dunkelheit und Kälte, unter denen sie leiden. Zugleich forderte er ein Erwachen des Gewissens in der Welt."
+     "Nach Angaben der Wikipedia-Seite zu aktuellen Ereignissen, die sich auf Reuters beruft, hatte es vor dem Unglück falsche Informationen über eine Reisverteilung gegeben. Diese sollen die Menschenmenge angelockt haben.",
+     "Weitere Einzelheiten zum genauen Ablauf nennt die Quelle nicht."
     ],
-    "category": "Gesellschaft",
+    "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T12:28:00.000Z",
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "b5a52c082029",
+    "headline": "Strictly-Weihnachtssieger gekürt",
+    "teaser": "Bei der britischen Tanzshow Strictly Come Dancing wurden die Weihnachtschampions bestimmt.",
+    "paragraphs": [
+     "Laut BBC News haben Jury und Publikum für sechs Paare abgestimmt. Dabei traten Promis an, die zuvor schon einmal bei der Show dabei waren."
+    ],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T18:38:38.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Strictly Come Dancing",
+     "url": "https://de.wikipedia.org/wiki/Strictly_Come_Dancing",
+     "text": "Strictly Come Dancing ist eine britische Fernsehsendung, die auf BBC One ausgestrahlt wird. Es handelt sich um einen mehrwöchigen Tanzwettbewerb, in dem Paare, jeweils bestehend aus einem Prominenten und einem Profitänzer antreten. Das von Fenia Vardanis entwickelte Format wurde in viele andere Länder exportiert; die deutsche Fassung läuft unter dem Titel Let’s Dance , die österreichische unter dem Titel Dancing Stars . In den USA heißt die Sendung Dancing with the Stars ."
+    }
+   },
+   {
+    "id": "ae75426e961b",
+    "headline": "Mildester Weihnachtstag in Großbritannien seit Beginn der Messungen",
+    "teaser": "Im Vereinigten Königreich war der Weihnachtstag laut BBC News ungewöhnlich mild. Die Tageshöchsttemperatur kam knapp an den Rekord von 1920 heran.",
+    "paragraphs": [
+     "Nach dem laut BBC News mildesten Weihnachtsmorgen, der je verzeichnet wurde, lag die Tageshöchsttemperatur am Weihnachtstag nur geringfügig unter dem Höchstwert, der 1920 für diesen Tag gemessen wurde."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T19:24:16.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kreuzschnabel"
+    },
+    "background": {
+     "title": "Vereinigtes Königreich",
+     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
+     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
+    }
+   }
+  ],
+  "welt": [
+   {
+    "id": "6626f4630db2",
+    "headline": "Überschwemmungen in Kinshasa fordern mindestens 115 Todesopfer",
+    "teaser": "Bei Überschwemmungen in der kongolesischen Hauptstadt Kinshasa sind laut Berichten mindestens 115 Menschen ums Leben gekommen. Zusätzlich gelten 12 weitere Personen als vermisst.",
+    "paragraphs": [
+     "Nach Angaben der BBC ertranken einige der Opfer in dieser Woche, andere starben durch Stromschläge oder als Gebäude einstürzten, wie Behörden mitteilten. Laut der Wikipedia-Seite zur Tagesaktualität, die sich auf Xinhua stützt, stieg die Zahl der Todesopfer durch das Hochwasser der vergangenen Tage im Kongo auf diesen Stand."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-24T23:14:26.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -214,261 +567,44 @@
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
      },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/View_from_Stpeters_bottomcropped.jpg/1920px-View_from_Stpeters_bottomcropped.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:View_from_Stpeters_bottomcropped.jpg",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "View from Stpeters.jpg: William Hall Derivative work including cropping the bott"
-    },
-    "background": {
-     "title": "Vatikanstadt",
-     "url": "https://de.wikipedia.org/wiki/Vatikanstadt",
-     "text": "Die Vatikanstadt (amtlich in Deutschland und der Schweiz Staat Vatikanstadt , in Österreich Staat der Vatikanstadt , italienisch Stato della Città del Vaticano ( IPA .mw-parser-output .IPA a{text-decoration:none} ['staːto della tʃitˈta del vatiˈkaːno] ), lateinisch Status Civitatis Vaticanae ) ist sowohl nach Fläche als auch nach Bevölkerungszahl der kleinste allgemein anerkannte Staat der Erde und der einzige mit Latein als Amtssprache. Der Stadtstaat liegt innerhalb der italienischen Hauptstadt Rom und ist damit als Enklave vollständig von Italien sowie als einziger Staat der Erde vollständig von einer Stadt (Rom) umgeben. Aufgrund ihrer geringen Fläche von 0,44 km² und ihren insgesamt …"
-    }
-   },
-   {
-    "id": "a617db4a7dcf",
-    "headline": "Buschfeuer bedroht Ort bei Christchurch – Notstand ausgerufen",
-    "teaser": "In Christchurch und dem angrenzenden Selwyn District in Neuseeland wurde der Notstand ausgerufen, nachdem ein Buschfeuer den Ort West Melton erreicht hat.",
-    "paragraphs": [
-     "Laut Wikipedia-Eintrag zu aktuellen Ereignissen brennt das Feuer inzwischen auf rund 2.300 Hektar Fläche. Dabei seien Häuser zerstört worden.",
-     "Die Angaben stammen aus einer Meldung des Senders One News New Zealand, die in der Quelle zitiert wird."
-    ],
-    "category": "Natur",
-    "ai": true,
-    "aiAt": "2026-12-25T07:01:36.026Z",
-    "time": "2026-12-25T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
      },
      {
-      "name": "One News New Zealand",
-      "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+      "name": "Xinhua",
+      "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
      }
     ],
-    "importance": 6,
+    "importance": 8,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Christchurch_City.jpg/960px-Christchurch_City.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Christchurch_City.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Photographer: P. Stalder (English user page) / P. Stalder (deutsche Benutzerseit"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:La_Gombe%2C_Kinshasa%2C_RDC_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Francis Shok Mweze"
     },
     "background": {
-     "title": "Christchurch",
-     "url": "https://de.wikipedia.org/wiki/Christchurch",
-     "text": "Christchurch [ .mw-parser-output .IPA a{text-decoration:none} ˈkɹʌɪsttʃɜːɹtʃ ] ( Māori : Ōtautahi ), offiziell Christchurch City , ist die größte Stadt auf der Südinsel von Neuseeland und zugleich eine eigenständige Gebietskörperschaft in der Region Canterbury . Christchurch trägt wegen seiner zahlreichen Parks und langen Gartentradition nach dem Modell der Gartenstadt den Beinamen Garden City ."
+     "title": "Kinshasa",
+     "url": "https://de.wikipedia.org/wiki/Kinshasa",
+     "text": "Kinshasa .mw-parser-output .IPA a{text-decoration:none} [ kɪnˈʃaːza ] , französisch [ kinʃaˈsa ] (bis 3. Mai 1966 französisch Léopoldville – Kurzform Léoville , niederländisch Leopoldstad ) ist die Hauptstadt der Demokratischen Republik Kongo ."
     }
    },
    {
-    "id": "53d6d19471a2",
-    "headline": "Wohnhaus stürzt in Assiut ein: zwei Tote",
-    "teaser": "In der ägyptischen Stadt Assiut ist ein Wohnhaus eingestürzt. Nach Angaben aus einer Quelle kamen zwei Menschen ums Leben, sechs weitere wurden verletzt.",
+    "id": "acb8aa96560b",
+    "headline": "Spannungen zwischen den USA und Kuba erreichen neuen Höchststand",
+    "teaser": "Wirtschaftliche Sanktionen und wachsende Drohungen Donald Trumps mit militärischem Vorgehen haben die Spannungen zwischen den USA und Kuba laut BBC News auf ein neues Hoch getrieben. Zugleich wird verstärkt über mögliche US-Militäraktionen gegen Kuba spekuliert.",
     "paragraphs": [
-     "Laut einer Meldung der Wikipedia-Seite zu aktuellen Ereignissen, die sich auf Al Jazeera beruft, war das Gebäude bewohnt. Weitere Details zur Ursache liegen in der Quelle nicht vor."
+     "Nach Angaben der BBC News nehmen die Mutmaßungen über ein mögliches militärisches Vorgehen der USA gegen Kuba derzeit zu. Der Sender erläutert dazu drei Gründe, warum diese Spekulationen an Gewicht gewinnen."
     ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/amp/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Assyout_city_Egypt.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Assyout_city_Egypt.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Ahmadpontymageed"
-    },
-    "background": {
-     "title": "Asyut",
-     "url": "https://de.wikipedia.org/wiki/Asyut",
-     "text": "Asyut oder Assiut (auch Siut oder Syut ; arabisch أسيوط Asyūt , DMG Asyūṭ ; koptisch .mw-parser-output .Copt{font-family:\"Segoe UI Historic\",\"Segoe UI Symbol\",\"ArialCoptic\",\"Quivira\",\"Analecta\",\"New Athena Unicode\",\"MPH 2B Damase\",\"Code2000\";font-size:110%} ⲥⲓⲟⲟⲩⲧ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Syowt , altägyptisch Sauti und Satju ; griechisch Lykopolis ) ist eine Stadt in Mittelägypten mit 462.061 Einwohnern (2017) und Hauptstadt des gleichnamigen Gouvernements . Assiut liegt 375 …"
-    }
-   },
-   {
-    "id": "8bf0bbc05dfb",
-    "headline": "Camilla fehlt im Sandringham-Gottesdienst wegen Grippe",
-    "teaser": "Königin Camilla verpasst den traditionellen Weihnachtsgottesdienst in Sandringham, weil sie an einer Grippe erkrankt ist. Das teilte der Buckingham Palace mit.",
-    "paragraphs": [
-     "Laut Buckingham Palace haben die Ärzte der Königin geraten, sich in der Genesung vor allem zu schonen. Die übrigen Mitglieder der königlichen Familie besuchten dagegen den Gottesdienst am Weihnachtstag, wie es Tradition ist."
-    ],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T14:18:05.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sandringham_House_from_the_air_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sandringham_House_from_the_air_(cropped).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "John Fielding"
-    },
-    "background": {
-     "title": "Sandringham House",
-     "url": "https://de.wikipedia.org/wiki/Sandringham_House",
-     "text": "Sandringham House ist ein Landsitz in der Nähe des Dorfes Sandringham bei Dersingham in der englischen Grafschaft Norfolk . Zu dem Besitz gehören 32 km² umliegendes Land. Er ist Privatbesitz der britischen Königsfamilie und nicht Teil des Crown Estate . Weitere Anwesen auf dem weitläufigen Gelände sind York Cottage , Wood Farm und Anmer Hall . Die offizielle Bezeichnung für den Gesamtbesitz aus Land und Gebäuden ist Sandringham Estate ."
-    }
-   },
-   {
-    "id": "3e4fb62d3bb1",
-    "headline": "Mord-Festnahme nach Messerangriff in Birmingham",
-    "teaser": "In Birmingham ist ein Mann nach Angaben der Polizei in einem Haus erstochen aufgefunden worden und an Heiligabend für tot erklärt worden. Ein Tatverdächtiger wurde festgenommen.",
-    "paragraphs": [
-     "Der Fall betrifft ein Haus im Stadtteil Springfield, wie die Polizei mitteilt. Die Quelle nennt keine weiteren Einzelheiten zum Ablauf oder zum Hintergrund der Tat."
-    ],
-    "category": "Polizei",
-    "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T12:23:23.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22l418qnno?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Birmingham_Town_Hall_from_Chamberlain_Square_crop.jpg/1280px-Birmingham_Town_Hall_from_Chamberlain_Square_crop.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Birmingham_Town_Hall_from_Chamberlain_Square_crop.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Very Quiet"
-    },
-    "background": {
-     "title": "Birmingham",
-     "url": "https://de.wikipedia.org/wiki/Birmingham",
-     "text": "Birmingham ( .mw-parser-output .IPA a{text-decoration:none} ˈbœːɐ̯mɪŋəm ), britisch: ( ˈbɜːmɪŋəm ) ( anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"En-uk-Birmingham.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist nach London die zweitgrößte Stadt des Vereinigten Königreichs . Sie ist das Zentrum der West Midlands und zählt über 1,15 Millionen Einwohner. In ihrem Ballungsraum leben rund 2,9 Millionen Menschen. Birmingham besitzt den Status einer City und ist ein Metropolitan Borough im Metropolitan County West Midlands ."
-    }
-   },
-   {
-    "id": "750f25f4fd92",
-    "headline": "UN: Erste Frau an der Spitze, aber nur für zwei Monate",
-    "teaser": "Die Vereinten Nationen benennen laut NPR erstmals eine Frau als Generalsekretärin, allerdings nur für zwei Monate.",
-    "paragraphs": [],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T09:47:23.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg/500px-United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Neptuul"
-    },
-    "background": {
-     "title": "Vereinte Nationen",
-     "url": "https://de.wikipedia.org/wiki/Vereinte_Nationen",
-     "text": "Die Vereinten Nationen (kurz VN ; englisch U nited N ations , kurz UN ; auch Organisation der Vereinten Nationen ( OVN ) oder UNO (von englisch U nited N ations O rganization ); französisch O rganisation des N ations u nies , kurz ONU ) sind ein zwischenstaatlicher Zusammenschluss von 193 Staaten und als globale internationale Organisation ein uneingeschränkt anerkanntes Völkerrechtssubjekt ."
-    }
-   },
-   {
-    "id": "b7d5c239cc72",
-    "headline": "Libyens Hauptstadt-Flughafen wieder offen",
-    "teaser": "Der Flughafen der libyschen Hauptstadt Tripolis ist nach rund einem Jahrzehnt wieder für den Betrieb geöffnet. Laut Deutsche Welle bieten bislang nur wenige Airlines Flüge dorthin an.",
-    "paragraphs": [],
-    "category": "Verkehr",
-    "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T09:13:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/libyens-hauptstadt-flughafen-nach-einem-jahrzehnt-wieder-offen/a-80294327?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "2e2c929df07d",
-    "headline": "Erzbischof: Nicht vom gespaltenen Land reden",
-    "teaser": "Die Erzbischöfin von Canterbury, Dame Sarah Mullally, hat in ihrer Weihnachtspredigt dazu aufgerufen, die Geschichte über uns selbst inspirierender zu erzählen.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T12:09:34.000Z",
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T14:55:53.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -478,100 +614,24 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 2,
+    "importance": 7,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Canterbury_Cathedral_Blick_vom_Kathedralhof.jpg/960px-Canterbury_Cathedral_Blick_vom_Kathedralhof.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Canterbury_Cathedral_Blick_vom_Kathedralhof.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Samuel Friedrich Klein"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
     },
     "background": {
-     "title": "Kathedrale von Canterbury",
-     "url": "https://de.wikipedia.org/wiki/Kathedrale_von_Canterbury",
-     "text": "Die Kathedrale von Canterbury (englisch auch bekannt als Christ Church Cathedral ), offiziell The Cathedral of Christ Church , in Canterbury , England , ist mit ihrem 75 m hohen Turm, dem so genannten Bell Harry , ein meisterhaftes Bauwerk der Romanik und Gotik . Die Kathedrale gehört zusammen mit der Abtei St. Augustinus und der St Martin’s Church seit 1988 zum Weltkulturerbe der UNESCO ."
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
     }
    },
-   {
-    "id": "1223ab59331e",
-    "headline": "Boxing Day 1963: 66 Tore in zehn Spielen",
-    "teaser": "Zum Boxing Day 1963 kursieren in sozialen Netzwerken wieder Screenshots der damaligen Fußballergebnisse, wie BBC News berichtet.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T12:02:24.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/1280px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Football_in_Bloomington%2C_Indiana%2C_1995.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Rick Dikeman"
-    },
-    "background": {
-     "title": "Fußball",
-     "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball",
-     "text": "Fußball ist eine Ballsportart , bei der zwei Mannschaften mit dem Ziel gegeneinander antreten, mehr Tore als der Gegner zu erzielen und so das Spiel zu gewinnen. Die Spielzeit ist üblicherweise zweimal 45 Minuten, zuzüglich Nachspielzeit sowie gegebenenfalls Verlängerung und/oder Elfmeterschießen . Eine Mannschaft besteht in der Regel aus elf Spielern, von denen einer der Torwart ist. Der Ball darf mit dem ganzen Körper gespielt werden mit Ausnahme der Arme und Hände; vorwiegend wird er mit dem Fuß getreten. Nur der Torwart (innerhalb des eigenen Strafraums ) – bzw. die Feldspieler beim Einwurf – dürfen den Ball mit den Händen berühren."
-    }
-   },
-   {
-    "id": "bd63fbe041d4",
-    "headline": "Harry-Potter-Serie: Fans und Kritiker urteilen",
-    "teaser": "Die neue Harry-Potter-Fernsehserie ist gestartet, die ersten beiden Folgen sind verfügbar. Laut BBC News gibt es dazu bereits Stimmen von Fans und Kritikern.",
-    "paragraphs": [
-     "Nach Angaben der BBC News sind die ersten zwei Episoden der neuen Serie nach langer Wartezeit nun erschienen. Wie die Reaktionen ausfallen, geht aus der Quelle nur in Form der Überschrift hervor."
-    ],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T13:00:11.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 1,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Edinburgh_-_Edinburgh%2C_21%2C_22%2C_23%2C_24%2C_25_George_Iv_Bridge_-_20140421184414.jpg/500px-Edinburgh_-_Edinburgh%2C_21%2C_22%2C_23%2C_24%2C_25_George_Iv_Bridge_-_20140421184414.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Edinburgh_-_Edinburgh%2C_21%2C_22%2C_23%2C_24%2C_25_George_Iv_Bridge_-_20140421184414.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Enric"
-    },
-    "background": {
-     "title": "Harry Potter",
-     "url": "https://de.wikipedia.org/wiki/Harry_Potter",
-     "text": "Harry Potter ist eine Kinder- und Jugendromanreihe der britischen Schriftstellerin Joanne K. Rowling . Erzählt wird die Geschichte der titelgebenden Figur Harry Potter, der an seinem elften Geburtstag von seiner magischen Herkunft erfährt und fortan Schüler des Zaubererinternats Hogwarts ist. Jeder der sieben Bände beschreibt ein Schul- und Lebensjahr von Harry Potter, seinen Freunden und Antagonisten . Die Buchreihe inklusive dreier Ableger wurde weltweit über 600 Millionen Mal verkauft und in 85 Sprachen übersetzt. Damit gilt sie als kommerziell erfolgreichste der modernen Literaturgeschichte . Allein in deutscher Sprache wurden über 37 Millionen Harry-Potter-Bücher verkauft."
-    }
-   }
-  ],
-  "welt": [
    {
     "id": "c046f1d92064",
     "headline": "Weihnachtswaffenruhe zwischen Russland und der Ukraine hält bislang",
@@ -596,7 +656,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 8,
+    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg/1280px-%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
@@ -612,57 +672,19 @@
     }
    },
    {
-    "id": "1886a8a11a1d",
-    "headline": "China warnt vor wirtschaftlichem Chaos wegen US-Chipgesetz",
-    "teaser": "China warnt laut BBC News vor globalem wirtschaftlichem Chaos wegen eines US-Gesetzes zu Computerchips. Parallel haben die USA und China eine Verlängerung ihrer Handelspause um sechs Monate vereinbart.",
+    "id": "958d8b203d11",
+    "headline": "Bangladesch: Furcht vor Gewalt vor angekündigter Rückkehr der abgesetzten Regierungschefin",
+    "teaser": "Die in Bangladesch abgesetzte frühere Regierungschefin Sheikh Hasina hat laut BBC News angekündigt, bald zurückzukehren, obwohl sie in Abwesenheit zum Tode verurteilt wurde. Im Land wächst die Sorge vor Gewalt.",
     "paragraphs": [
-     "Trump hat laut BBC News eingeräumt, dass das Gesetz wahrscheinlich einen großangelegten Handelskrieg und Schlimmeres auslösen würde. Nach Angaben desselben Senders erwägt Trump zudem strengere Beschränkungen beim Chip-Export, was in Peking kritisiert wird. Die Einigung auf die verlängerte Handelspause wurde bereits am 24. Dezember gemeldet."
+     "Hasina beharrt laut BBC News darauf, zurückzukehren. Sie war zuvor wegen Verbrechen gegen die Menschlichkeit für schuldig befunden und zum Tode verurteilt worden.",
+     "Parallel dazu wurden in Barguna bei Zusammenstößen zwischen Anhängern der Awami-Liga und der Bangladesh Nationalist Party sowie der Polizei nach Angaben der Quellen über 100 Menschen verletzt, darunter mindestens 17 Polizisten. Laut Wikipedia wurden dabei mehr als 100 Rohbomben gezündet und ein Büro der BNP im Distrikt angezündet; die Angaben stützen sich auf New Age und The Daily Star."
     ],
-    "category": "Wirtschaft",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T14:01:20.000Z",
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T00:22:28.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Handelskrieg.jpg/500px-Handelskrieg.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Handelskrieg.jpg",
-     "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "background": {
-     "title": "Handelskrieg",
-     "url": "https://de.wikipedia.org/wiki/Handelskrieg",
-     "text": "Der Handelskrieg ist im Wortsinn die Unterbrechung der Handelswege durch militärische Mittel, um einen Gegner wirtschaftlich zu schwächen."
-    }
-   },
-   {
-    "id": "6626f4630db2",
-    "headline": "Überschwemmungen in Kinshasa fordern mindestens 115 Todesopfer",
-    "teaser": "In der Hauptstadt der Demokratischen Republik Kongo sind nach heftigen Überschwemmungen mindestens 115 Menschen ums Leben gekommen. Zusätzlich werden 12 weitere Personen vermisst.",
-    "paragraphs": [
-     "Nach Angaben von Behörden ertranken einige Opfer in den vergangenen Tagen, andere starben durch Stromschläge oder beim Einsturz von Gebäuden. Die Zahl der Toten stieg laut einer Wikipedia-Chronik der Ereignisse, die sich auf Xinhua beruft, bis zum 24. Dezember auf 115.",
-     "Die BBC meldete in ihrer Berichterstattung ebenfalls mindestens 115 Todesopfer. Die Quellen stimmen damit bei der Zahl der Toten überein."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-24T23:14:26.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
+    "sourceCount": 3,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -670,42 +692,48 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
      },
      {
-      "name": "Xinhua",
-      "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
+      "name": "New Age",
+      "url": "https://www.newagebd.net/post/law-order/328395/17-cops-among-over-100-hurt-as-al-police-bnp-clash-in-barguna"
+     },
+     {
+      "name": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/awami-league-activists-clash-bnp-police-barguna-bnp-office-set-fire-4368631"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:La_Gombe%2C_Kinshasa%2C_RDC_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Francis Shok Mweze"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
     },
     "background": {
-     "title": "Kinshasa",
-     "url": "https://de.wikipedia.org/wiki/Kinshasa",
-     "text": "Kinshasa .mw-parser-output .IPA a{text-decoration:none} [ kɪnˈʃaːza ] , französisch [ kinʃaˈsa ] (bis 3. Mai 1966 französisch Léopoldville – Kurzform Léoville , niederländisch Leopoldstad ) ist die Hauptstadt der Demokratischen Republik Kongo ."
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
     }
    },
    {
-    "id": "500b96e56370",
-    "headline": "EU-Kommission meldet Verletzung des finnischen Luftraums durch Rakete",
-    "teaser": "Die Europäische Kommission berichtet am ersten Weihnachtstag von einer weiteren Verletzung des europäischen Luftraums: Eine mit Sprengstoff beladene Rakete soll über finnisches Staatsgebiet geflogen sein, vermutlich aus Russland.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "id": "b92ffa48f173",
+    "headline": "Massengedränge in Calabar fordert 19 Todesopfer",
+    "teaser": "In der nigerianischen Stadt Calabar sind bei einem Gedränge 19 Menschen ums Leben gekommen, zwölf weitere wurden verletzt.",
+    "paragraphs": [
+     "Auslöser soll nach Angaben aus der Quelle falsche Information über eine Reisverteilung gewesen sein, die in Umlauf gebracht wurde. Die Berichte beziehen sich auf eine Meldung von Reuters."
+    ],
+    "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T11:29:43.000Z",
-    "dateOnly": false,
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T12:00:00.000Z",
+    "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -713,24 +741,18 @@
     "warning": false,
     "sources": [
      {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
      }
     ],
     "importance": 6,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "license": "CC BY-SA 2.5 ca",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
-     "author": "Óðinn"
-    },
-    "background": {
-     "title": "Finnland",
-     "url": "https://de.wikipedia.org/wiki/Finnland",
-     "text": "Finnland ( finnisch Suomi \"}}\"> Suomi \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fi-suomi.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Suomi [ .mw-parser-output .IPA a{text-decoration:none} ˈsuɔmi ] , schwedisch Finland \"}}\"> Finland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sv-Finland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Finland [ ˈfɪnland ] ), amtlich Republik Finnland (finnisch Suomen tasavalta , schwedisch Republiken Finland ), ist eine parlamentarische Republik in Nordeuropa , seit 1995 Mitglied der Europäischen Union und seit 2023 Mitglied der NATO . Finnland grenzt an Schweden , Norwegen , Russland und die …"
-    }
+    "image": null,
+    "background": null
    },
    {
     "id": "0a8509995031",
@@ -740,7 +762,7 @@
     "category": "Wetter",
     "ai": true,
     "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T13:26:26.000Z",
+    "time": "2026-12-25T17:30:13.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -766,84 +788,6 @@
      "title": "Vereinigte Staaten",
      "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
      "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
-    }
-   },
-   {
-    "id": "acb8aa96560b",
-    "headline": "Warum über mögliche US-Militäraktionen gegen Kuba gesprochen wird",
-    "teaser": "Die BBC erklärt, warum Spekulationen über mögliche militärische Schritte der USA gegen Kuba zunehmen.",
-    "paragraphs": [
-     "Laut einem Bericht der BBC, der am 24.12.2026 veröffentlicht wurde, nennt die Reporterin Ione Wells drei Gründe für die wachsenden Spekulationen über ein mögliches militärisches Vorgehen der Vereinigten Staaten gegen Kuba. Weitere Details zu diesen Gründen werden in den vorliegenden Angaben nicht genannt."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-25T00:38:50.454Z",
-    "time": "2026-12-24T19:30:36.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "0f090459b9a0",
-    "headline": "Iranische Revolutionsgarde meldet Zerstörung eines US-Navy-Drohnenboots im Golf von Hormus",
-    "teaser": "Die Marine der iranischen Revolutionsgarde (IRGC) hat nach eigenen Angaben ein unbemanntes, autonom fahrendes Überwasserfahrzeug der US-Marine in der Straße von Hormus zerstört. Die Meldung stammt laut Wikipedia aus dem Aktuelles-Bereich und bezieht sich auf den 24.12.2026.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-24T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-     },
-     {
-      "name": "Asharq al-Awsat",
-      "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
-     }
-    ],
-    "importance": 8,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "MODIS Land Rapid Response Team, NASA GSFC"
-    },
-    "background": {
-     "title": "Straße von Hormus",
-     "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
-     "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
     }
    },
    {
@@ -877,7 +821,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
      }
     ],
-    "importance": 6,
+    "importance": 7,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lake_Swatvalley_x100.JPG/500px-Lake_Swatvalley_x100.JPG",
@@ -893,15 +837,51 @@
     }
    },
    {
-    "id": "e3ba1b21e499",
-    "headline": "Notstand nach Buschfeuer bei Christchurch in Neuseeland ausgerufen",
-    "teaser": "In Christchurch und dem angrenzenden Selwyn District auf Neuseeland wurde ein Notstand ausgerufen, weil ein Buschfeuer die Ortschaft West Melton bedroht.",
+    "id": "1886a8a11a1d",
+    "headline": "China warnt vor globalem Wirtschaftschaos wegen US-Chipgesetz",
+    "teaser": "China hat laut BBC News vor einem weltweiten wirtschaftlichen Chaos gewarnt, das sich aus einem US-Gesetz zu Computerchips ergeben könnte.",
     "paragraphs": [
-     "Laut Wikipedia-Eintrag zu aktuellen Ereignissen brennen im Feuer bereits rund 2.300 Hektar Fläche, und es sind Häuser zerstört worden. Die Angaben stammen aus einer Meldung des Senders One News New Zealand."
+     "Laut BBC News fällt die Warnung aus Peking mit einer Einschätzung aus den USA zusammen: Der US-Präsident Donald Trump soll eingeräumt haben, dass das Gesetz wahrscheinlich einen großen Handelskrieg und Schlimmeres auslösen könnte. Weitere Details zu Hintergründen und Reaktionen liegen in der verfügbaren Quelle nicht vor."
     ],
-    "category": "Wetter",
+    "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-25T07:01:36.026Z",
+    "aiAt": "2026-12-25T20:26:21.145Z",
+    "time": "2026-12-25T14:01:20.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg/500px-Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Anthony Maw, Vancouver, Canada"
+    },
+    "background": {
+     "title": "Volksrepublik China",
+     "url": "https://de.wikipedia.org/wiki/Volksrepublik_China",
+     "text": "Die Volksrepublik China ( chinesisch 中华人民共和国 , Pinyin Zhōnghuá Rénmín Gònghéguó .mw-parser-output .IPA a{text-decoration:none} [ tʂʊŋ˥xwa˧˥ ʐən˧˥min˧˥ kʊŋ˥˩xɤ˧˥kwɔ˧˥ ] ), allgemein als China ( bundesdeutsches Hochdeutsch [ ˈçiːna ], österreichisches Deutsch [ ˈkiːna ], chinesisch 中国 , Pinyin Zhōngguó [ tʂʊŋ˥kwɔ˧˥ ], historisch Sina ; in Abgrenzung bzw. zur Unterscheidung von Taiwan auch als Festlandchina oder (heute selten) als „Rotchina“) bezeichnet, ist ein Staat in Ostasien . Mit mehr als 1,4 Milliarden Einwohnern (2025) stellt China das nach Indien zweitbevölkerungsreichste und gemessen an seiner Gesamtfläche drittgrößte Land der Erde dar. Gemäß ihrer sozialistischen Verfassung steht …"
+    }
+   },
+   {
+    "id": "888dcd93cb2c",
+    "headline": "Sudanesische Armee meldet Abwehr eines Angriffs aus Äthiopien",
+    "teaser": "Die sudanesische Armee hat nach eigenen Angaben einen grenzüberschreitenden Angriff der Rapid Support Forces aus Äthiopien abgewehrt. Dabei seien dutzende Kämpfer getötet oder verletzt worden.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-25T20:26:21.145Z",
     "time": "2026-12-25T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -915,36 +895,24 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
      },
      {
-      "name": "One News New Zealand",
-      "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Christchurch_City.jpg/960px-Christchurch_City.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Christchurch_City.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Photographer: P. Stalder (English user page) / P. Stalder (deutsche Benutzerseit"
-    },
-    "background": {
-     "title": "Christchurch",
-     "url": "https://de.wikipedia.org/wiki/Christchurch",
-     "text": "Christchurch [ .mw-parser-output .IPA a{text-decoration:none} ˈkɹʌɪsttʃɜːɹtʃ ] ( Māori : Ōtautahi ), offiziell Christchurch City , ist die größte Stadt auf der Südinsel von Neuseeland und zugleich eine eigenständige Gebietskörperschaft in der Region Canterbury . Christchurch trägt wegen seiner zahlreichen Parks und langen Gartentradition nach dem Modell der Gartenstadt den Beinamen Garden City ."
-    }
+    "image": null,
+    "background": null
    },
    {
-    "id": "958d8b203d11",
-    "headline": "Bangladesch: Abgesetzte Ex-Regierungschefin kündigt Rückkehr an, Sorge vor Gewalt wächst",
-    "teaser": "Die in Bangladesch gestürzte frühere Regierungschefin Sheikh Hasina hat erklärt, sie werde jederzeit zurückkehren. Laut BBC News befürchten Menschen deshalb Gewalt.",
-    "paragraphs": [
-     "Hasina war nach den Angaben der BBC in einem Verfahren wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt worden. Trotzdem beharrt sie darauf, wieder ins Land zu kommen."
-    ],
-    "category": "Politik",
+    "id": "500b96e56370",
+    "headline": "EU-Kommission meldet Verletzung des finnischen Luftraums durch Rakete",
+    "teaser": "Die Europäische Kommission berichtet am ersten Weihnachtstag von einer weiteren Verletzung des europäischen Luftraums: Eine mit Sprengstoff beladene Rakete soll über finnisches Staatsgebiet geflogen sein, vermutlich aus Russland.",
+    "paragraphs": [],
+    "category": "Konflikte",
     "ai": true,
     "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T00:22:28.000Z",
+    "time": "2026-12-25T11:29:43.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -953,23 +921,23 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
      }
     ],
     "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Dhaka_April_%2833274941853%29.jpg/1280px-Dhaka_April_%2833274941853%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dhaka_April_(33274941853).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "ASaber91"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
+     "license": "CC BY-SA 2.5 ca",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+     "author": "Óðinn"
     },
     "background": {
-     "title": "Dhaka",
-     "url": "https://de.wikipedia.org/wiki/Dhaka",
-     "text": "Dhaka ([ .mw-parser-output .IPA a{text-decoration:none} ˈdaka ], bengalisch .mw-parser-output .Beng{font-size:110%} ঢাকা .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ḍhākā [ ˈɖʱaka ] ; bis 1983 anglisiert Dacca und davon abgeleitet Dakka ) ist die Hauptstadt Bangladeschs und mit 10,3 Mio. Einwohnern in der eigentlichen Stadt (Stand: 2022) und 36,6 Mio. in der Agglomeration (Stand: 2025) die größte Stadt des Landes, vor Chittagong und Khulna . Sie ist auch die Hauptstadt der gleichnamigen …"
+     "title": "Finnland",
+     "url": "https://de.wikipedia.org/wiki/Finnland",
+     "text": "Finnland ( finnisch Suomi \"}}\"> Suomi \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fi-suomi.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Suomi [ .mw-parser-output .IPA a{text-decoration:none} ˈsuɔmi ] , schwedisch Finland \"}}\"> Finland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sv-Finland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Finland [ ˈfɪnland ] ), amtlich Republik Finnland (finnisch Suomen tasavalta , schwedisch Republiken Finland ), ist eine parlamentarische Republik in Nordeuropa , seit 1995 Mitglied der Europäischen Union und seit 2023 Mitglied der NATO . Finnland grenzt an Schweden , Norwegen , Russland und die …"
     }
    }
   ],
@@ -1351,8 +1319,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 26,
-   "ms": 411,
+   "count": 24,
+   "ms": 194,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1360,8 +1328,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 16,
-   "ms": 384,
+   "count": 20,
+   "ms": 229,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1369,8 +1337,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "HTTP 429",
-   "ms": 20562,
+   "error": "The operation was aborted due to timeout",
+   "ms": 23010,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1379,7 +1347,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 1257,
+   "ms": 518,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1388,7 +1356,7 @@
    "tab": "welt",
    "ok": true,
    "count": 3,
-   "ms": 1672,
+   "ms": 1379,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1397,7 +1365,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 19133,
+   "ms": 18424,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1406,7 +1374,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 8588,
+   "ms": 8438,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1415,7 +1383,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 1990,
+   "ms": 1608,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1424,7 +1392,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2277,
+   "ms": 2224,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1433,7 +1401,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2109,
+   "ms": 1689,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1441,8 +1409,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 26,
-   "ms": 1114,
+   "count": 27,
+   "ms": 903,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1451,7 +1419,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 1462,
+   "ms": 1009,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1460,7 +1428,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1515,
+   "ms": 1132,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1503,9 +1471,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 934,
-  "input": 1878928,
-  "output": 509423,
-  "usd": 0.443
+  "calls": 952,
+  "input": 1913640,
+  "output": 520340,
+  "usd": 0.452
  }
 }

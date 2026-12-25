@@ -1,36 +1,36 @@
 {
  "current": {
-  "key": "2026-12-25-morgen",
-  "slot": "morgen",
-  "label": "Morgen-Lagebericht",
-  "generated": "2026-12-25T07:03:25.649Z",
-  "from": "2026-12-24T19:03:25.649Z",
-  "to": "2026-12-25T07:03:25.649Z",
+  "key": "2026-12-25-abend",
+  "slot": "abend",
+  "label": "Abend-Lagebericht",
+  "generated": "2026-12-25T20:28:08.918Z",
+  "from": "2026-12-25T08:28:08.918Z",
+  "to": "2026-12-25T20:28:08.918Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Weihnachtsmorgen",
-  "overall": "erhöht",
-  "intro": "Guten Morgen. Es ist Freitag, der 25. Dezember, 08:03 Uhr. In den vergangenen zwölf Stunden standen Überschwemmungen in Kinshasa, die Weihnachtswaffenruhe in der Ukraine, ein Buschfeuer in Neuseeland, die Lage rund um Bangladesch, Spekulationen über Kuba und Wetterwarnungen im Berchtesgadener Land im Mittelpunkt.",
-  "outro": "Das war die Lage am Morgen des ersten Weihnachtstages. Wir melden uns mit dem nächsten Bericht zurück.",
+  "title": "Lagebericht am Weihnachtsabend",
+  "overall": "angespannt",
+  "intro": "Guten Abend. Hier ist die Lage vom Freitag, dem 25. Dezember, 21:28 Uhr, mit den Ereignissen der vergangenen zwölf Stunden. Im Mittelpunkt stehen Unglücke in Afrika, Sicherheitsfragen in Europa, neue Spannungen im Chipstreit zwischen den USA und China sowie Unwetter in den USA und in der Heimat.",
+  "outro": "Das war die Lage am Abend des ersten Weihnachtstages. Ich wünsche Ihnen einen ruhigen Abend und eine gute Nacht.",
   "segments": [
    {
     "region": "Afrika",
-    "place": "Kinshasa",
+    "place": "Kinshasa, Demokratische Republik Kongo",
     "lat": -4.44,
     "lon": 15.27,
     "zoom": 4,
-    "headline": "Dutzende Tote bei Überschwemmungen in Kinshasa",
+    "headline": "Mindestens 115 Tote nach Überschwemmungen in Kinshasa",
     "facts": [
-     "Überschwemmungen durch den Kongo-Fluss",
-     "Dutzende Menschen nach Behördenangaben tot",
-     "Einige ertranken, andere starben durch Strom"
+     "Mindestens 115 Menschen ums Leben gekommen",
+     "Tausende Haushalte betroffen",
+     "Gesundheitsbehörden warnen vor Cholera"
     ],
-    "narration": "Zuerst nach Afrika. In Kinshasa sind nach Behördenangaben Dutzende Menschen bei Überschwemmungen durch den Kongo-Fluss ums Leben gekommen. Laut den Behörden ertranken einige Opfer in dieser Woche, andere starben durch Stromschläge oder beim Einsturz von Gebäuden.",
+    "narration": "Wir beginnen in der Demokratischen Republik Kongo. In der Hauptstadt Kinshasa sind nach extremen Regenfällen laut Deutscher Welle mindestens 115 Menschen ums Leben gekommen. Die Wassermassen richteten schwere Schäden an, und Tausende Haushalte sind betroffen. Die Gesundheitsbehörden warnen zudem vor einem möglichen Ausbruch der Cholera.",
     "level": "hoch",
-    "time": "2026-12-24T23:14:26.000Z",
+    "time": "2026-12-25T10:59:00.000Z",
     "tab": "top",
-    "storyId": "142d2fe4cf9b",
+    "storyId": "2d86719cfb7a",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:La_Gombe%2C_Kinshasa%2C_RDC_(cropped).jpg",
@@ -41,26 +41,132 @@
     "sourceCount": 1,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ]
+   },
+   {
+    "region": "Afrika",
+    "place": "Calabar, Nigeria",
+    "lat": 4.96,
+    "lon": 8.33,
+    "zoom": 4,
+    "headline": "Gedränge in Calabar: 19 Menschen gestorben",
+    "facts": [
+     "19 Tote, zwölf weitere Verletzte",
+     "Auslöser soll falsche Information gewesen sein",
+     "Berichte stützen sich auf Reuters"
+    ],
+    "narration": "Weiter nach Nigeria. In der Stadt Calabar sind bei einem Gedränge 19 Menschen ums Leben gekommen, zwölf weitere wurden verletzt. Nach Angaben von Reuters soll eine falsche Information über eine Reisverteilung die Menschenmenge angelockt haben. Genauere Einzelheiten zum Ablauf nennt die Quelle nicht.",
+    "level": "hoch",
+    "time": "2026-12-25T12:00:00.000Z",
+    "tab": "welt",
+    "storyId": "b92ffa48f173",
+    "image": null,
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
      }
     ]
    },
    {
     "region": "Europa",
-    "place": "Ukraine, Region Sumy",
-    "lat": 50.9,
+    "place": "Finnland",
+    "lat": 64,
+    "lon": 26,
+    "zoom": 2,
+    "headline": "Rakete über Finnland wohl aus Russland",
+    "facts": [
+     "Sprengstoffbeladener Flugkörper über Finnland",
+     "Finnischer Präsident: keine akute Bedrohung",
+     "Europäische Kommission bestätigt Verletzung"
+    ],
+    "narration": "Auch in Europa gibt es einen Vorfall im Luftraum. Nach Angaben der Europäischen Kommission ist an Weihnachten erneut eine Verletzung des Luftraums bestätigt worden. Ein mit Sprengstoff beladener Flugkörper soll über finnisches Staatsgebiet geflogen sein, sehr wahrscheinlich aus Russland. Der finnische Präsident Alexander Stubb bezeichnet den Vorfall als gravierend, sieht derzeit aber keine akute militärische Gefahr für sein Land.",
+    "level": "mittel",
+    "time": "2026-12-25T11:29:43.000Z",
+    "tab": "welt",
+    "storyId": "500b96e56370",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
+     "license": "CC BY-SA 2.5 ca",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+     "author": "Óðinn"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ]
+   },
+   {
+    "region": "Ostasien",
+    "place": "Peking und Washington",
+    "lat": 39.9,
+    "lon": 116.4,
+    "zoom": 2,
+    "headline": "China warnt vor globalem Wirtschaftschaos",
+    "facts": [
+     "Warnung wegen US-Gesetzes zu Computerchips",
+     "Trump räumt Risiko für Handelskrieg ein",
+     "Trump behält Ermessen bei Chipverkäufen"
+    ],
+    "narration": "Nun zum Wirtschaftsstreit zwischen China und den USA. Peking warnt laut BBC vor einem weltweiten wirtschaftlichen Chaos, das sich aus einem US-Gesetz zu Computerchips ergeben könnte. Dem Bericht zufolge hat US-Präsident Donald Trump eingeräumt, dass die Regelung einen großen Handelskrieg und noch Schlimmeres auslösen könnte. Nach Angaben von NPR behält sich Trump zudem vor, selbst zu entscheiden, welche Chips trotz der Beschränkungen verkauft werden dürfen.",
+    "level": "hoch",
+    "time": "2026-12-25T14:01:20.000Z",
+    "tab": "welt",
+    "storyId": "1886a8a11a1d",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg/500px-Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Anthony Maw, Vancouver, Canada"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "Sumy, Ukraine",
+    "lat": 50.91,
     "lon": 34.8,
     "zoom": 3,
-    "headline": "Weihnachtswaffenruhe zwischen Russland und Ukraine",
+    "headline": "Weihnachtswaffenruhe zwischen Russland und Ukraine hält",
     "facts": [
-     "48-stündige Waffenruhe hält laut BBC weitgehend",
-     "Soldaten bei Sumy in Alarmbereitschaft",
-     "Papst Leo betet für Frieden"
+     "Kreml lehnt Verlängerung ab",
+     "Gegenseitige Vorwürfe über Verstöße",
+     "Keine größeren Angriffe in zweiter Feuerpause"
     ],
-    "narration": "Weiter nach Europa. Die 48-stündige Weihnachtswaffenruhe zwischen Russland und der Ukraine hält laut BBC weitgehend. Papst Leo hat zu Weihnachten für den Frieden gebetet. Nahe der Front in der Region Sumy bleiben Soldaten jedoch wachsam und erklären, sie würden bei Anzeichen eines russischen Angriffs sofort reagieren.",
-    "level": "hoch",
-    "time": "2026-12-25T05:56:40.000Z",
+    "narration": "Weiter in die Ukraine. Die Waffenruhe über Weihnachten zwischen Russland und der Ukraine hält nach Angaben der BBC bislang weitgehend. Beide Seiten werfen einander Verstöße vor, und der Kreml lehnt eine Verlängerung ab. Im Gebiet um Sumy ist die Lage nach Berichten der BBC angespannt, Soldaten nahe der Front kündigten an, bei erkennbaren Vorbereitungen für einen Angriff umgehend zu handeln.",
+    "level": "mittel",
+    "time": "2026-12-25T13:03:48.000Z",
     "tab": "welt",
     "storyId": "c046f1d92064",
     "image": {
@@ -79,102 +185,34 @@
     ]
    },
    {
-    "region": "Ozeanien",
-    "place": "West Melton bei Christchurch, Neuseeland",
-    "lat": -43.52,
-    "lon": 172.13,
-    "zoom": 4,
-    "headline": "Notstand nach Buschfeuer bei Christchurch",
-    "facts": [
-     "Notstand in Christchurch und Selwyn District",
-     "Rund 2.300 Hektar Fläche brennen",
-     "Häuser wurden nach Angaben zerstört"
-    ],
-    "narration": "Nach Neuseeland. In Christchurch und dem angrenzenden Selwyn District wurde der Notstand ausgerufen, weil ein Buschfeuer den Ort West Melton erreicht hat. Laut dem Wikipedia-Eintrag zu aktuellen Ereignissen brennen bereits rund 2.300 Hektar Fläche. Dabei seien Häuser zerstört worden, die Angaben stammen von One News New Zealand.",
-    "level": "hoch",
-    "time": "2026-12-25T07:01:36.026Z",
-    "tab": "welt",
-    "storyId": "e3ba1b21e499",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Christchurch_City.jpg/960px-Christchurch_City.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Christchurch_City.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Photographer: P. Stalder (English user page) / P. Stalder (deutsche Benutzerseit"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-     },
-     {
-      "name": "One News New Zealand",
-      "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
-     }
-    ]
-   },
-   {
-    "region": "Asien",
-    "place": "Bangladesch",
-    "lat": 23.81,
-    "lon": 90.41,
+    "region": "Nordamerika",
+    "place": "Ostküste der USA",
+    "lat": 40.71,
+    "lon": -74,
     "zoom": 2,
-    "headline": "Hasina kündigt Rückkehr nach Bangladesch an",
+    "headline": "Unwetter in den USA: 239.000 Kunden ohne Strom",
     "facts": [
-     "Abgesetzte Regierungschefin will zurückkehren",
-     "Todesurteil wegen Verbrechen gegen Menschlichkeit",
-     "Menschen fürchten Gewalt im Land"
+     "Rund 239.000 Kunden ohne Strom",
+     "Vor allem die Ostküste betroffen",
+     "Hunderte Flüge gestrichen"
     ],
-    "narration": "Auch in Asien bleibt Bangladesch im Blick. Die abgesetzte Regierungschefin Sheikh Hasina will laut BBC bald in das Land zurückkehren. Nach ihrem Todesurteil wegen Verbrechen gegen die Menschlichkeit fürchten viele Menschen gewaltsame Auseinandersetzungen, berichtet die BBC.",
+    "narration": "Über den Atlantik in die USA. Stürme haben an Weihnachten nach Angaben der BBC rund 239.000 Kunden den Strom gekostet. Betroffen ist vor allem die Ostküste. Außerdem wurden hunderte Flüge gestrichen, und der Reiseverkehr ist gestört.",
     "level": "mittel",
-    "time": "2026-12-25T00:22:28.000Z",
+    "time": "2026-12-25T17:30:13.000Z",
     "tab": "welt",
-    "storyId": "958d8b203d11",
+    "storyId": "0a8509995031",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Karibik",
-    "place": "Kuba",
-    "lat": 23.11,
-    "lon": -82.37,
-    "zoom": 2,
-    "headline": "Spekulationen über mögliche US-Militäraktion",
-    "facts": [
-     "Spekulationen über US-Militär gegen Kuba nehmen zu",
-     "BBC nennt drei Gründe dafür",
-     "Weitere Details liegen nicht vor"
-    ],
-    "narration": "Ein Blick in die Karibik. Laut BBC nehmen Spekulationen über mögliche militärische Schritte der Vereinigten Staaten gegen Kuba zu. Die Reporterin Ione Wells nennt dafür drei Gründe, weitere Details werden in den vorliegenden Angaben nicht genannt.",
-    "level": "mittel",
-    "time": "2026-12-24T19:30:36.000Z",
-    "tab": "welt",
-    "storyId": "acb8aa96560b",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
      "license": "Public domain",
      "licenseUrl": "",
-     "author": "unbekannt"
+     "author": "original image by NASA; crop by Ryan Kaldari"
     },
     "sourceCount": 1,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -184,15 +222,15 @@
     "lat": 47.63,
     "lon": 13,
     "zoom": 3,
-    "headline": "Wetterwarnungen für Berchtesgaden und Umgebung",
+    "headline": "Unwetterwarnung für Berchtesgaden und Umgebung",
     "facts": [
-     "Sturmböen bis 15:00 Uhr am 25. Dezember",
-     "Neuschnee über 1000 Metern, Glätte möglich",
-     "Dauerregen bis 26. Dezember, 08:00 Uhr"
+     "60 bis 90 Liter Regen pro Quadratmeter",
+     "Bis 140 Liter in Staulagen",
+     "Warnung gilt bis 26.12., 08:00 Uhr"
     ],
-    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor Sturmböen bis 15:00 Uhr am 25. Dezember. Oberhalb von 1000 Metern sind bis zu 20 Zentimeter Neuschnee zu erwarten, und es besteht Glättegefahr. Außerdem drohen bis zum 26. Dezember um 08:00 Uhr ergiebiger Dauerregen und Überflutungen, auch in Freilassing.",
+    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt im Berchtesgadener Land vor ergiebigem Dauerregen. Erwartet werden in den betroffenen Orten 60 bis 90 Liter pro Quadratmeter, in Staulagen bis zu 140 Liter. Die Warnung gilt bis zum 26.12., 08:00 Uhr, und die Behörde nennt Überflutungen und mögliche Erdrutsche als große Gefahr.",
     "level": "mittel",
-    "time": "2026-12-24T23:00:00.000Z",
+    "time": "2026-12-23T23:00:00.000Z",
     "tab": "bgl",
     "storyId": "cdbfcc32f495",
     "image": {
@@ -212,51 +250,312 @@
    }
   ],
   "next": {
-   "label": "Abend-Lagebericht",
-   "at": "2026-12-25T20:00:00.000Z"
+   "label": "Morgen-Lagebericht",
+   "at": "2026-12-26T04:30:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-25-morgen-my2n99sh.mp3",
-   "duration": 123.294,
+   "src": "data/audio/2026-12-25-abend-my3g05ee.mp3",
+   "duration": 158.686,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 17.17
+     "end": 18.19
     },
     {
-     "start": 17.87,
-     "end": 30.4
+     "start": 18.89,
+     "end": 35.43
     },
     {
-     "start": 31.1,
-     "end": 47.48
+     "start": 36.13,
+     "end": 51.22
     },
     {
-     "start": 48.18,
-     "end": 66.13
+     "start": 51.92,
+     "end": 72.84
     },
     {
-     "start": 66.83,
-     "end": 80.72
+     "start": 73.54,
+     "end": 96.28
     },
     {
-     "start": 81.42,
-     "end": 94.14
+     "start": 96.98,
+     "end": 116.59
     },
     {
-     "start": 94.84,
-     "end": 117.47
+     "start": 117.29,
+     "end": 131.01
     },
     {
-     "start": 118.17,
-     "end": 122.59
+     "start": 131.71,
+     "end": 151.98
+    },
+    {
+     "start": 152.68,
+     "end": 157.99
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-25-morgen",
+   "slot": "morgen",
+   "label": "Morgen-Lagebericht",
+   "generated": "2026-12-25T07:03:25.649Z",
+   "from": "2026-12-24T19:03:25.649Z",
+   "to": "2026-12-25T07:03:25.649Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Weihnachtsmorgen",
+   "overall": "erhöht",
+   "intro": "Guten Morgen. Es ist Freitag, der 25. Dezember, 08:03 Uhr. In den vergangenen zwölf Stunden standen Überschwemmungen in Kinshasa, die Weihnachtswaffenruhe in der Ukraine, ein Buschfeuer in Neuseeland, die Lage rund um Bangladesch, Spekulationen über Kuba und Wetterwarnungen im Berchtesgadener Land im Mittelpunkt.",
+   "outro": "Das war die Lage am Morgen des ersten Weihnachtstages. Wir melden uns mit dem nächsten Bericht zurück.",
+   "segments": [
+    {
+     "region": "Afrika",
+     "place": "Kinshasa",
+     "lat": -4.44,
+     "lon": 15.27,
+     "zoom": 4,
+     "headline": "Dutzende Tote bei Überschwemmungen in Kinshasa",
+     "facts": [
+      "Überschwemmungen durch den Kongo-Fluss",
+      "Dutzende Menschen nach Behördenangaben tot",
+      "Einige ertranken, andere starben durch Strom"
+     ],
+     "narration": "Zuerst nach Afrika. In Kinshasa sind nach Behördenangaben Dutzende Menschen bei Überschwemmungen durch den Kongo-Fluss ums Leben gekommen. Laut den Behörden ertranken einige Opfer in dieser Woche, andere starben durch Stromschläge oder beim Einsturz von Gebäuden.",
+     "level": "hoch",
+     "time": "2026-12-24T23:14:26.000Z",
+     "tab": "top",
+     "storyId": "142d2fe4cf9b",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:La_Gombe%2C_Kinshasa%2C_RDC_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Francis Shok Mweze"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Ukraine, Region Sumy",
+     "lat": 50.9,
+     "lon": 34.8,
+     "zoom": 3,
+     "headline": "Weihnachtswaffenruhe zwischen Russland und Ukraine",
+     "facts": [
+      "48-stündige Waffenruhe hält laut BBC weitgehend",
+      "Soldaten bei Sumy in Alarmbereitschaft",
+      "Papst Leo betet für Frieden"
+     ],
+     "narration": "Weiter nach Europa. Die 48-stündige Weihnachtswaffenruhe zwischen Russland und der Ukraine hält laut BBC weitgehend. Papst Leo hat zu Weihnachten für den Frieden gebetet. Nahe der Front in der Region Sumy bleiben Soldaten jedoch wachsam und erklären, sie würden bei Anzeichen eines russischen Angriffs sofort reagieren.",
+     "level": "hoch",
+     "time": "2026-12-25T05:56:40.000Z",
+     "tab": "welt",
+     "storyId": "c046f1d92064",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg/1280px-%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Roman Naumov"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Ozeanien",
+     "place": "West Melton bei Christchurch, Neuseeland",
+     "lat": -43.52,
+     "lon": 172.13,
+     "zoom": 4,
+     "headline": "Notstand nach Buschfeuer bei Christchurch",
+     "facts": [
+      "Notstand in Christchurch und Selwyn District",
+      "Rund 2.300 Hektar Fläche brennen",
+      "Häuser wurden nach Angaben zerstört"
+     ],
+     "narration": "Nach Neuseeland. In Christchurch und dem angrenzenden Selwyn District wurde der Notstand ausgerufen, weil ein Buschfeuer den Ort West Melton erreicht hat. Laut dem Wikipedia-Eintrag zu aktuellen Ereignissen brennen bereits rund 2.300 Hektar Fläche. Dabei seien Häuser zerstört worden, die Angaben stammen von One News New Zealand.",
+     "level": "hoch",
+     "time": "2026-12-25T07:01:36.026Z",
+     "tab": "welt",
+     "storyId": "e3ba1b21e499",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Christchurch_City.jpg/960px-Christchurch_City.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Christchurch_City.jpg",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "author": "Photographer: P. Stalder (English user page) / P. Stalder (deutsche Benutzerseit"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+      },
+      {
+       "name": "One News New Zealand",
+       "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
+      }
+     ]
+    },
+    {
+     "region": "Asien",
+     "place": "Bangladesch",
+     "lat": 23.81,
+     "lon": 90.41,
+     "zoom": 2,
+     "headline": "Hasina kündigt Rückkehr nach Bangladesch an",
+     "facts": [
+      "Abgesetzte Regierungschefin will zurückkehren",
+      "Todesurteil wegen Verbrechen gegen Menschlichkeit",
+      "Menschen fürchten Gewalt im Land"
+     ],
+     "narration": "Auch in Asien bleibt Bangladesch im Blick. Die abgesetzte Regierungschefin Sheikh Hasina will laut BBC bald in das Land zurückkehren. Nach ihrem Todesurteil wegen Verbrechen gegen die Menschlichkeit fürchten viele Menschen gewaltsame Auseinandersetzungen, berichtet die BBC.",
+     "level": "mittel",
+     "time": "2026-12-25T00:22:28.000Z",
+     "tab": "welt",
+     "storyId": "958d8b203d11",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Faisal Akram from Dhaka, Bangladesh"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Karibik",
+     "place": "Kuba",
+     "lat": 23.11,
+     "lon": -82.37,
+     "zoom": 2,
+     "headline": "Spekulationen über mögliche US-Militäraktion",
+     "facts": [
+      "Spekulationen über US-Militär gegen Kuba nehmen zu",
+      "BBC nennt drei Gründe dafür",
+      "Weitere Details liegen nicht vor"
+     ],
+     "narration": "Ein Blick in die Karibik. Laut BBC nehmen Spekulationen über mögliche militärische Schritte der Vereinigten Staaten gegen Kuba zu. Die Reporterin Ione Wells nennt dafür drei Gründe, weitere Details werden in den vorliegenden Angaben nicht genannt.",
+     "level": "mittel",
+     "time": "2026-12-24T19:30:36.000Z",
+     "tab": "welt",
+     "storyId": "acb8aa96560b",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "unbekannt"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgadener Land",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 3,
+     "headline": "Wetterwarnungen für Berchtesgaden und Umgebung",
+     "facts": [
+      "Sturmböen bis 15:00 Uhr am 25. Dezember",
+      "Neuschnee über 1000 Metern, Glätte möglich",
+      "Dauerregen bis 26. Dezember, 08:00 Uhr"
+     ],
+     "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor Sturmböen bis 15:00 Uhr am 25. Dezember. Oberhalb von 1000 Metern sind bis zu 20 Zentimeter Neuschnee zu erwarten, und es besteht Glättegefahr. Außerdem drohen bis zum 26. Dezember um 08:00 Uhr ergiebiger Dauerregen und Überflutungen, auch in Freilassing.",
+     "level": "mittel",
+     "time": "2026-12-24T23:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "cdbfcc32f495",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Abend-Lagebericht",
+    "at": "2026-12-25T20:00:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-25-morgen-my2n99sh.mp3",
+    "duration": 123.294,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 17.17
+     },
+     {
+      "start": 17.87,
+      "end": 30.4
+     },
+     {
+      "start": 31.1,
+      "end": 47.48
+     },
+     {
+      "start": 48.18,
+      "end": 66.13
+     },
+     {
+      "start": 66.83,
+      "end": 80.72
+     },
+     {
+      "start": 81.42,
+      "end": 94.14
+     },
+     {
+      "start": 94.84,
+      "end": 117.47
+     },
+     {
+      "start": 118.17,
+      "end": 122.59
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-24-abend",
    "slot": "abend",
@@ -822,46 +1121,6 @@
    "next": {
     "label": "Abend-Lagebericht",
     "at": "2026-12-24T20:00:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-24-morgen-my185m2w.mp3",
-    "duration": 122.846,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 15.27
-     },
-     {
-      "start": 15.97,
-      "end": 37.6
-     },
-     {
-      "start": 38.3,
-      "end": 52.79
-     },
-     {
-      "start": 53.49,
-      "end": 71.24
-     },
-     {
-      "start": 71.94,
-      "end": 82.72
-     },
-     {
-      "start": 83.42,
-      "end": 97.76
-     },
-     {
-      "start": 98.46,
-      "end": 117.96
-     },
-     {
-      "start": 118.66,
-      "end": 122.15
-     }
-    ]
    }
   },
   {
@@ -1620,231 +1879,20 @@
     "label": "Morgen-Lagebericht",
     "at": "2026-12-23T04:30:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-22-morgen",
-   "slot": "morgen",
-   "label": "Morgen-Lagebericht",
-   "generated": "2026-12-22T07:39:17.860Z",
-   "from": "2026-12-21T19:39:17.860Z",
-   "to": "2026-12-22T07:39:17.860Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Morgen: Chips, Gaza, Sturm",
-   "overall": "erhöht",
-   "intro": "Guten Morgen. Hier ist die Lage am Dienstag, dem 22. Dezember, für die vergangenen zwölf Stunden. Die wichtigsten Themen sind neue US-Exportregeln für KI-Chips, Luftangriffe im Gazastreifen, ein Wintersturm in den Vereinigten Staaten und eine Übergangslösung an der Spitze der Vereinten Nationen.",
-   "outro": "Das war die Lage am Morgen. Wir melden uns im Laufe des Tages mit neuen Entwicklungen zurück.",
-   "segments": [
-    {
-     "region": "Nordamerika",
-     "place": "Washington",
-     "lat": 38.9,
-     "lon": -77.04,
-     "zoom": 4,
-     "headline": "US-Kongress beschließt Exportbeschränkungen für KI-Chips",
-     "facts": [
-      "Strengere Ausfuhrregeln für KI-Chips beschlossen",
-      "Auslöser ist ein Skandal um Nvidia",
-      "China kündigt bei weiterem Vorgehen Gegenmaßnahmen an"
-     ],
-     "narration": "Den Anfang macht Washington. Der US-Kongress hat strengere Ausfuhrregeln für KI-Chips beschlossen, nachdem es einen Skandal um den Chiphersteller Nvidia gab. Laut dem chinesischen Handelsministerium drohen im Falle eines weiteren Vorgehens der USA Gegenmaßnahmen aus Peking. Die Europäische Kommission bedauert die Verabschiedung des Gesetzes, das die Kontrollen mit anderen Staaten abstimmen soll.",
-     "level": "hoch",
-     "time": "2026-12-22T06:54:51.000Z",
-     "tab": "welt",
-     "storyId": "f2681c351196",
-     "image": null,
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Europäische Kommission",
-       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2902"
-      }
-     ]
-    },
-    {
-     "region": "Naher Osten",
-     "place": "Gazastreifen",
-     "lat": 31.4,
-     "lon": 34.4,
-     "zoom": 3,
-     "headline": "Israelische Luftangriffe im Gazastreifen: Sieben Tote",
-     "facts": [
-      "Sieben Tote laut Gesundheitsbehörden",
-      "Angriffe laut israelischem Militär gegen Hamas",
-      "Laut BBC traf ein Angriff ein UN-Gebäude"
-     ],
-     "narration": "Im Gazastreifen sind nach Angaben von Gesundheitsbehörden bei israelischen Luftangriffen sieben Menschen getötet worden. Das israelische Militär erklärt, die Angriffe hätten sich gegen Kämpfer der Hamas gerichtet. Nach Angaben der BBC traf einer der Angriffe auch ein Gebäude des UN-Büros, in dem ein Kind Schutz gesucht hatte. Weitere Details zu diesem Vorfall liegen nicht vor.",
-     "level": "hoch",
-     "time": "2026-12-21T22:44:35.000Z",
-     "tab": "welt",
-     "storyId": "2f3ef7ca81cf",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "Gus at Dutch Wikipedia"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Nordamerika",
-     "place": "Vereinigte Staaten",
-     "lat": 39,
-     "lon": -98,
-     "zoom": 2,
-     "headline": "Wintersturm lässt Hunderttausende ohne Strom",
-     "facts": [
-      "Hunderttausende Haushalte ohne Strom",
-      "Sturm bedroht Weihnachtsreisen",
-      "Weiterer Regen, Schnee und starker Wind erwartet"
-     ],
-     "narration": "Weiter in die Vereinigten Staaten. Dort sind laut BBC Hunderttausende Haushalte ohne Strom, während ein Wintersturm die Reisen zu Weihnachten bedroht. Für diese Woche werden weiterer Regen, Schnee und starke Winde erwartet, und zugleich sind viele Millionen Menschen unterwegs.",
-     "level": "mittel",
-     "time": "2026-12-22T03:36:05.000Z",
-     "tab": "welt",
-     "storyId": "6714811fcf80",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "original image by NASA; crop by Ryan Kaldari"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "International",
-     "place": "New York",
-     "lat": 40.75,
-     "lon": -73.97,
-     "zoom": 4,
-     "headline": "UN-Sicherheitsrat ohne Einigung über Nachfolge",
-     "facts": [
-      "Keine Einigung auf Nachfolger für Guterres",
-      "Übergangsverantwortlicher ab 1. Januar",
-      "Weltorganisation wird übergangsweise geführt"
-     ],
-     "narration": "Bei den Vereinten Nationen gibt es noch keine Entscheidung über die Nachfolge von Generalsekretär António Guterres. Der UN-Sicherheitsrat konnte sich nicht auf einen Nachfolger einigen. Stattdessen soll ab dem 1. Januar ein Übergangsverantwortlicher die Weltorganisation führen.",
-     "level": "hoch",
-     "time": "2026-12-22T04:12:42.000Z",
-     "tab": "top",
-     "storyId": "f3ac4b7b6dc2",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg/500px-United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_in_New_York_City%2C_view_from_Roosevelt_Island.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Neptuul"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
-      }
-     ]
-    },
-    {
-     "region": "Naher Osten",
-     "place": "Iran",
-     "lat": 35.7,
-     "lon": 51.4,
-     "zoom": 2,
-     "headline": "Iran: Berichte über mehr Folter und Hinrichtungen",
-     "facts": [
-      "Menschenrechtsorganisationen werfen Iran Folter vor",
-      "Vorwürfe betreffen die Zeit seit Januar",
-      "Quelle ist laut BBC eine Berufung auf Iraner"
-     ],
-     "narration": "Aus dem Iran kommen neue Vorwürfe. Menschenrechtsorganisationen werfen dem Land vor, seit dem Vorgehen im Januar den Einsatz von Folter gegen Häftlinge verstärkt zu haben. Die BBC berichtet unter Berufung auf Aussagen von Iranern.",
-     "level": "mittel",
-     "time": "2026-12-22T06:00:17.000Z",
-     "tab": "top",
-     "storyId": "78f4747bd389",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Uwe Dedering"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgaden",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 4,
-     "headline": "Frostwarnung und Glättegefahr im Berchtesgadener Land",
-     "facts": [
-      "Frost bis minus sechs Grad angekündigt",
-      "Glättegefahr mit erhöhter Rutschgefahr",
-      "Gilt ab Dienstagabend bis Mittwochvormittag"
-     ],
-     "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing vor mäßigem Frost bis minus sechs Grad sowie vor Glätte. Die Warnung gilt von Dienstagabend, 22:00 Uhr, bis Mittwochvormittag, 10:00 Uhr. Autofahrer und Fußgänger sollten ihr Verhalten im Straßenverkehr entsprechend anpassen.",
-     "level": "mittel",
-     "time": "2026-12-21T21:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "56d9200b9a03",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Abend-Lagebericht",
-    "at": "2026-12-22T20:00:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 19,
-   "input": 154913,
-   "output": 67321
+   "calls": 20,
+   "input": 162697,
+   "output": 72406
   }
  },
- "generated": "2026-12-25T07:03:25.649Z",
+ "generated": "2026-12-25T20:28:08.918Z",
  "costThisMonth": {
-  "calls": 19,
-  "input": 154913,
-  "output": 67321,
-  "usd": 0.049
+  "calls": 20,
+  "input": 162697,
+  "output": 72406,
+  "usd": 0.052
  }
 }

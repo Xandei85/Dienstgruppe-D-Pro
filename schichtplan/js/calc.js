@@ -181,6 +181,44 @@
     return days * (Number(member.weekly_hours) || 40) / 5;
   };
 
+  /** Soll-Stunden eines einzelnen Tages */
+  C.sollDay = function (member, d, settings) {
+    if (settings.sollMode === "aus") return 0;
+    const wd = d.getDay();
+    if (wd === 0 || wd === 6 || C.holidayName(d, settings)) return 0;
+    return (Number(member.weekly_hours) || 40) / 5;
+  };
+
+  /**
+   * Stundenkonto an einem Tag (Ende des Tages).
+   * Ausgangspunkt: Stand laut Dienstrechner (carry_hours) am carry_date;
+   * ohne Datum gilt der Wert als Stand zum 31.12. des Vorjahres.
+   */
+  C.balanceAt = function (member, isoDate, state) {
+    const { settings, codesMap, entries } = state;
+    const anchor = member.carry_date || `${new Date().getFullYear() - 1}-12-31`;
+    let bal = Number(member.carry_hours) || 0;
+    const target = C.parse(isoDate);
+    let d = C.addDays(C.parse(anchor), 1);
+    const sign = d <= target ? 1 : -1;
+    if (sign < 0) { // Zieltag liegt vor dem Stand: rückwärts rechnen
+      d = C.parse(anchor);
+      while (d > target) {
+        const iso = C.iso(d);
+        const md = C.memberDay(member, d, entries[member.id + "|" + iso], settings, codesMap);
+        bal -= md.worked + md.credit - C.sollDay(member, d, settings);
+        d = C.addDays(d, -1);
+      }
+      return bal;
+    }
+    for (let i = 0; d <= target && i < 3000; i++, d = C.addDays(d, 1)) {
+      const iso = C.iso(d);
+      const md = C.memberDay(member, d, entries[member.id + "|" + iso], settings, codesMap);
+      bal += md.worked + md.credit - C.sollDay(member, d, settings);
+    }
+    return bal;
+  };
+
   /** Monatsauswertung für eine Person */
   C.monthStats = function (member, y, m, state) {
     const { settings, codesMap } = state;

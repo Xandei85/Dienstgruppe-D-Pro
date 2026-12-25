@@ -65,6 +65,7 @@
   // ---------- Kopfzeile ----------
   function renderHeader() {
     $("#groupName").textContent = st.settings.groupName || "Dienstgruppe D";
+    $("#unitName").textContent = st.settings.unitName || "Polizeiinspektion Berchtesgaden";
     $("#modeBadge").textContent = st.mode === "demo" ? "DEMO" : "LIVE";
     $("#modeBadge").className = "badge " + (st.mode === "demo" ? "badge-demo" : "badge-live");
     const sel = $("#meSelect");
@@ -190,13 +191,13 @@
       if (nd) h += `<div class="card muted-card">Dienstfrei. Dein nächster Dienst: <b>${C.fmtDateLong(nd.d)}</b> – ${nd.md.eff.map(shiftLabel).join(" + ")}</div>`;
     }
 
-    // Wachhänger
+    // Wachinger
     if (info.shifts.N) {
       const w = st.watch[iso];
       const wm = w && memberById(w);
       const sug = watchSuggestion(iso);
       h += `<section class="card watch-card">
-        <header><b>🛡️ Wachhänger Nacht</b><small>${shiftTime("N")}</small></header>
+        <header><b>🛡️ Wachinger Nacht</b><small>${shiftTime("N")}</small></header>
         <div class="watch-now">${wm ? `<span class="big">${esc(wm.name)}</span>${info.shifts.N.present.some((p) => p.m.id === wm.id) ? "" : `<span class="warn">⚠️ ${esc(wm.name)} ist laut Plan in dieser Nacht nicht im Dienst</span>`}` : `<span class="muted">noch niemand eingetragen</span>`}
         ${!wm && sug ? `<small class="muted">Vorschlag laut Gerechtigkeitsliste: <b>${esc(sug.name)}</b></small>` : ""}</div>
         <div class="row wrap">
@@ -338,13 +339,15 @@
     if (mine) {
       const nd = nextDutyFor(mine, todayISO());
       const stats = C.monthStats(mine, new Date().getFullYear(), new Date().getMonth(), st);
+      const bal = C.balanceAt(mine, todayISO(), st);
       h += `<div class="hero">
-        <div><small>Hallo ${esc(mine.name)} – dein nächster Dienst</small>
+        <div><small>Servus ${esc(mine.name)} – dein nächster Dienst</small>
           <div class="hero-big">${nd ? `${nd.iso === todayISO() ? "Heute" : C.fmtDateLong(nd.d)}` : "–"}</div>
           <div>${nd ? nd.md.eff.map((s) => `${shiftLabel(s)} ${shiftTime(s)}`).join(" · ") : ""}</div></div>
         <div class="hero-kpis">
-          <div><small>Saldo Monat</small><b class="${stats.saldo < 0 ? "neg" : "pos"}">${C.signH(stats.saldo)}</b></div>
-          <div><small>DuZ Monat</small><b>${C.fmtEur(stats.duzActual.eur)}</b></div>
+          <div><small>Stundenkonto</small><b>${C.signH(bal)}</b></div>
+          <div><small>Zulagen ${C.MONTHS[new Date().getMonth()]}</small><b>${C.fmtEur(stats.duzActual.eur)}</b></div>
+          <a class="hero-btn" href="#konto">✍️ Frei eintragen</a>
         </div></div>`;
     } else {
       h += `<div class="card info">👋 Bitte oben bei <b>„Ich bin“</b> deinen Namen wählen – dann siehst du deinen nächsten Dienst und dein Konto.</div>`;
@@ -417,7 +420,7 @@
         const md = C.memberDay(mb, x.dt, e, st.settings, st.codesMap);
         const cls = [md.base.length ? "duty" : "", x.dt.getDay() === 0 || x.hol ? "sun" : "", x.dt.getDay() === 6 ? "sat" : "", x.iso === todayISO() ? "today" : "", st.watch[x.iso] === mb.id ? "watch" : ""].join(" ");
         const c = e && st.codesMap[e.code];
-        h += `<td class="${cls}" data-cell="${mb.id}|${x.iso}" ${e && e.note ? `title="${esc(e.note)}"` : ""}>${c ? `<span class="cc" style="--c:${c.color}">${esc(e.code)}${e.shifts ? `<sup>${esc(e.shifts)}</sup>` : ""}</span>` : md.eff.length ? `<span class="on">${md.eff.join("")}</span>` : ""}${st.watch[x.iso] === mb.id ? `<i class="w" title="Wachhänger">🛡</i>` : ""}${e && e.note ? `<i class="n"></i>` : ""}</td>`;
+        h += `<td class="${cls}" data-cell="${mb.id}|${x.iso}" ${e && e.note ? `title="${esc(e.note)}"` : ""}>${c ? `<span class="cc" style="--c:${c.color}">${esc(e.code)}${e.shifts ? `<sup>${esc(e.shifts)}</sup>` : ""}</span>` : md.eff.length ? `<span class="on">${md.eff.join("")}</span>` : ""}${st.watch[x.iso] === mb.id ? `<i class="w" title="Wachinger">🛡</i>` : ""}${e && e.note ? `<i class="n"></i>` : ""}</td>`;
       });
       h += `<td class="sum" title="geleistet / Soll">${C.fmtH(stats.worked).replace(" h", "")}</td></tr>`;
     });
@@ -513,77 +516,155 @@
   // =====================================================================
   function renderKonto() {
     const mem = activeMembers();
-    const sel = memberById(ui.kontoMember) || me() || mem[0];
+    const mine = me();
+    const sel = memberById(ui.kontoMember) || mine || mem[0];
     if (!sel) { view.innerHTML = `<p>Keine Mitarbeiter angelegt.</p>`; return; }
     const { y, m } = ui.ym;
     const s = C.monthStats(sel, y, m, st);
+    const isMe = mine && mine.id === sel.id;
     // Jahreswerte
-    let yearSaldo = Number(sel.carry_hours) || 0, yearDuz = 0, yearRows = [];
-    const yearCodes = {}, yearCodeH = {};
+    let yearDuz = 0;
+    const yearRows = [], yearCodes = {}, yearCodeH = {}, accH = { AZA: 0, AA: 0 };
     let yearWatch = 0;
     for (let mm = 0; mm < 12; mm++) {
       const x = C.monthStats(sel, y, mm, st);
       const past = new Date(y, mm, 1) <= new Date();
-      if (past) { yearSaldo += x.saldo; yearDuz += x.duzActual.eur; }
+      if (past) yearDuz += x.duzActual.eur;
       yearWatch += x.watch;
       Object.entries(x.codes).forEach(([k, v]) => (yearCodes[k] = (yearCodes[k] || 0) + v));
-      Object.entries(x.codeHours).forEach(([k, v]) => (yearCodeH[k] = (yearCodeH[k] || 0) + v));
+      Object.entries(x.codeHours).forEach(([k, v]) => {
+        yearCodeH[k] = (yearCodeH[k] || 0) + v;
+        const acc = (st.codesMap[k] || {}).account;
+        if (acc) accH[acc] = (accH[acc] || 0) + v;
+      });
       yearRows.push({ mm, x, past });
     }
+    const today = todayISO();
+    const balToday = C.balanceAt(sel, today, st);
+    const monthEnd = C.iso(new Date(y, m, C.daysInMonth(y, m)));
+    const balMonthEnd = C.balanceAt(sel, monthEnd, st);
     const otRate = st.settings.overtimeRates[sel.grade] || 0;
     const curR = C.ratesFor(new Date(y, m, 15), st.settings);
     const lost = s.duzPossible.eur - s.duzActual.eur;
+    const anchorTxt = sel.carry_date ? C.fmtDate(C.parse(sel.carry_date)) + C.parse(sel.carry_date).getFullYear() : "31.12." + (new Date().getFullYear() - 1);
+
     let h = `<div class="row between wrap">
-      <label>Person: <select id="kontoSel">${mem.map((x) => `<option value="${x.id}" ${x.id === sel.id ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label>
-      <button class="btn ghost" id="icsBtn">📲 Meine Dienste in den Handy-Kalender</button></div>`;
+      <label class="inline">Bereich von <select id="kontoSel">${mem.map((x) => `<option value="${x.id}" ${x.id === sel.id ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</select></label>
+      <button class="btn ghost" id="icsBtn">📲 Dienste in den Handy-Kalender</button></div>`;
     h += monthNav(y, m);
+
+    // ---------- Frei eintragen (Knopf + Kalender) ----------
+    const quick = st.settings.codes.filter((c) => c.off || c.extra);
+    if (!ui.pick || !st.codesMap[ui.pick] && ui.pick !== "DEL") ui.pick = "U";
+    h += `<section class="card self-card"><header><b>✍️ Frei eintragen</b><small>${isMe ? "1. Kürzel antippen · 2. Tage im Kalender antippen · nochmal tippen = wieder löschen" : `Nur ${esc(sel.name)} selbst – oben bei „Ich bin“ den eigenen Namen wählen.`}</small></header>
+      <div class="pick-row">${quick.map((c) => `<button class="pick ${ui.pick === c.code ? "on" : ""}" data-pick="${esc(c.code)}" style="--c:${c.color}" title="${esc(c.label)}"><b>${esc(c.code)}</b><small>${esc(c.label.split(" (")[0].split(" – ")[0])}</small></button>`).join("")}
+        <button class="pick del ${ui.pick === "DEL" ? "on" : ""}" data-pick="DEL" style="--c:#c62828"><b>✖</b><small>Löschen</small></button></div>
+      <div class="cal ${isMe ? "" : "locked"}">${["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"].map((w) => `<div class="cal-h">${w}</div>`).join("")}`;
+    const first = new Date(y, m, 1);
+    for (let i = 0; i < (first.getDay() + 6) % 7; i++) h += `<div></div>`;
+    for (let d = 1; d <= C.daysInMonth(y, m); d++) {
+      const dt = new Date(y, m, d), iso = C.iso(dt);
+      const e = st.entries[sel.id + "|" + iso];
+      const md = C.memberDay(sel, dt, e, st.settings, st.codesMap);
+      const c = e && st.codesMap[e.code];
+      const hol = C.holidayName(dt, st.settings);
+      h += `<button class="cal-d ${md.base.length ? "duty" : ""} ${iso === today ? "today" : ""} ${dt.getDay() === 0 || hol ? "sun" : ""}" data-cal="${iso}" ${isMe ? "" : "disabled"} title="${esc(hol || "")}">
+        <span class="n">${d}</span><span class="b">${md.base.join("") || ""}</span>
+        ${c ? `<span class="cc" style="--c:${c.color}">${esc(e.code)}</span>` : ""}</button>`;
+    }
+    h += `</div></section>`;
+
+    // ---------- Kennzahlen ----------
     h += `<div class="kpis">
-      <div class="kpi"><small>Soll-Stunden</small><b>${C.fmtH(s.soll)}</b><i>${st.settings.sollMode === "aus" ? "kein Soll" : (sel.weekly_hours || 40) + " h/Woche"}</i></div>
-      <div class="kpi"><small>Geleistet</small><b>${C.fmtH(s.worked)}</b><i>von ${C.fmtH(s.possibleH)} laut Plan</i></div>
-      <div class="kpi"><small>Gutschrift (U/K/LG)</small><b>${C.fmtH(s.credit)}</b><i>zählt wie Dienst</i></div>
-      <div class="kpi ${s.saldo < 0 ? "neg" : "pos"}"><small>Saldo Monat</small><b>${C.signH(s.saldo)}</b><i>Über-/Unterstunden</i></div>
-      <div class="kpi ${yearSaldo < 0 ? "neg" : "pos"}"><small>Stundenkonto ${y}</small><b>${C.signH(yearSaldo)}</b><i>inkl. Übertrag ${C.fmtH(Number(sel.carry_hours) || 0)}</i></div>
-    </div>
-    <section class="card"><header><b>💶 Zulage für Dienst zu ungünstigen Zeiten (DuZ)</b><small>§ 11 BayZulV · Nacht und Sonn-/Feiertag steuerfrei, Samstag steuerpflichtig · Sätze gültig ab ${esc(curR.from.split("-").reverse().join("."))}</small></header>
+      <div class="kpi ${balToday < 0 ? "neg" : "pos"}"><small>Stundenkonto heute</small><b>${C.signH(balToday)}</b><i>ab Stand ${anchorTxt} gerechnet</i></div>
+      <div class="kpi ${balMonthEnd < 0 ? "neg" : "pos"}"><small>Ende ${C.MONTHS[m]}</small><b>${C.signH(balMonthEnd)}</b><i>mit allen Eintragungen</i></div>
+      <div class="kpi"><small>Geleistet ${C.MONTHS[m]}</small><b>${C.fmtH(s.worked)}</b><i>von ${C.fmtH(s.possibleH)} laut Plan · Soll ${C.fmtH(s.soll)}</i></div>
+      <div class="kpi ${s.saldo < 0 ? "neg" : "pos"}"><small>Saldo ${C.MONTHS[m]}</small><b>${C.signH(s.saldo)}</b><i>inkl. Gutschrift U/K/LG ${C.fmtH(s.credit)}</i></div>
+      <div class="kpi money"><small>Zulagen ${C.MONTHS[m]}</small><b>${C.fmtEur(s.duzActual.eur)}</b><i>möglich ${C.fmtEur(s.duzPossible.eur)}</i></div>
+    </div>`;
+
+    // ---------- Stundenkonto laut Dienstrechner ----------
+    h += `<section class="card"><header><b>⏱️ Mein Stundenkonto laut Dienstrechner</b><small>Stand eintragen – die App rechnet ab diesem Tag mit allen Diensten und Eintragungen weiter</small></header>
+      <form id="carryForm" class="row wrap">
+        <label class="inline">Stand (Stunden, z. B. 37,5 oder -4)<input name="h" type="text" inputmode="decimal" value="${String(Number(sel.carry_hours) || 0).replace(".", ",")}" ${isMe ? "" : "disabled"}/></label>
+        <label class="inline">am<input name="d" type="date" value="${esc(sel.carry_date || "")}" ${isMe ? "" : "disabled"}/></label>
+        ${isMe ? `<button class="btn primary">Übernehmen</button>` : ""}
+      </form>
+      <div class="kpis small">
+        <div class="kpi"><small>AZA ${y} abgebaut</small><b>${C.fmtH(accH.AZA || 0)}</b></div>
+        <div class="kpi"><small>AA ${y} abgebaut</small><b>${C.fmtH(accH.AA || 0)}</b></div>
+        <div class="kpi"><small>Urlaubstage ${y}</small><b>${yearCodes.U || 0} / ${st.settings.vacationDays}</b></div>
+        <div class="kpi"><small>🛡️ Wachen ${y}</small><b>${yearWatch}</b></div>
+      </div>
+      <p class="hint">Rechnung je Tag: geleistete Stunden + Gutschrift (U, K, LG) − Soll (${sel.weekly_hours || 40} h/Woche ÷ 5 je Werktag). AZA und AA ziehen den ausgefallenen Dienst vom Konto ab. Am besten jeden Monat den Stand vom Dienstrechner neu eintragen.</p>
+    </section>`;
+
+    // ---------- DuZ ----------
+    h += `<section class="card"><header><b>💶 Meine Zulagen (Dienst zu ungünstigen Zeiten)</b><small>§ 11 BayZulV · Sätze gültig ab ${esc(curR.from.split("-").reverse().join("."))}</small></header>
       <div class="duz-compare">
         <div><small>möglich (alle Dienste laut Plan)</small><b>${C.fmtEur(s.duzPossible.eur)}</b></div>
         <div class="arrow">→</div>
         <div><small>tatsächlich (mit deinen Eintragungen)</small><b class="big">${C.fmtEur(s.duzActual.eur)}</b></div>
-        <div><small>Differenz durch U/AZA usw.</small><b class="${lost > 0.005 ? "neg" : ""}">${lost > 0.005 ? "−" + C.fmtEur(lost) : C.fmtEur(0)}</b></div>
+        <div><small>weniger durch U/AZA/AA usw.</small><b class="${lost > 0.005 ? "neg" : ""}">${lost > 0.005 ? "−" + C.fmtEur(lost) : C.fmtEur(0)}</b></div>
       </div>
-      <table class="tbl"><thead><tr><th>Art</th><th>Satz / Std.</th><th>Stunden möglich</th><th>Stunden tatsächlich</th><th>Betrag</th></tr></thead><tbody>
-        <tr><td>🌙 Nacht 20–6 Uhr (auch an Sonn-/Feiertagen)</td><td>${C.fmtEur(curR.night)}</td><td>${C.fmtH(s.duzPossible.nacht)}</td><td>${C.fmtH(s.duzActual.nacht)}</td><td>${C.fmtEur(s.duzActual.nachtEur)}</td></tr>
-        <tr><td>☀️ Sonn-/Feiertag 6–20 Uhr (auch Karsamstag, Pfingstsamstag, 24./31.12. ab 12 Uhr)</td><td>${C.fmtEur(curR.sun)}</td><td>${C.fmtH(s.duzPossible.sonn)}</td><td>${C.fmtH(s.duzActual.sonn)}</td><td>${C.fmtEur(s.duzActual.sonnEur)}</td></tr>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Art</th><th>Satz / Std.</th><th>Std. möglich</th><th>Std. tatsächlich</th><th>Betrag</th></tr></thead><tbody>
+        <tr><td>🌙 Nacht 20–6 Uhr</td><td>${C.fmtEur(curR.night)}</td><td>${C.fmtH(s.duzPossible.nacht)}</td><td>${C.fmtH(s.duzActual.nacht)}</td><td>${C.fmtEur(s.duzActual.nachtEur)}</td></tr>
+        <tr><td>☀️ Sonn-/Feiertag 6–20 Uhr*</td><td>${C.fmtEur(curR.sun)}</td><td>${C.fmtH(s.duzPossible.sonn)}</td><td>${C.fmtH(s.duzActual.sonn)}</td><td>${C.fmtEur(s.duzActual.sonnEur)}</td></tr>
         <tr><td>🟦 Samstag 13–20 Uhr</td><td>${C.fmtEur(st.settings.policeAllowance === false ? curR.sat : curR.satPol)}</td><td>${C.fmtH(s.duzPossible.samstag)}</td><td>${C.fmtH(s.duzActual.samstag)}</td><td>${C.fmtEur(s.duzActual.samstagEur)}</td></tr>
-      </tbody></table>
-      <p class="hint">Zulage gibt es nur für die Stunden im jeweiligen Zeitfenster: beim Nachtdienst 18:45–6:45 also 10 Stunden (20–6 Uhr), nicht 12. Die DuZ wird i. d. R. mit dem übernächsten Monat ausgezahlt. Alle Angaben sind eine Schätzung – maßgeblich ist die Abrechnung des Landesamts für Finanzen.</p>
+      </tbody></table></div>
+      <p class="hint">* auch Karsamstag, Pfingstsamstag und 24./31.12. ab 12 Uhr. Beim Nachtdienst zählen nur 20–6 Uhr (10 Std.). Nacht und Sonntag steuerfrei, Samstag steuerpflichtig. Schätzung – maßgeblich ist die Abrechnung des LfF.</p>
     </section>`;
-    if (otRate) {
-      h += `<section class="card"><header><b>⏱️ Mehrarbeit</b><small>Art. 61 BayBesG · ${esc(sel.grade)}: ${C.fmtEur(otRate)} je Stunde</small></header>
-        <p>Dein Stundenkonto ${y}: <b>${C.signH(yearSaldo)}</b>${yearSaldo > 0 ? ` – rechnerisch wären das bei Auszahlung als Mehrarbeitsvergütung ca. <b>${C.fmtEur(Math.floor(yearSaldo) * otRate)}</b> (brutto) wert.` : "."}</p>
-        <p class="hint">Mehrarbeit wird vorrangig durch Freizeit (AZA) ausgeglichen. Vergütet wird nur, wenn ein Ausgleich innerhalb eines Jahres aus dienstlichen Gründen nicht möglich war.</p></section>`;
+    if (otRate && balToday > 0) {
+      h += `<section class="card"><header><b>💰 Wert der Mehrarbeit</b><small>Art. 61 BayBesG · ${esc(sel.grade)}: ${C.fmtEur(otRate)} je Stunde</small></header>
+        <p>Dein Stundenkonto heute: <b>${C.signH(balToday)}</b> – rechnerisch ca. <b>${C.fmtEur(Math.floor(balToday) * otRate)}</b> brutto, falls es ausbezahlt würde.</p>
+        <p class="hint">Mehrarbeit wird vorrangig durch Freizeit ausgeglichen; vergütet wird nur, wenn das innerhalb eines Jahres dienstlich nicht möglich war.</p></section>`;
     }
-    h += `<section class="card"><header><b>Abwesenheiten ${y}</b></header><div class="kpis small">
-      ${st.settings.codes.filter((c) => yearCodes[c.code]).map((c) => `<div class="kpi">${codeChip(c.code)}<b>${yearCodes[c.code]}×</b><i>${C.fmtH(yearCodeH[c.code] || 0)}</i></div>`).join("") || `<p class="muted">Keine.</p>`}
-      <div class="kpi"><small>Urlaubstage genutzt</small><b>${yearCodes.U || 0} / ${st.settings.vacationDays}</b><i>Dienst-Tage mit U</i></div>
-      <div class="kpi"><small>🛡️ Wachen ${y}</small><b>${yearWatch}</b></div>
-    </div></section>`;
     // Dienste im Monat
-    h += `<section class="card"><header><b>Meine Dienste im ${C.MONTHS[m]}</b></header><table class="tbl"><thead><tr><th>Tag</th><th>Plan</th><th>Eintrag</th><th>Stunden</th><th>DuZ</th></tr></thead><tbody>
+    h += `<section class="card"><header><b>Meine Dienste im ${C.MONTHS[m]}</b></header><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Tag</th><th>Plan</th><th>Eintrag</th><th>Stunden</th><th>Zulage</th></tr></thead><tbody>
       ${s.days.map((x) => `<tr><td>${C.WD[x.dt.getDay()]} ${C.fmtDate(x.dt)}${C.holidayName(x.dt, st.settings) ? " 🎉" : ""}</td><td>${x.md.base.join("+") || "–"}</td>
         <td>${x.entry ? codeChip(x.entry.code, true) + (x.entry.note ? ` <small>${esc(x.entry.note)}</small>` : "") : ""}${st.watch[x.iso] === sel.id ? " 🛡️" : ""}</td>
         <td>${C.fmtH(x.md.worked)}</td><td>${C.fmtEur(x.duz.eur)}</td></tr>`).join("")}
-      </tbody></table></section>`;
+      </tbody></table></div></section>`;
     // Jahresübersicht
     const maxDuz = Math.max(1, ...yearRows.map((r) => r.x.duzPossible.eur));
-    h += `<section class="card"><header><b>Jahresübersicht ${y}</b></header><table class="tbl"><thead><tr><th>Monat</th><th>geleistet</th><th>Saldo</th><th>DuZ tatsächlich</th><th></th></tr></thead><tbody>
+    h += `<section class="card"><header><b>Jahresübersicht ${y}</b></header><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Monat</th><th>geleistet</th><th>Saldo</th><th>Zulagen</th><th></th></tr></thead><tbody>
       ${yearRows.map((r) => `<tr class="${r.mm === m ? "sel" : ""}"><td>${C.MONTHS[r.mm].slice(0, 3)}</td><td>${C.fmtH(r.x.worked)}</td><td class="${r.x.saldo < 0 ? "neg" : "pos"}">${C.signH(r.x.saldo)}</td><td>${C.fmtEur(r.x.duzActual.eur)}</td>
         <td class="barcell"><div class="bar bg" style="width:${(r.x.duzPossible.eur / maxDuz) * 100}%"></div><div class="bar" style="width:${(r.x.duzActual.eur / maxDuz) * 100}%"></div></td></tr>`).join("")}
-      </tbody><tfoot><tr><th>Summe bisher</th><th></th><th>${C.signH(yearSaldo)}</th><th>${C.fmtEur(yearDuz)}</th><th></th></tr></tfoot></table></section>`;
+      </tbody><tfoot><tr><th>Zulagen bisher</th><th></th><th></th><th>${C.fmtEur(yearDuz)}</th><th></th></tr></tfoot></table></div></section>`;
     view.innerHTML = h;
     bindMonthNav(renderKonto);
     $("#kontoSel").addEventListener("change", (e) => { ui.kontoMember = e.target.value; renderKonto(); });
     $("#icsBtn").addEventListener("click", () => exportICS(sel));
+    $$("[data-pick]", view).forEach((b) => b.addEventListener("click", () => {
+      ui.pick = b.dataset.pick;
+      $$("[data-pick]", view).forEach((x) => x.classList.toggle("on", x === b));
+    }));
+    $$("[data-cal]", view).forEach((b) => b.addEventListener("click", async () => {
+      if (!isMe) return;
+      const iso = b.dataset.cal;
+      const e = st.entries[sel.id + "|" + iso];
+      const code = st.codesMap[ui.pick];
+      if (ui.pick === "DEL" || (e && e.code === ui.pick)) {
+        if (e) { await S.clearEntry(sel.id, iso); toast(`${C.fmtDate(C.parse(iso))} gelöscht`); }
+        return;
+      }
+      const base = C.baseShifts(C.parse(iso), st.settings);
+      if (code && code.off && !base.length) return toast("An diesem Tag hast du keinen Dienst", true);
+      if (code && code.extra) return openEntryDialog(sel, iso, renderKonto);
+      await S.setEntry(sel.id, iso, ui.pick, e ? e.note : "", null);
+      toast(`${ui.pick} am ${C.fmtDate(C.parse(iso))} eingetragen`);
+    }));
+    const cf = $("#carryForm");
+    if (cf) cf.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const f = new FormData(cf);
+      const hv = parseFloat(String(f.get("h")).replace(",", "."));
+      if (isNaN(hv)) return toast("Bitte eine Zahl eingeben", true);
+      const dv = f.get("d") || todayISO();
+      await S.saveMember(Object.assign({}, sel, { carry_hours: hv, carry_date: dv }));
+      toast("Stundenkonto übernommen");
+      render();
+    });
   }
 
   function exportICS(member) {
@@ -620,7 +701,7 @@
     for (let i = 0; i < 5; i++) { const d = C.addDays(new Date(), i); if (C.baseShifts(d, st.settings).includes("N")) { nextN = C.iso(d); break; } }
     const sug = nextN && watchSuggestion(nextN);
     const curW = nextN && st.watch[nextN] && memberById(st.watch[nextN]);
-    let h = `<div class="row between wrap"><h2>🛡️ Wachhänger – Gerechtigkeitsliste</h2>
+    let h = `<div class="row between wrap"><h2>🛡️ Wachinger – Gerechtigkeitsliste</h2>
       <div class="row"><button class="nav" data-y="-1">◀</button><b>${y}</b><button class="nav" data-y="1">▶</button></div></div>
       <p class="hint">Wer nachts unten auf der Wache sitzt, wird hier gezählt. Eintragen geht mit einem Klick unter <b>Heute</b> („Ich mache Wache“) oder im Monatsplan über das Datum. Die <b>Quote</b> = Wachen ÷ eigene Nachtdienste – so ist es fair, auch wenn jemand viel Urlaub hatte.</p>`;
     if (nextN) {
@@ -676,14 +757,13 @@
       <button class="nav" data-y="-1">◀</button><b>${y}</b><button class="nav" data-y="1">▶</button></div></div>
       <div class="kpis">
         <div class="kpi"><small>Dienststunden Team</small><b>${C.fmtH(tot.worked)}</b></div>
-        <div class="kpi"><small>DuZ Team gesamt</small><b>${C.fmtEur(tot.duz)}</b></div>
         <div class="kpi"><small>Wachen</small><b>${tot.watch}</b></div>
         <div class="kpi ${lows.length ? "neg" : "pos"}"><small>Schichten unter Mindeststärke</small><b>${lows.length}</b></div>
       </div>
-      <section class="card"><header><b>Pro Person</b></header><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Name</th><th>geleistet</th><th></th><th>Saldo</th><th>DuZ</th><th>🛡️</th>${codesUsed.map((c) => `<th>${codeChip(c.code, true)}</th>`).join("")}</tr></thead><tbody>
+      <section class="card"><header><b>Pro Person</b></header><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Name</th><th>geleistet</th><th></th><th>Saldo</th><th>🛡️</th>${codesUsed.map((c) => `<th>${codeChip(c.code, true)}</th>`).join("")}</tr></thead><tbody>
       ${rows.map((r) => `<tr><td>${esc(r.mb.name)}</td><td>${C.fmtH(r.worked)}</td><td class="barcell"><div class="bar" style="width:${(r.worked / maxW) * 100}%"></div></td>
-        <td class="${r.saldo < 0 ? "neg" : "pos"}">${C.signH(r.saldo)}</td><td>${C.fmtEur(r.duz)}</td><td>${r.watch}</td>${codesUsed.map((c) => `<td>${r.codes[c.code] || ""}</td>`).join("")}</tr>`).join("")}
-      </tbody></table></div><p class="hint">Saldo ${per === "jahr" ? "über alle 12 Monate (auch zukünftige Monate laut Plan)" : "des Monats"}, ohne Übertrag.</p></section>
+        <td class="${r.saldo < 0 ? "neg" : "pos"}">${C.signH(r.saldo)}</td><td>${r.watch}</td>${codesUsed.map((c) => `<td>${r.codes[c.code] || ""}</td>`).join("")}</tr>`).join("")}
+      </tbody></table></div><p class="hint">Saldo ${per === "jahr" ? "über alle 12 Monate (auch zukünftige Monate laut Plan)" : "des Monats"} (nur geplante Dienste und Einträge – den echten Kontostand sieht jeder unter „Mein Bereich“).</p></section>
       <section class="card"><header><b>⚠️ Unterbesetzte Schichten</b><small>Mindeststärke unter Verwaltung einstellbar</small></header>
         ${lows.length ? `<ul class="list">${lows.slice(0, 60).map((l) => `<li><a href="#" data-goto-day="${l.iso}">${C.WD[C.parse(l.iso).getDay()]} ${C.fmtDate(C.parse(l.iso))}</a> ${esc(shiftLabel(l.s))}: <b class="neg">${l.z.count}</b> von ${l.z.min} – fehlen: ${l.z.absent.map((p) => esc(p.m.name) + " (" + esc(p.entry ? p.entry.code : "") + ")").join(", ")}</li>`).join("")}</ul>` : `<p class="muted">Alles ausreichend besetzt. 👍</p>`}
       </section>`;
@@ -703,14 +783,15 @@
     let h = `<h2>⚙️ Verwaltung</h2>
       <p class="hint">Alle Kolleginnen und Kollegen sind gleichberechtigt. Jede Änderung wird im Änderungsprotokoll mit Namen festgehalten.</p>
       <section class="card"><header><b>👥 Mitarbeiter</b><button class="btn primary" id="addMember">＋ Neu</button></header>
-      <div class="tbl-wrap"><table class="tbl"><thead><tr><th></th><th>Name</th><th>Kürzel</th><th>Rolle</th><th>im Schichtrhythmus</th><th>Bes.-Gruppe</th><th>Std./Woche</th><th>Übertrag h</th><th>aktiv</th><th></th></tr></thead><tbody>
+      <div class="tbl-wrap"><table class="tbl"><thead><tr><th></th><th>Name</th><th>Kürzel</th><th>Rolle</th><th>im Schichtrhythmus</th><th>Bes.-Gruppe</th><th>Std./Woche</th><th>Stundenkonto (Stand)</th><th>aktiv</th><th></th></tr></thead><tbody>
       ${all.map((mb, i) => `<tr class="${mb.active === false ? "inactive" : ""}"><td class="nowrap"><button class="nav sm" data-up="${i}" ${i === 0 ? "disabled" : ""}>▲</button><button class="nav sm" data-down="${i}" ${i === all.length - 1 ? "disabled" : ""}>▼</button></td>
-        <td>${esc(mb.name)}</td><td>${esc(mb.short || "")}</td><td>${esc(mb.role || "")}</td><td>${mb.in_pattern === false ? "nein" : "ja"}</td><td>${esc(mb.grade || "–")}</td><td>${mb.weekly_hours || 40}</td><td>${mb.carry_hours || 0}</td><td>${mb.active === false ? "nein" : "ja"}</td>
+        <td>${esc(mb.name)}</td><td>${esc(mb.short || "")}</td><td>${esc(mb.role || "")}</td><td>${mb.in_pattern === false ? "nein" : "ja"}</td><td>${esc(mb.grade || "–")}</td><td>${mb.weekly_hours || 40}</td><td>${mb.carry_hours || 0} h${mb.carry_date ? ` <small>${C.fmtDate(C.parse(mb.carry_date))}</small>` : ""}</td><td>${mb.active === false ? "nein" : "ja"}</td>
         <td><button class="btn sm" data-edit="${mb.id}">Bearbeiten</button></td></tr>`).join("")}
       </tbody></table></div></section>
 
       <section class="card"><header><b>🕐 Schichten & Rhythmus</b></header>
       <form id="setForm" class="form-grid">
+        <label>Dienststelle<input name="unitName" value="${esc(s.unitName || "Polizeiinspektion Berchtesgaden")}"/></label>
         <label>Name der Dienstgruppe<input name="groupName" value="${esc(s.groupName)}"/></label>
         <label>Erster Spätdienst eines Blocks (Startdatum Rhythmus)<input type="date" name="patternStart" value="${esc(s.patternStart)}"/></label>
         ${["F", "S", "N"].map((k) => `<label>${esc(s.shifts[k].label)} von–bis<span class="row"><input type="time" name="sh_${k}_start" value="${s.shifts[k].start}"/><input type="time" name="sh_${k}_end" value="${s.shifts[k].end}"/></span></label>`).join("")}
@@ -768,6 +849,7 @@
       const f = new FormData(e.target);
       const ns = JSON.parse(JSON.stringify(s));
       ns.groupName = f.get("groupName").trim() || "Dienstgruppe D";
+      ns.unitName = f.get("unitName").trim() || "Polizeiinspektion Berchtesgaden";
       ns.patternStart = f.get("patternStart") || s.patternStart;
       ["F", "S", "N"].forEach((k) => { ns.shifts[k].start = f.get(`sh_${k}_start`); ns.shifts[k].end = f.get(`sh_${k}_end`); ns.minStaff[k] = +f.get(`min_${k}`) || 0; });
       ns.sollMode = f.get("sollMode");
@@ -813,7 +895,8 @@
         <label>Rolle<select name="role">${["beamter", "dgl", "praktikant", "aushilfe", "sonstige"].map((r) => `<option ${x.role === r ? "selected" : ""}>${r}</option>`).join("")}</select></label>
         <label>Besoldungsgruppe (für Mehrarbeit)<select name="grade"><option value="">–</option>${Object.keys(st.settings.overtimeRates).map((g) => `<option ${x.grade === g ? "selected" : ""}>${g}</option>`).join("")}</select></label>
         <label>Wochenstunden<input type="number" step="0.5" name="weekly_hours" value="${x.weekly_hours || 40}"/></label>
-        <label>Übertrag Stundenkonto (h, Jahresbeginn)<input type="number" step="0.25" name="carry_hours" value="${x.carry_hours || 0}"/></label>
+        <label>Stundenkonto laut Dienstrechner (h)<input type="number" step="0.25" name="carry_hours" value="${x.carry_hours || 0}"/></label>
+        <label>Stand vom<input type="date" name="carry_date" value="${esc(x.carry_date || "")}"/></label>
         <label class="pill"><input type="checkbox" name="in_pattern" ${x.in_pattern !== false ? "checked" : ""}/> automatisch im Schichtrhythmus eingeplant</label>
         <label class="pill"><input type="checkbox" name="active" ${x.active !== false ? "checked" : ""}/> aktiv (sichtbar im Plan)</label>
         <div class="full row end"><button class="btn primary">Speichern</button></div>
@@ -823,7 +906,7 @@
         const f = new FormData(e.target);
         Object.assign(x, {
           name: f.get("name").trim(), short: f.get("short").trim().toUpperCase(), role: f.get("role"), grade: f.get("grade"),
-          weekly_hours: +f.get("weekly_hours") || 40, carry_hours: +f.get("carry_hours") || 0,
+          weekly_hours: +f.get("weekly_hours") || 40, carry_hours: +f.get("carry_hours") || 0, carry_date: f.get("carry_date") || null,
           in_pattern: !!f.get("in_pattern"), active: !!f.get("active"),
         });
         await S.saveMember(x); dlg.close(); toast("Gespeichert"); render();

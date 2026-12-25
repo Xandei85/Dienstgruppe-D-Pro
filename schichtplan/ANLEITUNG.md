@@ -13,6 +13,12 @@ Die App funktioniert **ohne Anmeldung** (wie die alte App): Wer den Link hat, ka
 Jeder wählt oben bei **„Ich bin“** seinen Namen – so steht im Änderungsprotokoll, wer was eingetragen hat.
 Den Link deshalb nur innerhalb der Dienstgruppe weitergeben.
 
+## Frei und Stunden selbst eintragen
+1. Oben bei „Ich bin“ den eigenen Namen wählen.
+2. Tab **Mein Bereich** → Karte „Frei eintragen“: Kürzel antippen (U, AZA, AA, K …), dann die Tage im Kalender antippen. Nochmal tippen löscht den Eintrag wieder.
+3. **AA** funktioniert wie AZA: der Dienst fällt weg, die Stunden werden vom Konto abgezogen. AZA und AA werden getrennt gezählt (zwei Stundenkonten).
+4. Darunter „Mein Stundenkonto laut Dienstrechner“: Stand und Datum eintragen, z. B. am Monatsanfang. Die App rechnet ab diesem Tag mit allen Diensten und Einträgen weiter.
+
 ## Auf dem Handy als App
 - **iPhone (Safari):** Seite öffnen → Teilen-Symbol → **„Zum Home-Bildschirm“**.
 - **Android (Chrome):** Menü ⋮ → **„App installieren“**.

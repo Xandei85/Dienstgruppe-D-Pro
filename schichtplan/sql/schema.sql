@@ -15,7 +15,8 @@ create table if not exists public.members (
   in_pattern boolean default true,      -- automatisch im Schichtrhythmus
   grade text,                           -- Besoldungsgruppe für Mehrarbeit (A5-A8 / A9-A12 / A13-A16)
   weekly_hours numeric default 40,
-  carry_hours numeric default 0,        -- Übertrag Stundenkonto
+  carry_hours numeric default 0,        -- Stundenkonto laut Dienstrechner
+  carry_date date,                      -- Stand vom (ab hier rechnet die App weiter)
   active boolean default true,
   sort int default 0,
   created_at timestamptz default now()
@@ -90,8 +91,8 @@ create index if not exists events_date_idx on public.events(date);
 create index if not exists helpers_date_idx on public.helpers(date);
 
 -- ---------------------------------------------------------------------
---  Zugriffsschutz: Nur ANGEMELDETE Nutzer dürfen lesen und schreiben.
---  (Im Original konnte jeder mit dem Link die Daten lesen/ändern.)
+--  Zugriff OHNE Anmeldung (Wunsch der Dienstgruppe): jeder mit dem Link
+--  darf lesen und schreiben. Das Protokoll kann nur ergänzt werden.
 -- ---------------------------------------------------------------------
 do $$
 declare t text;
@@ -99,16 +100,18 @@ begin
   foreach t in array array['members','entries','day_notes','events','helpers','watch','settings','change_log'] loop
     execute format('alter table public.%I enable row level security', t);
     execute format('drop policy if exists "nur angemeldet" on public.%I', t);
-    execute format('create policy "nur angemeldet" on public.%I for all to authenticated using (true) with check (true)', t);
+    execute format('drop policy if exists "alle" on public.%I', t);
+    execute format('create policy "alle" on public.%I for all to anon, authenticated using (true) with check (true)', t);
   end loop;
 end $$;
 
 -- Protokoll darf nur ergänzt, nicht geändert/gelöscht werden
 drop policy if exists "nur angemeldet" on public.change_log;
+drop policy if exists "alle" on public.change_log;
 drop policy if exists "protokoll lesen" on public.change_log;
 drop policy if exists "protokoll schreiben" on public.change_log;
-create policy "protokoll lesen" on public.change_log for select to authenticated using (true);
-create policy "protokoll schreiben" on public.change_log for insert to authenticated with check (true);
+create policy "protokoll lesen" on public.change_log for select to anon, authenticated using (true);
+create policy "protokoll schreiben" on public.change_log for insert to anon, authenticated with check (true);
 
 -- Live-Aktualisierung für alle Geräte
 do $$
@@ -123,3 +126,6 @@ begin
 end $$;
 
 insert into public.settings (id, data) values (1, '{}'::jsonb) on conflict (id) do nothing;
+
+-- Nachrüsten für ältere Installationen
+alter table public.members add column if not exists carry_date date;

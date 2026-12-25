@@ -4,10 +4,10 @@
 
 | Reiter | Wofür | Highlights |
 |---|---|---|
-| **Heute** | Auf einen Blick: Was ist heute/an diesem Tag los? | Dein nächster Dienst, Wochenleiste, Besetzung je Schicht (wer da ist, wer fehlt und warum, Aushilfen), Ist-/Mindeststärke mit Warnung, Wachhänger mit 1-Klick „Ich mache Wache“, **Tagesbemerkung**, Termine/Veranstaltungen, Aushilfen |
+| **Heute** | Auf einen Blick: Was ist heute/an diesem Tag los? | Dein nächster Dienst, Wochenleiste, Besetzung je Schicht (wer da ist, wer fehlt und warum, Aushilfen), Ist-/Mindeststärke mit Warnung, Wachinger mit 1-Klick „Ich mache Wache“, **Tagesbemerkung**, Termine/Veranstaltungen, Aushilfen |
 | **Monat** | Das bekannte „Excel-Raster“ | Schichttage vorbelegt (S bzw. FN), Feiertage/Ferien Bayern farbig, eigene Zeile antippen → Kürzel wählen, Zusatzzeilen für Wache, Stärke, Bemerkungen, Termine; Stunden je Person; CSV-Export für Excel; Drucken |
-| **Mein Konto** | Persönliche Übersicht | Soll/Ist/Saldo im Monat und Jahr, **DuZ möglich vs. tatsächlich** (Nacht, Sonn-/Feiertag, Samstag), Mehrarbeitswert, Urlaubs-/AZA-Übersicht, Liste der eigenen Dienste mit Stunden und Zulage, Jahresübersicht, **Dienste in den Handy-Kalender** (.ics) |
-| **Wache** | Gerechtigkeitsliste Wachhänger | Rangliste mit Quote (Wachen ÷ eigene Nachtdienste), Vorschlag „wer ist dran“, Verlauf |
+| **Mein Bereich** | Persönliche Übersicht | **Frei eintragen** (U/AZA/AA/K/… per Knopf und Kalender), **Stundenkonto laut Dienstrechner** eintragen – die App rechnet ab diesem Stand weiter, getrennte Übersicht AZA- und AA-Stunden, Soll/Ist/Saldo im Monat und Jahr, **DuZ möglich vs. tatsächlich** (Nacht, Sonn-/Feiertag, Samstag), Mehrarbeitswert, Urlaubs-/AZA-Übersicht, Liste der eigenen Dienste mit Stunden und Zulage, Jahresübersicht, **Dienste in den Handy-Kalender** (.ics) |
+| **Wache** | Gerechtigkeitsliste Wachinger | Rangliste mit Quote (Wachen ÷ eigene Nachtdienste), Vorschlag „wer ist dran“, Verlauf |
 | **Statistik** | Für alle | Stunden, Saldo, DuZ, Wachen und Abwesenheiten je Person, unterbesetzte Schichten |
 | **Verwaltung** | Gleichberechtigt für alle | Mitarbeiter, Reihenfolge, Schichtzeiten, Mindeststärke, Zulagensätze, Ferien, eigene Kürzel, Sicherung, **Übernahme aus der alten App (nur lesend)**, Änderungsprotokoll |
 

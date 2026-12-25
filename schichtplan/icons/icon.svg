@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0b3d6b"/><path d="M32 9l19 7v13c0 12-8 21-19 26C21 50 13 41 13 29V16z" fill="#1565c0" stroke="#fff" stroke-width="2.5"/><text x="32" y="38" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="800" fill="#fff" text-anchor="middle">D</text><circle cx="32" cy="45" r="2.4" fill="#ffd54f"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <pattern id="r" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(-30 32 32)">
+      <rect width="8" height="8" fill="#ffffff"/>
+      <path d="M4 0 8 4 4 8 0 4z" fill="#1d6fc6"/>
+    </pattern>
+    <clipPath id="s"><path d="M32 6 52 12v17c0 13-8.5 22-20 28C20.5 51 12 42 12 29V12z"/></clipPath>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#0a2f63"/>
+  <g clip-path="url(#s)">
+    <rect x="10" y="4" width="44" height="26" fill="url(#r)"/>
+    <rect x="10" y="30" width="44" height="30" fill="#123f82"/>
+  </g>
+  <path d="M32 6 52 12v17c0 13-8.5 22-20 28C20.5 51 12 42 12 29V12z" fill="none" stroke="#d9e3f0" stroke-width="2.2"/>
+  <path d="M32 33.5l1.6 3.3 3.6.5-2.6 2.5.6 3.6-3.2-1.7-3.2 1.7.6-3.6-2.6-2.5 3.6-.5z" fill="#f2c94c"/>
+  <text x="32" y="52" font-family="Arial,Helvetica,sans-serif" font-size="6.2" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing=".6">DG D</text>
+</svg>

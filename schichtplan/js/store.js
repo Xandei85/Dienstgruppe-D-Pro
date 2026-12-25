@@ -21,6 +21,7 @@
 
   S.DEFAULT_SETTINGS = {
     groupName: "Dienstgruppe D",
+    unitName: "Polizeiinspektion Berchtesgaden",
     patternStart: "2026-01-02", // erster Spätdienst eines Blocks (wie im Original)
     patternShift: 0,
     shifts: {
@@ -58,9 +59,10 @@
     ],
     codes: [
       { code: "U", label: "Urlaub", color: "#2e9d5b", off: "all", credit: true },
-      { code: "AZA", label: "Arbeitszeitausgleich (ganzer Dienst)", color: "#e07b1a", off: "all", credit: false },
-      { code: "AZA6", label: "AZA 6 Std. (Spät- bzw. Frühdienst frei)", color: "#f0a450", off: ["S", "F"], credit: false },
-      { code: "AZA12", label: "AZA 12 Std. (Nachtdienst frei)", color: "#c9671a", off: ["N"], credit: false },
+      { code: "AZA", label: "Arbeitszeitausgleich (ganzer Dienst)", color: "#e07b1a", off: "all", credit: false, account: "AZA" },
+      { code: "AA", label: "AA – Stundenabbau (2. Stundenkonto)", color: "#8d5a3b", off: "all", credit: false, account: "AA" },
+      { code: "AZA6", label: "AZA 6 Std. (Spät- bzw. Frühdienst frei)", color: "#f0a450", off: ["S", "F"], credit: false, account: "AZA" },
+      { code: "AZA12", label: "AZA 12 Std. (Nachtdienst frei)", color: "#c9671a", off: ["N"], credit: false, account: "AZA" },
       { code: "K", label: "Krank / Dienstunfähig", color: "#8e44ad", off: "all", credit: true },
       { code: "LG", label: "Lehrgang / Fortbildung", color: "#2f6fb3", off: "all", credit: true },
       { code: "TA", label: "Tausch abgegeben", color: "#7f8c8d", off: "all", credit: false },
@@ -122,7 +124,7 @@
     const names = [["Wiesent", "WI"], ["Puhl", "PU"], ["Botzenhard", "BO"], ["Sommer", "SO"]];
     const members = names.map(([name, short], i) => ({
       id: uid(), name, short, role: "beamter", in_pattern: true, grade: "A9-A12",
-      weekly_hours: 40, carry_hours: 0, active: true, sort: i,
+      weekly_hours: 40, carry_hours: 0, carry_date: null, active: true, sort: i,
     }));
     const entries = {}, notes = {}, watch = {}, events = [], helpers = [];
     const st = mergeSettings({});

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T00:27:15.947Z",
+ "generated": "2026-12-26T06:32:02.200Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,14 +8,17 @@
  "tabs": {
   "top": [
    {
-    "id": "93c793e6e4b3",
-    "headline": "Raketenangriff auf Kiew nach Ende der Weihnachtspause",
-    "teaser": "Nach dem Auslaufen einer Waffenruhe zu Weihnachten soll Russland Kiew mit Raketen angegriffen haben, meldete die BBC am Freitag. Laut Bürgermeister Klitschko gab es Explosionen in der Stadt, die Bewohner wurden zum Schutz in Unterständen aufgerufen.",
-    "paragraphs": [],
+    "id": "0c57930814df",
+    "headline": "Russische Angriffe: Großteil Kiews ohne Wasser",
+    "teaser": "Nach dem Ende der Weihnachtspause wurden in Kiew laut Bürgermeister Russland-Angriffe gemeldet. Mindestens 11 Menschen wurden verletzt.",
+    "paragraphs": [
+     "Nach Angaben des Bürgermeisters ist die Wasserversorgung im gesamten östlichen Teil der ukrainischen Hauptstadt unterbrochen. Die Quelle nennt dies als Folge der Angriffe.",
+     "Der Bericht der BBC vom frühen Morgen nennt keine weiteren Details zu Schäden oder Ursachen."
+    ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-25T23:21:36.000Z",
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T04:59:12.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -28,8 +31,8 @@
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 8,
-    "breaking": true,
+    "importance": 7,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
@@ -44,16 +47,16 @@
     }
    },
    {
-    "id": "e0960291d535",
-    "headline": "Sturm legt US-Nordosten lahm: Tausende ohne Strom",
-    "teaser": "An Weihnachten haben Unwetter im US-Nordosten Tausende Haushalte ohne Strom gelassen und den Reiseverkehr gestört.",
+    "id": "1e32f6cb19ec",
+    "headline": "Erdrutsche in Ecuador: Mindestens 17 Tote",
+    "teaser": "Im Norden Ecuadors sind nach Erdrutschen in der Provinz Esmeraldas laut Regierung mindestens 17 Menschen ums Leben gekommen. Rettungskräfte suchen nach Überlebenden.",
     "paragraphs": [
-     "Laut BBC News ist vor allem der Nordosten der USA stark betroffen. Bisher wurden mehr als 2.700 Flüge verspätet und 400 gestrichen."
+     "Die Erdrutsche wurden nach Angaben der Regierung durch heftige Regenfälle ausgelöst. Nach weiteren Opfern wird laut Quelle noch gesucht."
     ],
-    "category": "Wetter",
+    "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-25T21:15:05.000Z",
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T03:50:18.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -63,27 +66,59 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "84e30e7208ce",
+    "headline": "Brand in Seniorenheim in Brasilien: Mindestens 14 Tote",
+    "teaser": "Im Süden Brasiliens sind laut Berichten mindestens 14 ältere Menschen bei einem Brand in einem Seniorenheim ums Leben gekommen.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T05:23:39.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 6,
     "breaking": false,
-    "image": null,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Blumenau_Moellmann.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Blumenau_Moellmann.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Dietmar Kruschel"
+    },
     "background": {
-     "title": "Nordosten der Vereinigten Staaten",
-     "url": "https://de.wikipedia.org/wiki/Nordosten_der_Vereinigten_Staaten",
-     "text": "Der Nordosten der Vereinigten Staaten (englisch Northeastern United States oder Northeast ) ist eine Großregion im nordöstlichen Teil der USA ."
+     "title": "Santa Catarina",
+     "url": "https://de.wikipedia.org/wiki/Santa_Catarina",
+     "text": "Santa Catarina (deutsch „Sankt Katharina“, amtlich portugiesisch Estado de Santa Catarina ) ist ein Bundesstaat in der Südregion von Brasilien . In Santa Catarina gibt es eine erhebliche Anzahl Deutschstämmiger . Berühmt ist Blumenau wegen seiner Fachwerkhäuser und seines Oktoberfests . Auch andere Städte wie die Hauptstadt Florianópolis , die Hafenstadt Itajaí , die Kleinstadt Pomerode sowie die Textilindustrie haben Santa Catarina bekanntgemacht. Ein Bewohner des Bundesstaates wird als Catarinenser oder Barriga-Verde (deutsch: „Grünbauch“) bezeichnet."
     }
    },
    {
-    "id": "b9345fe03e9a",
-    "headline": "Britischer Spieler knackt EuroMillions-Jackpot",
-    "teaser": "Ein Spieler aus Großbritannien hat den EuroMillions-Jackpot über 44,8 Millionen Pfund am Weihnachtstag gewonnen.",
+    "id": "eefa215adf1d",
+    "headline": "Japan: Verteidigungsminister räumt Kommunikationsfehler ein",
+    "teaser": "Nach dem mutmaßlichen Tod eines jungen Soldaten bei einem Training in Japan hat Verteidigungsminister Kommunikationsfehler eingeräumt.",
     "paragraphs": [],
-    "category": "Gesellschaft",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-26T00:07:34.000Z",
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T05:10:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -93,27 +128,33 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 2,
+    "importance": 5,
     "breaking": false,
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Alexrk2"
+    },
     "background": {
-     "title": "Euromillionen",
-     "url": "https://de.wikipedia.org/wiki/Euromillionen",
-     "text": "Euromillionen (in Österreich, eigene Schreibweise EuroMillionen ) oder Euromillions (in der Schweiz, eigene Schreibweise EuroMillions ) ist eine Mehrstaaten lotterie im Totalisatorverfahren , die seit dem 13. Februar 2004 in einigen europäischen Ländern gespielt werden kann. Länder, die an der europäischen Lotterie bisher teilnehmen, sind Spanien , Frankreich , Vereinigtes Königreich , Österreich , Belgien , Irland , Luxemburg , Portugal , die Schweiz und Liechtenstein , welches im Gegensatz zu den übrigen Ländern allerdings eine rein passive Rolle ohne organisatorischen Einfluss innehat."
+     "title": "Japan",
+     "url": "https://de.wikipedia.org/wiki/Japan",
+     "text": "Japan (amtlicher deutscher Name; japanisch 日本 , ausgesprochen als Nihon oder Nippon ; anhören \"}},\"i\":0}}]}\"> anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ja-nippon nihonkoku.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist ein 14.125 Inseln umfassender ostasiatischer Staat, angrenzend an den Pazifik , der indirekt im Norden und Nordwesten an Russland , im Westen an Nord- und Südkorea und im Südwesten an Taiwan und China grenzt. Er ist von der Fläche her der viertgrößte und von der Bevölkerung her der zweitgrößte Inselstaat der Welt. De-facto -Hauptstadt und größte urbane Siedlung ist das als politische Einheit im Zweiten …"
     }
    },
    {
-    "id": "19a664de4140",
-    "headline": "Eisschwimmerin verliert Kälte-Toleranz und findet sie wieder",
-    "teaser": "Die BBC berichtet über die Eisschwimmerin Alice Goodridge, deren Karriere auf Schwimmen in kaltem Wasser beruht.",
+    "id": "b097385362cc",
+    "headline": "Premier League: Glücksspielfirmen ohne UK-Lizenz sollen Sponsoring verlieren",
+    "teaser": "Die britische Regierung will Glücksspielfirmen ohne britische Lizenz verbieten, Sportvereine zu sponsern – auch Premier-League-Klubs betroffen. Das berichtet die BBC unter Berufung auf die Ankündigung im Rahmen eines Vorgehens der Regierung.",
     "paragraphs": [],
-    "category": "Gesellschaft",
+    "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-26T00:00:55.000Z",
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T06:07:10.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -123,39 +164,23 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 2,
+    "importance": 3,
     "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "356306a14175",
-    "headline": "Squishies: Quietschbunte Knautsch-Spielzeuge im Trend",
-    "teaser": "Squishies gehören laut BBC News zu den größten Spielzeug-Trends des Jahres. Der Hype erfasst nicht nur Kinder, sondern auch Erwachsene.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-26T00:00:32.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Fulham_on_the_attack.jpg/500px-Fulham_on_the_attack.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fulham_on_the_attack.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "d.nuttall"
+    },
+    "background": {
+     "title": "Premier League",
+     "url": "https://de.wikipedia.org/wiki/Premier_League",
+     "text": "Die Premier League (außerhalb Englands auch English Premier League oder EPL ) ist die höchste Spielklasse im englischen Fußball und befindet sich damit auf der obersten Ebene des englischen Ligasystems . Derzeit nehmen 20 Vereine an einer Spielrunde, die zwischen August und Mai des Folgejahres ausgetragen wird, teil. Über eine Auf- und Abstiegsregelung mit dem darunter angesiedelten Football-League -Verband findet jährlich nach Ende der Saison ein Austausch von drei Klubs statt."
+    }
    },
    {
     "id": "0a43b7b38228",
@@ -168,7 +193,7 @@
     "category": "Gesellschaft",
     "ai": true,
     "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-25T23:50:51.000Z",
+    "time": "2026-12-26T04:52:17.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -197,52 +222,14 @@
     }
    },
    {
-    "id": "a9eb4b60071f",
-    "headline": "AfD übernimmt Regierung in Sachsen-Anhalt",
-    "teaser": "Laut Deutscher Welle übernimmt die AfD in Sachsen-Anhalt erstmals die Regierung eines deutschen Bundeslandes. Der Sender fragt, welche Möglichkeiten dagegen bestehen.",
-    "paragraphs": [
-     "Die Deutsche Welle bezeichnet die Partei als rechtsextrem. Der Beitrag beleuchtet außerdem, welche Rolle unabhängige Medien, Kirchen und lokale Gruppen angesichts eines als autoritär beschriebenen Kurses spielen können."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-25T20:26:21.145Z",
-    "time": "2026-12-25T17:53:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-widerstand-gegen-den-rechtsruck/a-80254653?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Blick_zum_Schloss_Wernigerode_und_zum_Brocken_vom_Agnesberg.jpg/500px-Blick_zum_Schloss_Wernigerode_und_zum_Brocken_vom_Agnesberg.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Blick_zum_Schloss_Wernigerode_und_zum_Brocken_vom_Agnesberg.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "HarzerJunge"
-    },
-    "background": {
-     "title": "Sachsen-Anhalt",
-     "url": "https://de.wikipedia.org/wiki/Sachsen-Anhalt",
-     "text": "Sachsen-Anhalt ( IPA : [ .mw-parser-output .IPA a{text-decoration:none} ˌzaksn̩ˈʔanhalt ], anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"De-Sachsen-Anhalt2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ; niederdeutsch Sassen-Anholt , Landescode ST , geläufige Abkürzung LSA ) ist eine parlamentarische Republik und als Land ein teilsouveräner Gliedstaat der Bundesrepublik Deutschland . Das Flächenland hat etwa 2,12 Millionen Einwohner. Die beiden größten Städte sind die Landeshauptstadt Magdeburg und Halle (Saale) , ein weiteres Oberzentrum ist Dessau-Roßlau ."
-    }
-   },
-   {
-    "id": "679044f6c60b",
-    "headline": "Emma Heming Willis fordert US-Demenzregister",
-    "teaser": "Die Ehefrau von Bruce Willis, Emma Heming Willis, hat laut BBC News ein Demenzregister in den USA gefordert.",
+    "id": "4bfa7d96fc6d",
+    "headline": "Indiens Internet 2026: Kakerlaken, Memes und Cricket",
+    "teaser": "Die BBC hat Memes, Persönlichkeiten und Momente zusammengestellt, die laut Bericht das indische Internet im Jahr 2026 geprägt haben.",
     "paragraphs": [],
-    "category": "Gesundheit",
+    "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-25T21:01:04.000Z",
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T02:46:24.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -252,26 +239,35 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 3,
+    "importance": 2,
     "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Kangchenjunga_from_Thangshing.jpg/500px-Kangchenjunga_from_Thangshing.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_from_Thangshing.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Carsten.nebel"
+    },
+    "background": {
+     "title": "Indien",
+     "url": "https://de.wikipedia.org/wiki/Indien",
+     "text": "Indien [ .mw-parser-output .IPA a{text-decoration:none} ˈɪndi̯ən ] (Eigennamen unter anderem Hindi भारत ISO15919 .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bhārat , englisch India ), amtlich Republik Indien , ist ein Staat in Südasien ."
+    }
    },
    {
-    "id": "b7ae2e893ec2",
-    "headline": "Rakete über Finnland: Abschuss wohl aus Russland",
-    "teaser": "Über Finnland ist eine Rakete abgeschossen worden, die laut einer Quelle wohl aus Russland stammt. Staatspräsident Stubb spricht von einem ernsten Zwischenfall.",
+    "id": "e0960291d535",
+    "headline": "Sturm legt US-Nordosten lahm: Tausende ohne Strom",
+    "teaser": "An Weihnachten haben Unwetter im US-Nordosten Tausende Haushalte ohne Strom gelassen und den Reiseverkehr gestört.",
     "paragraphs": [
-     "Eine direkte militärische Bedrohung für das Land sieht Stubb derzeit nach eigenen Worten nicht.",
-     "Die Deutsche Welle berichtete am 25.12.2026, dass der Ursprung der Rakete vermutlich in Russland liegt. Weitere Details zum Vorfall nannte die Quelle nicht."
+     "Laut BBC News ist vor allem der Nordosten der USA stark betroffen. Bisher wurden mehr als 2.700 Flüge verspätet und 400 gestrichen."
     ],
-    "category": "Konflikte",
+    "category": "Wetter",
     "ai": true,
     "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-25T14:07:00.000Z",
+    "time": "2026-12-25T21:15:05.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -280,24 +276,162 @@
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Nordosten der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Nordosten_der_Vereinigten_Staaten",
+     "text": "Der Nordosten der Vereinigten Staaten (englisch Northeastern United States oder Northeast ) ist eine Großregion im nordöstlichen Teil der USA ."
+    }
+   },
+   {
+    "id": "78cf1b28802a",
+    "headline": "Synchronsprecher schlagen Alarm wegen KI",
+    "teaser": "Hunderte Synchronsprecher wehren sich seit Monaten gegen einen Vertrag, der sie laut Bericht der BBC später durch KI ersetzen könnte.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T00:15:05.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "b9345fe03e9a",
+    "headline": "Britischer Spieler knackt EuroMillions-Jackpot",
+    "teaser": "Ein Spieler aus Großbritannien hat den EuroMillions-Jackpot über 44,8 Millionen Pfund am Weihnachtstag gewonnen.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-26T00:27:15.947Z",
+    "time": "2026-12-26T00:07:34.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Euromillionen",
+     "url": "https://de.wikipedia.org/wiki/Euromillionen",
+     "text": "Euromillionen (in Österreich, eigene Schreibweise EuroMillionen ) oder Euromillions (in der Schweiz, eigene Schreibweise EuroMillions ) ist eine Mehrstaaten lotterie im Totalisatorverfahren , die seit dem 13. Februar 2004 in einigen europäischen Ländern gespielt werden kann. Länder, die an der europäischen Lotterie bisher teilnehmen, sind Spanien , Frankreich , Vereinigtes Königreich , Österreich , Belgien , Irland , Luxemburg , Portugal , die Schweiz und Liechtenstein , welches im Gegensatz zu den übrigen Ländern allerdings eine rein passive Rolle ohne organisatorischen Einfluss innehat."
+    }
+   },
+   {
+    "id": "d84dc87dd5ec",
+    "headline": "Ontario will Niagara Falls zum Casino-Zentrum machen",
+    "teaser": "Die kanadische Provinz Ontario plant laut BBC News, mit luxuriösen Casinos die Zahl der Touristen an den Niagarafällen zu verdoppeln. Ob das gelingt, ist laut Bericht fraglich.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T00:00:17.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "license": "CC BY-SA 2.5 ca",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
-     "author": "Óðinn"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Niagara_01.jpg/1280px-Niagara_01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Niagara_01.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "ErwinMeier"
     },
     "background": {
-     "title": "Finnland",
-     "url": "https://de.wikipedia.org/wiki/Finnland",
-     "text": "Finnland ( finnisch Suomi \"}}\"> Suomi \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fi-suomi.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Suomi [ .mw-parser-output .IPA a{text-decoration:none} ˈsuɔmi ] , schwedisch Finland \"}}\"> Finland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sv-Finland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Finland [ ˈfɪnland ] ), amtlich Republik Finnland (finnisch Suomen tasavalta , schwedisch Republiken Finland ), ist eine parlamentarische Republik in Nordeuropa , seit 1995 Mitglied der Europäischen Union und seit 2023 Mitglied der NATO . Finnland grenzt an Schweden , Norwegen , Russland und die …"
+     "title": "Niagarafälle",
+     "url": "https://de.wikipedia.org/wiki/Niagaraf%C3%A4lle",
+     "text": "Die Niagarafälle ( englisch Niagara Falls [ .mw-parser-output .IPA a{text-decoration:none} naɪˌæɡ(ə)ɹəˈfɔːlz ]) sind Wasserfälle des Niagara-Flusses an der Grenze zwischen dem US-amerikanischen Bundesstaat New York und der kanadischen Provinz Ontario ."
     }
+   },
+   {
+    "id": "19a664de4140",
+    "headline": "Eisschwimmerin verliert Kälte-Toleranz und findet sie wieder",
+    "teaser": "Die BBC berichtet über die Eisschwimmerin Alice Goodridge, deren Karriere auf Schwimmen in kaltem Wasser beruht.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-26T00:27:15.947Z",
+    "time": "2026-12-26T00:00:55.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "356306a14175",
+    "headline": "Squishies: Quietschbunte Knautsch-Spielzeuge im Trend",
+    "teaser": "Squishies gehören laut BBC News zu den größten Spielzeug-Trends des Jahres. Der Hype erfasst nicht nur Kinder, sondern auch Erwachsene.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-26T00:27:15.947Z",
+    "time": "2026-12-26T00:00:32.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq4ggljrrd01o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": null,
+    "background": null
    },
    {
     "id": "ff6259695b79",
@@ -330,118 +464,6 @@
     }
    },
    {
-    "id": "c68fe2646cbc",
-    "headline": "USA und Kuba: Spannungen auf neuem Hoch",
-    "teaser": "Laut BBC News haben wirtschaftliche Sanktionen und wachsende Drohungen von Trump mit militärischem Vorgehen die Spannungen mit Kuba auf ein neues Hoch getrieben.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-23T01:14:37.214Z",
-    "time": "2026-12-25T14:55:53.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "379157c5b812",
-    "headline": "Influencerin in Johannesburg tot aufgefunden",
-    "teaser": "Die südafrikanische Fitness-Influencerin Sbahle Mpisane (33) ist in Johannesburg tot gefunden worden.",
-    "paragraphs": [
-     "Nach Angaben der Polizei war die Fitnessinfluencerin und Reality-TV-Darstellerin niedergestochen worden."
-    ],
-    "category": "Polizei",
-    "ai": true,
-    "aiAt": "2026-12-25T20:26:21.145Z",
-    "time": "2026-12-25T19:26:38.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Joburg_top.jpg/500px-Joburg_top.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Joburg_top.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "de:user:Zakysan and the only one ☝️ of their life is that he is not a good 😊 an"
-    },
-    "background": {
-     "title": "Johannesburg",
-     "url": "https://de.wikipedia.org/wiki/Johannesburg",
-     "text": "Johannesburg , auch iGoli/eGoli ( isiZulu für ‚Ort des Goldes‘) oder iRhawutini ( isiXhosa ), umgangssprachlich oft Joburg oder Jozi , ist die Hauptstadt der Provinz Gauteng in Südafrika ."
-    }
-   },
-   {
-    "id": "90d96c9712f7",
-    "headline": "China warnt vor globalem Wirtschaftschaos wegen US-Chipgesetz",
-    "teaser": "China hat laut BBC News vor einem globalen Wirtschaftschaos im Zusammenhang mit einem US-Chipgesetz gewarnt.",
-    "paragraphs": [
-     "Laut BBC News soll Trump eingeräumt haben, dass das Gesetz wahrscheinlich einen groß angelegten Handelskrieg und Schlimmeres auslösen könnte."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-25T14:01:20.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg/500px-Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Anthony Maw, Vancouver, Canada"
-    },
-    "background": {
-     "title": "Volksrepublik China",
-     "url": "https://de.wikipedia.org/wiki/Volksrepublik_China",
-     "text": "Die Volksrepublik China ( chinesisch 中华人民共和国 , Pinyin Zhōnghuá Rénmín Gònghéguó .mw-parser-output .IPA a{text-decoration:none} [ tʂʊŋ˥xwa˧˥ ʐən˧˥min˧˥ kʊŋ˥˩xɤ˧˥kwɔ˧˥ ] ), allgemein als China ( bundesdeutsches Hochdeutsch [ ˈçiːna ], österreichisches Deutsch [ ˈkiːna ], chinesisch 中国 , Pinyin Zhōngguó [ tʂʊŋ˥kwɔ˧˥ ], historisch Sina ; in Abgrenzung bzw. zur Unterscheidung von Taiwan auch als Festlandchina oder (heute selten) als „Rotchina“) bezeichnet, ist ein Staat in Ostasien . Mit mehr als 1,4 Milliarden Einwohnern (2025) stellt China das nach Indien zweitbevölkerungsreichste und gemessen an seiner Gesamtfläche drittgrößte Land der Erde dar. Gemäß ihrer sozialistischen Verfassung steht …"
-    }
-   },
-   {
     "id": "a22aa99ccb7c",
     "headline": "Saudi-Arabiens Musikszene boomt – doch wem nützt es?",
     "teaser": "Saudi-Arabien fördert im Rahmen der Vision 2030 laut Deutsche Welle Indie, Pop und Hip-Hop mit Milliarden.",
@@ -464,7 +486,7 @@
       "url": "https://www.dw.com/de/saudi-arabiens-musikszene-boomt-wer-profitiert-wirklich/a-80088606?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
-    "importance": 2,
+    "importance": 3,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Saudi_Arabia_relief_location_map.jpg/960px-Saudi_Arabia_relief_location_map.jpg",
@@ -478,56 +500,103 @@
      "url": "https://de.wikipedia.org/wiki/Saudi-Arabien",
      "text": "Saudi-Arabien (veraltet auch Saudisch-Arabien , arabisch المملكة العربية السعودية al-Mamlaka al-ʿarabīya as-saʿūdīya , Königreich Saudi-Arabien ) ist eine absolute Monarchie in Vorderasien . Es liegt auf der Arabischen Halbinsel und grenzt an deren Anrainerstaaten (siehe Abschnitt „Landesgrenze“ unten), an das Rote Meer und den Persischen Golf . Das Land besteht in seinen heutigen Grenzen seit 1932. Hauptstadt und größte Stadt des Landes ist Riad , die zweitgrößte ist die Hafenstadt Dschidda ."
     }
-   },
+   }
+  ],
+  "welt": [
    {
-    "id": "f99b198daeb9",
-    "headline": "Papst Leo betet bei Weihnachtssegen für Kinder in Krisenregionen",
-    "teaser": "Papst Leo hat beim Weihnachtssegen für Kinder in der Ukraine, im Gazastreifen und im Sudan gebetet.",
+    "id": "f53293b03a2a",
+    "headline": "Mindestens 17 Tote durch Erdrutsche in Ecuador",
+    "teaser": "In der ecuadorianischen Provinz Esmeraldas sind nach Erdrutschen infolge heftigen Regens mindestens 17 Menschen ums Leben gekommen. Rettungskräfte suchen nach Überlebenden.",
     "paragraphs": [
-     "Laut BBC News sprach der Papst beim Segen über die Dunkelheit anhaltender Konflikte. Auch die Not von Einsamen und Obdachlosen erwähnte er nach Angaben des Senders."
+     "Nach Angaben der Regierung Ecuadors lösten starke Regenfälle die Erdrutsche aus. Laut der Wikipedia-Chronik zu aktuellen Ereignissen, die sich auf Reuters beruft, sind die Opfer in den Orten Atacames und Esmeraldas zu beklagen. Die Niederschläge stehen demnach im Zusammenhang mit dem El-Niño-Phänomen der Jahre 2026 bis 2027."
     ],
-    "category": "Konflikte",
+    "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-25T16:09:00.000Z",
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T03:50:18.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
      }
     ],
-    "importance": 3,
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "d90f48b288a3",
+    "headline": "Brand in Seniorenheim in Südbrasilien: mindestens 13 bis 14 Tote",
+    "teaser": "In einem Seniorenheim im südbrasilianischen Bundesstaat Santa Catarina sind nach einem Brand mindestens 13 bis 14 ältere Menschen ums Leben gekommen. Mehrere weitere Bewohner wurden aus dem Gebäude gerettet.",
+    "paragraphs": [
+     "Der Brand ereignete sich in einem Seniorenheim in Porto Belo. Laut einer Wikipedia-Zusammenfassung unter Berufung auf Reuters wurden dabei mindestens 13 Menschen getötet und sieben weitere verletzt.",
+     "Der britische Sender BBC berichtete zuerst über mindestens 14 Tote. Nach Angaben von Behörden konnten zudem weitere Menschen aus der Einrichtung gerettet werden. Die Zahlen der Opfer unterscheiden sich zwischen den Quellen."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T05:23:39.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
+     }
+    ],
+    "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/St._Peter%27s_Basilica_Rome_-_20140808_2350.jpg/960px-St._Peter%27s_Basilica_Rome_-_20140808_2350.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:St._Peter's_Basilica_Rome_-_20140808_2350.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Jakub Hałun"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Av._Gov_Celso_Ramos_-_panoramio.jpg/1280px-Av._Gov_Celso_Ramos_-_panoramio.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Av._Gov_Celso_Ramos_-_panoramio.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "caetano051068"
     },
     "background": {
-     "title": "Petersdom",
-     "url": "https://de.wikipedia.org/wiki/Petersdom",
-     "text": "Die Basilika St. Peter ( italienisch Basilica di San Pietro ), auf Deutsch auch häufig Petersdom (auch Peterskirche , Petersbasilika , Vatikanische Basilika ) genannt, ist die Memorialkirche des Apostels Simon Petrus . Sie liegt auf dem Territorium des unabhängigen Staates der Vatikanstadt und ist eine der sieben römischen Pilgerkirchen . Weitere Titel sind Basilica maior und Päpstliche Basilika . Mit einer überbauten Fläche von 20.139 m² und einem Fassungsvermögen von 20.000 Menschen ist der Petersdom eines der größten und bedeutendsten Kirchengebäude der Welt. Wenngleich seit Ende des 14. Jahrhunderts die Päpste nahe dem Petersdom residieren, ist er weder die Kathedrale des Bistums Rom …"
+     "title": "Porto Belo",
+     "url": "https://de.wikipedia.org/wiki/Porto_Belo",
+     "text": "Porto Belo ist eine brasilianische Gemeinde im Bundesstaat Santa Catarina im Süden des Landes. Sie liegt an der Küste des Atlantischen Ozeans und gehört zu den touristisch bedeutenden Orten der Region. Die Einwohnerzahl wurde vom Instituto Brasileiro de Geografia e Estatística (IBGE) im Jahr 2025 auf rund 32.000 geschätzt."
     }
-   }
-  ],
-  "welt": [
+   },
    {
-    "id": "29647630f070",
-    "headline": "Russischer Raketenangriff auf Kiew nach Ablauf der Weihnachtspause",
-    "teaser": "Nach dem Ende einer Waffenruhe zu Weihnachten sind in Kiew laut BBC News Explosionen gemeldet worden. Bürgermeister Vitali Klitschko hat die Bewohner aufgefordert, Schutz zu suchen.",
-    "paragraphs": [],
+    "id": "610cb992d108",
+    "headline": "Russische Angriffe lassen große Teile Kiews ohne Wasser",
+    "teaser": "Nach dem Ende einer Weihnachtspause sind in Kiew laut Bürgermeister Russlands Angriffe für einen großflächigen Wasserausfall verantwortlich gemacht worden. Mindestens elf Menschen sollen verletzt worden sein.",
+    "paragraphs": [
+     "Laut BBC News wurde die Wasserversorgung im gesamten östlichen Teil der ukrainischen Hauptstadt unterbrochen. Die Meldung stützt sich auf Angaben des Bürgermeisters, die am frühen Morgen des 26. Dezember veröffentlicht wurden."
+    ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-25T23:21:36.000Z",
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T04:59:12.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -540,7 +609,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 8,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
@@ -556,18 +625,20 @@
     }
    },
    {
-    "id": "69a7f21a8ead",
-    "headline": "Bei Zusammenstößen in Fatikchhari in Bangladesch ein Parteiführer getötet",
-    "teaser": "In der Upazila Fatikchhari im Distrikt Chattogram in Bangladesch ist laut Wikipedia-Eintrag zur Tagesaktualität ein lokaler Führer der Bangladesh Nationalist Party getötet worden. Mehr als 50 weitere Menschen wurden bei Auseinandersetzungen verletzt.",
+    "id": "958d8b203d11",
+    "headline": "Zusammenstöße in Bangladesch: Mehrere Verletzte nach Streit um Moschee und Festnahme",
+    "teaser": "In Bangladesch ist es am Wochenende zu gewaltsamen Auseinandersetzungen gekommen, bei denen nach Angaben der Quellen ein Lokalpolitiker getötet wurde. Auch in Habiganj gab es Zusammenstöße mit Verletzten unter Polizisten.",
     "paragraphs": [
-     "Die Zusammenstöße entzündeten sich an der Wiedereröffnung einer Moschee in dem Ort. Unter den Verletzten sollen unter anderem ein Abgeordneter, ein Beamter der Verwaltung der Upazila sowie sieben Polizisten sein. Daraufhin verhängten die Behörden eine Versammlungsbeschränkung nach Paragraf 144."
+     "Im Distrikt Chattogram, im Upazila Fatikchhari, kam es laut Wikipedia-Ticker zu Zusammenstößen wegen der Wiedereröffnung einer Moschee. Dabei wurde ein örtlicher Funktionär der Bangladesh Nationalist Party getötet, über 50 Personen wurden verletzt, darunter der Abgeordnete Sarowar Alamgir, ein Upazila Nirbahi Officer und sieben Polizisten. Die Behörden verhängten daraufhin die Versammlungsbeschränkung nach Paragraf 144.",
+     "Im Upazila Shayestaganj im Distrikt Habiganj wurden bei Auseinandersetzungen mit Unterstützern der Awami-Liga mindestens fünf Polizisten verletzt. Die Anhänger wollten laut den Quellen einen festgenommenen Parteifunktionär befreien. Die Berichte von The Daily Star und The Business Standard decken sich in diesen Angaben weitgehend.",
+     "Unabhängig davon berichtete die BBC, dass die ehemalige Regierungschefin Sheikh Hasina ihre Rückkehr angekündigt habe, obwohl sie in Abwesenheit zum Tode verurteilt wurde. Laut BBC befürchten Menschen deshalb neue Gewalt."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
+    "aiAt": "2026-12-26T06:32:02.200Z",
     "time": "2026-12-25T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 2,
+    "sourceCount": 3,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -584,33 +655,69 @@
      {
       "name": "The Daily Star",
       "url": "https://www.thedailystar.net/news/crime-justice/news/1-killed-mp-uno-oc-injured-clash-after-mosque-reopening-fatikchhari-section-144-imposed-4369361"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 6,
+    "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Chittagong_city_skyline.jpg/1280px-Chittagong_city_skyline.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Chittagong_city_skyline.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Taohid Rahman"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
     },
     "background": {
-     "title": "Chittagong",
-     "url": "https://de.wikipedia.org/wiki/Chittagong",
-     "text": "Chittagong ( bengalisch {{#parsoid\\u0000fragment:8}} চট্টগ্রাম \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u099a\\u099f\\u09cd\\u099f\\u0997\\u09cd\\u09b0\\u09be\\u09ae \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u099a\\u099f\\u09cd\\u099f\\u0997\\u09cd\\u09b0\\u09be\\u09ae.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> চট্টগ্রাম IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Caṭṭagrām , Chattagram ), offiziell Chattogram , ist eine Stadt in …"
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
     }
    },
    {
-    "id": "acb8aa96560b",
-    "headline": "Spannungen zwischen den USA und Kuba erreichen neuen Höchststand",
-    "teaser": "Wirtschaftliche Sanktionen und wachsende Drohungen Donald Trumps mit militärischem Vorgehen haben die Spannungen zwischen den USA und Kuba laut BBC News auf ein neues Hoch getrieben. Zugleich wird verstärkt über mögliche US-Militäraktionen gegen Kuba spekuliert.",
-    "paragraphs": [
-     "Nach Angaben der BBC News nehmen die Mutmaßungen über ein mögliches militärisches Vorgehen der USA gegen Kuba derzeit zu. Der Sender erläutert dazu drei Gründe, warum diese Spekulationen an Gewicht gewinnen."
-    ],
-    "category": "Politik",
+    "id": "9970502c2f15",
+    "headline": "Sudanesische Armee meldet Abwehr eines Angriffs aus Äthiopien",
+    "teaser": "Die sudanesischen Streitkräfte haben nach eigenen Angaben einen grenzüberschreitenden Angriff der Rapid Support Forces aus Äthiopien abgewehrt. Dabei seien dutzende Kämpfer getötet oder verletzt worden.",
+    "paragraphs": [],
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-25T20:26:21.145Z",
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-25T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "acb8aa96560b",
+    "headline": "Spannungen zwischen USA und Kuba nehmen zu",
+    "teaser": "Laut BBC News haben eine Reihe von Wirtschaftssanktionen und wachsende Drohungen von Präsident Trump mit militärischem Vorgehen die Spannungen zwischen den USA und Kuba auf ein neues Hoch getrieben.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-26T06:32:02.200Z",
     "time": "2026-12-25T14:55:53.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -624,7 +731,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
@@ -637,140 +744,6 @@
      "title": "Kuba",
      "url": "https://de.wikipedia.org/wiki/Kuba",
      "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "1886a8a11a1d",
-    "headline": "China warnt vor globalem Wirtschaftschaos wegen US-Chipgesetz",
-    "teaser": "China hat laut BBC News vor einem weltweiten wirtschaftlichen Chaos gewarnt, das sich aus einem US-Gesetz zu Computerchips ergeben könnte.",
-    "paragraphs": [
-     "Laut BBC News fällt die Warnung aus Peking mit einer Einschätzung aus den USA zusammen: Der US-Präsident Donald Trump soll eingeräumt haben, dass das Gesetz wahrscheinlich einen großen Handelskrieg und Schlimmeres auslösen könnte. Weitere Details zu Hintergründen und Reaktionen liegen in der verfügbaren Quelle nicht vor."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-25T20:26:21.145Z",
-    "time": "2026-12-25T14:01:20.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg/500px-Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Chinese_and_Pakistan_border_guards_at_Khunjerab_Pass_IMG_7721_Karakoram_Highway.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Anthony Maw, Vancouver, Canada"
-    },
-    "background": {
-     "title": "Volksrepublik China",
-     "url": "https://de.wikipedia.org/wiki/Volksrepublik_China",
-     "text": "Die Volksrepublik China ( chinesisch 中华人民共和国 , Pinyin Zhōnghuá Rénmín Gònghéguó .mw-parser-output .IPA a{text-decoration:none} [ tʂʊŋ˥xwa˧˥ ʐən˧˥min˧˥ kʊŋ˥˩xɤ˧˥kwɔ˧˥ ] ), allgemein als China ( bundesdeutsches Hochdeutsch [ ˈçiːna ], österreichisches Deutsch [ ˈkiːna ], chinesisch 中国 , Pinyin Zhōngguó [ tʂʊŋ˥kwɔ˧˥ ], historisch Sina ; in Abgrenzung bzw. zur Unterscheidung von Taiwan auch als Festlandchina oder (heute selten) als „Rotchina“) bezeichnet, ist ein Staat in Ostasien . Mit mehr als 1,4 Milliarden Einwohnern (2025) stellt China das nach Indien zweitbevölkerungsreichste und gemessen an seiner Gesamtfläche drittgrößte Land der Erde dar. Gemäß ihrer sozialistischen Verfassung steht …"
-    }
-   },
-   {
-    "id": "888dcd93cb2c",
-    "headline": "Sudanesische Armee meldet Abwehr eines Angriffs aus Äthiopien",
-    "teaser": "Die sudanesische Armee hat nach eigenen Angaben einen grenzüberschreitenden Angriff der Rapid Support Forces aus Äthiopien abgewehrt. Dabei seien dutzende Kämpfer getötet oder verletzt worden.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-25T20:26:21.145Z",
-    "time": "2026-12-25T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/sudans-military-says-rsf-crossed-border-ethiopia-fighting-continues-2026-12-25/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "500b96e56370",
-    "headline": "EU-Kommission meldet Verletzung des finnischen Luftraums durch Rakete",
-    "teaser": "Die Europäische Kommission berichtet am ersten Weihnachtstag von einer weiteren Verletzung des europäischen Luftraums: Eine mit Sprengstoff beladene Rakete soll über finnisches Staatsgebiet geflogen sein, vermutlich aus Russland.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-25T14:47:56.817Z",
-    "time": "2026-12-25T11:29:43.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "license": "CC BY-SA 2.5 ca",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
-     "author": "Óðinn"
-    },
-    "background": {
-     "title": "Finnland",
-     "url": "https://de.wikipedia.org/wiki/Finnland",
-     "text": "Finnland ( finnisch Suomi \"}}\"> Suomi \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fi-suomi.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Suomi [ .mw-parser-output .IPA a{text-decoration:none} ˈsuɔmi ] , schwedisch Finland \"}}\"> Finland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sv-Finland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Finland [ ˈfɪnland ] ), amtlich Republik Finnland (finnisch Suomen tasavalta , schwedisch Republiken Finland ), ist eine parlamentarische Republik in Nordeuropa , seit 1995 Mitglied der Europäischen Union und seit 2023 Mitglied der NATO . Finnland grenzt an Schweden , Norwegen , Russland und die …"
-    }
-   },
-   {
-    "id": "10648f3ef1dc",
-    "headline": "Unwetter in den USA: Tausende ohne Strom und Flugausfälle am Weihnachtstag",
-    "teaser": "Starke Unwetter haben am Weihnachtstag im Nordosten der USA Tausende Haushalte ohne Strom zurückgelassen und den Reiseverkehr gestört. Laut BBC News wurden bislang mehr als 2.700 Flüge verspätet und 400 gestrichen.",
-    "paragraphs": [],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-25T21:15:05.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Nordosten der Vereinigten Staaten",
-     "url": "https://de.wikipedia.org/wiki/Nordosten_der_Vereinigten_Staaten",
-     "text": "Der Nordosten der Vereinigten Staaten (englisch Northeastern United States oder Northeast ) ist eine Großregion im nordöstlichen Teil der USA ."
     }
    },
    {
@@ -796,7 +769,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 8,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
@@ -812,57 +785,13 @@
     }
    },
    {
-    "id": "d66385e6ee19",
-    "headline": "Luftangriff auf Schiff in Hafen im Jemen – zwei Tote",
-    "teaser": "Nach Angaben aus einer Quelle hat ein Luftangriff einer von Saudi-Arabien angeführten Koalition in einem von den Huthi kontrollierten Hafen im Jemen ein Schiff getroffen, das Treibstoff entlud. Dabei sollen zwei Menschen getötet und zehn verletzt worden sein.",
-    "paragraphs": [
-     "Der Angriff traf laut der Meldung ein Schiff, das gerade Treibstoff an einem Hafen im Gebiet der Huthi ablud. Die Quelle nennt als Folge zwei Todesopfer und zehn Verletzte. Weitere Angaben zu Hintergründen oder Verantwortlichkeiten liegen derzeit nicht vor."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-26T00:27:15.947Z",
-    "time": "2026-12-25T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-     },
-     {
-      "name": "The New Arab",
-      "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Yemen_relief_location_map.jpg/960px-Yemen_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Yemen_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Carport"
-    },
-    "background": {
-     "title": "Jemen",
-     "url": "https://de.wikipedia.org/wiki/Jemen",
-     "text": "Der Jemen bzw. Yemen (amtlich Jemenitische Republik , arabisch الجمهورية اليمنية , DMG al-Ǧumhūrija al-Yamanija ) ist ein Staat in Vorderasien , im Süden der Arabischen Halbinsel . Jemen grenzt im Norden an Saudi-Arabien , im Osten an Oman , im Süden an den Golf von Aden und das Arabische Meer , im Westen an das Rote Meer . Die Staaten Dschibuti und Eritrea liegen etwa 20 bzw. 30 Kilometer entfernt jenseits des Roten Meeres. Zum Jemen gehören auch die Inselgruppe Sokotra sowie zahlreiche kleinere Inseln im Bab al-Mandab im Roten Meer und im Arabischen Meer. Der Staat Jemen ist aufgrund des Bürgerkrieges allerdings gescheitert ; auf dem beschriebenen ehemaligen Staatsgebiet existieren …"
-    }
-   },
-   {
-    "id": "b92ffa48f173",
+    "id": "40a0f4b32506",
     "headline": "Massengedränge in Calabar fordert 19 Todesopfer",
-    "teaser": "In der nigerianischen Stadt Calabar sind bei einem Gedränge 19 Menschen ums Leben gekommen, zwölf weitere wurden verletzt.",
-    "paragraphs": [
-     "Auslöser soll nach Angaben aus der Quelle falsche Information über eine Reisverteilung gewesen sein, die in Umlauf gebracht wurde. Die Berichte beziehen sich auf eine Meldung von Reuters."
-    ],
+    "teaser": "Im nigerianischen Calabar im Bundesstaat Cross River sind bei einem Gedränge 19 Menschen ums Leben gekommen, 12 weitere wurden verletzt. Auslöser war laut Wikipedia eine falsche Information über eine Reisverteilung.",
+    "paragraphs": [],
     "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-25T20:26:21.145Z",
+    "aiAt": "2026-12-26T06:32:02.200Z",
     "time": "2026-12-25T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -880,10 +809,92 @@
       "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": null,
     "background": null
+   },
+   {
+    "id": "7df0b02d52a1",
+    "headline": "Japan: Verteidigungsminister räumt Kommunikationsmängel nach Tod eines Soldaten ein",
+    "teaser": "Nach dem mutmaßlichen Tod eines jungen Soldaten bei einer Übung hat Japans Verteidigungsminister Versäumnisse in der Kommunikation eingeräumt. Der Fall hat in Japan für Entsetzen gesorgt.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-26T06:32:02.200Z",
+    "time": "2026-12-26T05:10:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/JASDF_C-130H_Iraq_dispatch_version.JPG/500px-JASDF_C-130H_Iraq_dispatch_version.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:JASDF_C-130H_Iraq_dispatch_version.JPG",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "100yen"
+    },
+    "background": {
+     "title": "Selbstverteidigungsstreitkräfte",
+     "url": "https://de.wikipedia.org/wiki/Selbstverteidigungsstreitkr%C3%A4fte",
+     "text": "Die Selbstverteidigungsstreitkräfte ( japanisch 自衛隊 , Jieitai , englisch Self Defense Forces , SDF ) sind die Streitkräfte Japans , die nach Ende des Zweiten Weltkrieges und der Besatzungszeit aufgebaut wurden. Die Streitkräfte waren bisher noch nie in Kampfhandlungen verwickelt, nehmen aber an friedenserhaltenden Einsätzen teil. Sie werden vom Verteidigungsministerium kontrolliert, mit dem Premierminister als Oberbefehlshaber. Die JSDF verfügen über eines der größten Militärbudgets der Welt und wurden 2024 als weltweit siebtstärkste Militärorganisation eingestuft. 2018 war Japan als achtstärkste Militärorganisation eingestuft."
+    }
+   },
+   {
+    "id": "d66385e6ee19",
+    "headline": "Luftangriff auf Schiff in Hafen im Jemen – zwei Tote",
+    "teaser": "Nach Angaben aus einer Quelle hat ein Luftangriff einer von Saudi-Arabien angeführten Koalition in einem von den Huthi kontrollierten Hafen im Jemen ein Schiff getroffen, das Treibstoff entlud. Dabei sollen zwei Menschen getötet und zehn verletzt worden sein.",
+    "paragraphs": [
+     "Der Angriff traf laut der Meldung ein Schiff, das gerade Treibstoff an einem Hafen im Gebiet der Huthi ablud. Die Quelle nennt als Folge zwei Todesopfer und zehn Verletzte. Weitere Angaben zu Hintergründen oder Verantwortlichkeiten liegen derzeit nicht vor."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-26T00:27:15.947Z",
+    "time": "2026-12-25T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+     },
+     {
+      "name": "AFP via The New Arab",
+      "url": "https://www.newarab.com/news/vessel-struck-yemens-ras-isa-port"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Yemen_relief_location_map.jpg/960px-Yemen_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Yemen_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
+    },
+    "background": {
+     "title": "Jemen",
+     "url": "https://de.wikipedia.org/wiki/Jemen",
+     "text": "Der Jemen bzw. Yemen (amtlich Jemenitische Republik , arabisch الجمهورية اليمنية , DMG al-Ǧumhūrija al-Yamanija ) ist ein Staat in Vorderasien , im Süden der Arabischen Halbinsel . Jemen grenzt im Norden an Saudi-Arabien , im Osten an Oman , im Süden an den Golf von Aden und das Arabische Meer , im Westen an das Rote Meer . Die Staaten Dschibuti und Eritrea liegen etwa 20 bzw. 30 Kilometer entfernt jenseits des Roten Meeres. Zum Jemen gehören auch die Inselgruppe Sokotra sowie zahlreiche kleinere Inseln im Bab al-Mandab im Roten Meer und im Arabischen Meer. Der Staat Jemen ist aufgrund des Bürgerkrieges allerdings gescheitert ; auf dem beschriebenen ehemaligen Staatsgebiet existieren …"
+    }
    }
   ],
   "bgl": [
@@ -1265,7 +1276,7 @@
    "tab": "welt",
    "ok": true,
    "count": 23,
-   "ms": 223,
+   "ms": 222,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1273,8 +1284,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 6,
-   "ms": 144,
+   "count": 13,
+   "ms": 130,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1282,8 +1293,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "HTTP 429",
-   "ms": 18996,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18494,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1292,7 +1303,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 695,
+   "ms": 472,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1301,7 +1312,7 @@
    "tab": "welt",
    "ok": true,
    "count": 3,
-   "ms": 1686,
+   "ms": 1868,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1310,7 +1321,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 17642,
+   "ms": 28068,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1319,7 +1330,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 8540,
+   "ms": 9044,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1328,7 +1339,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 1890,
+   "ms": 1942,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1337,7 +1348,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2177,
+   "ms": 2209,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1346,7 +1357,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1690,
+   "ms": 2028,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1354,8 +1365,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 26,
-   "ms": 1004,
+   "count": 28,
+   "ms": 1127,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1364,7 +1375,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 1488,
+   "ms": 1318,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1373,7 +1384,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1556,
+   "ms": 1640,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1416,9 +1427,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 971,
-  "input": 1947911,
-  "output": 526111,
-  "usd": 0.458
+  "calls": 989,
+  "input": 1980568,
+  "output": 532094,
+  "usd": 0.464
  }
 }

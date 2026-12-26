@@ -1,70 +1,186 @@
 {
  "current": {
-  "key": "2026-12-26-morgen",
-  "slot": "morgen",
-  "label": "Morgen-Lagebericht",
-  "generated": "2026-12-26T06:34:04.938Z",
-  "from": "2026-12-25T18:34:04.938Z",
-  "to": "2026-12-26T06:34:04.938Z",
+  "key": "2026-12-26-abend",
+  "slot": "abend",
+  "label": "Abend-Lagebericht",
+  "generated": "2026-12-26T22:29:24.669Z",
+  "from": "2026-12-26T10:29:24.669Z",
+  "to": "2026-12-26T22:29:24.669Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Morgen des 26. Dezember",
+  "title": "Lage am Abend: Konflikte und Katastrophen weltweit",
   "overall": "angespannt",
-  "intro": "Guten Morgen. Hier ist die Lage am Samstag, dem 26. Dezember, für die vergangenen zwölf Stunden von 19:34 bis 07:34 Uhr. Im Mittelpunkt stehen Erdrutsche in Ecuador, ein tödlicher Brand in Brasilien und großflächige Wasserausfälle in Kiew.",
-  "outro": "Das war die Lage am Morgen. Bleiben Sie aufmerksam, und achten Sie in der Region auf die Hinweise der Behörden.",
+  "intro": "Guten Abend. Hier ist die Lage für Samstag, den 26. Dezember, 23:29 Uhr, mit den Ereignissen der vergangenen zwölf Stunden. Im Mittelpunkt stehen Angriffe im Nahen Osten und in Afrika, die Spannungen um Kuba sowie ein tödlicher Brand in Brasilien.",
+  "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
   "segments": [
    {
-    "region": "Südamerika",
-    "place": "Provinz Esmeraldas, Ecuador",
-    "lat": 0.96,
-    "lon": -79.7,
-    "zoom": 3,
-    "headline": "Erdrutsche in Ecuador: mindestens 17 Tote",
+    "region": "Naher Osten",
+    "place": "Beirut",
+    "lat": 33.89,
+    "lon": 35.5,
+    "zoom": 4,
+    "headline": "Israel greift Hisbollah-Kommandeur in Beirut an",
     "facts": [
-     "Mindestens 17 Tote nach Erdrutschen",
-     "Auslöser laut Regierung: heftiger Regen",
-     "Rettungskräfte suchen nach Überlebenden"
+     "Israel meldet Luftangriff auf Militärkommandeur",
+     "Wikipedia beruft sich auf Reuters: ein Todesopfer",
+     "BBC: Kommandeur nur ins Visier genommen"
     ],
-    "narration": "In Ecuador sind nach Erdrutschen in der Provinz Esmeraldas nach Angaben der Regierung mindestens 17 Menschen ums Leben gekommen. Die Erdrutsche wurden laut Regierung durch heftige Regenfälle ausgelöst. Rettungskräfte suchen weiter nach Überlebenden, und nach weiteren Opfern wird noch gesucht. Laut einer Wikipedia-Chronik, die sich auf Reuters beruft, sind die Orte Atacames und Esmeraldas betroffen.",
+    "narration": "Im Nahen Osten meldet Israel nach eigenen Angaben einen Luftangriff auf den obersten Militärkommandeur der Hisbollah in Beirut. Laut einer Chronik, die sich auf Reuters beruft, wurde dabei eine prominente Führungsfigur der Miliz getötet. Die BBC berichtet dagegen lediglich, der Kommandeur sei ins Visier genommen worden. Eine unabhängige Bestätigung liegt bislang nicht vor. Die BBC nennt den Angriff den bisher bedeutendsten israelischen Schlag gegen die Hisbollah, seit Gadi Eisenkot vor Kurzem Ministerpräsident wurde.",
     "level": "hoch",
-    "time": "2026-12-26T03:50:18.000Z",
+    "time": "2026-12-26T21:38:10.000Z",
     "tab": "welt",
-    "storyId": "f53293b03a2a",
+    "storyId": "ac9a716dd4eb",
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "author": "Yoniw"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+     }
+    ]
+   },
+   {
+    "region": "Afrika",
+    "place": "Bauchi",
+    "lat": 10.31,
+    "lon": 9.84,
+    "zoom": 4,
+    "headline": "Gedränge bei Lebensmittelverteilung: 21 Tote",
+    "facts": [
+     "Mindestens 21 Menschen ums Leben gekommen",
+     "Weitere Menschen verletzt",
+     "Zweiter Vorfall innerhalb von zwei Tagen"
+    ],
+    "narration": "In Nigeria sind im Bundesstaat Bauchi bei einem Gedränge während einer Lebensmittelverteilung mindestens 21 Menschen ums Leben gekommen. Nach Angaben der BBC warteten die Menschen auf Essen und Weihnachtsgeschenke, als es zu dem Gedränge kam. Weitere Menschen wurden verletzt. Laut Wikipedia ist es bereits der zweite solche Vorfall im Land innerhalb von zwei Tagen. Die BBC meldet zudem mindestens 19 Tote bei ähnlichen Ereignissen im Süden des Landes am Vortag.",
+    "level": "hoch",
+    "time": "2026-12-26T20:45:16.000Z",
+    "tab": "welt",
+    "storyId": "6e93cebf7287",
     "image": null,
     "sourceCount": 2,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
      },
      {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
+      "name": "AP",
+      "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+     }
+    ]
+   },
+   {
+    "region": "Afrika",
+    "place": "Tschadsee",
+    "lat": 13.3,
+    "lon": 14,
+    "zoom": 3,
+    "headline": "Boko Haram soll 56 Soldaten im Tschad getötet haben",
+    "facts": [
+     "Laut tschadischer Armee 56 getötete Soldaten",
+     "Angriff nahe der Grenze zu Niger",
+     "Auch Dschihadisten sollen gefallen sein"
+    ],
+    "narration": "Im Tschad hat die Terrorgruppe Boko Haram nach Angaben der Armee bei einem Angriff 56 Soldaten getötet. Der Angriff ereignete sich in der Region um den Tschadsee, nahe der Grenze zum Niger. Laut Deutsche Welle sollen auch auf Seiten der Dschihadisten viele Kämpfer ums Leben gekommen sein. Die BBC ordnet die Attacke in eine Phase neu aufflammender jihadistischer Gewalt in mehreren westafrikanischen Staaten ein.",
+    "level": "hoch",
+    "time": "2026-12-26T15:19:58.000Z",
+    "tab": "welt",
+    "storyId": "3aed6b38de36",
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/ShrinkingLakeChad-1973-1997-EO.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:ShrinkingLakeChad-1973-1997-EO.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "sourceCount": 3,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+     }
+    ]
+   },
+   {
+    "region": "Lateinamerika",
+    "place": "Havanna",
+    "lat": 23.11,
+    "lon": -82.37,
+    "zoom": 2,
+    "headline": "Spannungen um Kuba: US-Kriegsschiff gesichtet",
+    "facts": [
+     "US-Kriegsschiff vor Kubas Küste gesichtet",
+     "Sanktionen und Militärdrohungen verschärfen Lage",
+     "Trump will laut DW über Einsatz entscheiden"
+    ],
+    "narration": "Vor der Küste Kubas ist laut Deutscher Welle ein US-Kriegsschiff gesichtet worden. Die Spannungen zwischen Washington und Havanna haben nach Angaben der BBC einen neuen Höchststand erreicht. Wirtschaftliche Sanktionen und wiederholte Drohungen von Präsident Trump mit einem Militärschlag haben die Lage verschärft. Laut Deutscher Welle will Trump demnächst über einen möglichen Militäreinsatz entscheiden. China warnt die USA davor, die Situation weiter eskalieren zu lassen.",
+    "level": "hoch",
+    "time": "2026-12-26T21:21:45.000Z",
+    "tab": "top",
+    "storyId": "c68fe2646cbc",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    },
    {
     "region": "Südamerika",
-    "place": "Porto Belo, Santa Catarina, Brasilien",
+    "place": "Porto Belo, Santa Catarina",
     "lat": -27.16,
     "lon": -48.55,
     "zoom": 4,
-    "headline": "Brand in Seniorenheim in Brasilien: 13 bis 14 Tote",
+    "headline": "Brand in Pflegeheim in Brasilien: 14 Senioren tot",
     "facts": [
-     "13 bis 14 ältere Menschen gestorben",
-     "Mehrere Bewohner aus dem Gebäude gerettet",
-     "Zahlen der Quellen unterscheiden sich"
+     "Mindestens 14 ältere Menschen ums Leben gekommen",
+     "Sieben weitere Menschen verletzt",
+     "Mehrere Bewohner gerettet"
     ],
-    "narration": "Im südbrasilianischen Bundesstaat Santa Catarina sind bei einem Brand in einem Seniorenheim in Porto Belo mindestens 13 bis 14 ältere Menschen ums Leben gekommen. Mehrere weitere Bewohner konnten laut Behörden aus dem Gebäude gerettet werden. Die Opferzahlen unterscheiden sich je nach Quelle, da die BBC zuerst von mindestens 14 Toten berichtete. Sieben weitere Menschen wurden laut Wikipedia-Zusammenfassung verletzt.",
+    "narration": "In Brasilien sind bei einem Brand in einem Altenheim im Bundesstaat Santa Catarina laut Berichten mindestens 14 ältere Menschen gestorben. Der Brand ereignete sich in Porto Belo. Nach einer Meldung, die unter anderem von Reuters übernommen wurde, wurden sieben weitere Menschen verletzt. Behörden berichten zudem, dass mehrere Bewohner aus dem Gebäude gerettet werden konnten.",
     "level": "hoch",
-    "time": "2026-12-26T05:23:39.000Z",
+    "time": "2026-12-26T12:10:29.000Z",
     "tab": "welt",
-    "storyId": "d90f48b288a3",
+    "storyId": "075afea2fe3f",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Av._Gov_Celso_Ramos_-_panoramio.jpg/1280px-Av._Gov_Celso_Ramos_-_panoramio.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Av._Gov_Celso_Ramos_-_panoramio.jpg",
@@ -90,21 +206,21 @@
    },
    {
     "region": "Europa",
-    "place": "Kiew, Ukraine",
+    "place": "Kiew",
     "lat": 50.45,
     "lon": 30.52,
     "zoom": 4,
-    "headline": "Russische Angriffe: große Teile Kiews ohne Wasser",
+    "headline": "Selenskyj warnt vor massiven russischen Angriffen",
     "facts": [
-     "Wasserausfall im östlichen Teil Kiews",
-     "Mindestens 11 Menschen verletzt",
-     "Bürgermeister macht Angriffe verantwortlich"
+     "Warnung vor Angriffen vor neuer Waffenruhe",
+     "In Kiew eine Person getötet, 13 verletzt",
+     "Angriffe auch in Saporischschja und Odessa"
     ],
-    "narration": "Auch in Europa hat die Ukraine eine schwierige Lage. Nach Angaben des Bürgermeisters von Kiew ist nach russischen Angriffen die Wasserversorgung im gesamten östlichen Teil der Hauptstadt unterbrochen. Mindestens 11 Menschen sollen verletzt worden sein. Die Meldung stützt sich auf die Angaben des Bürgermeisters, die am frühen Morgen veröffentlicht wurden.",
-    "level": "hoch",
-    "time": "2026-12-26T04:59:12.000Z",
-    "tab": "welt",
-    "storyId": "610cb992d108",
+    "narration": "In der Ukraine warnt Präsident Selenskyj vor möglichen massiven russischen Angriffen vor der nächsten Waffenruhe. Laut BBC wurde bei einem Angriff in Kiew eine Person getötet und 13 weitere verletzt. Auch in Saporischschja und Odessa sollen Angriffe gemeldet worden sein. Die Warnung steht nach Angaben der BBC im Zusammenhang mit den Angriffen der vergangenen Tage.",
+    "level": "mittel",
+    "time": "2026-12-26T13:05:14.000Z",
+    "tab": "top",
+    "storyId": "5b29ebcff0a6",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
@@ -121,80 +237,22 @@
     ]
    },
    {
-    "region": "Nordamerika",
-    "place": "US-Nordosten",
-    "lat": 40.71,
-    "lon": -74,
-    "zoom": 3,
-    "headline": "Sturm legt US-Nordosten lahm: Tausende ohne Strom",
-    "facts": [
-     "Tausende Haushalte ohne Strom",
-     "Mehr als 2.700 Flüge verspätet",
-     "Mehr als 400 Flüge gestrichen"
-    ],
-    "narration": "Weiter in die USA. Dort hat ein Unwetter an Weihnachten den Nordosten des Landes stark getroffen. Laut BBC News sind Tausende Haushalte ohne Strom, und der Reiseverkehr ist gestört. Bisher wurden nach Angaben des Senders mehr als 2.700 Flüge verspätet und 400 gestrichen.",
-    "level": "mittel",
-    "time": "2026-12-25T21:15:05.000Z",
-    "tab": "top",
-    "storyId": "e0960291d535",
-    "image": null,
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Ostasien",
-    "place": "Japan",
-    "lat": 36.2,
-    "lon": 138.25,
-    "zoom": 2,
-    "headline": "Japan: Verteidigungsminister räumt Fehler ein",
-    "facts": [
-     "Mutmaßlicher Tod eines jungen Soldaten",
-     "Tod bei einer Übung",
-     "Minister räumt Kommunikationsmängel ein"
-    ],
-    "narration": "Nach Ostasien. In Japan hat Verteidigungsminister Versäumnisse in der Kommunikation eingeräumt. Hintergrund ist der mutmaßliche Tod eines jungen Soldaten bei einer Übung. Der Fall hat im Land nach Berichten der BBC für Entsetzen gesorgt.",
-    "level": "mittel",
-    "time": "2026-12-26T05:10:00.000Z",
-    "tab": "welt",
-    "storyId": "7df0b02d52a1",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/JASDF_C-130H_Iraq_dispatch_version.JPG/500px-JASDF_C-130H_Iraq_dispatch_version.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:JASDF_C-130H_Iraq_dispatch_version.JPG",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "100yen"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
     "region": "Heimat",
-    "place": "Berchtesgadener Land",
+    "place": "Berchtesgaden",
     "lat": 47.63,
     "lon": 13,
     "zoom": 3,
-    "headline": "Unwetterwarnung im Berchtesgadener Land",
+    "headline": "Wetterwarnung: Schnee, Sturmböen und Frost",
     "facts": [
-     "Dauerregen bis 26.12., 08:00 Uhr",
-     "60 bis 90 Liter pro Quadratmeter erwartet",
-     "Gefahr von Überflutungen und Erdrutschen"
+     "Warnung gilt am 27. Dezember, 10 bis 18 Uhr",
+     "Ein bis fünf Zentimeter Neuschnee, Staulagen zehn",
+     "Sturmböen über 1500 Metern, Frost im Tal"
     ],
-    "narration": "Zum Schluss aus der Heimat. Der Deutsche Wetterdienst warnt im Berchtesgadener Land noch bis heute Vormittag, 08:00 Uhr, vor ergiebigem Dauerregen. In den betroffenen Orten werden 60 bis 90 Liter pro Quadratmeter erwartet, in Staulagen bis zu 140 Liter. Die Behörde rät, überflutete Abschnitte zu meiden und Keller bei drohender Überflutung sofort zu verlassen.",
+    "narration": "Aus dem Berchtesgadener Land gibt es eine Wetterwarnung des Deutschen Wetterdienstes für Berchtesgaden, Bad Reichenhall und Ramsau. Laut Warnung gilt sie am 27. Dezember von 10 bis 18 Uhr. Oberhalb von 1000 Metern fallen ein bis fünf Zentimeter Neuschnee, in Staulagen bis zu zehn Zentimeter. Auf den Straßen ist mit Glätte zu rechnen, und in Tal- und Muldenlagen sinkt die Temperatur auf etwa minus vier Grad.",
     "level": "mittel",
-    "time": "2026-12-23T23:00:00.000Z",
+    "time": "2026-12-27T09:00:00.000Z",
     "tab": "bgl",
-    "storyId": "cdbfcc32f495",
+    "storyId": "0687678d0983",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
@@ -212,51 +270,312 @@
    }
   ],
   "next": {
-   "label": "Abend-Lagebericht",
-   "at": "2026-12-26T20:00:00.000Z"
+   "label": "Morgen-Lagebericht",
+   "at": "2026-12-27T04:30:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-26-morgen-my41ndvu.mp3",
-   "duration": 132.975,
+   "src": "data/audio/2026-12-26-abend-my4zry2l.mp3",
+   "duration": 180.707,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 15.94
+     "end": 15.83
     },
     {
-     "start": 16.64,
-     "end": 37.05
+     "start": 16.53,
+     "end": 43.07
     },
     {
-     "start": 37.75,
-     "end": 59.29
+     "start": 43.77,
+     "end": 68.23
     },
     {
-     "start": 59.99,
-     "end": 76.91
+     "start": 68.93,
+     "end": 90.52
     },
     {
-     "start": 77.61,
-     "end": 93
+     "start": 91.22,
+     "end": 114.46
     },
     {
-     "start": 93.7,
-     "end": 105.81
+     "start": 115.16,
+     "end": 133.56
     },
     {
-     "start": 106.51,
-     "end": 126.44
+     "start": 134.26,
+     "end": 153.32
     },
     {
-     "start": 127.14,
-     "end": 132.27
+     "start": 154.02,
+     "end": 176.52
+    },
+    {
+     "start": 177.22,
+     "end": 180.01
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-26-morgen",
+   "slot": "morgen",
+   "label": "Morgen-Lagebericht",
+   "generated": "2026-12-26T06:34:04.938Z",
+   "from": "2026-12-25T18:34:04.938Z",
+   "to": "2026-12-26T06:34:04.938Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Morgen des 26. Dezember",
+   "overall": "angespannt",
+   "intro": "Guten Morgen. Hier ist die Lage am Samstag, dem 26. Dezember, für die vergangenen zwölf Stunden von 19:34 bis 07:34 Uhr. Im Mittelpunkt stehen Erdrutsche in Ecuador, ein tödlicher Brand in Brasilien und großflächige Wasserausfälle in Kiew.",
+   "outro": "Das war die Lage am Morgen. Bleiben Sie aufmerksam, und achten Sie in der Region auf die Hinweise der Behörden.",
+   "segments": [
+    {
+     "region": "Südamerika",
+     "place": "Provinz Esmeraldas, Ecuador",
+     "lat": 0.96,
+     "lon": -79.7,
+     "zoom": 3,
+     "headline": "Erdrutsche in Ecuador: mindestens 17 Tote",
+     "facts": [
+      "Mindestens 17 Tote nach Erdrutschen",
+      "Auslöser laut Regierung: heftiger Regen",
+      "Rettungskräfte suchen nach Überlebenden"
+     ],
+     "narration": "In Ecuador sind nach Erdrutschen in der Provinz Esmeraldas nach Angaben der Regierung mindestens 17 Menschen ums Leben gekommen. Die Erdrutsche wurden laut Regierung durch heftige Regenfälle ausgelöst. Rettungskräfte suchen weiter nach Überlebenden, und nach weiteren Opfern wird noch gesucht. Laut einer Wikipedia-Chronik, die sich auf Reuters beruft, sind die Orte Atacames und Esmeraldas betroffen.",
+     "level": "hoch",
+     "time": "2026-12-26T03:50:18.000Z",
+     "tab": "welt",
+     "storyId": "f53293b03a2a",
+     "image": null,
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
+      }
+     ]
+    },
+    {
+     "region": "Südamerika",
+     "place": "Porto Belo, Santa Catarina, Brasilien",
+     "lat": -27.16,
+     "lon": -48.55,
+     "zoom": 4,
+     "headline": "Brand in Seniorenheim in Brasilien: 13 bis 14 Tote",
+     "facts": [
+      "13 bis 14 ältere Menschen gestorben",
+      "Mehrere Bewohner aus dem Gebäude gerettet",
+      "Zahlen der Quellen unterscheiden sich"
+     ],
+     "narration": "Im südbrasilianischen Bundesstaat Santa Catarina sind bei einem Brand in einem Seniorenheim in Porto Belo mindestens 13 bis 14 ältere Menschen ums Leben gekommen. Mehrere weitere Bewohner konnten laut Behörden aus dem Gebäude gerettet werden. Die Opferzahlen unterscheiden sich je nach Quelle, da die BBC zuerst von mindestens 14 Toten berichtete. Sieben weitere Menschen wurden laut Wikipedia-Zusammenfassung verletzt.",
+     "level": "hoch",
+     "time": "2026-12-26T05:23:39.000Z",
+     "tab": "welt",
+     "storyId": "d90f48b288a3",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Av._Gov_Celso_Ramos_-_panoramio.jpg/1280px-Av._Gov_Celso_Ramos_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Av._Gov_Celso_Ramos_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "caetano051068"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Kiew, Ukraine",
+     "lat": 50.45,
+     "lon": 30.52,
+     "zoom": 4,
+     "headline": "Russische Angriffe: große Teile Kiews ohne Wasser",
+     "facts": [
+      "Wasserausfall im östlichen Teil Kiews",
+      "Mindestens 11 Menschen verletzt",
+      "Bürgermeister macht Angriffe verantwortlich"
+     ],
+     "narration": "Auch in Europa hat die Ukraine eine schwierige Lage. Nach Angaben des Bürgermeisters von Kiew ist nach russischen Angriffen die Wasserversorgung im gesamten östlichen Teil der Hauptstadt unterbrochen. Mindestens 11 Menschen sollen verletzt worden sein. Die Meldung stützt sich auf die Angaben des Bürgermeisters, die am frühen Morgen veröffentlicht wurden.",
+     "level": "hoch",
+     "time": "2026-12-26T04:59:12.000Z",
+     "tab": "welt",
+     "storyId": "610cb992d108",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Roman Naumov"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Nordamerika",
+     "place": "US-Nordosten",
+     "lat": 40.71,
+     "lon": -74,
+     "zoom": 3,
+     "headline": "Sturm legt US-Nordosten lahm: Tausende ohne Strom",
+     "facts": [
+      "Tausende Haushalte ohne Strom",
+      "Mehr als 2.700 Flüge verspätet",
+      "Mehr als 400 Flüge gestrichen"
+     ],
+     "narration": "Weiter in die USA. Dort hat ein Unwetter an Weihnachten den Nordosten des Landes stark getroffen. Laut BBC News sind Tausende Haushalte ohne Strom, und der Reiseverkehr ist gestört. Bisher wurden nach Angaben des Senders mehr als 2.700 Flüge verspätet und 400 gestrichen.",
+     "level": "mittel",
+     "time": "2026-12-25T21:15:05.000Z",
+     "tab": "top",
+     "storyId": "e0960291d535",
+     "image": null,
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Ostasien",
+     "place": "Japan",
+     "lat": 36.2,
+     "lon": 138.25,
+     "zoom": 2,
+     "headline": "Japan: Verteidigungsminister räumt Fehler ein",
+     "facts": [
+      "Mutmaßlicher Tod eines jungen Soldaten",
+      "Tod bei einer Übung",
+      "Minister räumt Kommunikationsmängel ein"
+     ],
+     "narration": "Nach Ostasien. In Japan hat Verteidigungsminister Versäumnisse in der Kommunikation eingeräumt. Hintergrund ist der mutmaßliche Tod eines jungen Soldaten bei einer Übung. Der Fall hat im Land nach Berichten der BBC für Entsetzen gesorgt.",
+     "level": "mittel",
+     "time": "2026-12-26T05:10:00.000Z",
+     "tab": "welt",
+     "storyId": "7df0b02d52a1",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/JASDF_C-130H_Iraq_dispatch_version.JPG/500px-JASDF_C-130H_Iraq_dispatch_version.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:JASDF_C-130H_Iraq_dispatch_version.JPG",
+      "license": "GFDL",
+      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+      "author": "100yen"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgadener Land",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 3,
+     "headline": "Unwetterwarnung im Berchtesgadener Land",
+     "facts": [
+      "Dauerregen bis 26.12., 08:00 Uhr",
+      "60 bis 90 Liter pro Quadratmeter erwartet",
+      "Gefahr von Überflutungen und Erdrutschen"
+     ],
+     "narration": "Zum Schluss aus der Heimat. Der Deutsche Wetterdienst warnt im Berchtesgadener Land noch bis heute Vormittag, 08:00 Uhr, vor ergiebigem Dauerregen. In den betroffenen Orten werden 60 bis 90 Liter pro Quadratmeter erwartet, in Staulagen bis zu 140 Liter. Die Behörde rät, überflutete Abschnitte zu meiden und Keller bei drohender Überflutung sofort zu verlassen.",
+     "level": "mittel",
+     "time": "2026-12-23T23:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "cdbfcc32f495",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Abend-Lagebericht",
+    "at": "2026-12-26T20:00:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-26-morgen-my41ndvu.mp3",
+    "duration": 132.975,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 15.94
+     },
+     {
+      "start": 16.64,
+      "end": 37.05
+     },
+     {
+      "start": 37.75,
+      "end": 59.29
+     },
+     {
+      "start": 59.99,
+      "end": 76.91
+     },
+     {
+      "start": 77.61,
+      "end": 93
+     },
+     {
+      "start": 93.7,
+      "end": 105.81
+     },
+     {
+      "start": 106.51,
+      "end": 126.44
+     },
+     {
+      "start": 127.14,
+      "end": 132.27
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-25-abend",
    "slot": "abend",
@@ -771,46 +1090,6 @@
    "next": {
     "label": "Abend-Lagebericht",
     "at": "2026-12-25T20:00:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-25-morgen-my2n99sh.mp3",
-    "duration": 123.294,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 17.17
-     },
-     {
-      "start": 17.87,
-      "end": 30.4
-     },
-     {
-      "start": 31.1,
-      "end": 47.48
-     },
-     {
-      "start": 48.18,
-      "end": 66.13
-     },
-     {
-      "start": 66.83,
-      "end": 80.72
-     },
-     {
-      "start": 81.42,
-      "end": 94.14
-     },
-     {
-      "start": 94.84,
-      "end": 117.47
-     },
-     {
-      "start": 118.17,
-      "end": 122.59
-     }
-    ]
    }
   },
   {
@@ -1588,269 +1867,20 @@
     "label": "Morgen-Lagebericht",
     "at": "2026-12-24T04:30:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-23-morgen",
-   "slot": "morgen",
-   "label": "Morgen-Lagebericht",
-   "generated": "2026-12-23T07:25:22.462Z",
-   "from": "2026-12-22T19:25:22.462Z",
-   "to": "2026-12-23T07:25:22.462Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Morgen des 23. Dezember",
-   "overall": "erhöht",
-   "intro": "Guten Morgen. Willkommen zum Lagebericht für Mittwoch, den 23. Dezember, 8 Uhr 25. Wir blicken auf die vergangenen zwölf Stunden und sprechen über Luftangriffe in der Ukraine, Trumps Aussagen zu Iran, Winterstürme in den USA und Wetterwarnungen im Berchtesgadener Land.",
-   "outro": "Das war die Lage am Morgen des 23. Dezember. Wir wünschen Ihnen einen guten Start in den Tag.",
-   "segments": [
-    {
-     "region": "Europa",
-     "place": "Ukraine",
-     "lat": 50.45,
-     "lon": 30.52,
-     "zoom": 2,
-     "headline": "Luftangriffe in der Ukraine: mindestens zehn Tote",
-     "facts": [
-      "Mindestens zehn Tote laut BBC",
-      "Kurz vor Waffenruhe zu Weihnachten",
-      "Beide Seiten verstärken Angriffe auf Brücken"
-     ],
-     "narration": "Aus der Ukraine erreichen uns Berichte über russische Luftangriffe, bei denen nach Angaben der BBC mindestens zehn Menschen getötet worden sein sollen. Die Angriffe erfolgten kurz vor Beginn einer Waffenruhe zu Weihnachten. Laut BBC haben beide Seiten in den Stunden davor ihre Angriffe auf Brücken verstärkt.",
-     "level": "hoch",
-     "time": "2026-12-23T07:21:26.000Z",
-     "tab": "welt",
-     "storyId": "b7bb93b575a1",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Naher Osten",
-     "place": "Florida, USA",
-     "lat": 28,
-     "lon": -82,
-     "zoom": 3,
-     "headline": "Trump: Vorerst kein neuer Militärschlag gegen Iran",
-     "facts": [
-      "Treffen mit dem israelischen Ministerpräsidenten Eisenkot",
-      "Kein unmittelbarer Plan für neue Militäraktionen",
-      "Iran laut Trump militärisch geschwächt"
-     ],
-     "narration": "Nach einem Treffen mit dem neuen israelischen Ministerpräsidenten Gadi Eisenkot hat US-Präsident Donald Trump erklärt, dass derzeit keine neuen militärischen Schritte gegen Iran geplant sind. Nach seiner Darstellung ist Iran militärisch und wirtschaftlich geschwächt. Eisenkot lobte Trump dabei als Freund Israels.",
-     "level": "hoch",
-     "time": "2026-12-23T06:15:28.000Z",
-     "tab": "welt",
-     "storyId": "0f090459b9a0",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Uwe Dedering"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-      }
-     ]
-    },
-    {
-     "region": "Nordamerika",
-     "place": "USA",
-     "lat": 39.8,
-     "lon": -98.6,
-     "zoom": 2,
-     "headline": "Winterstürme bedrohen Feiertagsreisen in den USA",
-     "facts": [
-      "Heftige Winterstürme in großen Teilen des Landes",
-      "Starkregen und Schnee vor Weihnachten",
-      "Gefahr für Feiertagsreisen"
-     ],
-     "narration": "In den USA ziehen laut BBC News kurz vor Weihnachten heftige Winterstürme über große Teile des Landes. Sie bringen Starkregen und Schnee. Damit sind die Feiertagsreisen vieler Menschen gefährdet.",
-     "level": "mittel",
-     "time": "2026-12-23T03:45:09.000Z",
-     "tab": "top",
-     "storyId": "79e07b24d728",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "original image by NASA; crop by Ryan Kaldari"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Südasien",
-     "place": "Bangladesch",
-     "lat": 23.7,
-     "lon": 90.4,
-     "zoom": 2,
-     "headline": "Ex-Premierministerin Hasina will nach Bangladesch",
-     "facts": [
-      "Rückkehr laut Ankündigung in wenigen Tagen",
-      "Zuvor Exil nach hartem Vorgehen gegen Proteste"
-     ],
-     "narration": "Die frühere Regierungschefin Bangladeschs, Hasina, hat nach Angaben der BBC News ihre Rückkehr in wenigen Tagen angekündigt. Sie war nach einem harten Vorgehen gegen Proteste ins Exil gegangen.",
-     "level": "mittel",
-     "time": "2026-12-23T01:18:57.000Z",
-     "tab": "top",
-     "storyId": "313e06ff5d27",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "author": "Faisal Akram from Dhaka, Bangladesh"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Nordamerika",
-     "place": "Los Angeles, USA",
-     "lat": 34.05,
-     "lon": -118.24,
-     "zoom": 4,
-     "headline": "Hollywood-Legende Clint Eastwood ist tot",
-     "facts": [
-      "Im Alter von 96 Jahren gestorben",
-      "Filme wie Dirty Harry und Million Dollar Baby",
-      "Kollegen würdigen seine Karriere"
-     ],
-     "narration": "Der Schauspieler und Regisseur Clint Eastwood ist im Alter von 96 Jahren gestorben. Das berichten mehrere internationale Medien übereinstimmend. Kollegen würdigen seine über sieben Jahrzehnte reichende Karriere.",
-     "level": "mittel",
-     "time": "2026-12-23T06:13:00.000Z",
-     "tab": "top",
-     "storyId": "4c85127fc4ba",
-     "image": null,
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/schauspieler-regisseur-hollywood-legende-clint-eastwood-ist-tot/a-80283101?maca=de-rss-de-top-1016-xml-mrss"
-      },
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Südostasien",
-     "place": "Manila, Philippinen",
-     "lat": 14.6,
-     "lon": 121,
-     "zoom": 4,
-     "headline": "Tito Sotto neuer Vizepräsident der Philippinen",
-     "facts": [
-      "Kongress bestätigt Sotto als Vizepräsidenten",
-      "Folgt auf Sara Duterte nach Amtsenthebung"
-     ],
-     "narration": "Auf den Philippinen hat der Kongress Tito Sotto als neuen Vizepräsidenten bestätigt. Er folgt auf Sara Duterte, die per Amtsenthebungsverfahren aus dem Amt entfernt wurde.",
-     "level": "niedrig",
-     "time": "2026-12-23T07:22:40.999Z",
-     "tab": "welt",
-     "storyId": "5cb353e3b344",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Carport"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/world/asia-pacific/philippine-congress-approves-vicente-sotto-vice-president-2026-12-23/"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgaden",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 4,
-     "headline": "Glätte und Frost im Berchtesgadener Land",
-     "facts": [
-      "Frost bis minus 5 Grad bis Mittwoch 10 Uhr",
-      "Mittwoch 9 bis 20 Uhr leichter Schneefall",
-      "Rutschgefahr und Sichtbehinderung auf Straßen"
-     ],
-     "narration": "Für das Berchtesgadener Land warnt der Deutsche Wetterdienst vor Frost, Glätte und leichtem Schneefall. In Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing wird es bis Mittwoch um 10 Uhr bis minus 5 Grad kalt. Am Mittwoch zwischen 9 und 20 Uhr muss oberhalb von 1000 Metern mit leichtem Schneefall gerechnet werden, und Autofahrer sollten ihr Verhalten anpassen.",
-     "level": "mittel",
-     "time": "2026-12-23T08:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "cdbfcc32f495",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Abend-Lagebericht",
-    "at": "2026-12-23T20:00:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 21,
-   "input": 169129,
-   "output": 75761
+   "calls": 22,
+   "input": 178314,
+   "output": 79765
   }
  },
- "generated": "2026-12-26T06:34:04.938Z",
+ "generated": "2026-12-26T22:29:24.669Z",
  "costThisMonth": {
-  "calls": 21,
-  "input": 169129,
-  "output": 75761,
-  "usd": 0.055
+  "calls": 22,
+  "input": 178314,
+  "output": 79765,
+  "usd": 0.058
  }
 }

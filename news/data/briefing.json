@@ -1,34 +1,34 @@
 {
  "current": {
-  "key": "2026-12-26-abend",
-  "slot": "abend",
-  "label": "Abend-Lagebericht",
-  "generated": "2026-12-26T22:29:24.669Z",
-  "from": "2026-12-26T10:29:24.669Z",
-  "to": "2026-12-26T22:29:24.669Z",
+  "key": "2026-12-27-morgen",
+  "slot": "morgen",
+  "label": "Morgen-Lagebericht",
+  "generated": "2026-12-27T08:26:13.608Z",
+  "from": "2026-12-26T20:26:13.608Z",
+  "to": "2026-12-27T08:26:13.608Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Abend: Konflikte und Katastrophen weltweit",
+  "title": "Lage am Sonntagmorgen: Nahost und Afrika",
   "overall": "angespannt",
-  "intro": "Guten Abend. Hier ist die Lage für Samstag, den 26. Dezember, 23:29 Uhr, mit den Ereignissen der vergangenen zwölf Stunden. Im Mittelpunkt stehen Angriffe im Nahen Osten und in Afrika, die Spannungen um Kuba sowie ein tödlicher Brand in Brasilien.",
-  "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+  "intro": "Guten Morgen, willkommen zum Lagebericht am Sonntag, 27. Dezember, 09:26 Uhr. Wir blicken auf die letzten zwölf Stunden und die wichtigsten Themen: Nahost, Afrika, die Spannungen zwischen den USA und Kuba, Bangladesch und die Lage im Berchtesgadener Land.",
+  "outro": "Das war die Lage vom Sonntagmorgen. Wir melden uns wieder, sobald sich neue Entwicklungen ergeben.",
   "segments": [
    {
     "region": "Naher Osten",
-    "place": "Beirut",
-    "lat": 33.89,
+    "place": "Süden von Beirut",
+    "lat": 33.85,
     "lon": 35.5,
     "zoom": 4,
-    "headline": "Israel greift Hisbollah-Kommandeur in Beirut an",
+    "headline": "Hisbollah-Militärchef bei Luftangriff getötet",
     "facts": [
-     "Israel meldet Luftangriff auf Militärkommandeur",
-     "Wikipedia beruft sich auf Reuters: ein Todesopfer",
-     "BBC: Kommandeur nur ins Visier genommen"
+     "Israelischer Luftangriff südlich von Beirut",
+     "Laut BBC oberster militärischer Kommandeur getötet",
+     "Beirut setzt alle Flüge aus"
     ],
-    "narration": "Im Nahen Osten meldet Israel nach eigenen Angaben einen Luftangriff auf den obersten Militärkommandeur der Hisbollah in Beirut. Laut einer Chronik, die sich auf Reuters beruft, wurde dabei eine prominente Führungsfigur der Miliz getötet. Die BBC berichtet dagegen lediglich, der Kommandeur sei ins Visier genommen worden. Eine unabhängige Bestätigung liegt bislang nicht vor. Die BBC nennt den Angriff den bisher bedeutendsten israelischen Schlag gegen die Hisbollah, seit Gadi Eisenkot vor Kurzem Ministerpräsident wurde.",
+    "narration": "Im Süden der libanesischen Hauptstadt Beirut ist nach Berichten der oberste militärische Kommandeur der Hisbollah bei einem israelischen Luftangriff getötet worden. Laut BBC ist es der bislang bedeutendste israelische Schlag gegen die Hisbollah seit dem Amtsantritt von Gadi Eisenkot als Ministerpräsident. Als Folge wurden in Beirut sämtliche Flüge gestrichen, und Anhänger der Hisbollah blockieren erneut Straßen.",
     "level": "hoch",
-    "time": "2026-12-26T21:38:10.000Z",
+    "time": "2026-12-27T06:48:17.000Z",
     "tab": "welt",
     "storyId": "ac9a716dd4eb",
     "image": {
@@ -38,7 +38,7 @@
      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
      "author": "Yoniw"
     },
-    "sourceCount": 2,
+    "sourceCount": 3,
     "sources": [
      {
       "name": "BBC News",
@@ -51,27 +51,41 @@
      {
       "name": "Reuters",
       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+     },
+     {
+      "name": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "region": "Afrika",
-    "place": "Bauchi",
+    "place": "Bauchi, Nigeria",
     "lat": 10.31,
     "lon": 9.84,
-    "zoom": 4,
+    "zoom": 3,
     "headline": "Gedränge bei Lebensmittelverteilung: 21 Tote",
     "facts": [
      "Mindestens 21 Menschen ums Leben gekommen",
-     "Weitere Menschen verletzt",
-     "Zweiter Vorfall innerhalb von zwei Tagen"
+     "Menschen warteten auf Essen und Geschenke",
+     "Weitere Menschen verletzt"
     ],
-    "narration": "In Nigeria sind im Bundesstaat Bauchi bei einem Gedränge während einer Lebensmittelverteilung mindestens 21 Menschen ums Leben gekommen. Nach Angaben der BBC warteten die Menschen auf Essen und Weihnachtsgeschenke, als es zu dem Gedränge kam. Weitere Menschen wurden verletzt. Laut Wikipedia ist es bereits der zweite solche Vorfall im Land innerhalb von zwei Tagen. Die BBC meldet zudem mindestens 19 Tote bei ähnlichen Ereignissen im Süden des Landes am Vortag.",
+    "narration": "Im nigerianischen Bundesstaat Bauchi sind bei einem Gedränge während einer Lebensmittelverteilung mindestens 21 Menschen ums Leben gekommen. Nach Angaben der BBC warteten die Menschen auf Essen und Weihnachtsgeschenke, als es zu dem Gedränge kam. Laut Wikipedia ist es der zweite derartige Vorfall im Land innerhalb von zwei Tagen.",
     "level": "hoch",
     "time": "2026-12-26T20:45:16.000Z",
     "tab": "welt",
     "storyId": "6e93cebf7287",
-    "image": null,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
     "sourceCount": 2,
     "sources": [
      {
@@ -90,61 +104,83 @@
    },
    {
     "region": "Afrika",
-    "place": "Tschadsee",
-    "lat": 13.3,
-    "lon": 14,
-    "zoom": 3,
-    "headline": "Boko Haram soll 56 Soldaten im Tschad getötet haben",
+    "place": "Kamerun",
+    "lat": 3.85,
+    "lon": 11.5,
+    "zoom": 2,
+    "headline": "Neun Tote bei Gedränge vor Konzert",
     "facts": [
-     "Laut tschadischer Armee 56 getötete Soldaten",
-     "Angriff nahe der Grenze zu Niger",
-     "Auch Dschihadisten sollen gefallen sein"
+     "Neun Menschen ums Leben gekommen",
+     "Gedränge am Eingang eines Stadions",
+     "Konzert von Tiakola"
     ],
-    "narration": "Im Tschad hat die Terrorgruppe Boko Haram nach Angaben der Armee bei einem Angriff 56 Soldaten getötet. Der Angriff ereignete sich in der Region um den Tschadsee, nahe der Grenze zum Niger. Laut Deutsche Welle sollen auch auf Seiten der Dschihadisten viele Kämpfer ums Leben gekommen sein. Die BBC ordnet die Attacke in eine Phase neu aufflammender jihadistischer Gewalt in mehreren westafrikanischen Staaten ein.",
-    "level": "hoch",
-    "time": "2026-12-26T15:19:58.000Z",
+    "narration": "Vor einem Konzert des Musikers Tiakola in einem Stadion in Kamerun sind laut BBC neun Menschen bei einem Gedränge ums Leben gekommen. Nach Angaben des Senders begannen Menschen am Eingang zu drängeln, wobei einige gestürzt und niedergetrampelt worden sein sollen.",
+    "level": "mittel",
+    "time": "2026-12-27T07:26:19.000Z",
     "tab": "welt",
-    "storyId": "3aed6b38de36",
+    "storyId": "808b895acc12",
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/ShrinkingLakeChad-1973-1997-EO.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:ShrinkingLakeChad-1973-1997-EO.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wouri.jpg/500px-Wouri.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Wouri.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Prosper Mekem"
     },
-    "sourceCount": 3,
+    "sourceCount": 1,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "region": "Lateinamerika",
-    "place": "Havanna",
+    "region": "Naher Osten",
+    "place": "Tel Aviv",
+    "lat": 32.08,
+    "lon": 34.78,
+    "zoom": 4,
+    "headline": "Krawalle in Tel Aviv: Dutzende Verletzte",
+    "facts": [
+     "Anhänger Netanjahus protestieren gegen Regierung",
+     "Hunderte durchbrachen Absperrungen",
+     "Blendgranaten der Bereitschaftspolizei"
+    ],
+    "narration": "In Tel Aviv sind Anhänger des früheren Ministerpräsidenten Netanjahu bei Protesten gegen die Regierung von Gadi Eisenkot mit der Polizei aneinandergeraten. Laut BBC durchbrachen Hunderte Demonstranten Absperrungen, woraufhin die Bereitschaftspolizei Blendgranaten einsetzte. Nach Angaben von NPR gab es zahlreiche Verletzte, und Netanjahu kündigte an, die Kundgebungen würden so lange weitergehen, bis die Regierung abgesetzt sei.",
+    "level": "mittel",
+    "time": "2026-12-27T07:58:57.000Z",
+    "tab": "top",
+    "storyId": "d3c581c15688",
+    "image": null,
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+     }
+    ]
+   },
+   {
+    "region": "Karibik",
+    "place": "Kuba und USA",
     "lat": 23.11,
     "lon": -82.37,
     "zoom": 2,
-    "headline": "Spannungen um Kuba: US-Kriegsschiff gesichtet",
+    "headline": "USA und Kuba: Spannungen erreichen neues Hoch",
     "facts": [
-     "US-Kriegsschiff vor Kubas Küste gesichtet",
-     "Sanktionen und Militärdrohungen verschärfen Lage",
-     "Trump will laut DW über Einsatz entscheiden"
+     "Wirtschaftssanktionen der USA",
+     "Trump droht mit militärischem Vorgehen",
+     "Dominikanische Republik beschlagnahmt Treibstoff"
     ],
-    "narration": "Vor der Küste Kubas ist laut Deutscher Welle ein US-Kriegsschiff gesichtet worden. Die Spannungen zwischen Washington und Havanna haben nach Angaben der BBC einen neuen Höchststand erreicht. Wirtschaftliche Sanktionen und wiederholte Drohungen von Präsident Trump mit einem Militärschlag haben die Lage verschärft. Laut Deutscher Welle will Trump demnächst über einen möglichen Militäreinsatz entscheiden. China warnt die USA davor, die Situation weiter eskalieren zu lassen.",
+    "narration": "Zwischen den USA und Kuba sind die Spannungen laut BBC auf ein neues Hoch gestiegen. US-Botschafter Mike Waltz bezeichnete das kubanische Regime als wackelig, während Präsident Trump zunehmend mit militärischem Vorgehen droht. Nach Angaben von Wikipedia hat die Dominikanische Republik zudem rund 70.000 Gallonen Treibstoff beschlagnahmt, der offenbar für Kuba bestimmt war.",
     "level": "hoch",
-    "time": "2026-12-26T21:21:45.000Z",
-    "tab": "top",
-    "storyId": "c68fe2646cbc",
+    "time": "2026-12-27T02:07:06.000Z",
+    "tab": "welt",
+    "storyId": "acb8aa96560b",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
@@ -159,80 +195,56 @@
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
      },
      {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
+     },
+     {
       "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-top-1016-xml-mrss"
+      "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    },
    {
-    "region": "Südamerika",
-    "place": "Porto Belo, Santa Catarina",
-    "lat": -27.16,
-    "lon": -48.55,
-    "zoom": 4,
-    "headline": "Brand in Pflegeheim in Brasilien: 14 Senioren tot",
+    "region": "Asien",
+    "place": "Bangladesch",
+    "lat": 23.81,
+    "lon": 90.41,
+    "zoom": 2,
+    "headline": "Festnahme für Hasina bei Rückkehr angekündigt",
     "facts": [
-     "Mindestens 14 ältere Menschen ums Leben gekommen",
-     "Sieben weitere Menschen verletzt",
-     "Mehrere Bewohner gerettet"
+     "Chefankläger kündigt Festnahme an",
+     "Hasina lebt im indischen Exil",
+     "2025 in Abwesenheit zum Tode verurteilt"
     ],
-    "narration": "In Brasilien sind bei einem Brand in einem Altenheim im Bundesstaat Santa Catarina laut Berichten mindestens 14 ältere Menschen gestorben. Der Brand ereignete sich in Porto Belo. Nach einer Meldung, die unter anderem von Reuters übernommen wurde, wurden sieben weitere Menschen verletzt. Behörden berichten zudem, dass mehrere Bewohner aus dem Gebäude gerettet werden konnten.",
-    "level": "hoch",
-    "time": "2026-12-26T12:10:29.000Z",
+    "narration": "In Bangladesch hat der oberste Staatsanwalt Aminul Islam angekündigt, die frühere Premierministerin Sheikh Hasina festnehmen zu lassen, falls sie aus dem indischen Exil zurückkehrt. Hasina wurde im Jahr 2025 in Abwesenheit wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt. Laut BBC errichten Anhänger der Awami-Liga in einer Grenzstadt Barrikaden, während die Polizei ihre Sicherheitsvorkehrungen verstärkt.",
+    "level": "mittel",
+    "time": "2026-12-27T08:23:53.695Z",
     "tab": "welt",
-    "storyId": "075afea2fe3f",
+    "storyId": "aa7101f4dde8",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Av._Gov_Celso_Ramos_-_panoramio.jpg/1280px-Av._Gov_Celso_Ramos_-_panoramio.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Av._Gov_Celso_Ramos_-_panoramio.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "caetano051068"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
     },
     "sourceCount": 2,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-     },
-     {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
      },
      {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
-     }
-    ]
-   },
-   {
-    "region": "Europa",
-    "place": "Kiew",
-    "lat": 50.45,
-    "lon": 30.52,
-    "zoom": 4,
-    "headline": "Selenskyj warnt vor massiven russischen Angriffen",
-    "facts": [
-     "Warnung vor Angriffen vor neuer Waffenruhe",
-     "In Kiew eine Person getötet, 13 verletzt",
-     "Angriffe auch in Saporischschja und Odessa"
-    ],
-    "narration": "In der Ukraine warnt Präsident Selenskyj vor möglichen massiven russischen Angriffen vor der nächsten Waffenruhe. Laut BBC wurde bei einem Angriff in Kiew eine Person getötet und 13 weitere verletzt. Auch in Saporischschja und Odessa sollen Angriffe gemeldet worden sein. Die Warnung steht nach Angaben der BBC im Zusammenhang mit den Angriffen der vergangenen Tage.",
-    "level": "mittel",
-    "time": "2026-12-26T13:05:14.000Z",
-    "tab": "top",
-    "storyId": "5b29ebcff0a6",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
-    },
-    "sourceCount": 1,
-    "sources": [
+      "name": "AFP",
+      "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+     },
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -241,14 +253,14 @@
     "place": "Berchtesgaden",
     "lat": 47.63,
     "lon": 13,
-    "zoom": 3,
+    "zoom": 4,
     "headline": "Wetterwarnung: Schnee, Sturmböen und Frost",
     "facts": [
-     "Warnung gilt am 27. Dezember, 10 bis 18 Uhr",
-     "Ein bis fünf Zentimeter Neuschnee, Staulagen zehn",
-     "Sturmböen über 1500 Metern, Frost im Tal"
+     "Schneefall ab 10 bis 18 Uhr",
+     "Sturmböen über 1500 Metern",
+     "Frost bis minus vier Grad in Tallagen"
     ],
-    "narration": "Aus dem Berchtesgadener Land gibt es eine Wetterwarnung des Deutschen Wetterdienstes für Berchtesgaden, Bad Reichenhall und Ramsau. Laut Warnung gilt sie am 27. Dezember von 10 bis 18 Uhr. Oberhalb von 1000 Metern fallen ein bis fünf Zentimeter Neuschnee, in Staulagen bis zu zehn Zentimeter. Auf den Straßen ist mit Glätte zu rechnen, und in Tal- und Muldenlagen sinkt die Temperatur auf etwa minus vier Grad.",
+    "narration": "Im Berchtesgadener Land warnt der Deutsche Wetterdienst für Berchtesgaden, Bad Reichenhall und Ramsau vor Schneefall, Sturmböen und Frost. Oberhalb von 1000 Metern fallen am 27. Dezember zwischen 10 und 18 Uhr etwa ein bis fünf Zentimeter Neuschnee, in Staulagen bis zu zehn Zentimeter. Autofahrer sollten mit Glätte rechnen, und lose Gegenstände im Freien sollten gesichert werden.",
     "level": "mittel",
     "time": "2026-12-27T09:00:00.000Z",
     "tab": "bgl",
@@ -270,55 +282,374 @@
    }
   ],
   "next": {
-   "label": "Morgen-Lagebericht",
-   "at": "2026-12-27T04:30:00.000Z"
+   "label": "Abend-Lagebericht",
+   "at": "2026-12-27T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-26-abend-my4zry2l.mp3",
-   "duration": 180.707,
+   "src": "data/audio/2026-12-27-morgen-my5l3gfc.mp3",
+   "duration": 160.185,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 15.83
+     "end": 15.04
     },
     {
-     "start": 16.53,
-     "end": 43.07
+     "start": 15.73,
+     "end": 36.12
     },
     {
-     "start": 43.77,
-     "end": 68.23
+     "start": 36.82,
+     "end": 54.27
     },
     {
-     "start": 68.93,
-     "end": 90.52
+     "start": 54.97,
+     "end": 67.82
     },
     {
-     "start": 91.22,
-     "end": 114.46
+     "start": 68.52,
+     "end": 90.47
     },
     {
-     "start": 115.16,
-     "end": 133.56
+     "start": 91.17,
+     "end": 110.06
     },
     {
-     "start": 134.26,
-     "end": 153.32
+     "start": 110.76,
+     "end": 132.48
     },
     {
-     "start": 154.02,
-     "end": 176.52
+     "start": 133.18,
+     "end": 154.26
     },
     {
-     "start": 177.22,
-     "end": 180.01
+     "start": 154.96,
+     "end": 159.48
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-26-abend",
+   "slot": "abend",
+   "label": "Abend-Lagebericht",
+   "generated": "2026-12-26T22:29:24.669Z",
+   "from": "2026-12-26T10:29:24.669Z",
+   "to": "2026-12-26T22:29:24.669Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Abend: Konflikte und Katastrophen weltweit",
+   "overall": "angespannt",
+   "intro": "Guten Abend. Hier ist die Lage für Samstag, den 26. Dezember, 23:29 Uhr, mit den Ereignissen der vergangenen zwölf Stunden. Im Mittelpunkt stehen Angriffe im Nahen Osten und in Afrika, die Spannungen um Kuba sowie ein tödlicher Brand in Brasilien.",
+   "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+   "segments": [
+    {
+     "region": "Naher Osten",
+     "place": "Beirut",
+     "lat": 33.89,
+     "lon": 35.5,
+     "zoom": 4,
+     "headline": "Israel greift Hisbollah-Kommandeur in Beirut an",
+     "facts": [
+      "Israel meldet Luftangriff auf Militärkommandeur",
+      "Wikipedia beruft sich auf Reuters: ein Todesopfer",
+      "BBC: Kommandeur nur ins Visier genommen"
+     ],
+     "narration": "Im Nahen Osten meldet Israel nach eigenen Angaben einen Luftangriff auf den obersten Militärkommandeur der Hisbollah in Beirut. Laut einer Chronik, die sich auf Reuters beruft, wurde dabei eine prominente Führungsfigur der Miliz getötet. Die BBC berichtet dagegen lediglich, der Kommandeur sei ins Visier genommen worden. Eine unabhängige Bestätigung liegt bislang nicht vor. Die BBC nennt den Angriff den bisher bedeutendsten israelischen Schlag gegen die Hisbollah, seit Gadi Eisenkot vor Kurzem Ministerpräsident wurde.",
+     "level": "hoch",
+     "time": "2026-12-26T21:38:10.000Z",
+     "tab": "welt",
+     "storyId": "ac9a716dd4eb",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Yoniw"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+      }
+     ]
+    },
+    {
+     "region": "Afrika",
+     "place": "Bauchi",
+     "lat": 10.31,
+     "lon": 9.84,
+     "zoom": 4,
+     "headline": "Gedränge bei Lebensmittelverteilung: 21 Tote",
+     "facts": [
+      "Mindestens 21 Menschen ums Leben gekommen",
+      "Weitere Menschen verletzt",
+      "Zweiter Vorfall innerhalb von zwei Tagen"
+     ],
+     "narration": "In Nigeria sind im Bundesstaat Bauchi bei einem Gedränge während einer Lebensmittelverteilung mindestens 21 Menschen ums Leben gekommen. Nach Angaben der BBC warteten die Menschen auf Essen und Weihnachtsgeschenke, als es zu dem Gedränge kam. Weitere Menschen wurden verletzt. Laut Wikipedia ist es bereits der zweite solche Vorfall im Land innerhalb von zwei Tagen. Die BBC meldet zudem mindestens 19 Tote bei ähnlichen Ereignissen im Süden des Landes am Vortag.",
+     "level": "hoch",
+     "time": "2026-12-26T20:45:16.000Z",
+     "tab": "welt",
+     "storyId": "6e93cebf7287",
+     "image": null,
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+      },
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+      }
+     ]
+    },
+    {
+     "region": "Afrika",
+     "place": "Tschadsee",
+     "lat": 13.3,
+     "lon": 14,
+     "zoom": 3,
+     "headline": "Boko Haram soll 56 Soldaten im Tschad getötet haben",
+     "facts": [
+      "Laut tschadischer Armee 56 getötete Soldaten",
+      "Angriff nahe der Grenze zu Niger",
+      "Auch Dschihadisten sollen gefallen sein"
+     ],
+     "narration": "Im Tschad hat die Terrorgruppe Boko Haram nach Angaben der Armee bei einem Angriff 56 Soldaten getötet. Der Angriff ereignete sich in der Region um den Tschadsee, nahe der Grenze zum Niger. Laut Deutsche Welle sollen auch auf Seiten der Dschihadisten viele Kämpfer ums Leben gekommen sein. Die BBC ordnet die Attacke in eine Phase neu aufflammender jihadistischer Gewalt in mehreren westafrikanischen Staaten ein.",
+     "level": "hoch",
+     "time": "2026-12-26T15:19:58.000Z",
+     "tab": "welt",
+     "storyId": "3aed6b38de36",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/ShrinkingLakeChad-1973-1997-EO.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:ShrinkingLakeChad-1973-1997-EO.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "NASA"
+     },
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-top-1016-xml-mrss"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+      }
+     ]
+    },
+    {
+     "region": "Lateinamerika",
+     "place": "Havanna",
+     "lat": 23.11,
+     "lon": -82.37,
+     "zoom": 2,
+     "headline": "Spannungen um Kuba: US-Kriegsschiff gesichtet",
+     "facts": [
+      "US-Kriegsschiff vor Kubas Küste gesichtet",
+      "Sanktionen und Militärdrohungen verschärfen Lage",
+      "Trump will laut DW über Einsatz entscheiden"
+     ],
+     "narration": "Vor der Küste Kubas ist laut Deutscher Welle ein US-Kriegsschiff gesichtet worden. Die Spannungen zwischen Washington und Havanna haben nach Angaben der BBC einen neuen Höchststand erreicht. Wirtschaftliche Sanktionen und wiederholte Drohungen von Präsident Trump mit einem Militärschlag haben die Lage verschärft. Laut Deutscher Welle will Trump demnächst über einen möglichen Militäreinsatz entscheiden. China warnt die USA davor, die Situation weiter eskalieren zu lassen.",
+     "level": "hoch",
+     "time": "2026-12-26T21:21:45.000Z",
+     "tab": "top",
+     "storyId": "c68fe2646cbc",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "unbekannt"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-top-1016-xml-mrss"
+      }
+     ]
+    },
+    {
+     "region": "Südamerika",
+     "place": "Porto Belo, Santa Catarina",
+     "lat": -27.16,
+     "lon": -48.55,
+     "zoom": 4,
+     "headline": "Brand in Pflegeheim in Brasilien: 14 Senioren tot",
+     "facts": [
+      "Mindestens 14 ältere Menschen ums Leben gekommen",
+      "Sieben weitere Menschen verletzt",
+      "Mehrere Bewohner gerettet"
+     ],
+     "narration": "In Brasilien sind bei einem Brand in einem Altenheim im Bundesstaat Santa Catarina laut Berichten mindestens 14 ältere Menschen gestorben. Der Brand ereignete sich in Porto Belo. Nach einer Meldung, die unter anderem von Reuters übernommen wurde, wurden sieben weitere Menschen verletzt. Behörden berichten zudem, dass mehrere Bewohner aus dem Gebäude gerettet werden konnten.",
+     "level": "hoch",
+     "time": "2026-12-26T12:10:29.000Z",
+     "tab": "welt",
+     "storyId": "075afea2fe3f",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Av._Gov_Celso_Ramos_-_panoramio.jpg/1280px-Av._Gov_Celso_Ramos_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Av._Gov_Celso_Ramos_-_panoramio.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "caetano051068"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Kiew",
+     "lat": 50.45,
+     "lon": 30.52,
+     "zoom": 4,
+     "headline": "Selenskyj warnt vor massiven russischen Angriffen",
+     "facts": [
+      "Warnung vor Angriffen vor neuer Waffenruhe",
+      "In Kiew eine Person getötet, 13 verletzt",
+      "Angriffe auch in Saporischschja und Odessa"
+     ],
+     "narration": "In der Ukraine warnt Präsident Selenskyj vor möglichen massiven russischen Angriffen vor der nächsten Waffenruhe. Laut BBC wurde bei einem Angriff in Kiew eine Person getötet und 13 weitere verletzt. Auch in Saporischschja und Odessa sollen Angriffe gemeldet worden sein. Die Warnung steht nach Angaben der BBC im Zusammenhang mit den Angriffen der vergangenen Tage.",
+     "level": "mittel",
+     "time": "2026-12-26T13:05:14.000Z",
+     "tab": "top",
+     "storyId": "5b29ebcff0a6",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Roman Naumov"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgaden",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 3,
+     "headline": "Wetterwarnung: Schnee, Sturmböen und Frost",
+     "facts": [
+      "Warnung gilt am 27. Dezember, 10 bis 18 Uhr",
+      "Ein bis fünf Zentimeter Neuschnee, Staulagen zehn",
+      "Sturmböen über 1500 Metern, Frost im Tal"
+     ],
+     "narration": "Aus dem Berchtesgadener Land gibt es eine Wetterwarnung des Deutschen Wetterdienstes für Berchtesgaden, Bad Reichenhall und Ramsau. Laut Warnung gilt sie am 27. Dezember von 10 bis 18 Uhr. Oberhalb von 1000 Metern fallen ein bis fünf Zentimeter Neuschnee, in Staulagen bis zu zehn Zentimeter. Auf den Straßen ist mit Glätte zu rechnen, und in Tal- und Muldenlagen sinkt die Temperatur auf etwa minus vier Grad.",
+     "level": "mittel",
+     "time": "2026-12-27T09:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "0687678d0983",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Morgen-Lagebericht",
+    "at": "2026-12-27T04:30:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-26-abend-my4zry2l.mp3",
+    "duration": 180.707,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 15.83
+     },
+     {
+      "start": 16.53,
+      "end": 43.07
+     },
+     {
+      "start": 43.77,
+      "end": 68.23
+     },
+     {
+      "start": 68.93,
+      "end": 90.52
+     },
+     {
+      "start": 91.22,
+      "end": 114.46
+     },
+     {
+      "start": 115.16,
+      "end": 133.56
+     },
+     {
+      "start": 134.26,
+      "end": 153.32
+     },
+     {
+      "start": 154.02,
+      "end": 176.52
+     },
+     {
+      "start": 177.22,
+      "end": 180.01
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-26-morgen",
    "slot": "morgen",
@@ -829,50 +1160,6 @@
    "next": {
     "label": "Morgen-Lagebericht",
     "at": "2026-12-26T04:30:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-25-abend-my3g05ee.mp3",
-    "duration": 158.686,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 18.19
-     },
-     {
-      "start": 18.89,
-      "end": 35.43
-     },
-     {
-      "start": 36.13,
-      "end": 51.22
-     },
-     {
-      "start": 51.92,
-      "end": 72.84
-     },
-     {
-      "start": 73.54,
-      "end": 96.28
-     },
-     {
-      "start": 96.98,
-      "end": 116.59
-     },
-     {
-      "start": 117.29,
-      "end": 131.01
-     },
-     {
-      "start": 131.71,
-      "end": 151.98
-     },
-     {
-      "start": 152.68,
-      "end": 157.99
-     }
-    ]
    }
   },
   {
@@ -1614,273 +1901,20 @@
     "label": "Abend-Lagebericht",
     "at": "2026-12-24T20:00:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-23-abend",
-   "slot": "abend",
-   "label": "Abend-Lagebericht",
-   "generated": "2026-12-23T20:47:54.681Z",
-   "from": "2026-12-23T08:47:54.681Z",
-   "to": "2026-12-23T20:47:54.681Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Heiligabend-Vorabend: Angriffe und Warnungen",
-   "overall": "angespannt",
-   "intro": "Guten Abend, willkommen zum Abend-Lagebericht am Mittwoch, dem 23. Dezember, um 21:47 Uhr. Wir blicken auf die letzten zwölf Stunden und sprechen über Angriffe in der Ukraine, Zwischenfälle im Persischen Golf, eine Drohne über Finnland und eine Unwetterwarnung im Berchtesgadener Land.",
-   "outro": "Das war die Lage für den Abend. Wir wünschen Ihnen eine ruhige Nacht.",
-   "segments": [
-    {
-     "region": "Europa",
-     "place": "Ukraine, Kiew und Saporischschja",
-     "lat": 50.45,
-     "lon": 30.52,
-     "zoom": 2,
-     "headline": "Mindestens 14 Tote bei russischen Angriffen",
-     "facts": [
-      "Mindestens 14 Tote laut BBC",
-      "Mutter und zwei Töchter in Saporischschja",
-      "Stromausfälle für Tausende Haushalte in Kiew"
-     ],
-     "narration": "Wir beginnen in der Ukraine. Nach Angaben der BBC sind bei russischen Angriffen mindestens 14 Menschen getötet worden, darunter eine Mutter und ihre beiden Töchter in Saporischschja. In Kiew hat ein anhaltender Angriff die Stromversorgung für Tausende Haushalte unterbrochen. Die Angriffe erfolgten kurz vor den vereinbarten Feuerpausen über die Feiertage, die Deutsche Welle meldet drei Waffenruhen.",
-     "level": "hoch",
-     "time": "2026-12-23T18:43:15.000Z",
-     "tab": "welt",
-     "storyId": "a723104a00c5",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": "Roman Naumov"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-top-1016-xml-mrss"
-      }
-     ]
-    },
-    {
-     "region": "Naher Osten",
-     "place": "Straße von Hormus, Basra und Sanaa",
-     "lat": 26.56,
-     "lon": 56.25,
-     "zoom": 2,
-     "headline": "Tanker in Brand, Luftangriffe im Jemen",
-     "facts": [
-      "Vier Öltanker nach Minentreffern in Brand",
-      "Drei Öltanker nahe Basra beschossen",
-      "156 saudische Angriffe laut Huthi-Sprecher"
-     ],
-     "narration": "Weiter in den Nahen Osten. Laut den iranischen Revolutionsgarden sind vier Öltanker nahe der Straße von Hormus nach dem Kontakt mit Seeminen in Brand geraten. Nahe der irakischen Stadt Basra wurden laut Angaben drei Öltanker von Projektilen getroffen. Im Jemen meldet der Huthi-Sprecher Yahya Saree 156 saudische Luftangriffe in 24 Stunden, mit nach seiner Darstellung Dutzenden Opfern.",
-     "level": "hoch",
-     "time": "2026-12-23T12:00:00.000Z",
-     "tab": "welt",
-     "storyId": "9baeeca329ff",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "MODIS Land Rapid Response Team, NASA GSFC"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271828"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271730"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5272045"
-      }
-     ]
-    },
-    {
-     "region": "Asien",
-     "place": "Departamento Puno, Peru",
-     "lat": -15.84,
-     "lon": -70.02,
-     "zoom": 3,
-     "headline": "Erdrutsch in Peru fordert mindestens 23 Tote",
-     "facts": [
-      "Mindestens 23 Tote nach Erdrutsch in Puno",
-      "Zweiter tödlicher Schlammrutsch in einer Woche",
-      "Weitere Menschen werden vermisst"
-     ],
-     "narration": "Nach Südamerika. In Peru sind bei einem Erdrutsch im Departamento Puno nach Angaben aus mehreren Quellen mindestens 23 Menschen ums Leben gekommen, weitere werden vermisst. Es ist bereits der zweite tödliche Schlammrutsch innerhalb einer Woche. Die BBC bringt die Regenfälle mit dem bislang stärksten jemals gemessenen El-Niño-Phänomen des Jahres in Verbindung.",
-     "level": "hoch",
-     "time": "2026-12-23T10:18:51.000Z",
-     "tab": "welt",
-     "storyId": "36f3a3465bba",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG/960px-Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Vista_de_Puno_y_el_Titicaca%2C_Per%C3%BA%2C_2015-08-01%2C_DD_73-78_PAN.JPG",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-     },
-     "sourceCount": 3,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_22"
-      },
-      {
-       "name": "UPI",
-       "url": "https://www.upi.com/Top_News/World-News/2026/12/22/1341797967657/"
-      }
-     ]
-    },
-    {
-     "region": "Naher Osten",
-     "place": "Mar-a-Lago, USA",
-     "lat": 26.69,
-     "lon": -80.04,
-     "zoom": 2,
-     "headline": "Trump und Eisenkot: keine baldigen Angriffe",
-     "facts": [
-      "Erstes Treffen Trump und Eisenkot am Dienstag",
-      "Kein unmittelbarer Plan für Militäraktionen",
-      "Eisenkot nennt Trump engen Freund Israels"
-     ],
-     "narration": "Auch in der Diplomatie gibt es eine Nachricht aus den Vereinigten Staaten. Nach dem ersten Treffen mit dem neuen israelischen Regierungschef Gadi Eisenkot in Mar-a-Lago erklärte US-Präsident Trump laut BBC, dass es derzeit keinen unmittelbaren Plan für weitere militärische Aktionen im Iran gibt. Beide Seiten sprechen laut Berichten davon, in nächster Zeit keine Militärschläge zu planen.",
-     "level": "hoch",
-     "time": "2026-12-23T15:26:37.000Z",
-     "tab": "welt",
-     "storyId": "0f090459b9a0",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Iran_relief_location_map.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Uwe Dedering"
-     },
-     "sourceCount": 3,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
-      },
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-top-1016-xml-mrss"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Pihtipudas, Mittelfinnland",
-     "lat": 62.75,
-     "lon": 25.58,
-     "zoom": 3,
-     "headline": "Finnland schießt unbemanntes Flugobjekt ab",
-     "facts": [
-      "Luftwaffe schoss Flugobjekt ab",
-      "Objekt kam aus Richtung Russland",
-      "Herkunft laut Behörden nicht bestätigt"
-     ],
-     "narration": "In Europa hat die finnische Luftwaffe ein unbemanntes Flugobjekt abgeschossen. Laut BBC war es über die Grenze zu Russland gekommen. Nach Angaben von Yle schoss ein Kampfjet die Drohne nahe Pihtipudas in Mittelfinnland ab. Ob das Objekt aus Russland abgefeuert wurde, wollten die Behörden nicht sagen.",
-     "level": "mittel",
-     "time": "2026-12-23T16:54:36.000Z",
-     "tab": "welt",
-     "storyId": "b573c7491493",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Pihtipudas_Church.JPG/1280px-Pihtipudas_Church.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Pihtipudas_Church.JPG",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-      "author": "Eljas Waltari"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-      },
-      {
-       "name": "Yle",
-       "url": "https://yle.fi/a/74-20263893?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgaden, Bad Reichenhall, …",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 3,
-     "headline": "Wetterwarnung: Sturm, Dauerregen und Glätte",
-     "facts": [
-      "Windböen bis 55 km/h, Sturmböen in Lagen bis 65",
-      "Dauerregen 60 bis 90 Liter pro Quadratmeter",
-      "Glätte oberhalb von 800 Metern"
-     ],
-     "narration": "Zum Schluss ein Blick in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau vor Sturmböen und Dauerregen. Am 24. Dezember gilt die Sturmwarnung von sechs bis 18 Uhr, der Regen soll bis zum 26. Dezember anhalten. Oberhalb von 800 Metern ist zudem mit Glätte zu rechnen.",
-     "level": "mittel",
-     "time": "2026-12-24T05:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "cdbfcc32f495",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Morgen-Lagebericht",
-    "at": "2026-12-24T04:30:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 22,
-   "input": 178314,
-   "output": 79765
+   "calls": 23,
+   "input": 187013,
+   "output": 83708
   }
  },
- "generated": "2026-12-26T22:29:24.669Z",
+ "generated": "2026-12-27T08:26:13.608Z",
  "costThisMonth": {
-  "calls": 22,
-  "input": 178314,
-  "output": 79765,
-  "usd": 0.058
+  "calls": 23,
+  "input": 187013,
+  "output": 83708,
+  "usd": 0.061
  }
 }

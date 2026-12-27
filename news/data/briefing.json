@@ -1,36 +1,68 @@
 {
  "current": {
-  "key": "2026-12-27-morgen",
-  "slot": "morgen",
-  "label": "Morgen-Lagebericht",
-  "generated": "2026-12-27T08:26:13.608Z",
-  "from": "2026-12-26T20:26:13.608Z",
-  "to": "2026-12-27T08:26:13.608Z",
+  "key": "2026-12-27-abend",
+  "slot": "abend",
+  "label": "Abend-Lagebericht",
+  "generated": "2026-12-27T20:06:53.613Z",
+  "from": "2026-12-27T08:06:53.613Z",
+  "to": "2026-12-27T20:06:53.613Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Sonntagmorgen: Nahost und Afrika",
+  "title": "Lage am Sonntagabend: Seuche, Nahost, Kamerun",
   "overall": "angespannt",
-  "intro": "Guten Morgen, willkommen zum Lagebericht am Sonntag, 27. Dezember, 09:26 Uhr. Wir blicken auf die letzten zwölf Stunden und die wichtigsten Themen: Nahost, Afrika, die Spannungen zwischen den USA und Kuba, Bangladesch und die Lage im Berchtesgadener Land.",
-  "outro": "Das war die Lage vom Sonntagmorgen. Wir melden uns wieder, sobald sich neue Entwicklungen ergeben.",
+  "intro": "Guten Abend. Hier ist die Lage am Sonntag, dem 27. Dezember, um 21:06 Uhr, mit den Ereignissen der letzten 12 Stunden. Wir sprechen über Ebola im Kongo, Angriffe im Libanon und in Saudi-Arabien, ein Unglück bei einem Konzert in Kamerun, Wetterlagen im Himalaya, die Lage in Bangladesch und die Präsidentenwahl in Serbien.",
+  "outro": "Das war die Lage am Sonntagabend. Ich wünsche Ihnen eine gute Nacht.",
   "segments": [
    {
-    "region": "Naher Osten",
-    "place": "Süden von Beirut",
-    "lat": 33.85,
-    "lon": 35.5,
-    "zoom": 4,
-    "headline": "Hisbollah-Militärchef bei Luftangriff getötet",
+    "region": "Afrika",
+    "place": "Demokratische Republik Kongo",
+    "lat": -4,
+    "lon": 21.75,
+    "zoom": 2,
+    "headline": "Mehr als 14.000 Ebola-Fälle im Kongo registriert",
     "facts": [
-     "Israelischer Luftangriff südlich von Beirut",
-     "Laut BBC oberster militärischer Kommandeur getötet",
-     "Beirut setzt alle Flüge aus"
+     "14.001 Fälle seit Ausbruch im Mai",
+     "7.066 Todesfälle laut Gesundheitsministerium",
+     "Angaben vom Sonntag"
     ],
-    "narration": "Im Süden der libanesischen Hauptstadt Beirut ist nach Berichten der oberste militärische Kommandeur der Hisbollah bei einem israelischen Luftangriff getötet worden. Laut BBC ist es der bislang bedeutendste israelische Schlag gegen die Hisbollah seit dem Amtsantritt von Gadi Eisenkot als Ministerpräsident. Als Folge wurden in Beirut sämtliche Flüge gestrichen, und Anhänger der Hisbollah blockieren erneut Straßen.",
+    "narration": "Die Regierung der Demokratischen Republik Kongo hat die bisher höchsten Zahlen zum Ebola-Ausbruch veröffentlicht. Nach Angaben des Gesundheitsministeriums wurden seit dem Ausbruch im Mai insgesamt 14.001 Fälle registriert. Davon endeten 7.066 Fälle tödlich. Die Angaben nannte das Ministerium am Sonntag.",
     "level": "hoch",
-    "time": "2026-12-27T06:48:17.000Z",
+    "time": "2026-12-27T19:07:38.000Z",
+    "tab": "top",
+    "storyId": "432d4fd95708",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+     }
+    ]
+   },
+   {
+    "region": "Naher Osten",
+    "place": "Südlich von Beirut, Libanon",
+    "lat": 33.85,
+    "lon": 35.52,
+    "zoom": 4,
+    "headline": "Israelischer Angriff tötet ranghohen Hisbollah-Kommandeur",
+    "facts": [
+     "Hisbollah-Stabschef Mohammad Ali Sharf getötet",
+     "Angriff laut BBC der bedeutendste seit Juni",
+     "Trauerzug mit zahlreichen Menschen"
+    ],
+    "narration": "Im Libanon ist nach Angaben der BBC ein israelischer Luftangriff südlich von Beirut tödlich verlaufen. Getötet wurde der Stabschef der Hisbollah, Mohammad Ali Sharf. Laut BBC handelt es sich um den bedeutendsten israelischen Angriff auf die Hisbollah seit Anfang des Monats. Am Tag darauf versammelten sich zahlreiche Menschen zu seiner Beerdigung.",
+    "level": "hoch",
+    "time": "2026-12-27T17:51:10.000Z",
     "tab": "welt",
-    "storyId": "ac9a716dd4eb",
+    "storyId": "24b515b7a16f",
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
@@ -57,154 +89,118 @@
       "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
      },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
      }
     ]
    },
    {
     "region": "Afrika",
-    "place": "Bauchi, Nigeria",
-    "lat": 10.31,
-    "lon": 9.84,
-    "zoom": 3,
-    "headline": "Gedränge bei Lebensmittelverteilung: 21 Tote",
-    "facts": [
-     "Mindestens 21 Menschen ums Leben gekommen",
-     "Menschen warteten auf Essen und Geschenke",
-     "Weitere Menschen verletzt"
-    ],
-    "narration": "Im nigerianischen Bundesstaat Bauchi sind bei einem Gedränge während einer Lebensmittelverteilung mindestens 21 Menschen ums Leben gekommen. Nach Angaben der BBC warteten die Menschen auf Essen und Weihnachtsgeschenke, als es zu dem Gedränge kam. Laut Wikipedia ist es der zweite derartige Vorfall im Land innerhalb von zwei Tagen.",
-    "level": "hoch",
-    "time": "2026-12-26T20:45:16.000Z",
-    "tab": "welt",
-    "storyId": "6e93cebf7287",
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
-     }
-    ]
-   },
-   {
-    "region": "Afrika",
-    "place": "Kamerun",
-    "lat": 3.85,
-    "lon": 11.5,
-    "zoom": 2,
-    "headline": "Neun Tote bei Gedränge vor Konzert",
-    "facts": [
-     "Neun Menschen ums Leben gekommen",
-     "Gedränge am Eingang eines Stadions",
-     "Konzert von Tiakola"
-    ],
-    "narration": "Vor einem Konzert des Musikers Tiakola in einem Stadion in Kamerun sind laut BBC neun Menschen bei einem Gedränge ums Leben gekommen. Nach Angaben des Senders begannen Menschen am Eingang zu drängeln, wobei einige gestürzt und niedergetrampelt worden sein sollen.",
-    "level": "mittel",
-    "time": "2026-12-27T07:26:19.000Z",
-    "tab": "welt",
-    "storyId": "808b895acc12",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wouri.jpg/500px-Wouri.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Wouri.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Prosper Mekem"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Naher Osten",
-    "place": "Tel Aviv",
-    "lat": 32.08,
-    "lon": 34.78,
+    "place": "Jaunde, Kamerun",
+    "lat": 3.87,
+    "lon": 11.52,
     "zoom": 4,
-    "headline": "Krawalle in Tel Aviv: Dutzende Verletzte",
+    "headline": "Massenandrang bei Konzert in Jaunde: Mindestens 20 Tote",
     "facts": [
-     "Anhänger Netanjahus protestieren gegen Regierung",
-     "Hunderte durchbrachen Absperrungen",
-     "Blendgranaten der Bereitschaftspolizei"
+     "Mindestens 20 bis 21 Tote laut Berichten",
+     "Konzert des Rappers Tiakola",
+     "Verletzte nach Gedränge am Eingang"
     ],
-    "narration": "In Tel Aviv sind Anhänger des früheren Ministerpräsidenten Netanjahu bei Protesten gegen die Regierung von Gadi Eisenkot mit der Polizei aneinandergeraten. Laut BBC durchbrachen Hunderte Demonstranten Absperrungen, woraufhin die Bereitschaftspolizei Blendgranaten einsetzte. Nach Angaben von NPR gab es zahlreiche Verletzte, und Netanjahu kündigte an, die Kundgebungen würden so lange weitergehen, bis die Regierung abgesetzt sei.",
-    "level": "mittel",
-    "time": "2026-12-27T07:58:57.000Z",
-    "tab": "top",
-    "storyId": "d3c581c15688",
+    "narration": "In der kamerunischen Hauptstadt Jaunde sind bei einem Konzert des Rappers Tiakola mindestens 20 Menschen ums Leben gekommen. Laut BBC drängten Menschen am Eingang des Veranstaltungsorts, einige stürzten und wurden niedergetrampelt. Die Quelle Wikipedia nennt mindestens 21 Tote und 31 Verletzte. Die Veranstaltung war von Tausenden Fans besucht worden.",
+    "level": "hoch",
+    "time": "2026-12-27T15:37:15.000Z",
+    "tab": "welt",
+    "storyId": "e1da90dc1d71",
     "image": null,
     "sourceCount": 2,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
-     }
-    ]
-   },
-   {
-    "region": "Karibik",
-    "place": "Kuba und USA",
-    "lat": 23.11,
-    "lon": -82.37,
-    "zoom": 2,
-    "headline": "USA und Kuba: Spannungen erreichen neues Hoch",
-    "facts": [
-     "Wirtschaftssanktionen der USA",
-     "Trump droht mit militärischem Vorgehen",
-     "Dominikanische Republik beschlagnahmt Treibstoff"
-    ],
-    "narration": "Zwischen den USA und Kuba sind die Spannungen laut BBC auf ein neues Hoch gestiegen. US-Botschafter Mike Waltz bezeichnete das kubanische Regime als wackelig, während Präsident Trump zunehmend mit militärischem Vorgehen droht. Nach Angaben von Wikipedia hat die Dominikanische Republik zudem rund 70.000 Gallonen Treibstoff beschlagnahmt, der offenbar für Kuba bestimmt war.",
-    "level": "hoch",
-    "time": "2026-12-27T02:07:06.000Z",
-    "tab": "welt",
-    "storyId": "acb8aa96560b",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
      },
      {
-      "name": "AP",
-      "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
      },
      {
       "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-top-1016-xml-mrss"
+      "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ]
+   },
+   {
+    "region": "Naher Osten",
+    "place": "Riad, Saudi-Arabien",
+    "lat": 24.71,
+    "lon": 46.68,
+    "zoom": 4,
+    "headline": "Zwei Frauen in Riad durch Raketentrümmer getötet",
+    "facts": [
+     "Trümmer einer abgefangenen Houthi-Rakete",
+     "24 weitere Menschen verletzt",
+     "Erste Todesopfer in Riad seit Oktober"
+    ],
+    "narration": "Auch in Saudi-Arabien gibt es Opfer. In der Hauptstadt Riad kamen zwei Frauen durch Trümmerteile einer abgefangenen Rakete der Houthi-Rebellen ums Leben. Nach Angaben der Behörden handelt es sich um die ersten Todesopfer in Riad seit Oktober. Laut Reuters waren die Getöteten eine Ägypterin und eine Syrerin, außerdem wurden 24 Menschen verletzt.",
+    "level": "mittel",
+    "time": "2026-12-27T12:01:12.000Z",
+    "tab": "welt",
+    "storyId": "edd706b737ff",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "B.alotaby"
+    },
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+     }
+    ]
+   },
+   {
+    "region": "Asien",
+    "place": "Himalaya",
+    "lat": 28,
+    "lon": 85,
+    "zoom": 3,
+    "headline": "Schnee und Regen im Himalaya: Lawinengefahr steigt",
+    "facts": [
+     "Mindestens zehn Tote in 48 Stunden",
+     "Lawinen- und Erdrutschgefahr erhöht",
+     "Experten verweisen auf El Niño"
+    ],
+    "narration": "Im Himalaya haben außergewöhnlich starke Schneefälle und Regen die Gefahr von Lawinen und Erdrutschen erhöht. Laut BBC sind in der Region innerhalb von 48 Stunden mindestens zehn Menschen gestorben. Nach Angaben der BBC führen Experten die großen Niederschlagsmengen mit El Niño in Verbindung.",
+    "level": "mittel",
+    "time": "2026-12-27T18:18:37.000Z",
+    "tab": "welt",
+    "storyId": "42c70a6961c8",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -214,15 +210,15 @@
     "lat": 23.81,
     "lon": 90.41,
     "zoom": 2,
-    "headline": "Festnahme für Hasina bei Rückkehr angekündigt",
+    "headline": "Bangladesch droht Ex-Premierministerin Hasina mit Festnahme",
     "facts": [
-     "Chefankläger kündigt Festnahme an",
-     "Hasina lebt im indischen Exil",
-     "2025 in Abwesenheit zum Tode verurteilt"
+     "Oberster Staatsanwalt kündigt Festnahme an",
+     "Hasina lebt laut Wikipedia im indischen Exil",
+     "Unruhe in einer Grenzstadt"
     ],
-    "narration": "In Bangladesch hat der oberste Staatsanwalt Aminul Islam angekündigt, die frühere Premierministerin Sheikh Hasina festnehmen zu lassen, falls sie aus dem indischen Exil zurückkehrt. Hasina wurde im Jahr 2025 in Abwesenheit wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt. Laut BBC errichten Anhänger der Awami-Liga in einer Grenzstadt Barrikaden, während die Polizei ihre Sicherheitsvorkehrungen verstärkt.",
+    "narration": "Aus Bangladesch kommt eine Drohung gegen die frühere Premierministerin Sheikh Hasina. Der oberste Staatsanwalt Aminul Islam hat angekündigt, sie festnehmen zu lassen, falls sie aus dem indischen Exil zurückkehrt. Nach Angaben der Nachrichtenagentur AFP wurde dieser Schritt ausdrücklich angekündigt. Gleichzeitig wächst die Unruhe in einer Grenzstadt.",
     "level": "mittel",
-    "time": "2026-12-27T08:23:53.695Z",
+    "time": "2026-12-27T12:00:00.000Z",
     "tab": "welt",
     "storyId": "aa7101f4dde8",
     "image": {
@@ -249,88 +245,431 @@
     ]
    },
    {
-    "region": "Heimat",
-    "place": "Berchtesgaden",
-    "lat": 47.63,
-    "lon": 13,
-    "zoom": 4,
-    "headline": "Wetterwarnung: Schnee, Sturmböen und Frost",
+    "region": "Europa",
+    "place": "Belgrad, Serbien",
+    "lat": 44.79,
+    "lon": 20.45,
+    "zoom": 2,
+    "headline": "Serbien wählt einen neuen Präsidenten",
     "facts": [
-     "Schneefall ab 10 bis 18 Uhr",
-     "Sturmböen über 1500 Metern",
-     "Frost bis minus vier Grad in Tallagen"
+     "Drei Kandidaten stehen zur Wahl",
+     "Wahllokale schließen am Abend",
+     "Wahlkampf überschattet von Fabrikexplosion"
     ],
-    "narration": "Im Berchtesgadener Land warnt der Deutsche Wetterdienst für Berchtesgaden, Bad Reichenhall und Ramsau vor Schneefall, Sturmböen und Frost. Oberhalb von 1000 Metern fallen am 27. Dezember zwischen 10 und 18 Uhr etwa ein bis fünf Zentimeter Neuschnee, in Staulagen bis zu zehn Zentimeter. Autofahrer sollten mit Glätte rechnen, und lose Gegenstände im Freien sollten gesichert werden.",
-    "level": "mittel",
-    "time": "2026-12-27T09:00:00.000Z",
-    "tab": "bgl",
-    "storyId": "0687678d0983",
+    "narration": "In Serbien läuft die Präsidentenwahl, und die Wahllokale schließen. Laut BBC stehen drei Kandidaten zur Wahl. Nach Angaben der BBC wurde der Wahlkampf von einer Fabrikexplosion Anfang des Monats überschattet, bei der 20 Menschen getötet und 1.800 verletzt wurden. Wikipedia nennt als Kandidaten Radomir Saičić, Ivica Dačić und Bogoljub Karić.",
+    "level": "niedrig",
+    "time": "2026-12-27T20:01:39.000Z",
+    "tab": "top",
+    "storyId": "fcd7629e8dc8",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Wikiuser100"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
     },
-    "sourceCount": 1,
+    "sourceCount": 3,
     "sources": [
      {
-      "name": "Deutscher Wetterdienst",
-      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
      }
     ]
    }
   ],
   "next": {
-   "label": "Abend-Lagebericht",
-   "at": "2026-12-27T20:00:00.000Z"
+   "label": "Morgen-Lagebericht",
+   "at": "2026-12-28T04:30:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-27-morgen-my5l3gfc.mp3",
-   "duration": 160.185,
+   "src": "data/audio/2026-12-27-abend-my6a4ip9.mp3",
+   "duration": 156.493,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 15.04
+     "end": 18.73
     },
     {
-     "start": 15.73,
-     "end": 36.12
+     "start": 19.43,
+     "end": 37.03
     },
     {
-     "start": 36.82,
-     "end": 54.27
+     "start": 37.73,
+     "end": 55.79
     },
     {
-     "start": 54.97,
-     "end": 67.82
+     "start": 56.49,
+     "end": 76.54
     },
     {
-     "start": 68.52,
-     "end": 90.47
+     "start": 77.24,
+     "end": 95.87
     },
     {
-     "start": 91.17,
-     "end": 110.06
+     "start": 96.57,
+     "end": 112.01
     },
     {
-     "start": 110.76,
-     "end": 132.48
+     "start": 112.71,
+     "end": 130.92
     },
     {
-     "start": 133.18,
-     "end": 154.26
+     "start": 131.62,
+     "end": 151.89
     },
     {
-     "start": 154.96,
-     "end": 159.48
+     "start": 152.59,
+     "end": 155.79
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-27-morgen",
+   "slot": "morgen",
+   "label": "Morgen-Lagebericht",
+   "generated": "2026-12-27T08:26:13.608Z",
+   "from": "2026-12-26T20:26:13.608Z",
+   "to": "2026-12-27T08:26:13.608Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Sonntagmorgen: Nahost und Afrika",
+   "overall": "angespannt",
+   "intro": "Guten Morgen, willkommen zum Lagebericht am Sonntag, 27. Dezember, 09:26 Uhr. Wir blicken auf die letzten zwölf Stunden und die wichtigsten Themen: Nahost, Afrika, die Spannungen zwischen den USA und Kuba, Bangladesch und die Lage im Berchtesgadener Land.",
+   "outro": "Das war die Lage vom Sonntagmorgen. Wir melden uns wieder, sobald sich neue Entwicklungen ergeben.",
+   "segments": [
+    {
+     "region": "Naher Osten",
+     "place": "Süden von Beirut",
+     "lat": 33.85,
+     "lon": 35.5,
+     "zoom": 4,
+     "headline": "Hisbollah-Militärchef bei Luftangriff getötet",
+     "facts": [
+      "Israelischer Luftangriff südlich von Beirut",
+      "Laut BBC oberster militärischer Kommandeur getötet",
+      "Beirut setzt alle Flüge aus"
+     ],
+     "narration": "Im Süden der libanesischen Hauptstadt Beirut ist nach Berichten der oberste militärische Kommandeur der Hisbollah bei einem israelischen Luftangriff getötet worden. Laut BBC ist es der bislang bedeutendste israelische Schlag gegen die Hisbollah seit dem Amtsantritt von Gadi Eisenkot als Ministerpräsident. Als Folge wurden in Beirut sämtliche Flüge gestrichen, und Anhänger der Hisbollah blockieren erneut Straßen.",
+     "level": "hoch",
+     "time": "2026-12-27T06:48:17.000Z",
+     "tab": "welt",
+     "storyId": "ac9a716dd4eb",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Yoniw"
+     },
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+      },
+      {
+       "name": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Afrika",
+     "place": "Bauchi, Nigeria",
+     "lat": 10.31,
+     "lon": 9.84,
+     "zoom": 3,
+     "headline": "Gedränge bei Lebensmittelverteilung: 21 Tote",
+     "facts": [
+      "Mindestens 21 Menschen ums Leben gekommen",
+      "Menschen warteten auf Essen und Geschenke",
+      "Weitere Menschen verletzt"
+     ],
+     "narration": "Im nigerianischen Bundesstaat Bauchi sind bei einem Gedränge während einer Lebensmittelverteilung mindestens 21 Menschen ums Leben gekommen. Nach Angaben der BBC warteten die Menschen auf Essen und Weihnachtsgeschenke, als es zu dem Gedränge kam. Laut Wikipedia ist es der zweite derartige Vorfall im Land innerhalb von zwei Tagen.",
+     "level": "hoch",
+     "time": "2026-12-26T20:45:16.000Z",
+     "tab": "welt",
+     "storyId": "6e93cebf7287",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Uwe Dedering"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+      },
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+      }
+     ]
+    },
+    {
+     "region": "Afrika",
+     "place": "Kamerun",
+     "lat": 3.85,
+     "lon": 11.5,
+     "zoom": 2,
+     "headline": "Neun Tote bei Gedränge vor Konzert",
+     "facts": [
+      "Neun Menschen ums Leben gekommen",
+      "Gedränge am Eingang eines Stadions",
+      "Konzert von Tiakola"
+     ],
+     "narration": "Vor einem Konzert des Musikers Tiakola in einem Stadion in Kamerun sind laut BBC neun Menschen bei einem Gedränge ums Leben gekommen. Nach Angaben des Senders begannen Menschen am Eingang zu drängeln, wobei einige gestürzt und niedergetrampelt worden sein sollen.",
+     "level": "mittel",
+     "time": "2026-12-27T07:26:19.000Z",
+     "tab": "welt",
+     "storyId": "808b895acc12",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wouri.jpg/500px-Wouri.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wouri.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Prosper Mekem"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Tel Aviv",
+     "lat": 32.08,
+     "lon": 34.78,
+     "zoom": 4,
+     "headline": "Krawalle in Tel Aviv: Dutzende Verletzte",
+     "facts": [
+      "Anhänger Netanjahus protestieren gegen Regierung",
+      "Hunderte durchbrachen Absperrungen",
+      "Blendgranaten der Bereitschaftspolizei"
+     ],
+     "narration": "In Tel Aviv sind Anhänger des früheren Ministerpräsidenten Netanjahu bei Protesten gegen die Regierung von Gadi Eisenkot mit der Polizei aneinandergeraten. Laut BBC durchbrachen Hunderte Demonstranten Absperrungen, woraufhin die Bereitschaftspolizei Blendgranaten einsetzte. Nach Angaben von NPR gab es zahlreiche Verletzte, und Netanjahu kündigte an, die Kundgebungen würden so lange weitergehen, bis die Regierung abgesetzt sei.",
+     "level": "mittel",
+     "time": "2026-12-27T07:58:57.000Z",
+     "tab": "top",
+     "storyId": "d3c581c15688",
+     "image": null,
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+      }
+     ]
+    },
+    {
+     "region": "Karibik",
+     "place": "Kuba und USA",
+     "lat": 23.11,
+     "lon": -82.37,
+     "zoom": 2,
+     "headline": "USA und Kuba: Spannungen erreichen neues Hoch",
+     "facts": [
+      "Wirtschaftssanktionen der USA",
+      "Trump droht mit militärischem Vorgehen",
+      "Dominikanische Republik beschlagnahmt Treibstoff"
+     ],
+     "narration": "Zwischen den USA und Kuba sind die Spannungen laut BBC auf ein neues Hoch gestiegen. US-Botschafter Mike Waltz bezeichnete das kubanische Regime als wackelig, während Präsident Trump zunehmend mit militärischem Vorgehen droht. Nach Angaben von Wikipedia hat die Dominikanische Republik zudem rund 70.000 Gallonen Treibstoff beschlagnahmt, der offenbar für Kuba bestimmt war.",
+     "level": "hoch",
+     "time": "2026-12-27T02:07:06.000Z",
+     "tab": "welt",
+     "storyId": "acb8aa96560b",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "unbekannt"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+      },
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-top-1016-xml-mrss"
+      }
+     ]
+    },
+    {
+     "region": "Asien",
+     "place": "Bangladesch",
+     "lat": 23.81,
+     "lon": 90.41,
+     "zoom": 2,
+     "headline": "Festnahme für Hasina bei Rückkehr angekündigt",
+     "facts": [
+      "Chefankläger kündigt Festnahme an",
+      "Hasina lebt im indischen Exil",
+      "2025 in Abwesenheit zum Tode verurteilt"
+     ],
+     "narration": "In Bangladesch hat der oberste Staatsanwalt Aminul Islam angekündigt, die frühere Premierministerin Sheikh Hasina festnehmen zu lassen, falls sie aus dem indischen Exil zurückkehrt. Hasina wurde im Jahr 2025 in Abwesenheit wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt. Laut BBC errichten Anhänger der Awami-Liga in einer Grenzstadt Barrikaden, während die Polizei ihre Sicherheitsvorkehrungen verstärkt.",
+     "level": "mittel",
+     "time": "2026-12-27T08:23:53.695Z",
+     "tab": "welt",
+     "storyId": "aa7101f4dde8",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Faisal Akram from Dhaka, Bangladesh"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+      },
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgaden",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 4,
+     "headline": "Wetterwarnung: Schnee, Sturmböen und Frost",
+     "facts": [
+      "Schneefall ab 10 bis 18 Uhr",
+      "Sturmböen über 1500 Metern",
+      "Frost bis minus vier Grad in Tallagen"
+     ],
+     "narration": "Im Berchtesgadener Land warnt der Deutsche Wetterdienst für Berchtesgaden, Bad Reichenhall und Ramsau vor Schneefall, Sturmböen und Frost. Oberhalb von 1000 Metern fallen am 27. Dezember zwischen 10 und 18 Uhr etwa ein bis fünf Zentimeter Neuschnee, in Staulagen bis zu zehn Zentimeter. Autofahrer sollten mit Glätte rechnen, und lose Gegenstände im Freien sollten gesichert werden.",
+     "level": "mittel",
+     "time": "2026-12-27T09:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "0687678d0983",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Abend-Lagebericht",
+    "at": "2026-12-27T20:00:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-27-morgen-my5l3gfc.mp3",
+    "duration": 160.185,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 15.04
+     },
+     {
+      "start": 15.73,
+      "end": 36.12
+     },
+     {
+      "start": 36.82,
+      "end": 54.27
+     },
+     {
+      "start": 54.97,
+      "end": 67.82
+     },
+     {
+      "start": 68.52,
+      "end": 90.47
+     },
+     {
+      "start": 91.17,
+      "end": 110.06
+     },
+     {
+      "start": 110.76,
+      "end": 132.48
+     },
+     {
+      "start": 133.18,
+      "end": 154.26
+     },
+     {
+      "start": 154.96,
+      "end": 159.48
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-26-abend",
    "slot": "abend",
@@ -865,46 +1204,6 @@
    "next": {
     "label": "Abend-Lagebericht",
     "at": "2026-12-26T20:00:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-26-morgen-my41ndvu.mp3",
-    "duration": 132.975,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 15.94
-     },
-     {
-      "start": 16.64,
-      "end": 37.05
-     },
-     {
-      "start": 37.75,
-      "end": 59.29
-     },
-     {
-      "start": 59.99,
-      "end": 76.91
-     },
-     {
-      "start": 77.61,
-      "end": 93
-     },
-     {
-      "start": 93.7,
-      "end": 105.81
-     },
-     {
-      "start": 106.51,
-      "end": 126.44
-     },
-     {
-      "start": 127.14,
-      "end": 132.27
-     }
-    ]
    }
   },
   {
@@ -1676,245 +1975,20 @@
     "label": "Morgen-Lagebericht",
     "at": "2026-12-25T04:30:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-24-morgen",
-   "slot": "morgen",
-   "label": "Morgen-Lagebericht",
-   "generated": "2026-12-24T07:12:54.536Z",
-   "from": "2026-12-23T19:12:54.536Z",
-   "to": "2026-12-24T07:12:54.536Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Heiligabend Morgen",
-   "overall": "erhöht",
-   "intro": "Guten Morgen, willkommen zum Lagebericht für Donnerstag, den 24. Dezember, um 8:12 Uhr. Im Zeitraum der vergangenen zwölf Stunden standen Handel zwischen den USA und China, eine Waffenruhe in der Ukraine, ein Erdrutsch in Peru und ein Unwetter in den USA im Mittelpunkt.",
-   "outro": "Das war die Lage am Morgen. Wir melden uns wieder mit den nächsten Entwicklungen.",
-   "segments": [
-    {
-     "region": "Ostasien",
-     "place": "Peking",
-     "lat": 39.9,
-     "lon": 116.4,
-     "zoom": 2,
-     "headline": "USA und China verlängern Handelswaffenruhe",
-     "facts": [
-      "Verlängerung um sechs Monate",
-      "Zollsätze bleiben bis 10. Juli 2027",
-      "Erleichterung bei seltenen Erden"
-     ],
-     "narration": "Wir beginnen mit dem Handel zwischen den beiden größten Volkswirtschaften der Welt. Die USA und China haben ihre Handelswaffenruhe nach Angaben von Präsident Trump um sechs Monate verlängert. Die bestehenden Zollsätze bleiben demnach bis zum 10. Juli 2027 unverändert. Laut BBC fällt die Einigung in eine Zeit, in der Washington strengere Chip-Exportbeschränkungen erwägt, die Peking kritisiert.",
-     "level": "hoch",
-     "time": "2026-12-24T04:50:47.000Z",
-     "tab": "welt",
-     "storyId": "1886a8a11a1d",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Handelskrieg.jpg/500px-Handelskrieg.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Handelskrieg.jpg",
-      "license": "Public domain",
-      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_23"
-      },
-      {
-       "name": "AFP",
-       "url": "https://www.afp.com/en/us-says-china-trade-truce-extended-until-july-10"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Ukraine und Russland",
-     "lat": 49,
-     "lon": 31,
-     "zoom": 2,
-     "headline": "Zweitägige Weihnachtswaffenruhe in Kraft",
-     "facts": [
-      "Landesweite Waffenruhe für zwei Tage",
-      "Zuvor heftiger Beschuss gemeldet",
-      "Hoffnung auf Entlastung"
-     ],
-     "narration": "Weiter nach Europa. Zwischen der Ukraine und Russland ist zu Weihnachten eine zweitägige landesweite Waffenruhe in Kraft getreten. Sie folgt auf heftige Bombardements. Laut BBC News erhoffen sich die Menschen in der Ukraine etwas Entlastung am Ende eines weiteren Kriegsjahres.",
-     "level": "hoch",
-     "time": "2026-12-24T07:09:37.000Z",
-     "tab": "welt",
-     "storyId": "3f9e8a5ad24a",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": "Roman Naumov"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Südamerika",
-     "place": "Peru",
-     "lat": -12,
-     "lon": -77,
-     "zoom": 2,
-     "headline": "Erdrutsch in Peru: Zahl der Toten steigt",
-     "facts": [
-      "Zahl der Todesopfer gestiegen",
-      "Häuser zerstört, Straße verschüttet",
-      "Starke Regenfälle als Ursache"
-     ],
-     "narration": "Nach Südamerika. In Peru ist die Zahl der Todesopfer nach einem Erdrutsch weiter gestiegen, die Rettungsarbeiten dauern an. Laut BBC wurden starke Regenfälle, die mit El Niño in Verbindung gebracht werden, als Auslöser genannt. Häuser wurden zerstört, mehrere Kilometer einer Straße und Fahrzeuge wurden unter Schlamm und Gestein begraben.",
-     "level": "hoch",
-     "time": "2026-12-24T03:38:18.000Z",
-     "tab": "welt",
-     "storyId": "d23747973ff7",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ica_dunes.JPG/500px-Ica_dunes.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Ica_dunes.JPG",
-      "license": "GFDL",
-      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-      "author": "Hph at German Wikipedia"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Nordamerika",
-     "place": "Zentrum der USA",
-     "lat": 39,
-     "lon": -98,
-     "zoom": 2,
-     "headline": "Unwetter in den USA trifft Reisewelle",
-     "facts": [
-      "Blizzard-Warnungen im Zentrum",
-      "Sturzflut und Tornados im Süden",
-      "Heiligabend-Reisewelle betroffen"
-     ],
-     "narration": "Auch in den Vereinigten Staaten sorgt Wetter für Probleme. Laut BBC News gelten im Zentrum des Landes Blizzard-Warnungen. Im Süden droht Sturzflut und Tornados, betroffen ist die Heiligabend-Reisewelle.",
-     "level": "mittel",
-     "time": "2026-12-24T01:46:12.000Z",
-     "tab": "top",
-     "storyId": "d814e0abc5dc",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "original image by NASA; crop by Ryan Kaldari"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Asien",
-     "place": "Singapur",
-     "lat": 1.35,
-     "lon": 103.82,
-     "zoom": 4,
-     "headline": "Busfahrer nach Verfolgungsjagd erschossen",
-     "facts": [
-      "Polizei erschießt Busfahrer",
-      "45 Fahrzeuge beschädigt",
-      "21 Menschen leicht verletzt"
-     ],
-     "narration": "Aus Singapur wird ein dramatischer Vorfall gemeldet. Nach Angaben der Polizei wurde ein Busfahrer nach einer Verfolgungsjagd auf einer Schnellstraße erschossen. Dabei wurden 45 Fahrzeuge beschädigt, 21 Menschen wurden mit nicht lebensbedrohlichen Verletzungen behandelt.",
-     "level": "mittel",
-     "time": "2026-12-24T04:06:39.000Z",
-     "tab": "top",
-     "storyId": "3a703477c4fd",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2005_Singapore_%2830849229036%29.jpg/500px-2005_Singapore_%2830849229036%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:2005_Singapore_(30849229036).jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "Central Intelligence Agency from Washington, D.C."
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgadener Land",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 3,
-     "headline": "Sturmböen und Dauerregen im Berchtesgadener Land",
-     "facts": [
-      "Windböen bis 65 km/h, Sturmböen oben",
-      "Dauerregen bis 140 Liter pro Quadratmeter",
-      "Gefahr von Überflutung und Erdrutsch"
-     ],
-     "narration": "Zum Schluss nach Hause. Der Deutsche Wetterdienst warnt für Heiligabend im Berchtesgadener Land vor Windböen und Dauerregen. Betroffen sind unter anderem Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau. Die Warnung gilt bis zum 26. Dezember um 8:00 Uhr, oberhalb von 1000 Metern ist außerdem mit Schnee und Glätte zu rechnen.",
-     "level": "mittel",
-     "time": "2026-12-24T05:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "cdbfcc32f495",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Abend-Lagebericht",
-    "at": "2026-12-24T20:00:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 23,
-   "input": 187013,
-   "output": 83708
+   "calls": 24,
+   "input": 196134,
+   "output": 87935
   }
  },
- "generated": "2026-12-27T08:26:13.608Z",
+ "generated": "2026-12-27T20:06:53.613Z",
  "costThisMonth": {
-  "calls": 23,
-  "input": 187013,
-  "output": 83708,
-  "usd": 0.061
+  "calls": 24,
+  "input": 196134,
+  "output": 87935,
+  "usd": 0.064
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T15:33:36.580Z",
+ "generated": "2026-12-27T20:05:07.333Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,107 +8,28 @@
  "tabs": {
   "top": [
    {
-    "id": "811e6e02accf",
-    "headline": "Israel tötet ranghohen Hisbollah-Kommandeur nahe Beirut",
-    "teaser": "Das israelische Militär hat im Libanon einen ranghohen Kommandeur der Hisbollah getötet. Der Angriff im Gebirge Mont-Libanon ist der bisher nächste an der Hauptstadt Beirut seit Monaten.",
-    "paragraphs": [
-     "Der Schlag traf laut NPR ein hohes Mitglied des militärischen Flügels der Hisbollah am Samstag. Nach Angaben der Deutschen Welle hatte Israel seit der Waffenruhe im Juni kein Ziel so nah an Beirut angegriffen.",
-     "Laut BBC ist es der bedeutendste israelische Angriff auf die Miliz, seit Gadi Eisenkot vor Kurzem Ministerpräsident wurde. Die Beerdigung des Kommandeurs läuft nach BBC-Angaben bereits, während die Deutsche Welle einen Tag nach der Tötung einen weiteren Luftangriff im Libanon meldet."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T14:56:47.000Z",
-    "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 8,
-    "breaking": true,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beirut%2C_Central_District%2C_Nejmeh_Square.jpg/500px-Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Heinz Hövel"
-    },
-    "background": {
-     "title": "Libanon",
-     "url": "https://de.wikipedia.org/wiki/Libanon",
-     "text": "Libanon ([ .mw-parser-output .IPA a{text-decoration:none} ˈliːbanɔn ] oder der Libanon , amtlich: Libanesische Republik ; arabisch الجمهورية اللبنانية ) ist ein Staat in Vorderasien am Mittelmeer . Er grenzt im Norden und Osten an Syrien und im Süden entlang der Blauen Linie an Israel . Im Westen wird er vom Mittelmeer begrenzt. Der Libanon wird zum Maschrek und zur Levante gerechnet. In ihm lebten 2022 etwa 5,5 Millionen Menschen, knapp die Hälfte davon in der Hauptstadtregion Beirut . Die beiden nächstgrößten Städte sind Tripoli im Norden und Sidon im Süden."
-    }
-   },
-   {
-    "id": "c6e8895cfe7e",
-    "headline": "Tödliches Gedränge vor Rap-Konzert in Kamerun",
-    "teaser": "Vor einem Konzert des französischen Rappers Tiakola ist es in Kameruns Hauptstadt Jaunde zu einer Massenpanik gekommen. Die Deutsche Welle meldet mindestens 21 Tote, die BBC nennt dagegen neun Todesopfer.",
-    "paragraphs": [
-     "Nach Angaben der Deutschen Welle kamen deutlich mehr Besucher als erwartet zu dem Auftritt, woraufhin es im Gedränge zu dem Unglück kam. Die BBC berichtet von einem Ansturm am Eingang eines Stadions, bei dem Menschen stürzten und niedergetrampelt wurden. Während die BBC von neun Toten spricht, nennt die Deutsche Welle mindestens 21 Todesopfer. Aus den Quellen geht nicht hervor, welche Zahl zutrifft."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T15:01:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 8,
-    "breaking": true,
-    "image": null,
-    "background": {
-     "title": "Yaoundé",
-     "url": "https://de.wikipedia.org/wiki/Yaound%C3%A9",
-     "text": "Yaoundé , auf Deutsch amtlich Jaunde [ .mw-parser-output .IPA a{text-decoration:none} ja.unˈdeː ], ist die Hauptstadt Kameruns und mit rund 2,4 Millionen Einwohnern (Schätzung 2017) die zweitgrößte Stadt des Landes nach der Hafenstadt Douala . Gleichzeitig ist Yaoundé Hauptstadt der Region Centre . Der Name Yaoundé ist eine Deformation des Namens der Ewondo , der ursprünglich hier ansässigen Ethnie. Ewondo -Sprecher nennen Yaoundé Ongola ."
-    }
-   },
-   {
     "id": "fcd7629e8dc8",
-    "headline": "Serbien wählt: Drei Kandidaten im Rennen",
-    "teaser": "In Serbien sind die Bürger zur Präsidentenwahl aufgerufen. Zur Wahl stehen drei Kandidaten, darunter der Kandidat der Studentenliste Radomir Saičić.",
+    "headline": "Serbien wählt neuen Präsidenten",
+    "teaser": "In Serbien ist die Präsidentenwahl angelaufen, und die Wahllokale schließen. Zur Wahl stehen drei Kandidaten.",
     "paragraphs": [
-     "Neben Saičić treten der Chef der Sozialisten, Ivica Dačić, und der Anführer der Partei Stärke Serbiens, Bogoljub Karić, an. Die Wahl findet vor dem Hintergrund tödlicher Explosionen in einer Fabrik statt, wie NPR berichtet.",
-     "Nach Angaben von NPR gilt die Abstimmung als wichtig für die Studentenbewegung, die nach dem Sturz der Regierung unter Aleksandar Vučić die Kontrolle über die Verwaltung des Landes übernehmen will. Vučićs Partei hatte zuvor 14 Jahre lang regiert. Die Quellen enthalten keine Angaben zu Zahl der Opfer oder Ursache der Explosionen."
+     "Die Wahl findet laut BBC einige Wochen nach der Absetzung von Präsident Vučić statt. Der Wahlkampf wurde nach Angaben der BBC von einer Fabrikexplosion Anfang des Monats überschattet, bei der 20 Menschen getötet und 1.800 verletzt wurden.",
+     "Laut der Wikipedia-Übersicht aktueller Ereignisse treten Radomir Saičić von der Studentenliste, der Chef der Sozialisten Ivica Dačić und Bogoljub Karić von der Partei Stärke Serbiens an."
     ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T12:00:00.000Z",
-    "dateOnly": true,
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T20:01:39.000Z",
+    "dateOnly": false,
     "sourceCount": 3,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+     },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
@@ -120,10 +41,6 @@
      {
       "name": "Reuters",
       "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
      }
     ],
     "importance": 6,
@@ -142,17 +59,17 @@
     }
    },
    {
-    "id": "d3c581c15688",
-    "headline": "Krawalle in Israel: Zusammenstöße mit der Polizei",
-    "teaser": "In Israel sind Proteste gegen die Regierung von Premier Eisenkot erneut gewalttätig geworden. Ex-Regierungschef Netanjahu kündigte an, die Demonstrationen bis zum Sturz der Regierung fortzusetzen.",
+    "id": "811e6e02accf",
+    "headline": "Israel tötet Hisbollah-Militärchef nahe Beirut",
+    "teaser": "Israel hat im Libanon einen ranghohen Kommandeur der Hisbollah getötet. Der Angriff traf laut Berichten das Gebiet Mount Lebanon nahe der Hauptstadt Beirut.",
     "paragraphs": [
-     "Nach Angaben der BBC brachen hunderte Demonstranten, die Netanjahu nahestehen, durch Absperrungen auf eine der wichtigsten Schnellstraßen von Tel Aviv. Die Bereitschaftspolizei setzte Blendgranaten und Wasserwerfer ein, zahlreiche Menschen wurden verletzt.",
-     "Die Deutsche Welle berichtet, Netanjahu habe seine Forderung bekräftigt. Laut NPR warnt Ministerpräsident Eisenkot vor Aufhetzung, da bei den Protesten auch deutlich antiarabische Ressentiments zu beobachten gewesen seien. Netanjahu und seine Verbündeten würden palästinensische Staatsbürger als Bedrohung darstellen."
+     "Nach Angaben des US-Senders NPR traf die israelische Armee am Samstag ein hohes Mitglied des militärischen Flügels der Hisbollah. Laut Deutsche Welle war es der bislang Beirut am nächsten gelegene israelische Angriff seit der Waffenruhe im Juni. Einen Tag später meldete der Libanon einen weiteren Luftangriff.",
+     "Die britische BBC berichtet, dass die Tötung der bisher bedeutendste israelische Angriff auf die Hisbollah seit der Amtsübernahme von Gadi Eisenkot als Ministerpräsident Anfang dieses Monats gewesen sei. Bei der Trauerprozession für den Getöteten versammelten sich zahlreiche Menschen. Die Beisetzung fand laut BBC nach einem Luftschlag südlich von Beirut statt."
     ],
-    "category": "Politik",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T10:59:00.000Z",
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T17:51:10.000Z",
     "dateOnly": false,
     "sourceCount": 3,
     "singleSource": false,
@@ -161,25 +78,349 @@
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "author": "Yoniw"
+    },
+    "background": {
+     "title": "Beirut",
+     "url": "https://de.wikipedia.org/wiki/Beirut",
+     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "432d4fd95708",
+    "headline": "Mehr als 14.000 Ebola-Fälle im Kongo registriert",
+    "teaser": "In der Demokratischen Republik Kongo sind laut Regierung mehr als 14.000 Ebola-Fälle erfasst worden.",
+    "paragraphs": [
+     "Seit Ausbruch der Krankheit im Mai wurden nach Angaben des Gesundheitsministeriums insgesamt 14.001 Fälle registriert, darunter 7.066 Todesfälle. Die Angaben nannte das Ministerium am Sonntag."
+    ],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T19:07:38.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+     }
+    ],
+    "importance": 8,
+    "breaking": true,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Demokratische Republik Kongo",
+     "url": "https://de.wikipedia.org/wiki/Demokratische_Republik_Kongo",
+     "text": "Die Demokratische Republik Kongo ( deutsch [ .mw-parser-output .IPA a{text-decoration:none} ˈkʰɔŋgo ], französisch [ kɔ̃go ], abgekürzt DR Kongo oder DRK , insbesondere im anglophonen und frankophonen Sprachraum auch als Congo-Kinshasa bezeichnet, oder einfach Kongo mit bestimmtem männlichen Artikel der oder sächlich ohne Artikel) ist eine Republik in Zentralafrika . Sie ist nach Fläche der (nach Algerien ) zweitgrößte und nach Bevölkerungszahl der viertgrößte Staat Afrikas und grenzt (von Norden im Uhrzeigersinn) an die Zentralafrikanische Republik , den Südsudan , Uganda , Ruanda , Burundi , Tansania , Sambia , Angola , den Atlantik und die Republik Kongo ."
+    }
+   },
+   {
+    "id": "c6e8895cfe7e",
+    "headline": "Massenpanik in Kamerun: Mehr als 20 Tote beim Konzert",
+    "teaser": "Bei einer Massenpanik vor einem Konzert in Kameruns Hauptstadt Jaunde sind laut Berichten mindestens 21 Menschen ums Leben gekommen. Das Konzert des französischen Rappers Tiakola sollte dort stattfinden.",
+    "paragraphs": [
+     "Nach Angaben der Deutschen Welle wollten deutlich mehr Menschen als erwartet das Konzert sehen, was zum Gedränge führte. Im Trubel kamen mindestens 21 Menschen ums Leben.",
+     "Die BBC berichtet, dass Menschen am Eingang des Veranstaltungsorts zu drängeln begannen. Dabei sollen einige gestürzt und niedergetrampelt worden sein, so Augenzeugen."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T15:37:15.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Yaoundé",
+     "url": "https://de.wikipedia.org/wiki/Yaound%C3%A9",
+     "text": "Yaoundé , auf Deutsch amtlich Jaunde [ .mw-parser-output .IPA a{text-decoration:none} ja.unˈdeː ], ist die Hauptstadt Kameruns und mit rund 2,4 Millionen Einwohnern (Schätzung 2017) die zweitgrößte Stadt des Landes nach der Hafenstadt Douala . Gleichzeitig ist Yaoundé Hauptstadt der Region Centre . Der Name Yaoundé ist eine Deformation des Namens der Ewondo , der ursprünglich hier ansässigen Ethnie. Ewondo -Sprecher nennen Yaoundé Ongola ."
+    }
+   },
+   {
+    "id": "c68fe2646cbc",
+    "headline": "USA und Kuba: Spannungen auf neuem Hoch",
+    "teaser": "Zwischen den USA und Kuba haben die Spannungen laut BBC ein neues Hoch erreicht. Der US-Botschafter bei der UNO, Mike Waltz, bezeichnet das kubanische Regime als instabil.",
+    "paragraphs": [
+     "Wirtschaftssanktionen und wachsende Drohungen von Trump mit militärischem Vorgehen haben die Lage zuletzt deutlich verschärft, berichtet die BBC. Zugleich wird darüber spekuliert, dass die USA ein militärisches Vorgehen gegen ihren karibischen Nachbarn erwägen. Waltz äußerte sich dazu und stellte die Stabilität des Regimes infrage, während militärische Aktivitäten die Aufmerksamkeit auf sich ziehen."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-27T15:55:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 6,
     "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "6064761a466c",
+    "headline": "Winterssturm rollt auf US-Nordosten zu",
+    "teaser": "Im US-Nordosten bereitet man sich auf einen weiteren kraftvollen Wintersturm vor. Laut BBC News gelten für Großstädte wie New York, Philadelphia und Washington Hochwasserwarnungen.",
+    "paragraphs": [
+     "Der angekündigte Nor'easter soll laut BBC News über die Region hinwegziehen. Für mehrere Großstädte wurden deshalb sogenannte Flood Watches ausgegeben, also Hinweise auf mögliches Hochwasser.",
+     "Die Quelle nennt keine Angaben zu Schäden oder zum genauen Zeitpunkt des Sturms."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T17:48:06.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
     "image": null,
     "background": {
-     "title": "Tel Aviv-Jaffa",
-     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
-     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
+     "title": "Nordosten der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Nordosten_der_Vereinigten_Staaten",
+     "text": "Der Nordosten der Vereinigten Staaten (englisch Northeastern United States oder Northeast ) ist eine Großregion im nordöstlichen Teil der USA ."
+    }
+   },
+   {
+    "id": "436dcee84a38",
+    "headline": "Rekordschnee im Himalaya: Lawinen- und Erdrutschgefahr steigt",
+    "teaser": "Im Himalaya haben Rekordschnee und Regen die Gefahr von Lawinen und Erdrutschen erhöht. Laut BBC News sind in der Region in den vergangenen 48 Stunden mindestens zehn Menschen ums Leben gekommen.",
+    "paragraphs": [],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T18:18:37.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Himalaya",
+     "url": "https://de.wikipedia.org/wiki/Himalaya",
+     "text": "Der Himalaya oder Himalaja ( Sanskrit : .mw-parser-output .Deva{font-size:120%}@media all and (min-width:800px){.mw-parser-output .Deva{font-size:calc(120% - ((100vw - 800px)/80))}}@media all and (min-width:1000px){.mw-parser-output .Deva{font-size:100%}} हिमालय , himālaya , von hima ‚Schnee‘ und alaya ‚Ort, Wohnsitz‘; deutsch [ .mw-parser-output .IPA a{text-decoration:none} hiˈmaːlaɪ̯a ] oder [ himaˈlaɪ̯a ] ausgesprochen) ist ein Hochgebirgs ­ system in Asien . Es ist das höchste Gebirge der Erde und liegt zwischen dem indischen Subkontinent im Süden und dem Tibetischen Hochland im Norden. Die Begrenzungen im Westen und Osten sind nicht geologisch begründet und werden daher unterschiedlich …"
+    }
+   },
+   {
+    "id": "02287eb42238",
+    "headline": "Astronauten reparieren Pumpe auf der ISS",
+    "teaser": "Zwei Astronauten haben auf der Internationalen Raumstation ISS einen Weltraumspaziergang absolviert, um eine defekte Pumpe zu reparieren.",
+    "paragraphs": [
+     "Laut BBC News waren Anil Menon und Joshua Kutryk mehrere Stunden außerhalb der Raumstation im Einsatz, um die fehlerhafte Pumpe instand zu setzen."
+    ],
+    "category": "Wissenschaft",
+    "ai": true,
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T19:07:14.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg/1280px-The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Internationale Raumstation",
+     "url": "https://de.wikipedia.org/wiki/Internationale_Raumstation",
+     "text": "Die Internationale Raumstation ( englisch International Space Station , kurz ISS , russisch Междунаро́дная косми́ческая ста́нция (МКС) , Meschdunarodnaja kosmitscheskaja stanzija (MKS) ) ist die bislang größte und langlebigste Raumstation der Menschheit. Zunächst als militärische Station von den USA geplant, wird sie seit Beginn ihres Aufbaus 1998 in internationaler Kooperation von 16 Staaten bzw. 5 Raumfahrtagenturen betrieben und weiterentwickelt. Sie ist der größte künstliche Satellit im Erdorbit und das größte menschengemachte Objekt im All. Die Kosten für Bau und Betrieb beliefen sich bis 2018 auf mehr als 100 Milliarden Euro."
+    }
+   },
+   {
+    "id": "3740a28fac0d",
+    "headline": "Zwei Motorradpolizisten bei Unfall auf der M40 schwer verletzt",
+    "teaser": "Auf der britischen M40 sind zwei Motorradpolizisten bei einem Unfall schwer verletzt worden. Das teilte die Thames Valley Police mit.",
+    "paragraphs": [],
+    "category": "Verkehr",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T19:55:12.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/M40_-_Chiltern_Cutting_-_Stokenchurch.jpg/500px-M40_-_Chiltern_Cutting_-_Stokenchurch.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:M40_-_Chiltern_Cutting_-_Stokenchurch.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "William Wells"
+    },
+    "background": {
+     "title": "M40 motorway",
+     "url": "https://de.wikipedia.org/wiki/M40_motorway",
+     "text": "Vorlage:Infobox hochrangige Straße/Wartung/Mapframe_ohne Vorlage:Infobox hochrangige Straße/Wartung/Liste_mit"
+    }
+   },
+   {
+    "id": "8356e18e002b",
+    "headline": "Drei Festnahmen nach tödlichem Brand in Gainsborough",
+    "teaser": "Nach einem Hausbrand in Gainsborough in Lincolnshire, bei dem Männer ums Leben kamen, hat die Polizei drei Personen festgenommen.",
+    "paragraphs": [
+     "Laut Lincolnshire Police stehen die Festnahmen im Zusammenhang mit dem Feuer am Weihnachtstag. Nach Angaben der BBC wurden den getöteten Männern inzwischen Trauerbekundungen gewidmet."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T19:27:49.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "151e8683f023",
+    "headline": "Bahn-Chaos in Großbritannien: Reisende sollen zu Hause bleiben",
+    "teaser": "Im Norden Englands und in Richtung Schottland warnen Bahnbetreiber vor starken Störungen auf beliebten Strecken.",
+    "paragraphs": [],
+    "category": "Verkehr",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T19:16:26.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Schienenverkehr in Großbritannien",
+     "url": "https://de.wikipedia.org/wiki/Schienenverkehr_in_Gro%C3%9Fbritannien",
+     "text": "Das Eisenbahnnetz in Großbritannien ist das älteste der Welt und umfasst auf der Insel Großbritannien insgesamt 15.849 km Normalspurstrecken (1435 mm), wovon 6130 km elektrifiziert sind. Nach der Eröffnung der ersten Strecke mit Personenverkehr im Jahr 1825 entstanden hunderte von Eisenbahngesellschaften, siehe Liste . Diese wurden 1923 aufgrund des Railways Act 1921 zu den vier großen Gesellschaften London, Midland and Scottish Railway (LMS), Great Western Railway (GWR), London and North Eastern Railway (LNER) und Southern Railway (SR) zusammenschlossen. 1948 erfolgte die Verstaatlichung der Eisenbahnen, die in die British Railways überführt wurden. Anschließend wurde das Streckennetz …"
     }
    },
    {
@@ -249,52 +490,16 @@
     }
    },
    {
-    "id": "436dcee84a38",
-    "headline": "Rekordschnee im Himalaya: Lawinen- und Erdrutschgefahr steigt",
-    "teaser": "Im Himalaya haben Rekordschnee und Regen die Gefahr von Lawinen und Erdrutschen erhöht. Laut BBC News sind in der Region in den vergangenen 48 Stunden mindestens zehn Menschen ums Leben gekommen.",
-    "paragraphs": [],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T15:04:29.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Himalaya",
-     "url": "https://de.wikipedia.org/wiki/Himalaya",
-     "text": "Der Himalaya oder Himalaja ( Sanskrit : .mw-parser-output .Deva{font-size:120%}@media all and (min-width:800px){.mw-parser-output .Deva{font-size:calc(120% - ((100vw - 800px)/80))}}@media all and (min-width:1000px){.mw-parser-output .Deva{font-size:100%}} हिमालय , himālaya , von hima ‚Schnee‘ und alaya ‚Ort, Wohnsitz‘; deutsch [ .mw-parser-output .IPA a{text-decoration:none} hiˈmaːlaɪ̯a ] oder [ himaˈlaɪ̯a ] ausgesprochen) ist ein Hochgebirgs ­ system in Asien . Es ist das höchste Gebirge der Erde und liegt zwischen dem indischen Subkontinent im Süden und dem Tibetischen Hochland im Norden. Die Begrenzungen im Westen und Osten sind nicht geologisch begründet und werden daher unterschiedlich …"
-    }
-   },
-   {
-    "id": "c68fe2646cbc",
-    "headline": "USA und Kuba: Spannungen auf neuem Hoch",
-    "teaser": "Zwischen den USA und Kuba haben die Spannungen laut BBC ein neues Hoch erreicht. Der US-Botschafter bei der UNO, Mike Waltz, bezeichnet das kubanische Regime als instabil.",
+    "id": "d3c581c15688",
+    "headline": "Zoff in Israel: Protest eskaliert, Dutzende Verletzte",
+    "teaser": "In Israel ist es bei Protesten erneut zu heftigen Zusammenstößen gekommen, dabei gab es laut BBC Dutzende Verletzte. Der frühere Regierungschef Netanjahu kündigte an, die Proteste fortzusetzen.",
     "paragraphs": [
-     "Wirtschaftssanktionen und wachsende Drohungen von Trump mit militärischem Vorgehen haben die Lage zuletzt deutlich verschärft, berichtet die BBC. Zugleich wird darüber spekuliert, dass die USA ein militärisches Vorgehen gegen ihren karibischen Nachbarn erwägen. Waltz äußerte sich dazu und stellte die Stabilität des Regimes infrage, während militärische Aktivitäten die Aufmerksamkeit auf sich ziehen."
+     "Nach Angaben der BBC haben Hunderte Demonstranten, die Netanjahu unterstützen, Absperrungen durchbrochen und die Hauptautobahn in Tel Aviv erreicht. Die Polizei setzte dabei Blendgranaten ein. Die Deutsche Welle berichtet von Krawallen bei Kundgebungen gegen die Regierung von Ministerpräsident Eisenkot. Netanjahu bekräftigte laut DW, dass die Proteste bis zu einem Sturz der Regierung weitergehen sollen."
     ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-27T01:50:19.015Z",
-    "time": "2026-12-27T08:33:11.000Z",
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T10:59:00.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -303,78 +508,32 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-     },
-     {
       "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "6d4a7ffc47e0",
-    "headline": "Bangladesch: Haftbefehl gegen Hasina bei Rückkehr angekündigt",
-    "teaser": "Bangladeschs Chefankläger Aminul Islam hat erklärt, die frühere Premierministerin Sheikh Hasina werde bei einer Rückkehr aus dem indischen Exil verhaftet. Hasina war 2025 in Abwesenheit wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt worden.",
-    "paragraphs": [],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+      "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-top-1016-xml-mrss"
      },
      {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 5,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
-    },
+    "image": null,
     "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+     "title": "Tel Aviv-Jaffa",
+     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
+     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
     }
    },
    {
-    "id": "501b4825c401",
-    "headline": "Mann wegen Mordes an Teenager in Eltham angeklagt",
-    "teaser": "Ein Mann soll sich am Montag vor einem Magistrates' Court in London verantworten, weil er einen Teenager in Eltham erstochen haben soll.",
+    "id": "fa1fbe403f39",
+    "headline": "United schlägt Forest – Tielemans und Rashford treffen",
+    "teaser": "Manchester United hat Nottingham Forest besiegt. Laut BBC News haben Youri Tielemans und Marcus Rashford dabei getroffen.",
     "paragraphs": [],
-    "category": "Justiz",
+    "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T15:14:10.000Z",
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T18:24:04.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -384,202 +543,37 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "3740a28fac0d",
-    "headline": "Zwei Motorradpolizisten bei Unfall auf der M40 schwer verletzt",
-    "teaser": "Auf der britischen M40 sind zwei Motorradpolizisten bei einem Unfall schwer verletzt worden. Das teilte die Thames Valley Police mit.",
-    "paragraphs": [],
-    "category": "Verkehr",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T15:07:08.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/M40_-_Chiltern_Cutting_-_Stokenchurch.jpg/500px-M40_-_Chiltern_Cutting_-_Stokenchurch.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:M40_-_Chiltern_Cutting_-_Stokenchurch.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "William Wells"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Manchester_United_Old_Trafford_%28cropped%29.jpg/1280px-Manchester_United_Old_Trafford_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford_(cropped).jpg",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "author": "Arne Müseler"
     },
     "background": {
-     "title": "M40 motorway",
-     "url": "https://de.wikipedia.org/wiki/M40_motorway",
-     "text": "Vorlage:Infobox hochrangige Straße/Wartung/Mapframe_ohne Vorlage:Infobox hochrangige Straße/Wartung/Liste_mit"
+     "title": "Old Trafford",
+     "url": "https://de.wikipedia.org/wiki/Old_Trafford",
+     "text": "Das Old Trafford ist ein Fußballstadion in England und die Heimspielstätte des Premier-League -Klubs Manchester United . Es befindet sich in Trafford im Metropolitan County Greater Manchester , etwa dreieinhalb Kilometer südwestlich des Stadtzentrums von Manchester . Das Stadion ist nach dem Stadtteil Old Trafford benannt, in dem auch der Old Trafford Cricket Ground liegt. Mit einer Kapazität von 74.158 Zuschauern ist es nach dem Wembley-Stadion das zweitgrößte Fußballstadion im Vereinigten Königreich ."
     }
-   },
-   {
-    "id": "151e8683f023",
-    "headline": "Bahn-Chaos in Großbritannien: Reisende sollen zu Hause bleiben",
-    "teaser": "Im Norden Englands und in Richtung Schottland warnen Bahnbetreiber vor starken Störungen auf beliebten Strecken.",
-    "paragraphs": [],
-    "category": "Verkehr",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T14:00:47.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Schienenverkehr in Großbritannien",
-     "url": "https://de.wikipedia.org/wiki/Schienenverkehr_in_Gro%C3%9Fbritannien",
-     "text": "Das Eisenbahnnetz in Großbritannien ist das älteste der Welt und umfasst auf der Insel Großbritannien insgesamt 15.849 km Normalspurstrecken (1435 mm), wovon 6130 km elektrifiziert sind. Nach der Eröffnung der ersten Strecke mit Personenverkehr im Jahr 1825 entstanden hunderte von Eisenbahngesellschaften, siehe Liste . Diese wurden 1923 aufgrund des Railways Act 1921 zu den vier großen Gesellschaften London, Midland and Scottish Railway (LMS), Great Western Railway (GWR), London and North Eastern Railway (LNER) und Southern Railway (SR) zusammenschlossen. 1948 erfolgte die Verstaatlichung der Eisenbahnen, die in die British Railways überführt wurden. Anschließend wurde das Streckennetz …"
-    }
-   },
-   {
-    "id": "b7ca2afd3cb6",
-    "headline": "BN-Minister sollen ihren Rücktritt zurücknehmen",
-    "teaser": "Die Barisan Nasional um Ahmad Zahid Hamidi will einer Anordnung des Königs von Malaysia folgen und die Rücktritte ihrer Minister aus dem Kabinett rückgängig machen.",
-    "paragraphs": [
-     "Nach einem Treffen mit dem König Ibrahim Iskandar von Johor erklärte Parteichef Ahmad Zahid Hamidi, dass die BN die Anweisung des Monarchen umsetzt. Laut dem Bericht von Wikipedia (Current events), der sich auf das Portal FMT stützt, geht es um die zurückgezogenen Posten im Kabinett von Anwar Ibrahim. Zahid behauptet zudem, der König habe angekündigt, dass die nächste allgemeine Wahl spätestens im Juni 2027 stattfinden soll. Diese Angaben stammen allein von Zahid und sind bislang nur in dieser einen Quelle belegt."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
-     },
-     {
-      "name": "FMT",
-      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Malaysia_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Malaysia_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "background": {
-     "title": "Malaysia",
-     "url": "https://de.wikipedia.org/wiki/Malaysia",
-     "text": "Malaysia [ .mw-parser-output .IPA a{text-decoration:none} maˈla͜izi̯a ], seltener Malaysien , ist eine konstitutionelle Wahlmonarchie mit 34 Millionen Einwohnern, bestehend aus 13 Bundesstaaten in Südostasien auf der Malaiischen Halbinsel oder Westmalaysia mit der Hauptstadt Malaysias Kuala Lumpur und Ostmalaysia auf einem Teil der Insel Borneo . Zwischen den beiden ungefähr gleich großen Landesteilen liegt das Südchinesische Meer ."
-    }
-   },
-   {
-    "id": "da0fc45332a4",
-    "headline": "Flüge in Beirut sollen nach Protesten wieder starten",
-    "teaser": "Nach Straßenprotesten in Beirut soll der Flugverkehr wieder aufgenommen werden. Laut BBC News mussten Reisende ihr Gepäck zu Fuß ziehen.",
-    "paragraphs": [
-     "Nach Angaben der BBC News war der Flugverkehr in der libanesischen Hauptstadt wegen der Proteste zeitweise gestoppt. Passagiere mussten ihr Gepäck laut dem Bericht zu Fuß transportieren.",
-     "Der Sender spricht von der heftigsten Auseinandersetzung zwischen der Hisbollah und der Regierung seit Jahren."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T09:18:03.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Yoniw"
-    },
-    "background": {
-     "title": "Beirut",
-     "url": "https://de.wikipedia.org/wiki/Beirut",
-     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
-    }
-   },
-   {
-    "id": "73d15f4b881d",
-    "headline": "HMS Glasgow: Wasser im Rumpf – Untersuchung läuft",
-    "teaser": "Auf dem Kriegsschiff HMS Glasgow der Royal Navy ist Wasser eingedrungen, laut BBC News wurde eine Untersuchung eingeleitet.",
-    "paragraphs": [
-     "Nach Angaben des Rüstungskonzerns BAE Systems arbeitete das Unternehmen auf seiner Werft in Scotstoun in Schottland mit der Feuerwehr zusammen. Inzwischen sei sämtliches Wasser abgepumpt worden."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T10:29:17.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": null,
-    "background": null
    }
   ],
   "welt": [
    {
     "id": "24b515b7a16f",
     "headline": "Israelischer Luftangriff südlich von Beirut tötet Hisbollah-Stabschef",
-    "teaser": "Bei einem israelischen Luftangriff südlich von Beirut im Libanon ist Mohammad Ali Sharf getötet worden, der Stabschef der Hisbollah. Für den bei dem Angriff getöteten Kommandeur findet nun eine Trauerfeier statt.",
+    "teaser": "Bei einem israelischen Luftangriff südlich von Beirut ist Mohammad Ali Sharf getötet worden, der Stabschef der Hisbollah. Am Tag darauf fand seine Beerdigung statt, zu der sich zahlreiche Menschen versammelten.",
     "paragraphs": [
-     "Die Luftwaffe Israels flog den Angriff nach Angaben der Wikipedia-Ereignisseite zum 26. Dezember, die sich auf Reuters und die Times of Israel beruft. Die BBC berichtete am 27. Dezember über die Trauerfeier für den Kommandeur. Laut BBC ist es der bedeutendste israelische Angriff auf die Hisbollah, seit Gadi Eisenkot vor kurzem Ministerpräsident wurde."
+     "Laut BBC hat die israelische Armee den obersten Militärkommandeur der Hisbollah bei dem Angriff gezielt getötet. Nach Angaben der BBC handelt es sich um den bedeutendsten israelischen Angriff auf die Hisbollah seit dem Amtsantritt von Gadi Eisenkot als Ministerpräsident Anfang des Monats. Zu dem anschließenden Trauerzug kamen Menschenmengen, die den Verstorbenen begleiteten."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T12:53:59.000Z",
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T17:51:10.000Z",
     "dateOnly": false,
     "sourceCount": 3,
     "singleSource": false,
@@ -620,26 +614,26 @@
     }
    },
    {
-    "id": "edd706b737ff",
-    "headline": "Zwei Frauen in Riad durch Trümmer einer abgefangenen Houthi-Rakete getötet",
-    "teaser": "In der saudischen Hauptstadt Riad sind nach Angaben der Behörden zwei Frauen durch Trümmerteile einer abgefangenen Rakete der Houthi-Rebellen ums Leben gekommen.",
+    "id": "e1da90dc1d71",
+    "headline": "Massenandrang bei Konzert in Jaunde fordert mindestens 20 Todesopfer",
+    "teaser": "Bei einem Konzert des Rappers Tiakola in Jaunde, der Hauptstadt Kameruns, sind nach Angaben mehrerer Quellen mindestens 20 Menschen ums Leben gekommen. Weitere Besucher wurden verletzt.",
     "paragraphs": [
-     "Laut BBC News handelt es sich um die ersten Todesopfer in Riad seit Oktober infolge der Kämpfe mit der vom Iran unterstützten Miliz. Nach Angaben der Quelle Wikipedia, die sich auf Reuters beruft, waren die beiden Getöteten eine Ägypterin und eine Syrerin, außerdem wurden 24 weitere Menschen verletzt."
+     "Laut BBC bekamen Menschen am Eingang des Veranstaltungsorts zu drücken, wodurch einige stürzten und niedergetrampelt wurden, wie Zeugen berichten. Die Quelle Wikipedia nennt in ihrer Meldung mindestens 21 Tote und 31 Verletzte, die bei dem Gedränge verzeichnet wurden. Die Veranstaltung war nach diesen Angaben von Tausenden Fans des Rappers besucht."
     ],
-    "category": "Konflikte",
+    "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T12:01:12.000Z",
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T15:37:15.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
-    "contradiction": false,
+    "contradiction": true,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
@@ -647,22 +641,16 @@
      },
      {
       "name": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+      "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "B.alotaby"
-    },
+    "image": null,
     "background": {
-     "title": "Riad",
-     "url": "https://de.wikipedia.org/wiki/Riad",
-     "text": "Riad ( arabisch الرياض , DMG ar-Riyāḍ ‚die Gärten‘ ) ist die Hauptstadt des Königreichs Saudi-Arabien und der gleichnamigen Provinz . Die Stadt hat 7,8 Millionen Einwohner, die Provinz 8,5 Millionen (Stand 2024)."
+     "title": "Yaoundé",
+     "url": "https://de.wikipedia.org/wiki/Yaound%C3%A9",
+     "text": "Yaoundé , auf Deutsch amtlich Jaunde [ .mw-parser-output .IPA a{text-decoration:none} ja.unˈdeː ], ist die Hauptstadt Kameruns und mit rund 2,4 Millionen Einwohnern (Schätzung 2017) die zweitgrößte Stadt des Landes nach der Hafenstadt Douala . Gleichzeitig ist Yaoundé Hauptstadt der Region Centre . Der Name Yaoundé ist eine Deformation des Namens der Ewondo , der ursprünglich hier ansässigen Ethnie. Ewondo -Sprecher nennen Yaoundé Ongola ."
     }
    },
    {
@@ -763,17 +751,17 @@
     }
    },
    {
-    "id": "65ffc78b59b9",
-    "headline": "Serbien wählt einen neuen Präsidenten, drei Kandidaten stehen zur Wahl",
-    "teaser": "In Serbien sind die Menschen zur Präsidentenwahl aufgerufen. Zur Auswahl stehen drei Kandidaten, darunter Radomir Saičić von der Studentenliste.",
+    "id": "edd706b737ff",
+    "headline": "Zwei Frauen in Riad durch Trümmer einer abgefangenen Houthi-Rakete getötet",
+    "teaser": "In der saudischen Hauptstadt Riad sind nach Angaben der Behörden zwei Frauen durch Trümmerteile einer abgefangenen Rakete der Houthi-Rebellen ums Leben gekommen.",
     "paragraphs": [
-     "Neben Saičić treten der Vorsitzende der Sozialisten, Ivica Dačić, und der Anführer der Partei Stärke Serbiens, Bogoljub Karić, an. Die Angaben stammen aus einem Wikipedia-Eintrag zu aktuellen Ereignissen, der sich auf die Nachrichtenagenturen AFP und Reuters beruft."
+     "Laut BBC News handelt es sich um die ersten Todesopfer in Riad seit Oktober infolge der Kämpfe mit der vom Iran unterstützten Miliz. Nach Angaben der Quelle Wikipedia, die sich auf Reuters beruft, waren die beiden Getöteten eine Ägypterin und eine Syrerin, außerdem wurden 24 weitere Menschen verletzt."
     ],
-    "category": "Politik",
+    "category": "Konflikte",
     "ai": true,
     "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T12:00:00.000Z",
-    "dateOnly": true,
+    "time": "2026-12-27T12:01:12.000Z",
+    "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
@@ -781,48 +769,48 @@
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
      },
      {
       "name": "Reuters",
-      "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
+      "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
      }
     ],
     "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "B.alotaby"
     },
     "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+     "title": "Riad",
+     "url": "https://de.wikipedia.org/wiki/Riad",
+     "text": "Riad ( arabisch الرياض , DMG ar-Riyāḍ ‚die Gärten‘ ) ist die Hauptstadt des Königreichs Saudi-Arabien und der gleichnamigen Provinz . Die Stadt hat 7,8 Millionen Einwohner, die Provinz 8,5 Millionen (Stand 2024)."
     }
    },
    {
     "id": "6e93cebf7287",
-    "headline": "Gedränge bei Lebensmittelverteilung in Nigeria kostet 21 Menschen das Leben",
-    "teaser": "Im nigerianischen Bundesstaat Bauchi sind bei einem Gedränge während einer Lebensmittelverteilung mindestens 21 Menschen ums Leben gekommen. Weitere Menschen wurden verletzt.",
+    "headline": "Gedränge bei Verteilaktion in Nigeria fordert mindestens 21 Todesopfer",
+    "teaser": "Im nigerianischen Bundesstaat Bauchi sind laut Berichten mindestens 21 Menschen bei einem Gedränge ums Leben gekommen, als Lebensmittel und Weihnachtsgeschenke verteilt wurden. Mehrere weitere Menschen wurden verletzt.",
     "paragraphs": [
-     "Nach Angaben der BBC warteten die Menschen auf Essen und Weihnachtsgeschenke, als es zu dem Gedränge kam. Laut Wikipedia, das sich auf die Nachrichtenagentur AP beruft, ist es der zweite derartige Vorfall im Land innerhalb von zwei Tagen. Die BBC nennt zudem mindestens 19 Tote bei ähnlichen Ereignissen im Süden Nigerias einen Tag zuvor."
+     "Nach Angaben der BBC war es der zweite solche Vorfall innerhalb von zwei Tagen in Nigeria, einen Tag zuvor sollen im Süden des Landes mindestens 19 Menschen bei ähnlichen Situationen gestorben sein. Laut Wikipedia-Eintrag zu aktuellen Ereignissen unter Berufung auf die Nachrichtenagentur AP wurden bei dem Gedränge in Bauchi zudem mehrere Menschen verletzt. Ein weiterer Eintrag nennt einen Vorfall im Bundesstaat Ebonyi mit mindestens zwölf Toten und vielen Verletzten, laut Premium Times. Die Zahlen zu den Opfern variieren zwischen den Quellen, die Angaben zu Ebonyi und Bauchi sind nicht eindeutig zugeordnet."
     ],
     "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-26T22:27:27.988Z",
+    "aiAt": "2026-12-27T20:05:07.333Z",
     "time": "2026-12-26T20:45:16.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
+    "sourceCount": 3,
     "singleSource": false,
-    "contradiction": false,
+    "contradiction": true,
     "headlineOnly": false,
     "warning": false,
     "sources": [
@@ -836,10 +824,14 @@
      },
      {
       "name": "AP",
-      "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
+      "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
+     },
+     {
+      "name": "Premium Times",
+      "url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html"
      }
     ],
-    "importance": 7,
+    "importance": 6,
     "breaking": false,
     "image": null,
     "background": null
@@ -892,7 +884,7 @@
     "category": "Wetter",
     "ai": true,
     "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T15:04:29.000Z",
+    "time": "2026-12-27T18:18:37.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -905,7 +897,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
@@ -945,7 +937,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
      }
     ],
-    "importance": 9,
+    "importance": 8,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
@@ -981,7 +973,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 4,
     "breaking": false,
     "image": null,
     "background": {
@@ -1270,45 +1262,6 @@
      "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Berchtesgadener_Land",
      "text": "Das Biosphärenreservat Berchtesgadener Land mit der Selbstbezeichnung Biosphärenregion Berchtesgadener Land umschließt mit seinen 840 km² das gesamte Gebiet des Landkreises Berchtesgadener Land in Bayern ( Deutschland ). Es stellt eine Erweiterung des Biosphärenreservats Berchtesgaden (auch: Alpenpark Berchtesgaden ) mit seinerzeit 467 km² Gebietsfläche dar, dem am 20. November 1990 von der UNESCO das Prädikat „UNESCO Biosphärenreservat “ verliehen wurde."
     }
-   },
-   {
-    "id": "1edaca7a180d",
-    "headline": "Geologe Thomas Hornung spricht über Erdgeschichte der Berchtesgadener Berge",
-    "teaser": "Im Nationalparkzentrum Haus der Berge in Berchtesgaden startet die Winter-Vortragsreihe des Nationalparks mit einem Abend zur Geologie der Region. Der Geologe und Buchautor Thomas Hornung wird dabei die Erdgeschichte der Berge erläutern.",
-    "paragraphs": [
-     "Laut Nationalpark Berchtesgaden erzählen die Berge der Region von rund 250 Millionen Jahren Erdgeschichte, die teils zwischen Tälern, Wäldern und Almweiden verborgen liegt und teils an den Gipfeln sichtbar ist. Der Referent will in Schlaglichtern und Höhepunkten zeigen, wie sich diese Spuren in den Gesteinen lesen lassen.",
-     "Die Veranstaltung ist Teil des alpenweiten Festivals „Berge lesen“ der Alpenkonvention, das das alpine Kulturerbe und die Bergwelt in den Mittelpunkt stellt. Der Eintritt ist laut Veranstalter frei."
-    ],
-    "category": "Wissenschaft",
-    "ai": true,
-    "aiAt": "2026-12-16T19:08:46.503Z",
-    "time": "2026-12-07T09:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Nationalpark Berchtesgaden",
-      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Wikiuser100"
-    },
-    "background": {
-     "title": "Berchtesgaden",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
-     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
-    }
    }
   ],
   "polizei": []
@@ -1370,8 +1323,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 26,
-   "ms": 238,
+   "count": 24,
+   "ms": 201,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1379,8 +1332,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 19,
-   "ms": 366,
+   "count": 24,
+   "ms": 441,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1389,7 +1342,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18034,
+   "ms": 18507,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1398,7 +1351,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 647,
+   "ms": 601,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1407,7 +1360,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 1305,
+   "ms": 3127,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1416,7 +1369,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 20104,
+   "ms": 18034,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1424,8 +1377,8 @@
    "name": "Nationalpark Berchtesgaden",
    "tab": "bgl",
    "ok": true,
-   "count": 8,
-   "ms": 9980,
+   "count": 0,
+   "ms": 7283,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1434,7 +1387,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 3,
-   "ms": 1991,
+   "ms": 2783,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1443,7 +1396,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2289,
+   "ms": 2868,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1452,7 +1405,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1974,
+   "ms": 2679,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1460,8 +1413,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 25,
-   "ms": 719,
+   "count": 28,
+   "ms": 1388,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1470,7 +1423,7 @@
    "tab": "top",
    "ok": true,
    "count": 11,
-   "ms": 997,
+   "ms": 2275,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1479,7 +1432,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1222,
+   "ms": 2618,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1522,9 +1475,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1115,
-  "input": 2232707,
-  "output": 620199,
-  "usd": 0.533
+  "calls": 1130,
+  "input": 2263467,
+  "output": 633147,
+  "usd": 0.543
  }
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T20:05:07.333Z",
+ "generated": "2026-12-27T23:56:22.295Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -7,142 +7,6 @@
  },
  "tabs": {
   "top": [
-   {
-    "id": "fcd7629e8dc8",
-    "headline": "Serbien wählt neuen Präsidenten",
-    "teaser": "In Serbien ist die Präsidentenwahl angelaufen, und die Wahllokale schließen. Zur Wahl stehen drei Kandidaten.",
-    "paragraphs": [
-     "Die Wahl findet laut BBC einige Wochen nach der Absetzung von Präsident Vučić statt. Der Wahlkampf wurde nach Angaben der BBC von einer Fabrikexplosion Anfang des Monats überschattet, bei der 20 Menschen getötet und 1.800 verletzt wurden.",
-     "Laut der Wikipedia-Übersicht aktueller Ereignisse treten Radomir Saičić von der Studentenliste, der Chef der Sozialisten Ivica Dačić und Bogoljub Karić von der Partei Stärke Serbiens an."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-27T20:01:39.000Z",
-    "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
-    }
-   },
-   {
-    "id": "811e6e02accf",
-    "headline": "Israel tötet Hisbollah-Militärchef nahe Beirut",
-    "teaser": "Israel hat im Libanon einen ranghohen Kommandeur der Hisbollah getötet. Der Angriff traf laut Berichten das Gebiet Mount Lebanon nahe der Hauptstadt Beirut.",
-    "paragraphs": [
-     "Nach Angaben des US-Senders NPR traf die israelische Armee am Samstag ein hohes Mitglied des militärischen Flügels der Hisbollah. Laut Deutsche Welle war es der bislang Beirut am nächsten gelegene israelische Angriff seit der Waffenruhe im Juni. Einen Tag später meldete der Libanon einen weiteren Luftangriff.",
-     "Die britische BBC berichtet, dass die Tötung der bisher bedeutendste israelische Angriff auf die Hisbollah seit der Amtsübernahme von Gadi Eisenkot als Ministerpräsident Anfang dieses Monats gewesen sei. Bei der Trauerprozession für den Getöteten versammelten sich zahlreiche Menschen. Die Beisetzung fand laut BBC nach einem Luftschlag südlich von Beirut statt."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-27T17:51:10.000Z",
-    "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Yoniw"
-    },
-    "background": {
-     "title": "Beirut",
-     "url": "https://de.wikipedia.org/wiki/Beirut",
-     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
-    }
-   },
-   {
-    "id": "432d4fd95708",
-    "headline": "Mehr als 14.000 Ebola-Fälle im Kongo registriert",
-    "teaser": "In der Demokratischen Republik Kongo sind laut Regierung mehr als 14.000 Ebola-Fälle erfasst worden.",
-    "paragraphs": [
-     "Seit Ausbruch der Krankheit im Mai wurden nach Angaben des Gesundheitsministeriums insgesamt 14.001 Fälle registriert, darunter 7.066 Todesfälle. Die Angaben nannte das Ministerium am Sonntag."
-    ],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-27T19:07:38.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
-     }
-    ],
-    "importance": 8,
-    "breaking": true,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "background": {
-     "title": "Demokratische Republik Kongo",
-     "url": "https://de.wikipedia.org/wiki/Demokratische_Republik_Kongo",
-     "text": "Die Demokratische Republik Kongo ( deutsch [ .mw-parser-output .IPA a{text-decoration:none} ˈkʰɔŋgo ], französisch [ kɔ̃go ], abgekürzt DR Kongo oder DRK , insbesondere im anglophonen und frankophonen Sprachraum auch als Congo-Kinshasa bezeichnet, oder einfach Kongo mit bestimmtem männlichen Artikel der oder sächlich ohne Artikel) ist eine Republik in Zentralafrika . Sie ist nach Fläche der (nach Algerien ) zweitgrößte und nach Bevölkerungszahl der viertgrößte Staat Afrikas und grenzt (von Norden im Uhrzeigersinn) an die Zentralafrikanische Republik , den Südsudan , Uganda , Ruanda , Burundi , Tansania , Sambia , Angola , den Atlantik und die Republik Kongo ."
-    }
-   },
    {
     "id": "c6e8895cfe7e",
     "headline": "Massenpanik in Kamerun: Mehr als 20 Tote beim Konzert",
@@ -154,7 +18,7 @@
     "category": "Unglück",
     "ai": true,
     "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-27T15:37:15.000Z",
+    "time": "2026-12-27T21:55:31.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -181,6 +45,56 @@
     }
    },
    {
+    "id": "fcd7629e8dc8",
+    "headline": "Serbien: Studenten feiern Wahlsieg",
+    "teaser": "In Serbien hat die studentisch geprägte Bewegung nach der Präsidentenwahl ihren Sieg erklärt. Kandidat Radomir Saičić soll laut vorläufigen Daten auf 83,7 Prozent der Stimmen kommen.",
+    "paragraphs": [
+     "Zur Wahl standen drei Kandidaten: Neben Saičić von der Student List traten der Sozialistenchef Ivica Dačić und der Anführer der Partei Strength of Serbia, Bogoljub Karić, an. Die Stimmabgabe fand am 27.12.2026 statt. Die Angaben zum Ergebnis beruhen laut dem Institut CRTA auf vorläufigen Daten."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T21:08:48.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Serbien",
+     "url": "https://de.wikipedia.org/wiki/Serbien",
+     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+    }
+   },
+   {
     "id": "c68fe2646cbc",
     "headline": "USA und Kuba: Spannungen auf neuem Hoch",
     "teaser": "Zwischen den USA und Kuba haben die Spannungen laut BBC ein neues Hoch erreicht. Der US-Botschafter bei der UNO, Mike Waltz, bezeichnet das kubanische Regime als instabil.",
@@ -190,7 +104,7 @@
     "category": "Politik",
     "ai": true,
     "aiAt": "2026-12-27T01:50:19.015Z",
-    "time": "2026-12-27T15:55:00.000Z",
+    "time": "2026-12-27T21:12:10.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -199,12 +113,12 @@
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
      },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
     "importance": 6,
@@ -223,17 +137,16 @@
     }
    },
    {
-    "id": "6064761a466c",
-    "headline": "Winterssturm rollt auf US-Nordosten zu",
-    "teaser": "Im US-Nordosten bereitet man sich auf einen weiteren kraftvollen Wintersturm vor. Laut BBC News gelten für Großstädte wie New York, Philadelphia und Washington Hochwasserwarnungen.",
+    "id": "6b79332f4d05",
+    "headline": "Trump will Gesetz zu KI-Chip-Exporten nicht unterschreiben",
+    "teaser": "US-Präsident Donald Trump will ein Gesetz mit strengen Grenzen für den Export von KI-Chips nicht unterschreiben. Laut BBC News lässt er es dennoch ohne seine Unterschrift weiterlaufen.",
     "paragraphs": [
-     "Der angekündigte Nor'easter soll laut BBC News über die Region hinwegziehen. Für mehrere Großstädte wurden deshalb sogenannte Flood Watches ausgegeben, also Hinweise auf mögliches Hochwasser.",
-     "Die Quelle nennt keine Angaben zu Schäden oder zum genauen Zeitpunkt des Sturms."
+     "Nach Angaben der BBC News sagte Trump, das Gesetz werde die Beziehungen der USA zu China schädigen. Trotzdem soll es ohne seine Unterschrift vorankommen."
     ],
-    "category": "Wetter",
+    "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-27T17:48:06.000Z",
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T22:57:46.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -243,16 +156,96 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:USA-satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "original image by NASA; crop by Ryan Kaldari"
+    },
+    "background": {
+     "title": "Vereinigte Staaten",
+     "url": "https://de.wikipedia.org/wiki/Vereinigte_Staaten",
+     "text": "Die Vereinigten Staaten von Amerika ( englisch United States of America , abgekürzt USA , im Deutschen veraltet auch VSA ), kurz Vereinigte Staaten (englisch United States , abgekürzt US ) oder Amerika (englisch America ) genannt, sind ihrer Verfassung zufolge eine demokratische , föderal aufgebaute Republik in Nordamerika mit einigen Inseln in Ozeanien . Sie besteht aus 50 Bundesstaaten , der Hauptstadt Washington, D.C. , die einen eigenen Bundesdistrikt darstellt, sowie aus fünf größeren Territorien und neun Inselterritorien ."
+    }
+   },
+   {
+    "id": "432d4fd95708",
+    "headline": "Mehr als 14.000 Ebola-Fälle im Kongo registriert",
+    "teaser": "In der Demokratischen Republik Kongo sind laut Regierung mehr als 14.000 Ebola-Fälle erfasst worden.",
+    "paragraphs": [
+     "Seit Ausbruch der Krankheit im Mai wurden nach Angaben des Gesundheitsministeriums insgesamt 14.001 Fälle registriert, darunter 7.066 Todesfälle. Die Angaben nannte das Ministerium am Sonntag."
+    ],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T19:07:38.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Demokratische Republik Kongo",
+     "url": "https://de.wikipedia.org/wiki/Demokratische_Republik_Kongo",
+     "text": "Die Demokratische Republik Kongo ( deutsch [ .mw-parser-output .IPA a{text-decoration:none} ˈkʰɔŋgo ], französisch [ kɔ̃go ], abgekürzt DR Kongo oder DRK , insbesondere im anglophonen und frankophonen Sprachraum auch als Congo-Kinshasa bezeichnet, oder einfach Kongo mit bestimmtem männlichen Artikel der oder sächlich ohne Artikel) ist eine Republik in Zentralafrika . Sie ist nach Fläche der (nach Algerien ) zweitgrößte und nach Bevölkerungszahl der viertgrößte Staat Afrikas und grenzt (von Norden im Uhrzeigersinn) an die Zentralafrikanische Republik , den Südsudan , Uganda , Ruanda , Burundi , Tansania , Sambia , Angola , den Atlantik und die Republik Kongo ."
+    }
+   },
+   {
+    "id": "f8b674b34a25",
+    "headline": "Selenskyj feiert Angriff mit eigenen Raketen",
+    "teaser": "Der ukrainische Präsident Selenskyj lobt einen Schlag gegen Russland, der nur mit ukrainischen Raketen geführt wurde. Nach seinen Worten hat das Land damit das Ziel erreicht, selbst gebaute Ballistikraketen noch vor Jahresende einsatzbereit zu haben.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T23:05:52.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 5,
     "breaking": false,
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+    },
     "background": {
-     "title": "Nordosten der Vereinigten Staaten",
-     "url": "https://de.wikipedia.org/wiki/Nordosten_der_Vereinigten_Staaten",
-     "text": "Der Nordosten der Vereinigten Staaten (englisch Northeastern United States oder Northeast ) ist eine Großregion im nordöstlichen Teil der USA ."
+     "title": "Ukraine",
+     "url": "https://de.wikipedia.org/wiki/Ukraine",
+     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
     }
    },
    {
@@ -263,7 +256,7 @@
     "category": "Wetter",
     "ai": true,
     "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T18:18:37.000Z",
+    "time": "2026-12-27T22:37:54.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -276,7 +269,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
@@ -292,182 +285,17 @@
     }
    },
    {
-    "id": "02287eb42238",
-    "headline": "Astronauten reparieren Pumpe auf der ISS",
-    "teaser": "Zwei Astronauten haben auf der Internationalen Raumstation ISS einen Weltraumspaziergang absolviert, um eine defekte Pumpe zu reparieren.",
+    "id": "6064761a466c",
+    "headline": "Winterssturm rollt auf US-Nordosten zu",
+    "teaser": "Im US-Nordosten bereitet man sich auf einen weiteren kraftvollen Wintersturm vor. Laut BBC News gelten für Großstädte wie New York, Philadelphia und Washington Hochwasserwarnungen.",
     "paragraphs": [
-     "Laut BBC News waren Anil Menon und Joshua Kutryk mehrere Stunden außerhalb der Raumstation im Einsatz, um die fehlerhafte Pumpe instand zu setzen."
+     "Der angekündigte Nor'easter soll laut BBC News über die Region hinwegziehen. Für mehrere Großstädte wurden deshalb sogenannte Flood Watches ausgegeben, also Hinweise auf mögliches Hochwasser.",
+     "Die Quelle nennt keine Angaben zu Schäden oder zum genauen Zeitpunkt des Sturms."
     ],
-    "category": "Wissenschaft",
-    "ai": true,
-    "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-27T19:07:14.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg/1280px-The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_1.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Internationale Raumstation",
-     "url": "https://de.wikipedia.org/wiki/Internationale_Raumstation",
-     "text": "Die Internationale Raumstation ( englisch International Space Station , kurz ISS , russisch Междунаро́дная косми́ческая ста́нция (МКС) , Meschdunarodnaja kosmitscheskaja stanzija (MKS) ) ist die bislang größte und langlebigste Raumstation der Menschheit. Zunächst als militärische Station von den USA geplant, wird sie seit Beginn ihres Aufbaus 1998 in internationaler Kooperation von 16 Staaten bzw. 5 Raumfahrtagenturen betrieben und weiterentwickelt. Sie ist der größte künstliche Satellit im Erdorbit und das größte menschengemachte Objekt im All. Die Kosten für Bau und Betrieb beliefen sich bis 2018 auf mehr als 100 Milliarden Euro."
-    }
-   },
-   {
-    "id": "3740a28fac0d",
-    "headline": "Zwei Motorradpolizisten bei Unfall auf der M40 schwer verletzt",
-    "teaser": "Auf der britischen M40 sind zwei Motorradpolizisten bei einem Unfall schwer verletzt worden. Das teilte die Thames Valley Police mit.",
-    "paragraphs": [],
-    "category": "Verkehr",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T19:55:12.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/M40_-_Chiltern_Cutting_-_Stokenchurch.jpg/500px-M40_-_Chiltern_Cutting_-_Stokenchurch.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:M40_-_Chiltern_Cutting_-_Stokenchurch.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "William Wells"
-    },
-    "background": {
-     "title": "M40 motorway",
-     "url": "https://de.wikipedia.org/wiki/M40_motorway",
-     "text": "Vorlage:Infobox hochrangige Straße/Wartung/Mapframe_ohne Vorlage:Infobox hochrangige Straße/Wartung/Liste_mit"
-    }
-   },
-   {
-    "id": "8356e18e002b",
-    "headline": "Drei Festnahmen nach tödlichem Brand in Gainsborough",
-    "teaser": "Nach einem Hausbrand in Gainsborough in Lincolnshire, bei dem Männer ums Leben kamen, hat die Polizei drei Personen festgenommen.",
-    "paragraphs": [
-     "Laut Lincolnshire Police stehen die Festnahmen im Zusammenhang mit dem Feuer am Weihnachtstag. Nach Angaben der BBC wurden den getöteten Männern inzwischen Trauerbekundungen gewidmet."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-27T19:27:49.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "151e8683f023",
-    "headline": "Bahn-Chaos in Großbritannien: Reisende sollen zu Hause bleiben",
-    "teaser": "Im Norden Englands und in Richtung Schottland warnen Bahnbetreiber vor starken Störungen auf beliebten Strecken.",
-    "paragraphs": [],
-    "category": "Verkehr",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T19:16:26.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Schienenverkehr in Großbritannien",
-     "url": "https://de.wikipedia.org/wiki/Schienenverkehr_in_Gro%C3%9Fbritannien",
-     "text": "Das Eisenbahnnetz in Großbritannien ist das älteste der Welt und umfasst auf der Insel Großbritannien insgesamt 15.849 km Normalspurstrecken (1435 mm), wovon 6130 km elektrifiziert sind. Nach der Eröffnung der ersten Strecke mit Personenverkehr im Jahr 1825 entstanden hunderte von Eisenbahngesellschaften, siehe Liste . Diese wurden 1923 aufgrund des Railways Act 1921 zu den vier großen Gesellschaften London, Midland and Scottish Railway (LMS), Great Western Railway (GWR), London and North Eastern Railway (LNER) und Southern Railway (SR) zusammenschlossen. 1948 erfolgte die Verstaatlichung der Eisenbahnen, die in die British Railways überführt wurden. Anschließend wurde das Streckennetz …"
-    }
-   },
-   {
-    "id": "04d255c8a96e",
-    "headline": "Zwei Frauen in Riad durch Trümmer von Houthi-Rakete getötet",
-    "teaser": "Im saudischen Riad sind laut Behörden zwei Frauen durch Trümmerteile einer abgefangenen Houthi-Rakete ums Leben gekommen.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T12:01:12.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "B.alotaby"
-    },
-    "background": {
-     "title": "Riad",
-     "url": "https://de.wikipedia.org/wiki/Riad",
-     "text": "Riad ( arabisch الرياض , DMG ar-Riyāḍ ‚die Gärten‘ ) ist die Hauptstadt des Königreichs Saudi-Arabien und der gleichnamigen Provinz . Die Stadt hat 7,8 Millionen Einwohner, die Provinz 8,5 Millionen (Stand 2024)."
-    }
-   },
-   {
-    "id": "e232c79c8f3f",
-    "headline": "Hitzewelle in Bolivien: 13 Tote",
-    "teaser": "In Bolivien sind laut Präsident Rodrigo Paz 13 Menschen einer Hitzewelle zum Opfer gefallen. Nach Angaben der BBC wurden dabei Temperaturen von bis zu 40 Grad Celsius erreicht.",
-    "paragraphs": [],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T13:34:38.000Z",
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-27T22:04:40.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -477,63 +305,115 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 4,
     "breaking": false,
     "image": null,
     "background": {
-     "title": "Bolivien",
-     "url": "https://de.wikipedia.org/wiki/Bolivien",
-     "text": "Bolivien ( spanisch Bolivia [ .mw-parser-output .IPA a{text-decoration:none} boˈliβi̯a ] \"}}\"> \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Es-Bolivia2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> , benannt nach Simón Bolívar , auf Quechua Puliwya , auf Aymara Wuliwya und Guaraní Mborívia , offiziell: Plurinationaler Staat Bolivien ) ist ein Binnenstaat in Südamerika , der im Westen an Peru und Chile , im Süden an Argentinien und Paraguay , im Osten und Norden an Brasilien grenzt. Im Land gibt es drei klimatische Zonen: das Gebirge der Anden im Westen, die tropischen Tiefebenen im Osten und dazwischen eine Zone von Tälern mit gemäßigtem und subtropischem …"
+     "title": "Nordosten der Vereinigten Staaten",
+     "url": "https://de.wikipedia.org/wiki/Nordosten_der_Vereinigten_Staaten",
+     "text": "Der Nordosten der Vereinigten Staaten (englisch Northeastern United States oder Northeast ) ist eine Großregion im nordöstlichen Teil der USA ."
     }
    },
    {
-    "id": "d3c581c15688",
-    "headline": "Zoff in Israel: Protest eskaliert, Dutzende Verletzte",
-    "teaser": "In Israel ist es bei Protesten erneut zu heftigen Zusammenstößen gekommen, dabei gab es laut BBC Dutzende Verletzte. Der frühere Regierungschef Netanjahu kündigte an, die Proteste fortzusetzen.",
+    "id": "7b75ecb3f50e",
+    "headline": "Trump plant Verbot von Geldüberweisungen nach Somalia",
+    "teaser": "US-Präsident Trump hat laut BBC angekündigt, Geldsendungen aus den USA nach Somalia per Anordnung verbieten lassen zu wollen.",
     "paragraphs": [
-     "Nach Angaben der BBC haben Hunderte Demonstranten, die Netanjahu unterstützen, Absperrungen durchbrochen und die Hauptautobahn in Tel Aviv erreicht. Die Polizei setzte dabei Blendgranaten ein. Die Deutsche Welle berichtet von Krawallen bei Kundgebungen gegen die Regierung von Ministerpräsident Eisenkot. Netanjahu bekräftigte laut DW, dass die Proteste bis zu einem Sturz der Regierung weitergehen sollen."
+     "Trump erklärte, er wolle eine entsprechende Verfügung unterzeichnen, die Überweisungen aus den USA nach Somalia untersagt. Laut BBC erhält Somalia schätzungsweise zwei Milliarden US-Dollar pro Jahr aus dem Ausland von Menschen, die im Ausland leben und aus dem Land stammen."
     ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-27T10:59:00.000Z",
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T21:44:15.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Somalia_relief_location_map.jpg/960px-Somalia_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Somalia_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Eric Gaba (Sting - fr:Sting)"
+    },
+    "background": {
+     "title": "Somalia",
+     "url": "https://de.wikipedia.org/wiki/Somalia",
+     "text": "Somalia ( Somali Soomaaliya ; arabisch الصومال , DMG aṣ-Ṣūmāl ; italienisch Somalia ; Vollform des Staatsnamens seit 2012 Bundesrepublik Somalia ) bezeichnet einen föderalen Staat am Horn von Afrika im äußersten Osten Afrikas. Das beanspruchte Staatsgebiet grenzt an den Indischen Ozean im Osten, den Golf von Aden im Norden, Dschibuti und Äthiopien im Westen und Kenia im Süden. Dort leben mehr als 17 Millionen Menschen. Den somalischen Staat in diesen Grenzen gibt es allerdings aufgrund des Somalischen Bürgerkrieges seit 1988 nicht mehr. Bis 1991 spaltete sich der Nordwesten ab und existiert seither als unabhängiger De-facto-Staat Somaliland weitgehend stabil, im Gegensatz zum Rest des …"
+    }
+   },
+   {
+    "id": "a2372e2b34dc",
+    "headline": "Sudan erklärt Äthiopien zum Aggressorstaat",
+    "teaser": "Sudan erklärt Äthiopien zum Aggressorstaat und wirft Einheiten der Rapid Support Forces Angriffe am Grenzübergang Gallabat–Metemma vor, die von äthiopischem Gebiet aus erfolgt seien.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
      },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+      "name": "AFP via Euronews",
+      "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+     },
+     {
+      "name": "NYT",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
      }
     ],
-    "importance": 5,
+    "importance": 7,
     "breaking": false,
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
     "background": {
-     "title": "Tel Aviv-Jaffa",
-     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
-     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
+     "title": "Sudan",
+     "url": "https://de.wikipedia.org/wiki/Sudan",
+     "text": "Die Republik Sudan ([ .mw-parser-output .IPA a{text-decoration:none} zu’daːn ], auch [ ’zuːdan ], englisch Republic of the Sudan , arabisch جمهورية السودان , DMG Ǧumhūriyyat as-Sūdān ) ist ein Staat in Nordost- Afrika mit Zugang zum Roten Meer . Er grenzt im Norden an Ägypten , im Osten an Eritrea , im Südosten an Äthiopien , im Süden an den Südsudan , im Südwesten an die Zentralafrikanische Republik , im Westen an den Tschad und im Nordwesten an Libyen . Mit einer Fläche von mehr als 1,8 Millionen Quadratkilometern ist das Land etwa fünfmal so groß wie Deutschland und drittgrößter Flächenstaat des afrikanischen Kontinents. Aufgrund regionaler Separatistenbewegungen und regelmäßiger …"
     }
    },
    {
-    "id": "fa1fbe403f39",
-    "headline": "United schlägt Forest – Tielemans und Rashford treffen",
-    "teaser": "Manchester United hat Nottingham Forest besiegt. Laut BBC News haben Youri Tielemans und Marcus Rashford dabei getroffen.",
-    "paragraphs": [],
+    "id": "9e1a2c166038",
+    "headline": "Greaves schreibt Darts-Geschichte als erste Frau",
+    "teaser": "Beau Greaves hat als erste Frau das Achtelfinale der PDC-Darts-Weltmeisterschaft erreicht. Sie gewann ihr Spiel mit 4:2 gegen Jack Drayton.",
+    "paragraphs": [
+     "Laut BBC News ging die Partie am 28.12.2026 zu Ende, berichtet wurde kurz nach 00:45 Uhr. Weitere Angaben zu Ort und Verlauf des Spiels liegen in der Quelle nicht vor."
+    ],
     "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-27T18:24:04.000Z",
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T23:45:03.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -543,23 +423,160 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Manchester_United_Old_Trafford_%28cropped%29.jpg/1280px-Manchester_United_Old_Trafford_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Manchester_United_Old_Trafford_(cropped).jpg",
-     "license": "CC BY-SA 3.0 de",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "author": "Arne Müseler"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/PDC_Semis_%2824140188636%29.jpg/1280px-PDC_Semis_%2824140188636%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:PDC_Semis_(24140188636).jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "dom fellowes from UK"
     },
     "background": {
-     "title": "Old Trafford",
-     "url": "https://de.wikipedia.org/wiki/Old_Trafford",
-     "text": "Das Old Trafford ist ein Fußballstadion in England und die Heimspielstätte des Premier-League -Klubs Manchester United . Es befindet sich in Trafford im Metropolitan County Greater Manchester , etwa dreieinhalb Kilometer südwestlich des Stadtzentrums von Manchester . Das Stadion ist nach dem Stadtteil Old Trafford benannt, in dem auch der Old Trafford Cricket Ground liegt. Mit einer Kapazität von 74.158 Zuschauern ist es nach dem Wembley-Stadion das zweitgrößte Fußballstadion im Vereinigten Königreich ."
+     "title": "World Professional Darts Championship",
+     "url": "https://de.wikipedia.org/wiki/World_Professional_Darts_Championship",
+     "text": "Die World Professional Darts Championships sind die Weltmeisterschaften im Dartsport ."
     }
+   },
+   {
+    "id": "2b32d044e390",
+    "headline": "Arsenal oben, aber neun Spiele ohne weiße Weste",
+    "teaser": "Laut BBC führt Arsenal die Premier League an, doch neun Spiele ohne Zu-null geben den Titelkonkurrenten Hoffnung.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T23:21:56.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Arsenal_1888_squad_photo.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Arsenal_1888_squad_photo.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Unknown authorUnknown author"
+    },
+    "background": {
+     "title": "FC Arsenal",
+     "url": "https://de.wikipedia.org/wiki/FC_Arsenal",
+     "text": "Der Arsenal Football Club – auch bekannt als FC Arsenal , Arsenal FC , (The) Arsenal , (The) Gunners (deutsche Übersetzung: „Schützen“ oder „Kanoniere“) oder im deutschsprachigen Raum auch Arsenal London genannt – ist ein 1886 gegründeter Fußballverein aus dem Stadtteil Holloway des Nordlondoner Bezirks Islington . Der Verein spielt in der Premier League und zählt mit 14 englischen Meisterschaften und 14 FA-Pokalsiegen zu den erfolgreichsten englischen Fußballvereinen ."
+    }
+   },
+   {
+    "id": "811e6e02accf",
+    "headline": "Israel greift nahe Beirut an: Hisbollah-Militär getroffen",
+    "teaser": "Die israelische Armee hat nach Angaben von NPR im Gebiet Mount Lebanon nahe Beirut ein ranghohes Mitglied des Militärflügels der Hisbollah getroffen.",
+    "paragraphs": [
+     "Laut NPR war es der bislang nächste israelische Angriff zur libanesischen Hauptstadt seit mehreren Monaten. Der Angriff fand am Samstag statt.",
+     "Angaben zu den genauen Folgen des Treffers macht die Quelle in dem kurzen Textauszug nicht."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T14:56:47.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "author": "Yoniw"
+    },
+    "background": {
+     "title": "Beirut",
+     "url": "https://de.wikipedia.org/wiki/Beirut",
+     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "144c35a2d58e",
+    "headline": "Frank wütend: War Havertz-Tor Handspiel?",
+    "teaser": "Crystal Palace-Trainer Thomas Frank lobt seine Mannschaft nach dem Spiel gegen Arsenal, hält das Tor der Gunners aber für irregulär. Nach Angaben der BBC soll der Treffer wegen Handspiels hätte aberkannt werden müssen.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T23:01:46.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Arsenal_1888_squad_photo.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Arsenal_1888_squad_photo.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Unknown authorUnknown author"
+    },
+    "background": {
+     "title": "FC Arsenal",
+     "url": "https://de.wikipedia.org/wiki/FC_Arsenal",
+     "text": "Der Arsenal Football Club – auch bekannt als FC Arsenal , Arsenal FC , (The) Arsenal , (The) Gunners (deutsche Übersetzung: „Schützen“ oder „Kanoniere“) oder im deutschsprachigen Raum auch Arsenal London genannt – ist ein 1886 gegründeter Fußballverein aus dem Stadtteil Holloway des Nordlondoner Bezirks Islington . Der Verein spielt in der Premier League und zählt mit 14 englischen Meisterschaften und 14 FA-Pokalsiegen zu den erfolgreichsten englischen Fußballvereinen ."
+    }
+   },
+   {
+    "id": "f82cdb4706f3",
+    "headline": "Tiger Woods will 2027 zurück auf die Majors",
+    "teaser": "Golfstar Tiger Woods peilt für 2027 eine Rückkehr zu den großen Majors an. Das berichtet die BBC.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T22:11:59.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
    }
   ],
   "welt": [
@@ -614,6 +631,98 @@
     }
    },
    {
+    "id": "65ffc78b59b9",
+    "headline": "Serbien: Studentenliste erklärt Sieg bei Präsidentenwahl",
+    "teaser": "In Serbien hat die von Studierenden getragene Bewegung nach der Präsidentenwahl am 27.12. ihren Sieg erklärt. Laut vorläufigen Daten des Instituts CRTA erreichte Kandidat Radomir Saičić 83,7 Prozent der Stimmen.",
+    "paragraphs": [
+     "Die BBC nennt als Grundlage der Angabe vorläufige Daten des Instituts CRTA. Zur Wahl standen laut der Online-Übersicht Wikipedia (Current events) drei Kandidaten: neben Saičić von der Studentenliste der Chef der Sozialisten, Ivica Dačić, und der Anführer der Partei Stärke Serbiens, Bogoljub Karić."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T21:08:48.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Serbien",
+     "url": "https://de.wikipedia.org/wiki/Serbien",
+     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+    }
+   },
+   {
+    "id": "64bbfff69bce",
+    "headline": "Sudan erklärt Äthiopien zum Aggressorstaat",
+    "teaser": "Sudan hat Äthiopien als Aggressorstaat bezeichnet, weil Einheiten der Rapid Support Forces von äthiopischem Gebiet aus Angriffe an der Grenze Gallabat–Metemma ausgeführt haben sollen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
+     {
+      "name": "AFP via Euronews",
+      "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+     },
+     {
+      "name": "NYT",
+      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Gallabat",
+     "url": "https://de.wikipedia.org/wiki/Gallabat",
+     "text": "Gallabat ( arabisch القلابات , DMG al-Qallābāt ; auch al-Qallab ) ist ein Ort im Bundesstaat al-Qadarif im Sudan ."
+    }
+   },
+   {
     "id": "e1da90dc1d71",
     "headline": "Massenandrang bei Konzert in Jaunde fordert mindestens 20 Todesopfer",
     "teaser": "Bei einem Konzert des Rappers Tiakola in Jaunde, der Hauptstadt Kameruns, sind nach Angaben mehrerer Quellen mindestens 20 Menschen ums Leben gekommen. Weitere Besucher wurden verletzt.",
@@ -623,7 +732,7 @@
     "category": "Unglück",
     "ai": true,
     "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-27T15:37:15.000Z",
+    "time": "2026-12-27T21:55:31.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -651,6 +760,99 @@
      "title": "Yaoundé",
      "url": "https://de.wikipedia.org/wiki/Yaound%C3%A9",
      "text": "Yaoundé , auf Deutsch amtlich Jaunde [ .mw-parser-output .IPA a{text-decoration:none} ja.unˈdeː ], ist die Hauptstadt Kameruns und mit rund 2,4 Millionen Einwohnern (Schätzung 2017) die zweitgrößte Stadt des Landes nach der Hafenstadt Douala . Gleichzeitig ist Yaoundé Hauptstadt der Region Centre . Der Name Yaoundé ist eine Deformation des Namens der Ewondo , der ursprünglich hier ansässigen Ethnie. Ewondo -Sprecher nennen Yaoundé Ongola ."
+    }
+   },
+   {
+    "id": "acb8aa96560b",
+    "headline": "Spannungen zwischen USA und Kuba nehmen zu",
+    "teaser": "Die USA und Kuba stehen laut mehreren Berichten unter wachsendem Druck: Wirtschaftliche Sanktionen und Drohungen eines militärischen Vorgehens haben die Lage verschärft. Der US-Botschafter bei den Vereinten Nationen, Mike Waltz, bezeichnete das kubanische Regime zuletzt als wackelig.",
+    "paragraphs": [
+     "Laut BBC News haben eine Reihe von Wirtschaftssanktionen und wiederholte Drohungen von Präsident Trump mit militärischen Schritten die Spannungen auf ein neues Hoch getrieben. Zugleich wächst die Spekulation, dass Washington ein militärisches Vorgehen gegen den karibischen Nachbarn erwägt.",
+     "Nach Angaben der Wikipedia-Rubrik zu aktuellen Ereignissen, die sich auf AP beruft, hat die dominikanische Regierung in Bajos de Haina rund 70.000 Gallonen Treibstoff vom unter komorischer Flagge fahrenden Frachter Grace beschlagnahmt. Der Verdacht: Die Ladung sollte nach Kuba gebracht werden."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T23:56:22.295Z",
+    "time": "2026-12-27T08:33:11.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "edd706b737ff",
+    "headline": "Zwei Frauen in Riad durch Trümmer einer abgefangenen Houthi-Rakete getötet",
+    "teaser": "In der saudischen Hauptstadt Riad sind nach Angaben der Behörden zwei Frauen durch Trümmerteile einer abgefangenen Rakete der Houthi-Rebellen ums Leben gekommen.",
+    "paragraphs": [
+     "Laut BBC News handelt es sich um die ersten Todesopfer in Riad seit Oktober infolge der Kämpfe mit der vom Iran unterstützten Miliz. Nach Angaben der Quelle Wikipedia, die sich auf Reuters beruft, waren die beiden Getöteten eine Ägypterin und eine Syrerin, außerdem wurden 24 weitere Menschen verletzt."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T12:01:12.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "B.alotaby"
+    },
+    "background": {
+     "title": "Riad",
+     "url": "https://de.wikipedia.org/wiki/Riad",
+     "text": "Riad ( arabisch الرياض , DMG ar-Riyāḍ ‚die Gärten‘ ) ist die Hauptstadt des Königreichs Saudi-Arabien und der gleichnamigen Provinz . Die Stadt hat 7,8 Millionen Einwohner, die Provinz 8,5 Millionen (Stand 2024)."
     }
    },
    {
@@ -699,6 +901,46 @@
      "url": "https://de.wikipedia.org/wiki/Bangladesch",
      "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
     }
+   },
+   {
+    "id": "6e93cebf7287",
+    "headline": "Gedränge bei Verteilaktion in Nigeria fordert mindestens 21 Todesopfer",
+    "teaser": "Im nigerianischen Bundesstaat Bauchi sind laut Berichten mindestens 21 Menschen bei einem Gedränge ums Leben gekommen, als Lebensmittel und Weihnachtsgeschenke verteilt wurden. Mehrere weitere Menschen wurden verletzt.",
+    "paragraphs": [
+     "Nach Angaben der BBC war es der zweite solche Vorfall innerhalb von zwei Tagen in Nigeria, einen Tag zuvor sollen im Süden des Landes mindestens 19 Menschen bei ähnlichen Situationen gestorben sein. Laut Wikipedia-Eintrag zu aktuellen Ereignissen unter Berufung auf die Nachrichtenagentur AP wurden bei dem Gedränge in Bauchi zudem mehrere Menschen verletzt. Ein weiterer Eintrag nennt einen Vorfall im Bundesstaat Ebonyi mit mindestens zwölf Toten und vielen Verletzten, laut Premium Times. Die Zahlen zu den Opfern variieren zwischen den Quellen, die Angaben zu Ebonyi und Bauchi sind nicht eindeutig zugeordnet."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-27T20:05:07.333Z",
+    "time": "2026-12-26T20:45:16.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "AP",
+      "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
+     },
+     {
+      "name": "Premium Times",
+      "url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": null
    },
    {
     "id": "1890bc7a06c7",
@@ -751,130 +993,6 @@
     }
    },
    {
-    "id": "edd706b737ff",
-    "headline": "Zwei Frauen in Riad durch Trümmer einer abgefangenen Houthi-Rakete getötet",
-    "teaser": "In der saudischen Hauptstadt Riad sind nach Angaben der Behörden zwei Frauen durch Trümmerteile einer abgefangenen Rakete der Houthi-Rebellen ums Leben gekommen.",
-    "paragraphs": [
-     "Laut BBC News handelt es sich um die ersten Todesopfer in Riad seit Oktober infolge der Kämpfe mit der vom Iran unterstützten Miliz. Nach Angaben der Quelle Wikipedia, die sich auf Reuters beruft, waren die beiden Getöteten eine Ägypterin und eine Syrerin, außerdem wurden 24 weitere Menschen verletzt."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T12:01:12.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "B.alotaby"
-    },
-    "background": {
-     "title": "Riad",
-     "url": "https://de.wikipedia.org/wiki/Riad",
-     "text": "Riad ( arabisch الرياض , DMG ar-Riyāḍ ‚die Gärten‘ ) ist die Hauptstadt des Königreichs Saudi-Arabien und der gleichnamigen Provinz . Die Stadt hat 7,8 Millionen Einwohner, die Provinz 8,5 Millionen (Stand 2024)."
-    }
-   },
-   {
-    "id": "6e93cebf7287",
-    "headline": "Gedränge bei Verteilaktion in Nigeria fordert mindestens 21 Todesopfer",
-    "teaser": "Im nigerianischen Bundesstaat Bauchi sind laut Berichten mindestens 21 Menschen bei einem Gedränge ums Leben gekommen, als Lebensmittel und Weihnachtsgeschenke verteilt wurden. Mehrere weitere Menschen wurden verletzt.",
-    "paragraphs": [
-     "Nach Angaben der BBC war es der zweite solche Vorfall innerhalb von zwei Tagen in Nigeria, einen Tag zuvor sollen im Süden des Landes mindestens 19 Menschen bei ähnlichen Situationen gestorben sein. Laut Wikipedia-Eintrag zu aktuellen Ereignissen unter Berufung auf die Nachrichtenagentur AP wurden bei dem Gedränge in Bauchi zudem mehrere Menschen verletzt. Ein weiterer Eintrag nennt einen Vorfall im Bundesstaat Ebonyi mit mindestens zwölf Toten und vielen Verletzten, laut Premium Times. Die Zahlen zu den Opfern variieren zwischen den Quellen, die Angaben zu Ebonyi und Bauchi sind nicht eindeutig zugeordnet."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-27T20:05:07.333Z",
-    "time": "2026-12-26T20:45:16.000Z",
-    "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "AP",
-      "url": "https://www.bbc.com/news/articles/cwp883p2qeg5o"
-     },
-     {
-      "name": "Premium Times",
-      "url": "https://www.premiumtimesng.com/news/headlines/935099-12-killed-during-stampede-as-ebonyi-residents-struggle-for-christmas-rice.html"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "acb8aa96560b",
-    "headline": "USA und Kuba: Spannungen erreichen neuen Höchststand",
-    "teaser": "UN-Botschafter Mike Waltz bezeichnet die Lage der kubanischen Führung als wackelig, während Spekulationen über ein mögliches militärisches Vorgehen der USA gegen Kuba zunehmen.",
-    "paragraphs": [
-     "Laut BBC haben wirtschaftliche Sanktionen und wiederholte Drohungen von Trump mit militärischen Schritten die Spannungen zwischen beiden Staaten auf ein neues Hoch getrieben. Konkrete Pläne für einen Militäreinsatz nennt der Bericht nicht, er verweist lediglich auf entsprechende Mutmaßungen."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T08:33:11.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
     "id": "42c70a6961c8",
     "headline": "Heftiger Schnee und Regen im Himalaya erhöhen Lawinen- und Erdrutschgefahr",
     "teaser": "Im Himalaya haben außergewöhnlich starke Schneefälle und Regen die Gefahr von Lawinen und Erdrutschen erhöht. Laut BBC News sind in der Region innerhalb von 48 Stunden mindestens zehn Menschen gestorben.",
@@ -884,7 +1002,7 @@
     "category": "Wetter",
     "ai": true,
     "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T18:18:37.000Z",
+    "time": "2026-12-27T22:37:54.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -897,7 +1015,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
@@ -911,91 +1029,21 @@
      "url": "https://de.wikipedia.org/wiki/Himalaya",
      "text": "Der Himalaya oder Himalaja ( Sanskrit : .mw-parser-output .Deva{font-size:120%}@media all and (min-width:800px){.mw-parser-output .Deva{font-size:calc(120% - ((100vw - 800px)/80))}}@media all and (min-width:1000px){.mw-parser-output .Deva{font-size:100%}} हिमालय , himālaya , von hima ‚Schnee‘ und alaya ‚Ort, Wohnsitz‘; deutsch [ .mw-parser-output .IPA a{text-decoration:none} hiˈmaːlaɪ̯a ] oder [ himaˈlaɪ̯a ] ausgesprochen) ist ein Hochgebirgs ­ system in Asien . Es ist das höchste Gebirge der Erde und liegt zwischen dem indischen Subkontinent im Süden und dem Tibetischen Hochland im Norden. Die Begrenzungen im Westen und Osten sind nicht geologisch begründet und werden daher unterschiedlich …"
     }
-   },
-   {
-    "id": "57b089b5f93a",
-    "headline": "Ebola-Ausbruch in der DR Kongo: Mehr als 7.000 Todesfälle bestätigt",
-    "teaser": "Laut dem Gesundheitsministerium der Demokratischen Republik Kongo ist die Zahl der Todesopfer der Ebola-Epidemie 2026 auf über 7.000 gestiegen. Bisher wurden 13.946 Infektionen bestätigt.",
-    "paragraphs": [],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-26T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
-     }
-    ],
-    "importance": 8,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "background": {
-     "title": "Demokratische Republik Kongo",
-     "url": "https://de.wikipedia.org/wiki/Demokratische_Republik_Kongo",
-     "text": "Die Demokratische Republik Kongo ( deutsch [ .mw-parser-output .IPA a{text-decoration:none} ˈkʰɔŋgo ], französisch [ kɔ̃go ], abgekürzt DR Kongo oder DRK , insbesondere im anglophonen und frankophonen Sprachraum auch als Congo-Kinshasa bezeichnet, oder einfach Kongo mit bestimmtem männlichen Artikel der oder sächlich ohne Artikel) ist eine Republik in Zentralafrika . Sie ist nach Fläche der (nach Algerien ) zweitgrößte und nach Bevölkerungszahl der viertgrößte Staat Afrikas und grenzt (von Norden im Uhrzeigersinn) an die Zentralafrikanische Republik , den Südsudan , Uganda , Ruanda , Burundi , Tansania , Sambia , Angola , den Atlantik und die Republik Kongo ."
-    }
-   },
-   {
-    "id": "2d62ff47c333",
-    "headline": "Hitzewelle in Bolivien fordert nach Angaben des Präsidenten 13 Todesopfer",
-    "teaser": "In Bolivien sind laut Präsident Rodrigo Paz 13 Menschen bei einer Hitzewelle ums Leben gekommen. Als Ursache wird ein mit El Niño verbundenes Wetterphänomen genannt.",
-    "paragraphs": [],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
-    "time": "2026-12-27T13:34:38.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Bolivien",
-     "url": "https://de.wikipedia.org/wiki/Bolivien",
-     "text": "Bolivien ( spanisch Bolivia [ .mw-parser-output .IPA a{text-decoration:none} boˈliβi̯a ] \"}}\"> \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Es-Bolivia2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> , benannt nach Simón Bolívar , auf Quechua Puliwya , auf Aymara Wuliwya und Guaraní Mborívia , offiziell: Plurinationaler Staat Bolivien ) ist ein Binnenstaat in Südamerika , der im Westen an Peru und Chile , im Süden an Argentinien und Paraguay , im Osten und Norden an Brasilien grenzt. Im Land gibt es drei klimatische Zonen: das Gebirge der Anden im Westen, die tropischen Tiefebenen im Osten und dazwischen eine Zone von Tälern mit gemäßigtem und subtropischem …"
-    }
    }
   ],
   "bgl": [
    {
     "id": "11b4a6efa52e",
-    "headline": "Wetterwarnungen für Berchtesgaden, Bad Reichenhall und Ramsau für den 28. Dezember",
-    "teaser": "Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau mehrere Warnungen für Schneefall und Wind herausgegeben. Betroffen sind die Gültigkeitszeiträume am 28. Dezember 2026.",
+    "headline": "Wetterwarnungen für Berchtesgaden, Bad Reichenhall und Ramsau",
+    "teaser": "Der Deutsche Wetterdienst warnt im Berchtesgadener Land am 28. Dezember 2026 vor Schneefall, Windböen und Glätte. Betroffen sind unter anderem Berchtesgaden, Bad Reichenhall und Ramsau.",
     "paragraphs": [
-     "Laut Deutschem Wetterdienst fällt am 28. Dezember von 6 bis 12 Uhr oberhalb von 1000 Metern leichter Schneefall mit 1 bis 5 Zentimetern, in Staulagen sind bis zu 10 Zentimeter möglich. Die Schneefallgrenze steigt dabei auf 1500 Meter, und vielerorts wird es glatt, weshalb Rutschgefahr besteht. Autofahrer sollen ihre Fahrweise anpassen, da auch Sichtbehinderungen auftreten können.",
-     "Eine zweite Warnung des Wetterdienstes betrifft Windböen, die am 28. Dezember von 6 bis 18 Uhr auftreten. Sie kommen zunächst aus südwestlicher Richtung und drehen später auf West, mit Geschwindigkeiten um 55 km/h. In Schauernähe und in exponierten Lagen können Böen bis 65 km/h erreicht werden, wodurch leichte Gegenstände umherfliegen können. Empfohlen wird, lose Gegenstände wie Zelte und Abdeckungen zu befestigen.",
-     "Eine dritte Warnung gilt vom 28. Dezember, 0 Uhr, bis zum 29. Dezember, 0 Uhr. Oberhalb von 1500 Metern sind Sturmböen bis 85 km/h aus westlicher Richtung zu erwarten, in exponierten Lagen sogar schwere Sturmböen bis 100 km/h. Dabei besteht die Gefahr, dass Äste herabstürzen und Gegenstände umherfliegen; daher sollen frei stehende Objekte gesichert und im Freien auf herabfallende Teile geachtet werden."
+     "Laut Deutschem Wetterdienst fällt oberhalb von 1000 Metern leichter Schneefall mit Mengen zwischen einem und fünf Zentimetern, in Staulagen bis zu zehn Zentimeter. Die Schneefallgrenze steigt dabei auf 1500 Meter, verbreitet droht Glätte und Rutschgefahr. Die Warnung gilt von 6 bis 12 Uhr.",
+     "Für denselben Vormittag warnt der Wetterdienst zudem vor Windböen um 55 km/h, die zunächst aus südwestlicher und später aus westlicher Richtung kommen. In Schauernähe und exponierten Lagen sind Sturmböen bis 65 km/h möglich, weshalb lose Gegenstände gesichert werden sollen. Diese Warnung reicht bis 18 Uhr.",
+     "Eine weitere Warnung vor Sturmböen gilt oberhalb von 1500 Metern bis 85 km/h, in exponierten Lagen bis 100 km/h, und ist bis 29. Dezember, 0 Uhr, gültig. Nach Angaben des Wetterdienstes besteht dabei die Gefahr herabstürzender Äste; zudem wird empfohlen, Zelte, Abdeckungen und frei stehende Objekte zu sichern."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-27T15:33:36.580Z",
+    "aiAt": "2026-12-27T23:56:22.295Z",
     "time": "2026-12-28T05:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1262,6 +1310,45 @@
      "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Berchtesgadener_Land",
      "text": "Das Biosphärenreservat Berchtesgadener Land mit der Selbstbezeichnung Biosphärenregion Berchtesgadener Land umschließt mit seinen 840 km² das gesamte Gebiet des Landkreises Berchtesgadener Land in Bayern ( Deutschland ). Es stellt eine Erweiterung des Biosphärenreservats Berchtesgaden (auch: Alpenpark Berchtesgaden ) mit seinerzeit 467 km² Gebietsfläche dar, dem am 20. November 1990 von der UNESCO das Prädikat „UNESCO Biosphärenreservat “ verliehen wurde."
     }
+   },
+   {
+    "id": "1edaca7a180d",
+    "headline": "Geologe Thomas Hornung spricht über Erdgeschichte der Berchtesgadener Berge",
+    "teaser": "Im Nationalparkzentrum Haus der Berge in Berchtesgaden startet die Winter-Vortragsreihe des Nationalparks mit einem Abend zur Geologie der Region. Der Geologe und Buchautor Thomas Hornung wird dabei die Erdgeschichte der Berge erläutern.",
+    "paragraphs": [
+     "Laut Nationalpark Berchtesgaden erzählen die Berge der Region von rund 250 Millionen Jahren Erdgeschichte, die teils zwischen Tälern, Wäldern und Almweiden verborgen liegt und teils an den Gipfeln sichtbar ist. Der Referent will in Schlaglichtern und Höhepunkten zeigen, wie sich diese Spuren in den Gesteinen lesen lassen.",
+     "Die Veranstaltung ist Teil des alpenweiten Festivals „Berge lesen“ der Alpenkonvention, das das alpine Kulturerbe und die Bergwelt in den Mittelpunkt stellt. Der Eintritt ist laut Veranstalter frei."
+    ],
+    "category": "Wissenschaft",
+    "ai": true,
+    "aiAt": "2026-12-16T19:08:46.503Z",
+    "time": "2026-12-07T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Nationalpark Berchtesgaden",
+      "url": "https://www.nationalpark-berchtesgaden.bayern.de/service/presse/pressemitteilungen/pressemitteilung.htm?PMNr=50/26"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
+    },
+    "background": {
+     "title": "Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
+     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+    }
    }
   ],
   "polizei": []
@@ -1324,7 +1411,7 @@
    "tab": "welt",
    "ok": true,
    "count": 24,
-   "ms": 201,
+   "ms": 127,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1332,8 +1419,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 24,
-   "ms": 441,
+   "count": 25,
+   "ms": 195,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1341,8 +1428,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18507,
+   "error": "HTTP 429",
+   "ms": 17103,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1351,7 +1438,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 601,
+   "ms": 1326,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1360,7 +1447,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 3127,
+   "ms": 2532,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1369,7 +1456,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18034,
+   "ms": 20289,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1377,8 +1464,8 @@
    "name": "Nationalpark Berchtesgaden",
    "tab": "bgl",
    "ok": true,
-   "count": 0,
-   "ms": 7283,
+   "count": 8,
+   "ms": 12603,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1386,8 +1473,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 3,
-   "ms": 2783,
+   "count": 4,
+   "ms": 2650,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1396,7 +1483,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2868,
+   "ms": 3084,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1405,7 +1492,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2679,
+   "ms": 2906,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1413,8 +1500,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 28,
-   "ms": 1388,
+   "count": 32,
+   "ms": 1093,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1422,8 +1509,8 @@
    "name": "Deutsche Welle",
    "tab": "top",
    "ok": true,
-   "count": 11,
-   "ms": 2275,
+   "count": 13,
+   "ms": 1920,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1432,7 +1519,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2618,
+   "ms": 2220,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1475,9 +1562,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1130,
-  "input": 2263467,
-  "output": 633147,
-  "usd": 0.543
+  "calls": 1148,
+  "input": 2300810,
+  "output": 647383,
+  "usd": 0.554
  }
 }

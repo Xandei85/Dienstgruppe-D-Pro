@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T08:23:53.695Z",
+ "generated": "2026-12-27T15:33:36.580Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -7,6 +7,283 @@
  },
  "tabs": {
   "top": [
+   {
+    "id": "811e6e02accf",
+    "headline": "Israel tötet ranghohen Hisbollah-Kommandeur nahe Beirut",
+    "teaser": "Das israelische Militär hat im Libanon einen ranghohen Kommandeur der Hisbollah getötet. Der Angriff im Gebirge Mont-Libanon ist der bisher nächste an der Hauptstadt Beirut seit Monaten.",
+    "paragraphs": [
+     "Der Schlag traf laut NPR ein hohes Mitglied des militärischen Flügels der Hisbollah am Samstag. Nach Angaben der Deutschen Welle hatte Israel seit der Waffenruhe im Juni kein Ziel so nah an Beirut angegriffen.",
+     "Laut BBC ist es der bedeutendste israelische Angriff auf die Miliz, seit Gadi Eisenkot vor Kurzem Ministerpräsident wurde. Die Beerdigung des Kommandeurs läuft nach BBC-Angaben bereits, während die Deutsche Welle einen Tag nach der Tötung einen weiteren Luftangriff im Libanon meldet."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T14:56:47.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 8,
+    "breaking": true,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beirut%2C_Central_District%2C_Nejmeh_Square.jpg/500px-Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Heinz Hövel"
+    },
+    "background": {
+     "title": "Libanon",
+     "url": "https://de.wikipedia.org/wiki/Libanon",
+     "text": "Libanon ([ .mw-parser-output .IPA a{text-decoration:none} ˈliːbanɔn ] oder der Libanon , amtlich: Libanesische Republik ; arabisch الجمهورية اللبنانية ) ist ein Staat in Vorderasien am Mittelmeer . Er grenzt im Norden und Osten an Syrien und im Süden entlang der Blauen Linie an Israel . Im Westen wird er vom Mittelmeer begrenzt. Der Libanon wird zum Maschrek und zur Levante gerechnet. In ihm lebten 2022 etwa 5,5 Millionen Menschen, knapp die Hälfte davon in der Hauptstadtregion Beirut . Die beiden nächstgrößten Städte sind Tripoli im Norden und Sidon im Süden."
+    }
+   },
+   {
+    "id": "c6e8895cfe7e",
+    "headline": "Tödliches Gedränge vor Rap-Konzert in Kamerun",
+    "teaser": "Vor einem Konzert des französischen Rappers Tiakola ist es in Kameruns Hauptstadt Jaunde zu einer Massenpanik gekommen. Die Deutsche Welle meldet mindestens 21 Tote, die BBC nennt dagegen neun Todesopfer.",
+    "paragraphs": [
+     "Nach Angaben der Deutschen Welle kamen deutlich mehr Besucher als erwartet zu dem Auftritt, woraufhin es im Gedränge zu dem Unglück kam. Die BBC berichtet von einem Ansturm am Eingang eines Stadions, bei dem Menschen stürzten und niedergetrampelt wurden. Während die BBC von neun Toten spricht, nennt die Deutsche Welle mindestens 21 Todesopfer. Aus den Quellen geht nicht hervor, welche Zahl zutrifft."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T15:01:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 8,
+    "breaking": true,
+    "image": null,
+    "background": {
+     "title": "Yaoundé",
+     "url": "https://de.wikipedia.org/wiki/Yaound%C3%A9",
+     "text": "Yaoundé , auf Deutsch amtlich Jaunde [ .mw-parser-output .IPA a{text-decoration:none} ja.unˈdeː ], ist die Hauptstadt Kameruns und mit rund 2,4 Millionen Einwohnern (Schätzung 2017) die zweitgrößte Stadt des Landes nach der Hafenstadt Douala . Gleichzeitig ist Yaoundé Hauptstadt der Region Centre . Der Name Yaoundé ist eine Deformation des Namens der Ewondo , der ursprünglich hier ansässigen Ethnie. Ewondo -Sprecher nennen Yaoundé Ongola ."
+    }
+   },
+   {
+    "id": "fcd7629e8dc8",
+    "headline": "Serbien wählt: Drei Kandidaten im Rennen",
+    "teaser": "In Serbien sind die Bürger zur Präsidentenwahl aufgerufen. Zur Wahl stehen drei Kandidaten, darunter der Kandidat der Studentenliste Radomir Saičić.",
+    "paragraphs": [
+     "Neben Saičić treten der Chef der Sozialisten, Ivica Dačić, und der Anführer der Partei Stärke Serbiens, Bogoljub Karić, an. Die Wahl findet vor dem Hintergrund tödlicher Explosionen in einer Fabrik statt, wie NPR berichtet.",
+     "Nach Angaben von NPR gilt die Abstimmung als wichtig für die Studentenbewegung, die nach dem Sturz der Regierung unter Aleksandar Vučić die Kontrolle über die Verwaltung des Landes übernehmen will. Vučićs Partei hatte zuvor 14 Jahre lang regiert. Die Quellen enthalten keine Angaben zu Zahl der Opfer oder Ursache der Explosionen."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Serbien",
+     "url": "https://de.wikipedia.org/wiki/Serbien",
+     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+    }
+   },
+   {
+    "id": "d3c581c15688",
+    "headline": "Krawalle in Israel: Zusammenstöße mit der Polizei",
+    "teaser": "In Israel sind Proteste gegen die Regierung von Premier Eisenkot erneut gewalttätig geworden. Ex-Regierungschef Netanjahu kündigte an, die Demonstrationen bis zum Sturz der Regierung fortzusetzen.",
+    "paragraphs": [
+     "Nach Angaben der BBC brachen hunderte Demonstranten, die Netanjahu nahestehen, durch Absperrungen auf eine der wichtigsten Schnellstraßen von Tel Aviv. Die Bereitschaftspolizei setzte Blendgranaten und Wasserwerfer ein, zahlreiche Menschen wurden verletzt.",
+     "Die Deutsche Welle berichtet, Netanjahu habe seine Forderung bekräftigt. Laut NPR warnt Ministerpräsident Eisenkot vor Aufhetzung, da bei den Protesten auch deutlich antiarabische Ressentiments zu beobachten gewesen seien. Netanjahu und seine Verbündeten würden palästinensische Staatsbürger als Bedrohung darstellen."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T10:59:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Tel Aviv-Jaffa",
+     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
+     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
+    }
+   },
+   {
+    "id": "04d255c8a96e",
+    "headline": "Zwei Frauen in Riad durch Trümmer von Houthi-Rakete getötet",
+    "teaser": "Im saudischen Riad sind laut Behörden zwei Frauen durch Trümmerteile einer abgefangenen Houthi-Rakete ums Leben gekommen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T12:01:12.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "B.alotaby"
+    },
+    "background": {
+     "title": "Riad",
+     "url": "https://de.wikipedia.org/wiki/Riad",
+     "text": "Riad ( arabisch الرياض , DMG ar-Riyāḍ ‚die Gärten‘ ) ist die Hauptstadt des Königreichs Saudi-Arabien und der gleichnamigen Provinz . Die Stadt hat 7,8 Millionen Einwohner, die Provinz 8,5 Millionen (Stand 2024)."
+    }
+   },
+   {
+    "id": "e232c79c8f3f",
+    "headline": "Hitzewelle in Bolivien: 13 Tote",
+    "teaser": "In Bolivien sind laut Präsident Rodrigo Paz 13 Menschen einer Hitzewelle zum Opfer gefallen. Nach Angaben der BBC wurden dabei Temperaturen von bis zu 40 Grad Celsius erreicht.",
+    "paragraphs": [],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T13:34:38.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Bolivien",
+     "url": "https://de.wikipedia.org/wiki/Bolivien",
+     "text": "Bolivien ( spanisch Bolivia [ .mw-parser-output .IPA a{text-decoration:none} boˈliβi̯a ] \"}}\"> \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Es-Bolivia2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> , benannt nach Simón Bolívar , auf Quechua Puliwya , auf Aymara Wuliwya und Guaraní Mborívia , offiziell: Plurinationaler Staat Bolivien ) ist ein Binnenstaat in Südamerika , der im Westen an Peru und Chile , im Süden an Argentinien und Paraguay , im Osten und Norden an Brasilien grenzt. Im Land gibt es drei klimatische Zonen: das Gebirge der Anden im Westen, die tropischen Tiefebenen im Osten und dazwischen eine Zone von Tälern mit gemäßigtem und subtropischem …"
+    }
+   },
+   {
+    "id": "436dcee84a38",
+    "headline": "Rekordschnee im Himalaya: Lawinen- und Erdrutschgefahr steigt",
+    "teaser": "Im Himalaya haben Rekordschnee und Regen die Gefahr von Lawinen und Erdrutschen erhöht. Laut BBC News sind in der Region in den vergangenen 48 Stunden mindestens zehn Menschen ums Leben gekommen.",
+    "paragraphs": [],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T15:04:29.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Himalaya",
+     "url": "https://de.wikipedia.org/wiki/Himalaya",
+     "text": "Der Himalaya oder Himalaja ( Sanskrit : .mw-parser-output .Deva{font-size:120%}@media all and (min-width:800px){.mw-parser-output .Deva{font-size:calc(120% - ((100vw - 800px)/80))}}@media all and (min-width:1000px){.mw-parser-output .Deva{font-size:100%}} हिमालय , himālaya , von hima ‚Schnee‘ und alaya ‚Ort, Wohnsitz‘; deutsch [ .mw-parser-output .IPA a{text-decoration:none} hiˈmaːlaɪ̯a ] oder [ himaˈlaɪ̯a ] ausgesprochen) ist ein Hochgebirgs ­ system in Asien . Es ist das höchste Gebirge der Erde und liegt zwischen dem indischen Subkontinent im Süden und dem Tibetischen Hochland im Norden. Die Begrenzungen im Westen und Osten sind nicht geologisch begründet und werden daher unterschiedlich …"
+    }
+   },
    {
     "id": "c68fe2646cbc",
     "headline": "USA und Kuba: Spannungen auf neuem Hoch",
@@ -17,7 +294,7 @@
     "category": "Politik",
     "ai": true,
     "aiAt": "2026-12-27T01:50:19.015Z",
-    "time": "2026-12-27T08:13:00.000Z",
+    "time": "2026-12-27T08:33:11.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -26,12 +303,12 @@
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
     "importance": 6,
@@ -50,128 +327,6 @@
     }
    },
    {
-    "id": "fcd7629e8dc8",
-    "headline": "Serbien wählt Präsidenten nach tödlichen Explosionen",
-    "teaser": "In Serbien sind die Menschen zur Präsidentschaftswahl aufgerufen, gut zwei Wochen nach den Explosionen in Barič. Zur Wahl stehen drei Kandidaten.",
-    "paragraphs": [
-     "Zur Wahl stehen Radomir Saičić von der Studentenliste, Ivica Dačić von den Sozialisten und Bogoljub Karić von der Partei Stärke Serbiens. Laut Wikipedia findet die Abstimmung mehr als zwei Wochen nach den Explosionen in Barič statt.",
-     "Nach Angaben von NPR gilt die Wahl als wichtig für die Studentenbewegung, die nach dem Sturz der Regierung von Aleksandar Vucic die Kontrolle über die Verwaltung übernehmen will. Vucics Partei hatte zuvor 14 Jahre lang regiert. Die Abstimmung findet vor dem Hintergrund tödlicher Fabrikexplosionen statt."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T08:23:53.695Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
-     },
-     {
-      "name": "AFP via RTÉ",
-      "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
-    }
-   },
-   {
-    "id": "d3c581c15688",
-    "headline": "Krawalle in Tel Aviv: Dutzende Verletzte bei Protesten",
-    "teaser": "In Tel Aviv sind Anhänger des früheren Ministerpräsidenten Netanjahu bei Protesten gegen die Regierung von Gadi Eisenkot mit der Polizei aneinandergeraten. Dabei gab es zahlreiche Verletzte.",
-    "paragraphs": [
-     "Hunderte Demonstranten durchbrachen nach Angaben der BBC Absperrungen und gelangten auf die Hauptverkehrsstraße der Stadt. Die Bereitschaftspolizei setzte daraufhin Blendgranaten ein, wie derselbe Sender berichtet.",
-     "NPR schreibt, die Kundgebungen gegen Eisenkots Regierung seien gewaltsam verlaufen, und Eisenkot habe vor Aufstachelung gewarnt. Laut NPR waren bei den Protesten deutlich antiarabische Töne zu hören, da Netanjahu und seine Verbündeten palästinensische Bürger Israels als Bedrohung darstellten. Netanjahu kündigte laut BBC an, die Kundgebungen würden so lange weitergehen, bis die Regierung abgesetzt sei."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T07:58:57.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Tel Aviv-Jaffa",
-     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
-     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
-    }
-   },
-   {
-    "id": "b69532203b76",
-    "headline": "Hisbollah-Militärchef bei israelischem Luftangriff getötet",
-    "teaser": "Bei einem israelischen Luftangriff ist laut BBC der oberste Militärkommandeur der Hisbollah getötet worden.",
-    "paragraphs": [
-     "Laut BBC gilt der Angriff als bedeutendster israelischer Schlag gegen die Hisbollah seit dem Amtsantritt von Gadi Eisenkot als Premierminister, der erst vor Kurzem erfolgte. Der Sender berichtet, dass der Kommandeur bei dem Luftangriff ums Leben kam."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T06:48:17.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beirut%2C_Central_District%2C_Nejmeh_Square.jpg/500px-Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Heinz Hövel"
-    },
-    "background": {
-     "title": "Libanon",
-     "url": "https://de.wikipedia.org/wiki/Libanon",
-     "text": "Libanon ([ .mw-parser-output .IPA a{text-decoration:none} ˈliːbanɔn ] oder der Libanon , amtlich: Libanesische Republik ; arabisch الجمهورية اللبنانية ) ist ein Staat in Vorderasien am Mittelmeer . Er grenzt im Norden und Osten an Syrien und im Süden entlang der Blauen Linie an Israel . Im Westen wird er vom Mittelmeer begrenzt. Der Libanon wird zum Maschrek und zur Levante gerechnet. In ihm lebten 2022 etwa 5,5 Millionen Menschen, knapp die Hälfte davon in der Hauptstadtregion Beirut . Die beiden nächstgrößten Städte sind Tripoli im Norden und Sidon im Süden."
-    }
-   },
-   {
     "id": "6d4a7ffc47e0",
     "headline": "Bangladesch: Haftbefehl gegen Hasina bei Rückkehr angekündigt",
     "teaser": "Bangladeschs Chefankläger Aminul Islam hat erklärt, die frühere Premierministerin Sheikh Hasina werde bei einer Rückkehr aus dem indischen Exil verhaftet. Hasina war 2025 in Abwesenheit wegen Verbrechen gegen die Menschlichkeit zum Tode verurteilt worden.",
@@ -179,7 +334,7 @@
     "category": "Justiz",
     "ai": true,
     "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T08:23:53.695Z",
+    "time": "2026-12-27T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
@@ -196,7 +351,7 @@
       "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
      }
     ],
-    "importance": 6,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
@@ -212,16 +367,14 @@
     }
    },
    {
-    "id": "c6e8895cfe7e",
-    "headline": "Neun Tote bei Gedränge vor Konzert in Kamerun",
-    "teaser": "Vor einem Konzert von Tiakola in einem Stadion in Kamerun sind laut BBC neun Menschen bei einem Gedränge ums Leben gekommen.",
-    "paragraphs": [
-     "Nach Angaben der BBC hatten Menschen am Eingang der Veranstaltungsstätte begonnen zu drängeln. Dabei sollen einige gestürzt und niedergetrampelt worden sein."
-    ],
-    "category": "Unglück",
+    "id": "501b4825c401",
+    "headline": "Mann wegen Mordes an Teenager in Eltham angeklagt",
+    "teaser": "Ein Mann soll sich am Montag vor einem Magistrates' Court in London verantworten, weil er einen Teenager in Eltham erstochen haben soll.",
+    "paragraphs": [],
+    "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T07:26:19.000Z",
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T15:14:10.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -231,34 +384,92 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 6,
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "3740a28fac0d",
+    "headline": "Zwei Motorradpolizisten bei Unfall auf der M40 schwer verletzt",
+    "teaser": "Auf der britischen M40 sind zwei Motorradpolizisten bei einem Unfall schwer verletzt worden. Das teilte die Thames Valley Police mit.",
+    "paragraphs": [],
+    "category": "Verkehr",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T15:07:08.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wouri.jpg/500px-Wouri.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Wouri.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Prosper Mekem"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/M40_-_Chiltern_Cutting_-_Stokenchurch.jpg/500px-M40_-_Chiltern_Cutting_-_Stokenchurch.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:M40_-_Chiltern_Cutting_-_Stokenchurch.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "William Wells"
     },
     "background": {
-     "title": "Kamerun",
-     "url": "https://de.wikipedia.org/wiki/Kamerun",
-     "text": "Kamerun ([ .mw-parser-output .IPA a{text-decoration:none} ˈkʰaməʁuːn ] oder [ kʰaməˈʁuːn ]; französisch Cameroun [ kamˈʁun ]; englisch Cameroon [ ˈkʰæməˌɹuːn, ˌkʰæməˈɹuːn ]) ist ein Land in Zentralafrika . Es grenzt an Nigeria , den Tschad , die Zentralafrikanische Republik , die Republik Kongo , Gabun und Äquatorialguinea . Im Südwesten hat das Land eine Küste am Atlantik . Die größten Städte sind die Hauptstadt Yaoundé und die Hafenstadt Douala ."
+     "title": "M40 motorway",
+     "url": "https://de.wikipedia.org/wiki/M40_motorway",
+     "text": "Vorlage:Infobox hochrangige Straße/Wartung/Mapframe_ohne Vorlage:Infobox hochrangige Straße/Wartung/Liste_mit"
     }
    },
    {
-    "id": "5db56e32cc17",
-    "headline": "Papst plant historischen Besuch, Russland hackt GPS",
-    "teaser": "Laut BBC stehen in den Schlagzeilen der Sonntagszeitungen ein geplanter historischer Besuch von Papst Leo sowie Hackerangriffe Russlands auf GPS-Daten britischer Flüge.",
+    "id": "151e8683f023",
+    "headline": "Bahn-Chaos in Großbritannien: Reisende sollen zu Hause bleiben",
+    "teaser": "Im Norden Englands und in Richtung Schottland warnen Bahnbetreiber vor starken Störungen auf beliebten Strecken.",
     "paragraphs": [],
+    "category": "Verkehr",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T14:00:47.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Schienenverkehr in Großbritannien",
+     "url": "https://de.wikipedia.org/wiki/Schienenverkehr_in_Gro%C3%9Fbritannien",
+     "text": "Das Eisenbahnnetz in Großbritannien ist das älteste der Welt und umfasst auf der Insel Großbritannien insgesamt 15.849 km Normalspurstrecken (1435 mm), wovon 6130 km elektrifiziert sind. Nach der Eröffnung der ersten Strecke mit Personenverkehr im Jahr 1825 entstanden hunderte von Eisenbahngesellschaften, siehe Liste . Diese wurden 1923 aufgrund des Railways Act 1921 zu den vier großen Gesellschaften London, Midland and Scottish Railway (LMS), Great Western Railway (GWR), London and North Eastern Railway (LNER) und Southern Railway (SR) zusammenschlossen. 1948 erfolgte die Verstaatlichung der Eisenbahnen, die in die British Railways überführt wurden. Anschließend wurde das Streckennetz …"
+    }
+   },
+   {
+    "id": "b7ca2afd3cb6",
+    "headline": "BN-Minister sollen ihren Rücktritt zurücknehmen",
+    "teaser": "Die Barisan Nasional um Ahmad Zahid Hamidi will einer Anordnung des Königs von Malaysia folgen und die Rücktritte ihrer Minister aus dem Kabinett rückgängig machen.",
+    "paragraphs": [
+     "Nach einem Treffen mit dem König Ibrahim Iskandar von Johor erklärte Parteichef Ahmad Zahid Hamidi, dass die BN die Anweisung des Monarchen umsetzt. Laut dem Bericht von Wikipedia (Current events), der sich auf das Portal FMT stützt, geht es um die zurückgezogenen Posten im Kabinett von Anwar Ibrahim. Zahid behauptet zudem, der König habe angekündigt, dass die nächste allgemeine Wahl spätestens im Juni 2027 stattfinden soll. Diese Angaben stammen allein von Zahid und sind bislang nur in dieser einen Quelle belegt."
+    ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-27T01:50:19.015Z",
-    "time": "2026-12-27T07:13:09.000Z",
-    "dateOnly": false,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T12:00:00.000Z",
+    "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -266,310 +477,109 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
-    },
-    "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
-    }
-   },
-   {
-    "id": "6921b383f07e",
-    "headline": "Golfstaaten: Immer mehr Frauen an der Unternehmensspitze",
-    "teaser": "Unternehmerinnen in den Golfstaaten blicken laut Deutsche Welle trotz Spannungen und wirtschaftlicher Folgen des Iran-Kriegs auf ein erfolgreiches Jahr zurück.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T07:03:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/golfstaaten-immer-mehr-frauen-in-führungspositionen/a-80088657?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Golf-Kooperationsrat",
-     "url": "https://de.wikipedia.org/wiki/Golf-Kooperationsrat",
-     "text": "Der Golf-Kooperationsrat ( GKR , englisch Gulf Cooperation Council , GCC ; offiziell Kooperationsrat der Arabischen Staaten des Golfes ; arabisch مجلس التعاون لدول الخليج العربية , DMG Maǧlis at-taʿāwun li-duwal al-ḫalīǧ al-arabiyya , englisch Cooperation Council for the Arab States of the Gulf , CCASG ), bzw. verkürzt Golfrat , ist eine internationale Organisation , die sechs der sieben Staaten der Arabischen Halbinsel umfasst. Er wurde am 25. Mai 1981 in Abu Dhabi durch Bahrain , Katar , Kuwait , Oman , Saudi-Arabien und die Vereinigten Arabischen Emirate gegründet, um diese Staaten gegen die Auswirkungen der Islamischen Revolution in Iran im Jahr 1979 und des Ersten Golfkriegs 1980 …"
-    }
-   },
-   {
-    "id": "d277dea1b07f",
-    "headline": "Mehr als Döner: Türkische Küche prägt Deutschland",
-    "teaser": "Die Deutsche Welle berichtet, dass Einwanderer aus der Türkei die deutsche Esskultur weit über den Döner hinaus bereichert haben.",
-    "paragraphs": [
-     "Laut Deutsche Welle sind viele türkische Spezialitäten inzwischen fester Bestandteil des Alltags in Deutschland. Wie vielfältig diese Gerichte zubereitet werden können, ist nach Angaben des Berichts jedoch nur wenigen bekannt."
-    ],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T07:22:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/mehr-als-döner-65-jahre-türkische-esskultur-in-deutschland/a-80119342?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "2898f840daef",
-    "headline": "England droht Wasserknappheit im Sommer",
-    "teaser": "Große Teile Englands leiden erneut unter Dürre, und im Sommer drohen weitere Wasserbeschränkungen, falls kein starker Regen fällt.",
-    "paragraphs": [],
-    "category": "Umwelt",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T05:08:33.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
+      "name": "FMT",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/27/after-meeting-king-zahid-says-he-ll-return-as-dpm"
      }
     ],
     "importance": 3,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Gulfstream.jpg/960px-Gulfstream.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gulfstream.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "RedAndr"
-    },
-    "background": {
-     "title": "England",
-     "url": "https://de.wikipedia.org/wiki/England",
-     "text": "England ist der größte und am dichtesten besiedelte Landesteil des Vereinigten Königreichs Großbritannien und Nordirland ."
-    }
-   },
-   {
-    "id": "b3ad65710e99",
-    "headline": "Beau Greaves stürmt in die Darts-WM-Runde drei",
-    "teaser": "Die Darts-Spielerin Beau Greaves hat die dritte Runde der PDC-Weltmeisterschaft erreicht und steht vorläufig unter den besten 64 der Welt.",
-    "paragraphs": [
-     "Laut BBC Sport ist sie durch diesen Lauf vorläufig in die Top 64 der Weltrangliste vorgerückt. Der Sender beleuchtet in einem Beitrag, wie ihr Weg dorthin verlief."
-    ],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T06:23:46.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/PDC_Semis_%2824140188636%29.jpg/1280px-PDC_Semis_%2824140188636%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:PDC_Semis_(24140188636).jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "dom fellowes from UK"
-    },
-    "background": {
-     "title": "PDC World Darts Championship",
-     "url": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship",
-     "text": "Die PDC World Darts Championship , auch bekannt unter dem Sponsorennamen Paddy Power World Darts Championship , ist eine der Weltmeisterschaften im Darts , welche von der Professional Darts Corporation (PDC) organisiert wird. Sie ist eine der beiden World Professional Darts Championships , die jährlich stattfinden."
-    }
-   },
-   {
-    "id": "a7837049f167",
-    "headline": "Basketballprofi will Vorbild für sein Volk sein",
-    "teaser": "Der Basketballer RaeQuan Battle ist der erste Spieler seines Stammes, der College-Basketball gespielt hat. Inzwischen ist er Profi.",
-    "paragraphs": [
-     "Nach Angaben der BBC will Battle nun anderen Native Americans helfen, den seltenen Schritt in den Spitzensport zu schaffen."
-    ],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T06:16:51.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "75119d1ec285",
-    "headline": "Seltenes Hobbit-Buch aus Oxfam-Laden für 5.200 Pfund verkauft",
-    "teaser": "Eine seltene Ausgabe von \"The Hobbit\" ist in einem Oxfam-Buchladen in London für 5.200 Pfund verkauft worden.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T07:25:52.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 1,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Portobello4.jpg/1280px-Portobello4.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Portobello4.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "No machine-readable author provided. Albeins assumed (based on copyright claims)"
-    },
-    "background": {
-     "title": "Portobello Road",
-     "url": "https://de.wikipedia.org/wiki/Portobello_Road",
-     "text": "Die Portobello Road ist eine Straße im Londoner Stadtteil Notting Hill ( England ). Sie durchquert Notting Hill in voller Länge von Süden nach Norden. Montags bis freitags wird dort der „Portobello Road Market“ als Lebensmittelmarkt veranstaltet. Touristisch bekannt ist der Markt jedoch für die Samstagsmärkte, auf denen auch Second-Hand-Bekleidung und Antiquitäten angeboten werden."
-    }
-   },
-   {
-    "id": "41ac6b77ba63",
-    "headline": "Bayern: 151 Landarztprämien im Jahr 2026 vergeben",
-    "teaser": "Die bayerische Staatsregierung zieht eine positive Bilanz zur Landarztprämie und Landarztquote. Laut Gesundheitsministerin Judith Gerlach wurden 2026 insgesamt 151 Prämien für Niederlassungen im ländlichen Raum vergeben.",
-    "paragraphs": [
-     "Nach Angaben der Staatsregierung erhielten 81 Hausärzte die Landarztprämie, dazu kamen Frauenärzte, Kinderärzte, Augenärzte, Hautärzte, HNO-Ärzte, Neurologen, Nervenärzte und Urologen. Auch 5 Kinder- und Jugendpsychotherapeuten und 31 Psychotherapeuten wurden gefördert, Stand 9. Dezember 2026.",
-     "Die Prämie beträgt laut Ministerium bis zu 60.000 Euro, für Psychotherapeuten bis zu 20.000 Euro. Gefördert werden auch Übernahmen bestehender Praxen.",
-     "Bei der Landarztquote bewarben sich für das Wintersemester 2026/2027 laut Mitteilung 392 Interessierte, 181 Medizinstudienplätze wurden vergeben. Seit 2020 haben demnach 924 Studierende über dieses Programm ein Medizinstudium begonnen. Die Abiturnote spiele dabei keine Rolle, entscheidend sei die persönliche Eignung."
-    ],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T05:28:17.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Bayerische Staatsregierung",
-      "url": "http://www.bayern.de/bayern-staerkt-erfolgreich-die-aerztliche-versorgung-auf-dem-land-bayerns-gesundheitsministerin-zieht-positive-jahresbilanz-zur-landarztpraemie-und-landarztquote/"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Softeis"
-    },
-    "background": {
-     "title": "Bayern",
-     "url": "https://de.wikipedia.org/wiki/Bayern",
-     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
-    }
-   },
-   {
-    "id": "3432eaa5ee28",
-    "headline": "Gedränge in Nigeria: 21 Tote unter Wartenden",
-    "teaser": "Im Süden Nigerias sind laut BBC bei einem Gedränge 21 Menschen ums Leben gekommen, die auf Lebensmittel und Weihnachtsgeschenke warteten.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-27T01:50:19.015Z",
-    "time": "2026-12-26T20:45:16.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/79/Malaysia_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Malaysia_relief_location_map.jpg",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
      "author": "Uwe Dedering"
     },
     "background": {
-     "title": "Nigeria",
-     "url": "https://de.wikipedia.org/wiki/Nigeria",
-     "text": "Nigeria [ .mw-parser-output .IPA a{text-decoration:none} niˈgeːʁi̯a ] (amtlich englisch Federal Republic of Nigeria [ naɪ̯ˈdʒɪ(ə)ɹɪ̯ə ], Bundesrepublik Nigeria , veraltet Nigerien ) ist ein Bundesstaat in Westafrika . Es ist mit etwa 230 Millionen Einwohnern (2024) mit Abstand das bevölkerungsreichste Land Afrikas und weltweit das Land mit der sechstgrößten Bevölkerung . Im Zeitraum von 1989 bis 2019 hat sich die Bevölkerungszahl des Landes verdoppelt; weiterhin steigt diese stark."
+     "title": "Malaysia",
+     "url": "https://de.wikipedia.org/wiki/Malaysia",
+     "text": "Malaysia [ .mw-parser-output .IPA a{text-decoration:none} maˈla͜izi̯a ], seltener Malaysien , ist eine konstitutionelle Wahlmonarchie mit 34 Millionen Einwohnern, bestehend aus 13 Bundesstaaten in Südostasien auf der Malaiischen Halbinsel oder Westmalaysia mit der Hauptstadt Malaysias Kuala Lumpur und Ostmalaysia auf einem Teil der Insel Borneo . Zwischen den beiden ungefähr gleich großen Landesteilen liegt das Südchinesische Meer ."
     }
+   },
+   {
+    "id": "da0fc45332a4",
+    "headline": "Flüge in Beirut sollen nach Protesten wieder starten",
+    "teaser": "Nach Straßenprotesten in Beirut soll der Flugverkehr wieder aufgenommen werden. Laut BBC News mussten Reisende ihr Gepäck zu Fuß ziehen.",
+    "paragraphs": [
+     "Nach Angaben der BBC News war der Flugverkehr in der libanesischen Hauptstadt wegen der Proteste zeitweise gestoppt. Passagiere mussten ihr Gepäck laut dem Bericht zu Fuß transportieren.",
+     "Der Sender spricht von der heftigsten Auseinandersetzung zwischen der Hisbollah und der Regierung seit Jahren."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T09:18:03.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "author": "Yoniw"
+    },
+    "background": {
+     "title": "Beirut",
+     "url": "https://de.wikipedia.org/wiki/Beirut",
+     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "73d15f4b881d",
+    "headline": "HMS Glasgow: Wasser im Rumpf – Untersuchung läuft",
+    "teaser": "Auf dem Kriegsschiff HMS Glasgow der Royal Navy ist Wasser eingedrungen, laut BBC News wurde eine Untersuchung eingeleitet.",
+    "paragraphs": [
+     "Nach Angaben des Rüstungskonzerns BAE Systems arbeitete das Unternehmen auf seiner Werft in Scotstoun in Schottland mit der Feuerwehr zusammen. Inzwischen sei sämtliches Wasser abgepumpt worden."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T10:29:17.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": null
    }
   ],
   "welt": [
    {
-    "id": "ac9a716dd4eb",
-    "headline": "Israelischer Luftangriff südlich von Beirut tötet Hisbollah-Militärchef",
-    "teaser": "Bei einem israelischen Luftangriff südlich von Beirut ist nach Berichten der oberste militärische Kommandeur der Hisbollah getötet worden.",
+    "id": "24b515b7a16f",
+    "headline": "Israelischer Luftangriff südlich von Beirut tötet Hisbollah-Stabschef",
+    "teaser": "Bei einem israelischen Luftangriff südlich von Beirut im Libanon ist Mohammad Ali Sharf getötet worden, der Stabschef der Hisbollah. Für den bei dem Angriff getöteten Kommandeur findet nun eine Trauerfeier statt.",
     "paragraphs": [
-     "Laut BBC News handelt es sich um den bislang bedeutendsten israelischen Angriff auf die Hisbollah, seit Gadi Eisenkot im Laufe dieses Monats Ministerpräsident wurde. Nach dem Wikipedia-Eintrag zum Tagesgeschehen traf der Schlag ein Gebiet unmittelbar südlich der libanesischen Hauptstadt und tötete den Stabschef der Miliz, wobei als Quellen Reuters und The Times of Israel genannt werden."
+     "Die Luftwaffe Israels flog den Angriff nach Angaben der Wikipedia-Ereignisseite zum 26. Dezember, die sich auf Reuters und die Times of Israel beruft. Die BBC berichtete am 27. Dezember über die Trauerfeier für den Kommandeur. Laut BBC ist es der bedeutendste israelische Angriff auf die Hisbollah, seit Gadi Eisenkot vor kurzem Ministerpräsident wurde."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T06:48:17.000Z",
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T12:53:59.000Z",
     "dateOnly": false,
     "sourceCount": 3,
     "singleSource": false,
@@ -610,17 +620,16 @@
     }
    },
    {
-    "id": "acb8aa96560b",
-    "headline": "US-Spannungen mit Kuba nehmen zu – Militäraktivität und Treibstoffblockade im Fokus",
-    "teaser": "Zwischen den USA und Kuba haben sich die Spannungen zuletzt deutlich verschärft. Der US-Botschafter bei den Vereinten Nationen, Mike Waltz, bezeichnete das kubanische Regime als wackelig.",
+    "id": "edd706b737ff",
+    "headline": "Zwei Frauen in Riad durch Trümmer einer abgefangenen Houthi-Rakete getötet",
+    "teaser": "In der saudischen Hauptstadt Riad sind nach Angaben der Behörden zwei Frauen durch Trümmerteile einer abgefangenen Rakete der Houthi-Rebellen ums Leben gekommen.",
     "paragraphs": [
-     "Laut BBC News verhängen die USA eine Reihe von Wirtschaftssanktionen, und Präsident Trump droht zunehmend mit militärischem Vorgehen. Dem Bericht zufolge wird spekuliert, Washington erwäge Militäraktionen gegen den karibischen Nachbarn.",
-     "Nach Angaben von Wikipedia hat die Dominikanische Republik im Hafen Bajos de Haina rund 70.000 Gallonen Treibstoff von dem unter komorischer Flagge fahrenden Frachter Grace beschlagnahmt. Der Verdacht lautet, die Ladung sei für Kuba bestimmt gewesen; die Meldung stützt sich laut Wikipedia auf AP."
+     "Laut BBC News handelt es sich um die ersten Todesopfer in Riad seit Oktober infolge der Kämpfe mit der vom Iran unterstützten Miliz. Nach Angaben der Quelle Wikipedia, die sich auf Reuters beruft, waren die beiden Getöteten eine Ägypterin und eine Syrerin, außerdem wurden 24 weitere Menschen verletzt."
     ],
-    "category": "Politik",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T02:07:06.000Z",
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T12:01:12.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -630,30 +639,30 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
      },
      {
-      "name": "AP",
-      "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
      }
     ],
-    "importance": 6,
+    "importance": 7,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "B.alotaby"
     },
     "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+     "title": "Riad",
+     "url": "https://de.wikipedia.org/wiki/Riad",
+     "text": "Riad ( arabisch الرياض , DMG ar-Riyāḍ ‚die Gärten‘ ) ist die Hauptstadt des Königreichs Saudi-Arabien und der gleichnamigen Provinz . Die Stadt hat 7,8 Millionen Einwohner, die Provinz 8,5 Millionen (Stand 2024)."
     }
    },
    {
@@ -667,7 +676,7 @@
     "category": "Politik",
     "ai": true,
     "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T08:23:53.695Z",
+    "time": "2026-12-27T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 2,
     "singleSource": false,
@@ -688,7 +697,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
@@ -701,6 +710,102 @@
      "title": "Bangladesch",
      "url": "https://de.wikipedia.org/wiki/Bangladesch",
      "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+    }
+   },
+   {
+    "id": "1890bc7a06c7",
+    "headline": "Proteste in Beirut legen Flugverkehr lahm",
+    "teaser": "Nach Straßenprotesten im Libanon wurden am Flughafen Beirut-Rafic Hariri mehrere Flüge gestrichen, der Flugbetrieb wird laut BBC wieder aufgenommen.",
+    "paragraphs": [
+     "Laut Wikipedia werden am Flughafen Beirut-Rafic Hariri über 30 Flüge gestrichen, weil Anhänger der Hisbollah ihr bislang längstes Sit-in abhalten und Straßen mit Schutt aus dem von israelischen Luftangriffen betroffenen Süden Beiruts blockieren. Die BBC berichtet, Reisende hätten ihr Gepäck zu Fuß ziehen müssen, es handle sich um den schwersten Machtkampf zwischen der Hisbollah und der Regierung seit Jahren."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T09:18:03.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Beirut_Airport_aerial_overview_Lim.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirut_Airport_aerial_overview_Lim.jpg",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "author": "Ian Lim"
+    },
+    "background": {
+     "title": "Flughafen Beirut",
+     "url": "https://de.wikipedia.org/wiki/Flughafen_Beirut",
+     "text": "Der Rafiq-Hariri-Flughafen ( arabisch مطار رفيق الحريري الدولي , DMG Maṭār Rafīq al-Ḥarīrī ad-duwalī , IATA-Code : BEY , ICAO-Code : OLBA ), am südlichen Stadtrand von Beirut gelegen, ist der internationale Flughafen des Libanon . Er ist Stützpunkt der Middle East Airlines ."
+    }
+   },
+   {
+    "id": "65ffc78b59b9",
+    "headline": "Serbien wählt einen neuen Präsidenten, drei Kandidaten stehen zur Wahl",
+    "teaser": "In Serbien sind die Menschen zur Präsidentenwahl aufgerufen. Zur Auswahl stehen drei Kandidaten, darunter Radomir Saičić von der Studentenliste.",
+    "paragraphs": [
+     "Neben Saičić treten der Vorsitzende der Sozialisten, Ivica Dačić, und der Anführer der Partei Stärke Serbiens, Bogoljub Karić, an. Die Angaben stammen aus einem Wikipedia-Eintrag zu aktuellen Ereignissen, der sich auf die Nachrichtenagenturen AFP und Reuters beruft."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Serbien",
+     "url": "https://de.wikipedia.org/wiki/Serbien",
+     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
     }
    },
    {
@@ -734,57 +839,85 @@
       "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
      }
     ],
-    "importance": 6,
+    "importance": 7,
     "breaking": false,
     "image": null,
     "background": null
    },
    {
-    "id": "1890bc7a06c7",
-    "headline": "Beirut setzt alle Flüge aus, Proteste blockieren erneut Straßen",
-    "teaser": "In der libanesischen Hauptstadt Beirut sind nach neuen Protesten sämtliche Flüge gestrichen worden. Anhänger der Hisbollah blockieren erneut Straßen.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "id": "acb8aa96560b",
+    "headline": "USA und Kuba: Spannungen erreichen neuen Höchststand",
+    "teaser": "UN-Botschafter Mike Waltz bezeichnet die Lage der kubanischen Führung als wackelig, während Spekulationen über ein mögliches militärisches Vorgehen der USA gegen Kuba zunehmen.",
+    "paragraphs": [
+     "Laut BBC haben wirtschaftliche Sanktionen und wiederholte Drohungen von Trump mit militärischen Schritten die Spannungen zwischen beiden Staaten auf ein neues Hoch getrieben. Konkrete Pläne für einen Militäreinsatz nennt der Bericht nicht, er verweist lediglich auf entsprechende Mutmaßungen."
+    ],
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-27T01:50:19.015Z",
-    "time": "2026-12-26T23:03:13.000Z",
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T08:33:11.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Yoniw"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
     },
     "background": {
-     "title": "Beirut",
-     "url": "https://de.wikipedia.org/wiki/Beirut",
-     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "42c70a6961c8",
+    "headline": "Heftiger Schnee und Regen im Himalaya erhöhen Lawinen- und Erdrutschgefahr",
+    "teaser": "Im Himalaya haben außergewöhnlich starke Schneefälle und Regen die Gefahr von Lawinen und Erdrutschen erhöht. Laut BBC News sind in der Region innerhalb von 48 Stunden mindestens zehn Menschen gestorben.",
+    "paragraphs": [
+     "Nach Angaben der BBC führen Experten die ungewöhnlich großen Niederschlagsmengen mit El Niño in Verbindung."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T15:04:29.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Himalaya",
+     "url": "https://de.wikipedia.org/wiki/Himalaya",
+     "text": "Der Himalaya oder Himalaja ( Sanskrit : .mw-parser-output .Deva{font-size:120%}@media all and (min-width:800px){.mw-parser-output .Deva{font-size:calc(120% - ((100vw - 800px)/80))}}@media all and (min-width:1000px){.mw-parser-output .Deva{font-size:100%}} हिमालय , himālaya , von hima ‚Schnee‘ und alaya ‚Ort, Wohnsitz‘; deutsch [ .mw-parser-output .IPA a{text-decoration:none} hiˈmaːlaɪ̯a ] oder [ himaˈlaɪ̯a ] ausgesprochen) ist ein Hochgebirgs ­ system in Asien . Es ist das höchste Gebirge der Erde und liegt zwischen dem indischen Subkontinent im Süden und dem Tibetischen Hochland im Norden. Die Begrenzungen im Westen und Osten sind nicht geologisch begründet und werden daher unterschiedlich …"
     }
    },
    {
@@ -812,7 +945,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
      }
     ],
-    "importance": 8,
+    "importance": 9,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
@@ -828,14 +961,14 @@
     }
    },
    {
-    "id": "808b895acc12",
-    "headline": "Neun Tote bei Gedränge vor Konzert in Kamerun",
-    "teaser": "Vor einem Konzert von Tiakola in einem Stadion in Kamerun sind laut BBC neun Menschen bei einem Gedränge ums Leben gekommen.",
+    "id": "2d62ff47c333",
+    "headline": "Hitzewelle in Bolivien fordert nach Angaben des Präsidenten 13 Todesopfer",
+    "teaser": "In Bolivien sind laut Präsident Rodrigo Paz 13 Menschen bei einer Hitzewelle ums Leben gekommen. Als Ursache wird ein mit El Niño verbundenes Wetterphänomen genannt.",
     "paragraphs": [],
-    "category": "Unglück",
+    "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T07:26:19.000Z",
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-27T13:34:38.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -845,167 +978,33 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 5,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wouri.jpg/500px-Wouri.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Wouri.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Prosper Mekem"
-    },
+    "image": null,
     "background": {
-     "title": "Kamerun",
-     "url": "https://de.wikipedia.org/wiki/Kamerun",
-     "text": "Kamerun ([ .mw-parser-output .IPA a{text-decoration:none} ˈkʰaməʁuːn ] oder [ kʰaməˈʁuːn ]; französisch Cameroun [ kamˈʁun ]; englisch Cameroon [ ˈkʰæməˌɹuːn, ˌkʰæməˈɹuːn ]) ist ein Land in Zentralafrika . Es grenzt an Nigeria , den Tschad , die Zentralafrikanische Republik , die Republik Kongo , Gabun und Äquatorialguinea . Im Südwesten hat das Land eine Küste am Atlantik . Die größten Städte sind die Hauptstadt Yaoundé und die Hafenstadt Douala ."
-    }
-   },
-   {
-    "id": "fc9c1aa8000d",
-    "headline": "Pakistan schließt Al-Jazeera-Büro in Islamabad",
-    "teaser": "Pakistanische Sicherheitskräfte haben ein Büro des Senders Al Jazeera in Islamabad geschlossen, nachdem die Regierung dem Sender zwei Tage zuvor die Tätigkeit im Land untersagt hatte. Laut Reuters und BBC steht der Schritt im Zusammenhang mit der Berichterstattung über einen Angriff von Extremisten.",
-    "paragraphs": [
-     "Nach Angaben von Reuters, berichtet über die Website Al-Monitor, wurde das Büro in der Hauptstadt Islamabad von Sicherheitskräften versiegelt. Die Anordnung der Regierung zum Verbot der Arbeit des Senders war zwei Tage vor der Schließung ergangen.",
-     "Hintergrund ist ein Streit über die Berichterstattung zu einem Angriff von Milizionären auf ein Bergbauprojekt in der Provinz Belutschistan. Der Sender selbst sieht in dem Schritt laut BBC eine Einschränkung der Pressefreiheit."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-26T13:45:45.596Z",
-    "time": "2026-12-26T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
-     },
-     {
-      "name": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Faisal_Mosque_External_view_2.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Faisal_Mosque_External_view_2.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Yasirzeb"
-    },
-    "background": {
-     "title": "Islamabad",
-     "url": "https://de.wikipedia.org/wiki/Islamabad",
-     "text": "Islamabad ( Urdu {{#parsoid\\u0000fragment:15}} اسلام آباد \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u0627\\u0633\\u0644\\u0627\\u0645 \\u0622\\u0628\\u0627\\u062f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q1617 (urd)-\\u0646\\u0639\\u0645 \\u0627\\u0644\\u0628\\u062f\\u0644-\\u0627\\u0633\\u0644\\u0627\\u0645 \\u0622\\u0628\\u0627\\u062f.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> اسلام آباد ‚ Wohnsitz des Islam ‘ ) ist eine Stadt im Norden von Pakistan und die Hauptstadt Pakistans. Islamabad ist mit mehr als 1 Million Einwohnern die zehntgrößte Stadt Pakistans . Die Stadt wurde in den 1960er Jahren als geplante Stadt gegründet und auf einem schachbrettartigen Grundriss …"
-    }
-   },
-   {
-    "id": "3aed6b38de36",
-    "headline": "Boko Haram soll 56 Soldaten im Tschad getötet haben",
-    "teaser": "Nach Angaben der tschadischen Armee sind bei einem Angriff der Gruppe Boko Haram 56 Soldaten getötet worden. Der Angriff ereignete sich in der Region um den Tschadsee nahe der Grenze zu Niger.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-26T18:40:22.241Z",
-    "time": "2026-12-26T15:19:58.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/ShrinkingLakeChad-1973-1997-EO.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:ShrinkingLakeChad-1973-1997-EO.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Tschadsee",
-     "url": "https://de.wikipedia.org/wiki/Tschadsee",
-     "text": "Der Tschadsee ist ein abflussloser See in West -, Zentralafrika . Er liegt am Südrand der Sahara im Tschadbecken und ist aufgeteilt unter den Staaten Tschad , Kamerun , Nigeria und Niger . Zwei Dreiländerecke befinden sich im See: Kamerun-Tschad-Nigeria im südöstlichen Teil und Niger-Tschad-Nigeria im nordwestlichen Teil. Beide werden nicht mehr von der Wasserfläche des Sees bedeckt, die verbleibende Wasserfläche verteilt sich auf den Tschad und Kamerun."
-    }
-   },
-   {
-    "id": "332542b84610",
-    "headline": "Serbien wählt neuen Präsidenten gut zwei Wochen nach Explosionen",
-    "teaser": "In Serbien findet eine Präsidentschaftswahl statt, gut zwei Wochen nach den Explosionen in Barič. Zur Wahl stehen drei Kandidaten.",
-    "paragraphs": [
-     "Auf dem Stimmzettel stehen Radomir Saičić von der Studentenliste, der Sozialistenchef Ivica Dačić und Bogoljub Karić, Anführer der Partei Stärke Serbiens. Die Angaben stammen aus einer Chronik aktueller Ereignisse auf Wikipedia, die sich auf eine Meldung der AFP beruft, verbreitet über RTÉ."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-27T08:23:53.695Z",
-    "time": "2026-12-27T08:23:53.695Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
-     },
-     {
-      "name": "AFP via RTÉ",
-      "url": "https://www.rte.ie/news/2026/1227/1604089-serba-presidential-vote/"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+     "title": "Bolivien",
+     "url": "https://de.wikipedia.org/wiki/Bolivien",
+     "text": "Bolivien ( spanisch Bolivia [ .mw-parser-output .IPA a{text-decoration:none} boˈliβi̯a ] \"}}\"> \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Es-Bolivia2.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> , benannt nach Simón Bolívar , auf Quechua Puliwya , auf Aymara Wuliwya und Guaraní Mborívia , offiziell: Plurinationaler Staat Bolivien ) ist ein Binnenstaat in Südamerika , der im Westen an Peru und Chile , im Süden an Argentinien und Paraguay , im Osten und Norden an Brasilien grenzt. Im Land gibt es drei klimatische Zonen: das Gebirge der Anden im Westen, die tropischen Tiefebenen im Osten und dazwischen eine Zone von Tälern mit gemäßigtem und subtropischem …"
     }
    }
   ],
   "bgl": [
    {
-    "id": "0687678d0983",
-    "headline": "DWD warnt vor Schnee, Sturmböen und Frost im Berchtesgadener Land",
-    "teaser": "Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall und Ramsau mehrere amtliche Wetterwarnungen herausgegeben. Sie betreffen Schneefall, Sturmböen, Frost und Glätte.",
+    "id": "11b4a6efa52e",
+    "headline": "Wetterwarnungen für Berchtesgaden, Bad Reichenhall und Ramsau für den 28. Dezember",
+    "teaser": "Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau mehrere Warnungen für Schneefall und Wind herausgegeben. Betroffen sind die Gültigkeitszeiträume am 28. Dezember 2026.",
     "paragraphs": [
-     "Laut Deutschem Wetterdienst ist oberhalb von 1000 Metern mit leichtem Schneefall zu rechnen, dabei fallen etwa ein bis fünf Zentimeter Neuschnee, in Staulagen bis zu zehn Zentimeter. Die Warnung gilt demnach am 27. Dezember von 10 bis 18 Uhr. Auf den Straßen sei mit Glätte und eingeschränkter Sicht zu rechnen, weshalb Autofahrer ihre Fahrweise anpassen sollten.",
-     "Der Wetterdienst warnt außerdem vor Sturmböen oberhalb von 1500 Metern, die aus westlicher Richtung kommen und Geschwindigkeiten zwischen 70 und 85 Kilometern pro Stunde erreichen. Laut Warnung können dabei Äste herabstürzen und Gegenstände umherfliegen, weshalb lose Objekte im Freien gesichert werden sollten. In Tal- und Muldenlagen sinkt die Temperatur bis auf etwa minus vier Grad, sodass Frostschäden möglich sind."
+     "Laut Deutschem Wetterdienst fällt am 28. Dezember von 6 bis 12 Uhr oberhalb von 1000 Metern leichter Schneefall mit 1 bis 5 Zentimetern, in Staulagen sind bis zu 10 Zentimeter möglich. Die Schneefallgrenze steigt dabei auf 1500 Meter, und vielerorts wird es glatt, weshalb Rutschgefahr besteht. Autofahrer sollen ihre Fahrweise anpassen, da auch Sichtbehinderungen auftreten können.",
+     "Eine zweite Warnung des Wetterdienstes betrifft Windböen, die am 28. Dezember von 6 bis 18 Uhr auftreten. Sie kommen zunächst aus südwestlicher Richtung und drehen später auf West, mit Geschwindigkeiten um 55 km/h. In Schauernähe und in exponierten Lagen können Böen bis 65 km/h erreicht werden, wodurch leichte Gegenstände umherfliegen können. Empfohlen wird, lose Gegenstände wie Zelte und Abdeckungen zu befestigen.",
+     "Eine dritte Warnung gilt vom 28. Dezember, 0 Uhr, bis zum 29. Dezember, 0 Uhr. Oberhalb von 1500 Metern sind Sturmböen bis 85 km/h aus westlicher Richtung zu erwarten, in exponierten Lagen sogar schwere Sturmböen bis 100 km/h. Dabei besteht die Gefahr, dass Äste herabstürzen und Gegenstände umherfliegen; daher sollen frei stehende Objekte gesichert und im Freien auf herabfallende Teile geachtet werden."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-26T18:40:22.241Z",
-    "time": "2026-12-27T09:00:00.000Z",
+    "aiAt": "2026-12-27T15:33:36.580Z",
+    "time": "2026-12-28T05:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -1371,8 +1370,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 32,
-   "ms": 365,
+   "count": 26,
+   "ms": 238,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1380,8 +1379,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 18,
-   "ms": 228,
+   "count": 19,
+   "ms": 366,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1390,7 +1389,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18033,
+   "ms": 18034,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1399,7 +1398,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 496,
+   "ms": 647,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1408,7 +1407,7 @@
    "tab": "welt",
    "ok": true,
    "count": 5,
-   "ms": 2343,
+   "ms": 1305,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1417,7 +1416,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 20811,
+   "ms": 20104,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1426,7 +1425,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 10417,
+   "ms": 9980,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1434,8 +1433,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 4,
-   "ms": 2567,
+   "count": 3,
+   "ms": 1991,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1444,7 +1443,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3050,
+   "ms": 2289,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1453,7 +1452,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2623,
+   "ms": 1974,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1461,8 +1460,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 30,
-   "ms": 1788,
+   "count": 25,
+   "ms": 719,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1470,8 +1469,8 @@
    "name": "Deutsche Welle",
    "tab": "top",
    "ok": true,
-   "count": 15,
-   "ms": 1824,
+   "count": 11,
+   "ms": 997,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1480,7 +1479,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2092,
+   "ms": 1222,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1523,9 +1522,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1091,
-  "input": 2184479,
-  "output": 601136,
-  "usd": 0.519
+  "calls": 1115,
+  "input": 2232707,
+  "output": 620199,
+  "usd": 0.533
  }
 }

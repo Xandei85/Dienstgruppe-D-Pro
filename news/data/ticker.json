@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T22:27:27.988Z",
+ "generated": "2026-12-27T01:50:19.015Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -8,19 +8,85 @@
  "tabs": {
   "top": [
    {
-    "id": "3432eaa5ee28",
-    "headline": "Gedränge in Nigeria: 21 Tote bei Lebensmittelausgabe",
-    "teaser": "Im nigerianischen Bundesstaat Bauchi sind bei einem Gedränge während einer Lebensmittelverteilung mindestens 21 Menschen ums Leben gekommen, wie BBC und Wikipedia übereinstimmend melden.",
-    "paragraphs": [
-     "Laut dem Wikipedia-Eintrag zu aktuellen Ereignissen wurden bei dem Vorfall außerdem mehrere weitere Menschen verletzt. Es ist demnach bereits das zweite solche Unglück innerhalb von zwei Tagen in dem Land. Die BBC berichtet zudem von mindestens 19 Toten bei ähnlichen Vorfällen im Süden Nigerias am Vortag."
+    "id": "704f50bc5261",
+    "headline": "Luftschlag: Hisbollah-Militärchef laut Israel im Visier",
+    "teaser": "Laut Israel wurde der oberste Militärkommandeur der Hisbollah bei einem Luftangriff ins Visier genommen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-27T00:38:41.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+     }
     ],
+    "importance": 7,
+    "breaking": true,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Beirut%2C_Central_District%2C_Nejmeh_Square.jpg/500px-Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirut%2C_Central_District%2C_Nejmeh_Square.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Heinz Hövel"
+    },
+    "background": {
+     "title": "Libanon",
+     "url": "https://de.wikipedia.org/wiki/Libanon",
+     "text": "Libanon ([ .mw-parser-output .IPA a{text-decoration:none} ˈliːbanɔn ] oder der Libanon , amtlich: Libanesische Republik ; arabisch الجمهورية اللبنانية ) ist ein Staat in Vorderasien am Mittelmeer . Er grenzt im Norden und Osten an Syrien und im Süden entlang der Blauen Linie an Israel . Im Westen wird er vom Mittelmeer begrenzt. Der Libanon wird zum Maschrek und zur Levante gerechnet. In ihm lebten 2022 etwa 5,5 Millionen Menschen, knapp die Hälfte davon in der Hauptstadtregion Beirut . Die beiden nächstgrößten Städte sind Tripoli im Norden und Sidon im Süden."
+    }
+   },
+   {
+    "id": "d3c581c15688",
+    "headline": "Dutzende Verletzte bei Protesten in Tel Aviv",
+    "teaser": "In Tel Aviv sind bei Zusammenstößen zwischen pro-Netanyahu-Demonstranten und der israelischen Polizei laut BBC News Dutzende Menschen verletzt worden.",
+    "paragraphs": [
+     "Nach Angaben der BBC setzte die Bereitschaftspolizei Blendgranaten ein, als Hunderte Demonstranten Absperrungen durchbrachen und auf eine der Hauptverkehrsstraßen der Stadt gelangten."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-27T00:40:13.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Tel Aviv-Jaffa",
+     "url": "https://de.wikipedia.org/wiki/Tel_Aviv-Jaffa",
+     "text": "Tel Aviv-Jaffa ( hebräisch תֵּל אָבִיב-יָפוֹ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Tel Avīv-Jafō , Tel Aviv bedeutet Frühlingshügel ; arabisch تَلّ أَبِيب – يَافَا Tall Abīb Yāfā ), meist nur Tel Aviv , ist eine Großstadt in Israel ."
+    }
+   },
+   {
+    "id": "3432eaa5ee28",
+    "headline": "Gedränge in Nigeria: 21 Tote unter Wartenden",
+    "teaser": "Im Süden Nigerias sind laut BBC bei einem Gedränge 21 Menschen ums Leben gekommen, die auf Lebensmittel und Weihnachtsgeschenke warteten.",
+    "paragraphs": [],
     "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-26T22:27:27.988Z",
+    "aiAt": "2026-12-27T01:50:19.015Z",
     "time": "2026-12-26T20:45:16.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
@@ -28,82 +94,37 @@
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
      }
     ],
     "importance": 7,
     "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "704f50bc5261",
-    "headline": "Israel greift Hisbollah-Kommandeur in Beirut an",
-    "teaser": "Israel hat nach eigenen Angaben den obersten Militärkommandeur der Hisbollah bei einem Luftangriff ins Visier genommen. Laut Wikipedia traf der Angriff in Beirut eine prominente Figur der Miliz tödlich.",
-    "paragraphs": [
-     "Die BBC berichtet, es handle sich um den bisher bedeutendsten israelischen Angriff auf die Hisbollah, seit Gadi Eisenkot vor Kurzem Ministerpräsident wurde. Die Quellen unterscheiden sich in einem wichtigen Punkt: Während die BBC lediglich schreibt, der Kommandeur sei ins Visier genommen worden, spricht Wikipedia unter Berufung auf Reuters davon, dass der Angriff in Beirut eine Führungsfigur der Hisbollah getötet hat."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-26T22:27:27.988Z",
-    "time": "2026-12-26T21:38:10.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
      "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Yoniw"
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
     },
     "background": {
-     "title": "Beirut",
-     "url": "https://de.wikipedia.org/wiki/Beirut",
-     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+     "title": "Nigeria",
+     "url": "https://de.wikipedia.org/wiki/Nigeria",
+     "text": "Nigeria [ .mw-parser-output .IPA a{text-decoration:none} niˈgeːʁi̯a ] (amtlich englisch Federal Republic of Nigeria [ naɪ̯ˈdʒɪ(ə)ɹɪ̯ə ], Bundesrepublik Nigeria , veraltet Nigerien ) ist ein Bundesstaat in Westafrika . Es ist mit etwa 230 Millionen Einwohnern (2024) mit Abstand das bevölkerungsreichste Land Afrikas und weltweit das Land mit der sechstgrößten Bevölkerung . Im Zeitraum von 1989 bis 2019 hat sich die Bevölkerungszahl des Landes verdoppelt; weiterhin steigt diese stark."
     }
    },
    {
     "id": "c68fe2646cbc",
-    "headline": "Spannung um Kuba: US-Kriegsschiff gesichtet",
-    "teaser": "Vor der Küste Kubas ist laut Deutsche Welle ein US-Kriegsschiff gesichtet worden. Die Spannungen zwischen Washington und Havanna haben einen neuen Höchststand erreicht.",
+    "headline": "USA und Kuba: Spannungen auf neuem Hoch",
+    "teaser": "Zwischen den USA und Kuba haben die Spannungen laut BBC ein neues Hoch erreicht. Der US-Botschafter bei der UNO, Mike Waltz, bezeichnet das kubanische Regime als instabil.",
     "paragraphs": [
-     "Nach Angaben der BBC haben eine Reihe wirtschaftlicher Sanktionen und wiederholte Drohungen von Präsident Trump mit einem Militärschlag die Lage deutlich verschärft. UN-Botschafter Mike Waltz bezeichnet das Regime in Havanna laut BBC als instabil, während die Spekulationen wachsen, dass Washington militärisch gegen den Karibikstaat vorgehen könnte.",
-     "Laut Deutsche Welle will Trump demnächst über einen möglichen Militäreinsatz entscheiden. Havanna verstärkt seine Verteidigungsvorbereitungen, und China warnt die USA davor, die Situation weiter eskalieren zu lassen."
+     "Wirtschaftssanktionen und wachsende Drohungen von Trump mit militärischem Vorgehen haben die Lage zuletzt deutlich verschärft, berichtet die BBC. Zugleich wird darüber spekuliert, dass die USA ein militärisches Vorgehen gegen ihren karibischen Nachbarn erwägen. Waltz äußerte sich dazu und stellte die Stabilität des Regimes infrage, während militärische Aktivitäten die Aufmerksamkeit auf sich ziehen."
     ],
-    "category": "Konflikte",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-26T22:27:27.988Z",
+    "aiAt": "2026-12-27T01:50:19.015Z",
     "time": "2026-12-26T21:21:45.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
@@ -111,10 +132,6 @@
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
     "importance": 6,
@@ -130,53 +147,6 @@
      "title": "Kuba",
      "url": "https://de.wikipedia.org/wiki/Kuba",
      "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "4fc1545875ed",
-    "headline": "Boko Haram tötet 56 Soldaten im Tschad",
-    "teaser": "Die Terrorgruppe Boko Haram hat im Tschad zahlreiche Soldaten getötet. Laut der Armee des Landes starben 56 Soldaten bei einem Angriff in der Region um den Tschadsee.",
-    "paragraphs": [
-     "Der Angriff ereignete sich nach Angaben der Armee nahe der Grenze zum Niger. Auch auf Seiten der Dschihadisten sollen laut Deutsche Welle viele Kämpfer ums Leben gekommen sein.",
-     "Die Angriffe der Gruppe werden von NPR mit Gewalt aus Nigeria in Verbindung gebracht, die über Landesgrenzen hinweg stattfindet. BBC zufolge fällt die Attacke in eine Phase neu aufflammender jihadistischer Gewalt, die mehrere westafrikanische Staaten betrifft."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-26T13:45:45.596Z",
-    "time": "2026-12-26T15:19:58.000Z",
-    "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/ShrinkingLakeChad-1973-1997-EO.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:ShrinkingLakeChad-1973-1997-EO.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Tschadsee",
-     "url": "https://de.wikipedia.org/wiki/Tschadsee",
-     "text": "Der Tschadsee ist ein abflussloser See in West -, Zentralafrika . Er liegt am Südrand der Sahara im Tschadbecken und ist aufgeteilt unter den Staaten Tschad , Kamerun , Nigeria und Niger . Zwei Dreiländerecke befinden sich im See: Kamerun-Tschad-Nigeria im südöstlichen Teil und Niger-Tschad-Nigeria im nordwestlichen Teil. Beide werden nicht mehr von der Wasserfläche des Sees bedeckt, die verbleibende Wasserfläche verteilt sich auf den Tschad und Kamerun."
     }
    },
    {
@@ -216,46 +186,78 @@
     }
    },
    {
-    "id": "714800dd0054",
-    "headline": "Unruhen vor Hasinas Rückkehr: Barrikaden in Grenzstadt",
-    "teaser": "In einer Grenzstadt in Bangladesch wächst die Unruhe vor der geplanten Rückkehr der früheren Regierungschefin Sheikh Hasina. Laut Deutscher Welle gibt es Proteste, die Behörden verstärken die Sicherheit.",
+    "id": "34a683532fc9",
+    "headline": "Beirut stoppt alle Flüge – Proteste blockieren Straßen",
+    "teaser": "In der libanesischen Hauptstadt Beirut wurden laut BBC News alle Flüge gestoppt, nachdem Proteste die Straßen erneut blockiert haben.",
     "paragraphs": [
-     "Nach Angaben der Deutschen Welle will die gestürzte Regierungschefin trotz eines Todesurteils aus ihrem indischen Exil zurückkehren. Tausende Anhänger demonstrieren dagegen bzw. dafür, wie die Quelle festhält, während die Behörden die Sicherheitsvorkehrungen hochfahren.",
-     "Die BBC berichtet, dass Aktivisten der Awami-Liga Straßensperren errichten. Die Polizei erhöht ebenfalls ihre Präsenz im Ort."
+     "Nach einer Weihnachtspause haben die Blockaden nach Angaben der BBC wieder begonnen. Reisende mussten ihr Gepäck zu Fuß ziehen, weil die Straßen versperrt waren.",
+     "Die Auseinandersetzung zwischen der Hisbollah und der Regierung wird laut BBC als die schlimmste seit Jahren beschrieben."
     ],
-    "category": "Politik",
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-26T22:27:27.988Z",
-    "time": "2026-12-26T16:14:23.000Z",
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-26T23:03:13.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/proteste-vor-rückkehr-von-ex-regierungschefin-hasina-nach-bangladesch/a-80298168?maca=de-rss-de-top-1016-xml-mrss"
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
+    "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "author": "Yoniw"
     },
     "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+     "title": "Beirut",
+     "url": "https://de.wikipedia.org/wiki/Beirut",
+     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "5db56e32cc17",
+    "headline": "Papst plant historischen Besuch, Russland hackt GPS",
+    "teaser": "Laut BBC stehen in den Schlagzeilen der Sonntagszeitungen ein geplanter historischer Besuch von Papst Leo sowie Hackerangriffe Russlands auf GPS-Daten britischer Flüge.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-27T00:30:37.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Kreuzschnabel"
+    },
+    "background": {
+     "title": "Vereinigtes Königreich",
+     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
+     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
     }
    },
    {
@@ -279,7 +281,7 @@
       "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ayder_Plateau_%40_Rize-Turkey.JPG/500px-Ayder_Plateau_%40_Rize-Turkey.JPG",
@@ -295,53 +297,16 @@
     }
    },
    {
-    "id": "0630a7685ab1",
-    "headline": "Finnland wirft Russland neue Luftraumverletzung vor",
-    "teaser": "Finnlands Verteidigungsminister nimmt eine mutmaßliche Verletzung des Hoheitsgebiets ernst, wie die BBC meldet. Laut Bericht wurde eine Untersuchung eingeleitet.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-26T13:45:45.596Z",
-    "time": "2026-12-26T16:48:08.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "license": "CC BY-SA 2.5 ca",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
-     "author": "Óðinn"
-    },
-    "background": {
-     "title": "Finnland",
-     "url": "https://de.wikipedia.org/wiki/Finnland",
-     "text": "Finnland ( finnisch Suomi \"}}\"> Suomi \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fi-suomi.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Suomi [ .mw-parser-output .IPA a{text-decoration:none} ˈsuɔmi ] , schwedisch Finland \"}}\"> Finland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sv-Finland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Finland [ ˈfɪnland ] ), amtlich Republik Finnland (finnisch Suomen tasavalta , schwedisch Republiken Finland ), ist eine parlamentarische Republik in Nordeuropa , seit 1995 Mitglied der Europäischen Union und seit 2023 Mitglied der NATO . Finnland grenzt an Schweden , Norwegen , Russland und die …"
-    }
-   },
-   {
-    "id": "5b29ebcff0a6",
-    "headline": "Selenskyj warnt vor neuen massiven russischen Angriffen",
-    "teaser": "Der ukrainische Präsident Selenskyj warnt vor möglichen massiven russischen Angriffen vor der nächsten Waffenruhe. Laut BBC News wurde bei einem Angriff in Kiew eine Person getötet und 13 weitere verletzt.",
+    "id": "fdb251f757cd",
+    "headline": "Feiern trotz Geldsorgen: Nigerianer und ihr „Detty December“",
+    "teaser": "In Nigeria feiern viele Menschen im Dezember ausgiebig, obwohl die Wirtschaftslage angespannt ist. Die BBC fragt, wie das ohne Geld gelingt, das man nicht hat.",
     "paragraphs": [
-     "Auch in Saporischschja und Odessa sollen laut BBC News Angriffe gemeldet worden sein.",
-     "Die Warnung steht im Zusammenhang mit den Angriffen der vergangenen Tage, über die BBC News am 26.12.2026 berichtete."
+     "Laut einem Bericht der BBC suchen die Menschen in Nigeria nach Wegen, die monatelange Partysaison zu genießen, ohne Geld auszugeben, das sie sich nicht leisten können. Der Bericht trägt den Titel „Detty December“ und beschreibt, wie die Feierlaune trotz wirtschaftlicher Probleme erhalten bleibt. Weitere Einzelheiten nennt die Quelle in der vorliegenden Form nicht."
     ],
-    "category": "Konflikte",
+    "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-26T22:27:27.988Z",
-    "time": "2026-12-26T13:05:14.000Z",
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-27T00:03:03.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -351,96 +316,22 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Lagos-Nigeria-photo-in-box-august-2026.jpg/960px-Lagos-Nigeria-photo-in-box-august-2026.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lagos-Nigeria-photo-in-box-august-2026.jpg",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
+     "author": "FrankvEck"
     },
     "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
-    }
-   },
-   {
-    "id": "64acad217162",
-    "headline": "Schiri-Fehler vor Hull-Ausgleich: Liverpool sauer",
-    "teaser": "Nach dem Ausgleich von Hull gegen Liverpool erhebt Andoni Iraola Vorwürfe gegen Schiedsrichter Darren England.",
-    "paragraphs": [
-     "Laut Iraola habe England in der Phase vor dem Treffer mehrfach hintereinander Fehler gemacht. Auch Liverpool soll über das Tor verärgert gewesen sein."
-    ],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-26T22:27:27.988Z",
-    "time": "2026-12-26T21:16:32.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Hull_from_Paull.jpg/960px-Hull_from_Paull.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Hull_from_Paull.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "David Milner"
-    },
-    "background": {
-     "title": "Kingston upon Hull",
-     "url": "https://de.wikipedia.org/wiki/Kingston_upon_Hull",
-     "text": "Kingston upon Hull [ .mw-parser-output .IPA a{text-decoration:none} ˌkɪŋstənəpɒnˈhʌl ], kurz Hull [ hʌl ], ist eine englische Stadt (City), die am Nordufer der Flussmündung des River Hull in den Humber gelegen ist. Sie stellt eine Unitary Authority innerhalb der zeremoniellen Grafschaft East Riding of Yorkshire dar und hatte 2022 etwa 267.000 Einwohner. Im Jahre 1299 wurde die Stadt durch Eduard I. nach King's Town benannt. Damals war Hull eine Minderstadt , besaß einen für das Militär wichtigen Hafen und war Zentrum des Handels, der Fischerei, des Walfangs und der Industrie. Hull war zudem ein früher Schauplatz der englischen Bürgerkriege. Im 18. Jahrhundert war die Stadt durch den …"
-    }
-   },
-   {
-    "id": "ff7398868d75",
-    "headline": "Starkregen und Sturm fegen über Großbritannien",
-    "teaser": "Nach einem ungewöhnlich milden Weihnachtstag ziehen am zweiten Weihnachtsfeiertag kräftiger Regen und starke Winde über Großbritannien.",
-    "paragraphs": [],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-26T18:40:22.241Z",
-    "time": "2026-12-26T20:38:06.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
-    },
-    "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
+     "title": "Lagos",
+     "url": "https://de.wikipedia.org/wiki/Lagos",
+     "text": "Lagos ist mit rund 14,6 Millionen Einwohnern die Primatstadt Nigerias . Sie hat etwa viermal so viele Einwohner wie die nigerianische Hauptstadt Abuja und ist die zweitgrößte Stadt Afrikas , nach Kinshasa und noch vor Kairo . Die Metropolregion zählt zu den bevölkerungsreichsten weltweit . In der gesamten Metropolregion Lagos wohnen nach verschiedenen Angaben Stand 2021 zwischen 21 und 24 Millionen Menschen. Lagos ist etwa so groß wie das Bundesland Berlin , hat jedoch etwa sechsmal so viele Einwohner. Die Lagunenstadt ist zudem die größte Stadt der Welt, in der Englisch die Amtssprache ist."
     }
    },
    {
@@ -464,7 +355,7 @@
       "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 2,
+    "importance": 4,
     "breaking": false,
     "image": null,
     "background": null
@@ -490,7 +381,7 @@
       "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
      }
     ],
-    "importance": 4,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
@@ -506,50 +397,17 @@
     }
    },
    {
-    "id": "7184e21ab515",
-    "headline": "Erneut Proteste am Flughafen Beirut",
-    "teaser": "Am Flughafen in Beirut blockieren laut BBC News erneut Proteste der Hisbollah die Zufahrtsstraßen, Reisende müssen ihr Gepäck selbst über die Hindernisse ziehen. Die Quelle beschreibt den Konflikt zwischen der Hisbollah und der Regierung als den schwersten seit Jahren.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-26T18:40:22.241Z",
-    "time": "2026-12-26T18:27:47.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-     }
+    "id": "64acad217162",
+    "headline": "Donnarumma patzt erneut – Maresca spricht von Pause",
+    "teaser": "Nach einem weiteren Fehler von Torhüter Donnarumma gegen Newcastle erwägt City-Trainer Maresca laut BBC eine Auszeit für den Keeper. Am selben Abend endete das Premier-League-Spiel zwischen Hull und Liverpool 1:1.",
+    "paragraphs": [
+     "Laut BBC räumte Manchester Citys Trainer Enzo Maresca ein, dass Torhüter Donnarumma nach seinem erneuten Patzer gegen Newcastle eine Pause nötig haben könnte. In den Einzelkritiken der BBC wird Haaland als ruhig und souverän beschrieben, Donnarumma dagegen als unglücklich.",
+     "Im Spiel zwischen Hull und Liverpool sorgte der Schiedsrichter für Gesprächsstoff. Laut BBC warf Hulls Trainer Andoni Iraola Referee Darren England vor, vor dem Ausgleich eine Reihe von Fehlern gemacht zu haben. Bei den Bewertungen der BBC stach Ngumoha positiv hervor, Isak fiel dagegen ab."
     ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/99/Beirut_Airport_aerial_overview_Lim.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirut_Airport_aerial_overview_Lim.jpg",
-     "license": "GFDL 1.2",
-     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-     "author": "Ian Lim"
-    },
-    "background": {
-     "title": "Flughafen Beirut",
-     "url": "https://de.wikipedia.org/wiki/Flughafen_Beirut",
-     "text": "Der Rafiq-Hariri-Flughafen ( arabisch مطار رفيق الحريري الدولي , DMG Maṭār Rafīq al-Ḥarīrī ad-duwalī , IATA-Code : BEY , ICAO-Code : OLBA ), am südlichen Stadtrand von Beirut gelegen, ist der internationale Flughafen des Libanon . Er ist Stützpunkt der Middle East Airlines ."
-    }
-   },
-   {
-    "id": "0c6b54f34c05",
-    "headline": "Ngumoha glänzt, Isak schwach – Hull gegen Liverpool 1:1",
-    "teaser": "Im Premier-League-Spiel zwischen Hull und Liverpool endete die Partie 1:1. Laut BBC News gibt es Spielerbewertungen beider Teams.",
-    "paragraphs": [],
     "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-26T22:27:27.988Z",
-    "time": "2026-12-26T19:34:43.000Z",
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-26T23:41:23.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -559,31 +417,151 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Fulham_on_the_attack.jpg/500px-Fulham_on_the_attack.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fulham_on_the_attack.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "d.nuttall"
+    },
+    "background": {
+     "title": "Premier League",
+     "url": "https://de.wikipedia.org/wiki/Premier_League",
+     "text": "Die Premier League (außerhalb Englands auch English Premier League oder EPL ) ist die höchste Spielklasse im englischen Fußball und befindet sich damit auf der obersten Ebene des englischen Ligasystems . Derzeit nehmen 20 Vereine an einer Spielrunde, die zwischen August und Mai des Folgejahres ausgetragen wird, teil. Über eine Auf- und Abstiegsregelung mit dem darunter angesiedelten Football-League -Verband findet jährlich nach Ende der Saison ein Austausch von drei Klubs statt."
+    }
+   },
+   {
+    "id": "4fc1545875ed",
+    "headline": "Boko Haram tötet 56 Soldaten im Tschad",
+    "teaser": "Nach Armeeangaben hat Boko Haram im Tschad nahe der Grenze zu Niger 56 Soldaten getötet, wie die BBC am 26.12.2026 berichtete.",
+    "paragraphs": [
+     "Der Angriff ereignete sich in der Region des Tschadsees. Die BBC ordnet ihn in eine neue Welle dschihadistischer Gewalt ein, die mehrere westafrikanische Staaten betrifft."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-26T15:19:58.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/ShrinkingLakeChad-1973-1997-EO.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:ShrinkingLakeChad-1973-1997-EO.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Tschadsee",
+     "url": "https://de.wikipedia.org/wiki/Tschadsee",
+     "text": "Der Tschadsee ist ein abflussloser See in West -, Zentralafrika . Er liegt am Südrand der Sahara im Tschadbecken und ist aufgeteilt unter den Staaten Tschad , Kamerun , Nigeria und Niger . Zwei Dreiländerecke befinden sich im See: Kamerun-Tschad-Nigeria im südöstlichen Teil und Niger-Tschad-Nigeria im nordwestlichen Teil. Beide werden nicht mehr von der Wasserfläche des Sees bedeckt, die verbleibende Wasserfläche verteilt sich auf den Tschad und Kamerun."
+    }
+   },
+   {
+    "id": "0630a7685ab1",
+    "headline": "Finnland wirft Russland neue Luftraumverletzung vor",
+    "teaser": "Finnlands Verteidigungsminister nimmt eine mutmaßliche Verletzung des Hoheitsgebiets ernst, wie die BBC meldet. Laut Bericht wurde eine Untersuchung eingeleitet.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-26T13:45:45.596Z",
+    "time": "2026-12-26T16:48:08.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
+     "license": "CC BY-SA 2.5 ca",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+     "author": "Óðinn"
+    },
+    "background": {
+     "title": "Finnland",
+     "url": "https://de.wikipedia.org/wiki/Finnland",
+     "text": "Finnland ( finnisch Suomi \"}}\"> Suomi \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fi-suomi.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Suomi [ .mw-parser-output .IPA a{text-decoration:none} ˈsuɔmi ] , schwedisch Finland \"}}\"> Finland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sv-Finland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Finland [ ˈfɪnland ] ), amtlich Republik Finnland (finnisch Suomen tasavalta , schwedisch Republiken Finland ), ist eine parlamentarische Republik in Nordeuropa , seit 1995 Mitglied der Europäischen Union und seit 2023 Mitglied der NATO . Finnland grenzt an Schweden , Norwegen , Russland und die …"
+    }
+   },
+   {
+    "id": "36bb8403801a",
+    "headline": "Koreanische Küche verschwindet aus dem Land",
+    "teaser": "Traditionelle koreanische Restaurants verschwinden nach Angaben der BBC nach und nach im ganzen Land.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-26T23:06:43.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Satellite_image_of_South_Korea_in_January_2004.jpg/500px-Satellite_image_of_South_Korea_in_January_2004.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Satellite_image_of_South_Korea_in_January_2004.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Südkorea",
+     "url": "https://de.wikipedia.org/wiki/S%C3%BCdkorea",
+     "text": "Die Republik Korea ( koreanisch : 대한민국 ‚ Großkoreanische Republik ‘ , Hanja : 大韓民國 , IPA [ .mw-parser-output .IPA a{text-decoration:none} ˈtɛ̝ːɦa̠nminɡuk̚ ], revidierte Romanisierung : Daehan Minguk , McCune-Reischauer : Taehan Min’guk ), auf deutsch meist Südkorea genannt, ist ein demokratischer Staat in Ostasien . Sie nimmt seit der Teilung Koreas 1945 den südlichen Teil der Koreanischen Halbinsel ein. Das einzige Nachbarland ist das nördlich gelegene Nordkorea ; im Westen grenzt sie an das Gelbe Meer , im Süden an das Ostchinesische Meer und im Osten an das Japanische Meer . Die Republik Korea erkennt Nordkorea nicht an. Die Verfassung stellt klar, dass ihre Souveränität über gesamt …"
+    }
    }
   ],
   "welt": [
    {
     "id": "ac9a716dd4eb",
-    "headline": "Israel meldet Luftangriff auf ranghohen Hisbollah-Kommandeur in Beirut",
-    "teaser": "Israel hat nach eigenen Angaben den obersten Militärkommandeur der Hisbollah bei einem Luftangriff ins Visier genommen. Laut einer Chronik der Wikipedia, die sich auf Reuters beruft, tötete der Angriff in Beirut eine prominente Figur der Miliz.",
+    "headline": "Israel meldet Luftangriff auf Hisbollah-Militärchef südlich von Beirut",
+    "teaser": "Nach Angaben Israels hat eine Luftwaffen-Attacke südlich von Beirut im Libanon den obersten Militärkommandeur der Hisbollah ins Visier genommen. Laut einem Wikipedia-Eintrag zu aktuellen Ereignissen soll der Angriff den Stabschef der Miliz getötet haben.",
     "paragraphs": [
-     "Der Angriff gilt laut BBC als der bedeutendste israelische Schlag gegen die Hisbollah, seit Gadi Eisenkot vor kurzem Ministerpräsident wurde. Die BBC meldet lediglich, der Kommandeur sei ins Visier genommen worden, während die Chronik von einem Todesopfer spricht. Eine unabhängige Bestätigung des Ergebnisses liegt in den vorliegenden Meldungen nicht vor."
+     "Laut BBC News teilte Israel mit, dass ein Luftangriff gezielt den höchsten militärischen Kommandeur der Hisbollah getroffen habe, und die Attacke sei der bedeutendste israelische Schlag gegen die Miliz seit der Amtsübernahme von Gadi Eisenkot als Ministerpräsident earlier this month. Der Wikipedia-Eintrag zu aktuellen Ereignissen, der sich auf Reuters und The Times of Israel beruft, nennt dagegen den Tod des Stabschefs der Hisbollah als Folge des Angriffs. Ob der Kommandeur tatsächlich getötet wurde, geht aus den BBC-Angaben nicht hervor, sodass die Berichte in diesem Punkt nicht übereinstimmen."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-26T22:27:27.988Z",
-    "time": "2026-12-26T21:38:10.000Z",
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-27T00:38:41.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
+    "sourceCount": 3,
     "singleSource": false,
-    "contradiction": false,
+    "contradiction": true,
     "headlineOnly": false,
     "warning": false,
     "sources": [
@@ -598,9 +576,13 @@
      {
       "name": "Reuters",
       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+     },
+     {
+      "name": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
      }
     ],
-    "importance": 7,
+    "importance": 8,
     "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
@@ -613,6 +595,61 @@
      "title": "Beirut",
      "url": "https://de.wikipedia.org/wiki/Beirut",
      "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "aa7101f4dde8",
+    "headline": "Blockaden und Zusammenstöße in Bangladesch vor Hasinas geplanter Rückkehr",
+    "teaser": "In mehreren Regionen Bangladeschs haben Anhänger der Awami-Liga laut Wikipedia-Ticker am Freitag Kundgebungen abgehalten und Hauptstraßen blockiert, bevor die ehemalige Premierministerin Sheikh Hasina aus dem Exil in Indien zurückkehren soll. Die Sicherheitskräfte haben die Lage unter anderem an dem Grenzübergang Benapole–Petrapole verstärkt.",
+    "paragraphs": [
+     "Nach Angaben von Wikipedia (Current events) sollen rund 15.000 Anhänger der Awami-Liga in südwestlichen und südzentralen Landesteilen Kundgebungen veranstaltet und wichtige Autobahnen blockiert haben. Laut BBC News errichteten Aktivisten Barrikaden, während die Polizei die Sicherheit für die Rückkehr des Ex-Premiers erhöhte.",
+     "Im Distrikt Faridpur sollen bei Zusammenstößen mit Angehörigen der Grenzschutzpolizei BGB mindestens vier BGB-Beamte und ein Mitglied der Ansar verletzt worden sein, drei BGB-Fahrzeuge wurden laut The Business Standard in Brand gesetzt. Zudem wurden im Distrikt Manikganj auf dem Padma-Fluss sieben Mitglieder der Bangladesh Nationalist Party bei einem Angriff von maskierten Männern auf Schnellbooten auf ihren Trawler verletzt, wie The Daily Star berichtet."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-26T16:14:23.000Z",
+    "dateOnly": false,
+    "sourceCount": 4,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return"
+     },
+     {
+      "name": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/crime/faridpur-violence-4-bgb-members-injured-attack-al-activists-bhanga-1643356"
+     },
+     {
+      "name": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/seven-bnp-men-injured-attack-boat-padma-4369981"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
+    },
+    "background": {
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
     }
    },
    {
@@ -652,16 +689,65 @@
     "background": null
    },
    {
-    "id": "500b96e56370",
-    "headline": "Finnland meldet erneute mutmaßliche Luftraumverletzung durch Russland",
-    "teaser": "Finnland wirft Russland eine neue mutmaßliche Verletzung seines Luftraums vor, wenige Tage nach dem Abschuss eines verdächtigen Flugkörpers. Laut Verteidigungsministerium wird der Vorfall ernst genommen und untersucht.",
+    "id": "1890bc7a06c7",
+    "headline": "Beirut setzt alle Flüge aus, Proteste blockieren erneut Straßen",
+    "teaser": "In der libanesischen Hauptstadt Beirut sind nach neuen Protesten sämtliche Flüge gestrichen worden. Anhänger der Hisbollah blockieren erneut Straßen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-26T23:03:13.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "Gulf News",
+      "url": "https://gulfnews.com/world/mena/hezbollah-supporters-block-beirut-airport-roads-as-anti-govt-protests-resume-1.500796891"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-disrupting-travelers-2026-12-26/"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "author": "Yoniw"
+    },
+    "background": {
+     "title": "Beirut",
+     "url": "https://de.wikipedia.org/wiki/Beirut",
+     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+    }
+   },
+   {
+    "id": "acb8aa96560b",
+    "headline": "Spannungen zwischen USA und Kuba nehmen zu",
+    "teaser": "Wegen neuer Wirtschaftssanktionen und Drohungen eines militärischen Vorgehens sind die Spannungen zwischen den USA und Kuba laut BBC auf einen neuen Höchststand gestiegen. Die Dominikanische Republik hat zudem einen Treibstofftransport beschlagnahmt, der mutmaßlich nach Kuba unterwegs war.",
     "paragraphs": [
-     "Der finnische Verteidigungsminister erklärte, die mutmaßliche Verletzung des Hoheitsgebiets werde ernst genommen und eine Untersuchung sei eingeleitet worden. Die Europäische Kommission sprach am 25. Dezember von einer weiteren Verletzung des europäischen Luftraums durch einen mit Sprengstoff beladenen Flugkörper, der sehr wahrscheinlich aus Russland stammt und über finnisches Gebiet flog."
+     "Nach Angaben der BBC wurde die Lage durch eine Reihe von Wirtschaftssanktionen und durch wiederholte Drohungen von Präsident Trump mit militärischen Maßnahmen weiter verschärft. Die Beziehungen beider Länder gelten derzeit als so angespannt wie lange nicht.",
+     "Laut Wikipedia hat die Regierung der Dominikanischen Republik in Bajos de Haina 70.000 Gallonen Treibstoff von dem unter der Flagge der Komoren fahrenden Handelsschiff Grace beschlagnahmt. Der Verdacht lautet, dass die Ladung für Kuba bestimmt war; die Meldung stützt sich auf Berichte der Nachrichtenagentur AP."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-26T18:40:22.241Z",
-    "time": "2026-12-26T16:48:08.000Z",
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-26T17:10:46.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -671,26 +757,81 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2927"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/cuba-diesel-seize-dominican-republic-dc44950b2b0bf90b9931e6a265db58d4"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "license": "CC BY-SA 2.5 ca",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
-     "author": "Óðinn"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
     },
     "background": {
-     "title": "Finnland",
-     "url": "https://de.wikipedia.org/wiki/Finnland",
-     "text": "Finnland ( finnisch Suomi \"}}\"> Suomi \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fi-suomi.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Suomi [ .mw-parser-output .IPA a{text-decoration:none} ˈsuɔmi ] , schwedisch Finland \"}}\"> Finland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sv-Finland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Finland [ ˈfɪnland ] ), amtlich Republik Finnland (finnisch Suomen tasavalta , schwedisch Republiken Finland ), ist eine parlamentarische Republik in Nordeuropa , seit 1995 Mitglied der Europäischen Union und seit 2023 Mitglied der NATO . Finnland grenzt an Schweden , Norwegen , Russland und die …"
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "fc9c1aa8000d",
+    "headline": "Pakistan schließt Al-Jazeera-Büro in Islamabad",
+    "teaser": "Pakistanische Sicherheitskräfte haben ein Büro des Senders Al Jazeera in Islamabad geschlossen, nachdem die Regierung dem Sender zwei Tage zuvor die Tätigkeit im Land untersagt hatte. Laut Reuters und BBC steht der Schritt im Zusammenhang mit der Berichterstattung über einen Angriff von Extremisten.",
+    "paragraphs": [
+     "Nach Angaben von Reuters, berichtet über die Website Al-Monitor, wurde das Büro in der Hauptstadt Islamabad von Sicherheitskräften versiegelt. Die Anordnung der Regierung zum Verbot der Arbeit des Senders war zwei Tage vor der Schließung ergangen.",
+     "Hintergrund ist ein Streit über die Berichterstattung zu einem Angriff von Milizionären auf ein Bergbauprojekt in der Provinz Belutschistan. Der Sender selbst sieht in dem Schritt laut BBC eine Einschränkung der Pressefreiheit."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-26T13:45:45.596Z",
+    "time": "2026-12-26T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+     },
+     {
+      "name": "Reuters via Al-Monitor",
+      "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage"
+     },
+     {
+      "name": "The New York Times",
+      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Faisal_Mosque_External_view_2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Faisal_Mosque_External_view_2.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Yasirzeb"
+    },
+    "background": {
+     "title": "Islamabad",
+     "url": "https://de.wikipedia.org/wiki/Islamabad",
+     "text": "Islamabad ( Urdu {{#parsoid\\u0000fragment:15}} اسلام آباد \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u0627\\u0633\\u0644\\u0627\\u0645 \\u0622\\u0628\\u0627\\u062f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q1617 (urd)-\\u0646\\u0639\\u0645 \\u0627\\u0644\\u0628\\u062f\\u0644-\\u0627\\u0633\\u0644\\u0627\\u0645 \\u0622\\u0628\\u0627\\u062f.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> اسلام آباد ‚ Wohnsitz des Islam ‘ ) ist eine Stadt im Norden von Pakistan und die Hauptstadt Pakistans. Islamabad ist mit mehr als 1 Million Einwohnern die zehntgrößte Stadt Pakistans . Die Stadt wurde in den 1960er Jahren als geplante Stadt gegründet und auf einem schachbrettartigen Grundriss …"
     }
    },
    {
@@ -730,6 +871,80 @@
     }
    },
    {
+    "id": "a849fd88ab72",
+    "headline": "Selenskyj warnt vor möglichen massiven russischen Angriffen vor neuer Waffenruhe",
+    "teaser": "Der ukrainische Präsident Selenskyj hat vor möglichen massiven russischen Angriffen vor der nächsten Waffenruhe gewarnt. Laut BBC News wurde bei einem Angriff in Kiew eine Person getötet und 13 weitere verletzt.",
+    "paragraphs": [
+     "Auch aus Saporischschja und Odessa wurden nach Angaben der BBC Angriffe gemeldet. Die Warnung steht demnach im Zusammenhang mit den Ereignissen in Kiew und den weiteren Angriffen im Land."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-26T18:40:22.241Z",
+    "time": "2026-12-26T13:05:14.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
+    },
+    "background": {
+     "title": "Kiew",
+     "url": "https://de.wikipedia.org/wiki/Kiew",
+     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
+    }
+   },
+   {
+    "id": "584685c70f82",
+    "headline": "Türkei soll Hamas-Chef wegen Attentatsgefahr unter Schutz gestellt haben",
+    "teaser": "Laut einem palästinensischen Regierungsvertreter gegenüber der BBC hat die Türkei den Hamas-Funktionär Khalil al-Hayya unter Schutz gestellt. Grund seien Hinweise auf einen israelischen Plan, Hamas-Führungskräfte in der Türkei zu töten.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-27T01:50:19.015Z",
+    "time": "2026-12-26T19:03:59.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ayder_Plateau_%40_Rize-Turkey.JPG/500px-Ayder_Plateau_%40_Rize-Turkey.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Ayder_Plateau_%40_Rize-Turkey.JPG",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Dr. Zeynel Cebeci"
+    },
+    "background": {
+     "title": "Türkei",
+     "url": "https://de.wikipedia.org/wiki/T%C3%BCrkei",
+     "text": "Die Türkei ( türkisch Türkiye \"}}\"> T\\u00fcrkiye \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q256 (tur)-ToprakM-T\\u00fcrkiye.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Türkiye ; amtlich Republik Türkei , in der Schweiz amtlich und in deutscher förmlicher Kommunikation Republik Türkiye , türkisch Türkiye Cumhuriyeti , kurz T.C. ) ist ein Einheitsstaat im vorderasiatischen Anatolien und südosteuropäischen Ostthrakien ."
+    }
+   },
+   {
     "id": "7b3057f58ff3",
     "headline": "Drohnenangriff auf Schule in Taiz: sieben Tote und 60 Verletzte",
     "teaser": "In der jemenitischen Stadt Taiz sind laut Wikipedia bei einem Drohnenangriff der Huthi auf eine Schule sieben Menschen getötet und 60 weitere verletzt worden.",
@@ -754,215 +969,10 @@
       "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
      }
     ],
-    "importance": 7,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "fc9c1aa8000d",
-    "headline": "Pakistan schließt Al-Jazeera-Büro in Islamabad",
-    "teaser": "Pakistanische Sicherheitskräfte haben ein Büro des Senders Al Jazeera in Islamabad geschlossen, nachdem die Regierung dem Sender zwei Tage zuvor die Tätigkeit im Land untersagt hatte. Laut Reuters und BBC steht der Schritt im Zusammenhang mit der Berichterstattung über einen Angriff von Extremisten.",
-    "paragraphs": [
-     "Nach Angaben von Reuters, berichtet über die Website Al-Monitor, wurde das Büro in der Hauptstadt Islamabad von Sicherheitskräften versiegelt. Die Anordnung der Regierung zum Verbot der Arbeit des Senders war zwei Tage vor der Schließung ergangen.",
-     "Hintergrund ist ein Streit über die Berichterstattung zu einem Angriff von Milizionären auf ein Bergbauprojekt in der Provinz Belutschistan. Der Sender selbst sieht in dem Schritt laut BBC eine Einschränkung der Pressefreiheit."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-26T13:45:45.596Z",
-    "time": "2026-12-26T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "Reuters via Al-Monitor",
-      "url": "https://www.al-monitor.com/originals/2026/12/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage"
-     },
-     {
-      "name": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Faisal_Mosque_External_view_2.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Faisal_Mosque_External_view_2.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Yasirzeb"
-    },
-    "background": {
-     "title": "Islamabad",
-     "url": "https://de.wikipedia.org/wiki/Islamabad",
-     "text": "Islamabad ( Urdu {{#parsoid\\u0000fragment:15}} اسلام آباد \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u0627\\u0633\\u0644\\u0627\\u0645 \\u0622\\u0628\\u0627\\u062f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q1617 (urd)-\\u0646\\u0639\\u0645 \\u0627\\u0644\\u0628\\u062f\\u0644-\\u0627\\u0633\\u0644\\u0627\\u0645 \\u0622\\u0628\\u0627\\u062f.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> اسلام آباد ‚ Wohnsitz des Islam ‘ ) ist eine Stadt im Norden von Pakistan und die Hauptstadt Pakistans. Islamabad ist mit mehr als 1 Million Einwohnern die zehntgrößte Stadt Pakistans . Die Stadt wurde in den 1960er Jahren als geplante Stadt gegründet und auf einem schachbrettartigen Grundriss …"
-    }
-   },
-   {
-    "id": "f53293b03a2a",
-    "headline": "Mindestens 17 Tote durch Erdrutsche in Ecuador",
-    "teaser": "In der ecuadorianischen Provinz Esmeraldas sind nach Erdrutschen infolge heftigen Regens mindestens 17 Menschen ums Leben gekommen. Rettungskräfte suchen nach Überlebenden.",
-    "paragraphs": [
-     "Nach Angaben der Regierung Ecuadors lösten starke Regenfälle die Erdrutsche aus. Laut der Wikipedia-Chronik zu aktuellen Ereignissen, die sich auf Reuters beruft, sind die Opfer in den Orten Atacames und Esmeraldas zu beklagen. Die Niederschläge stehen demnach im Zusammenhang mit dem El-Niño-Phänomen der Jahre 2026 bis 2027."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-26T06:32:02.200Z",
-    "time": "2026-12-26T03:50:18.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
-     }
-    ],
     "importance": 6,
     "breaking": false,
     "image": null,
     "background": null
-   },
-   {
-    "id": "165365d6c9a2",
-    "headline": "Paraguay räumt Alberdi wegen steigenden Flusspegels",
-    "teaser": "Die paraguayische Regierung hat die freiwillige Räumung des gesamten Orts Alberdi im Departamento Ñeembucú mit rund 7.500 Einwohnern angekündigt. Grund ist der steigende Paraguay-Fluss, dessen Pegel durch El-Niño-bedingte Regenfälle zunimmt.",
-    "paragraphs": [
-     "Nach Angaben der Regierung ist der Auszug aus Alberdi freiwillig, betroffen sind alle rund 7.500 Einwohner. Die einzige Straßenverbindung des Orts droht laut der Lageübersicht von Wikipedia, die sich auf AFP beruft, überflutet zu werden.",
-     "Ein Offizier der paraguayischen Armee berichtet laut derselben Quelle, dass Stürme und Überschwemmungen im Zusammenhang mit El Niño seit dem 8. Dezember landesweit mindestens 28 Menschen getötet haben. Gleichzeitig erreicht der Paraguay in Asunción einen Rekordstand von 9,02 Metern."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-26T22:27:27.988Z",
-    "time": "2026-12-26T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/paraguay-evacuates-town-7500-amid-floods-linked-el-nino"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "075afea2fe3f",
-    "headline": "Brand in Pflegeheim in Brasilien: mindestens 14 Senioren tot",
-    "teaser": "In einem Altenheim im brasilianischen Bundesstaat Santa Catarina sind laut Berichten mindestens 14 ältere Menschen bei einem Brand ums Leben gekommen. Mehrere weitere Bewohner konnten gerettet werden.",
-    "paragraphs": [
-     "Der Brand ereignete sich in einer Einrichtung in Porto Belo. Nach einer Meldung, die unter anderem von Reuters übernommen wurde, wurden dabei sieben weitere Menschen verletzt. Laut Angaben von Behörden wurden außerdem weitere Bewohner aus dem Gebäude gerettet.",
-     "Die Quellen nennen unterschiedliche Zeitpunkte: Die BBC meldete den Vorfall am 26.12.2026, während der Eintrag der Wikipedia-Liste zu aktuellen Ereignissen auf den 25.12.2026 datiert ist."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-26T13:45:45.596Z",
-    "time": "2026-12-26T12:10:29.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Av._Gov_Celso_Ramos_-_panoramio.jpg/1280px-Av._Gov_Celso_Ramos_-_panoramio.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Av._Gov_Celso_Ramos_-_panoramio.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "caetano051068"
-    },
-    "background": {
-     "title": "Porto Belo",
-     "url": "https://de.wikipedia.org/wiki/Porto_Belo",
-     "text": "Porto Belo ist eine brasilianische Gemeinde im Bundesstaat Santa Catarina im Süden des Landes. Sie liegt an der Küste des Atlantischen Ozeans und gehört zu den touristisch bedeutenden Orten der Region. Die Einwohnerzahl wurde vom Instituto Brasileiro de Geografia e Estatística (IBGE) im Jahr 2025 auf rund 32.000 geschätzt."
-    }
-   },
-   {
-    "id": "a849fd88ab72",
-    "headline": "Selenskyj warnt vor möglichen massiven russischen Angriffen vor neuer Waffenruhe",
-    "teaser": "Der ukrainische Präsident Selenskyj hat vor möglichen massiven russischen Angriffen vor der nächsten Waffenruhe gewarnt. Laut BBC News wurde bei einem Angriff in Kiew eine Person getötet und 13 weitere verletzt.",
-    "paragraphs": [
-     "Auch aus Saporischschja und Odessa wurden nach Angaben der BBC Angriffe gemeldet. Die Warnung steht demnach im Zusammenhang mit den Ereignissen in Kiew und den weiteren Angriffen im Land."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-26T18:40:22.241Z",
-    "time": "2026-12-26T13:05:14.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
-    },
-    "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
-    }
    }
   ],
   "bgl": [
@@ -1343,8 +1353,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 30,
-   "ms": 164,
+   "count": 31,
+   "ms": 229,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1352,8 +1362,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 29,
-   "ms": 393,
+   "count": 14,
+   "ms": 162,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1362,7 +1372,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 18548,
+   "ms": 20113,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1371,7 +1381,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 710,
+   "ms": 407,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1380,7 +1390,7 @@
    "tab": "welt",
    "ok": true,
    "count": 4,
-   "ms": 2547,
+   "ms": 2963,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1389,7 +1399,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 19444,
+   "ms": 11435,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1398,7 +1408,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 14015,
+   "ms": 9495,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1407,7 +1417,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 4,
-   "ms": 3026,
+   "ms": 2047,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1416,7 +1426,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3837,
+   "ms": 2581,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1425,7 +1435,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 3025,
+   "ms": 2204,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1433,8 +1443,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 27,
-   "ms": 1851,
+   "count": 29,
+   "ms": 1116,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1443,7 +1453,7 @@
    "tab": "top",
    "ok": true,
    "count": 15,
-   "ms": 2604,
+   "ms": 3515,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1452,7 +1462,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2654,
+   "ms": 1981,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1495,9 +1505,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1052,
-  "input": 2107600,
-  "output": 575940,
-  "usd": 0.499
+  "calls": 1069,
+  "input": 2140316,
+  "output": 587118,
+  "usd": 0.508
  }
 }

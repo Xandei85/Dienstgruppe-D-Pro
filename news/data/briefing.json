@@ -1,32 +1,98 @@
 {
  "current": {
-  "key": "2026-12-27-abend",
-  "slot": "abend",
-  "label": "Abend-Lagebericht",
-  "generated": "2026-12-27T20:06:53.613Z",
-  "from": "2026-12-27T08:06:53.613Z",
-  "to": "2026-12-27T20:06:53.613Z",
+  "key": "2026-12-28-morgen",
+  "slot": "morgen",
+  "label": "Morgen-Lagebericht",
+  "generated": "2026-12-28T05:39:52.720Z",
+  "from": "2026-12-27T17:39:52.720Z",
+  "to": "2026-12-28T05:39:52.720Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Sonntagabend: Seuche, Nahost, Kamerun",
+  "title": "Lage am Montagmorgen: Mehrere Krisen",
   "overall": "angespannt",
-  "intro": "Guten Abend. Hier ist die Lage am Sonntag, dem 27. Dezember, um 21:06 Uhr, mit den Ereignissen der letzten 12 Stunden. Wir sprechen über Ebola im Kongo, Angriffe im Libanon und in Saudi-Arabien, ein Unglück bei einem Konzert in Kamerun, Wetterlagen im Himalaya, die Lage in Bangladesch und die Präsidentenwahl in Serbien.",
-  "outro": "Das war die Lage am Sonntagabend. Ich wünsche Ihnen eine gute Nacht.",
+  "intro": "Guten Morgen, am Montag, dem 28. Dezember, um 06:39 Uhr. Der Blick zurück umfasst die letzten zwölf Stunden, und im Mittelpunkt stehen tödliche Unglücke in Kamerun und im Jemen, die Ebola-Epidemie im Kongo sowie Spannungen im Nahen Osten und zwischen den USA und Kuba.",
+  "outro": "Das war die Lage am Montagmorgen. Wir melden uns mit den nächsten Entwicklungen.",
   "segments": [
    {
     "region": "Afrika",
+    "place": "Ngoa-Ekelle, Kamerun",
+    "lat": 3.87,
+    "lon": 11.52,
+    "zoom": 4,
+    "headline": "21 Tote bei Gedränge vor Konzert in Kamerun",
+    "facts": [
+     "Gedränge vor Konzert von Tiakola",
+     "Militärstadion Ngoa-Ekelle",
+     "Veranstalter festgenommen"
+    ],
+    "narration": "Beginnen wir in Afrika. Im kamerunischen Militärstadion Ngoa-Ekelle sind laut der BBC 21 Menschen bei einem Gedränge vor einem Konzert ums Leben gekommen. Nach Angaben eines Regierungsministers waren weit mehr Besucher erschienen, als das Stadion fassen konnte. Die Veranstalter wurden festgenommen.",
+    "level": "hoch",
+    "time": "2026-12-28T01:13:42.000Z",
+    "tab": "top",
+    "storyId": "c6e8895cfe7e",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wouri.jpg/500px-Wouri.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Wouri.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Prosper Mekem"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
+    "region": "Naher Osten",
+    "place": "Taiz, Jemen",
+    "lat": 13.58,
+    "lon": 44.02,
+    "zoom": 4,
+    "headline": "Rakete tötet mindestens 18 Menschen im Jemen",
+    "facts": [
+     "Ballistische Rakete nahe Taiz",
+     "Mindestens 18 Tote laut Wikipedia",
+     "Huthi beschuldigen Saudi-Arabien"
+    ],
+    "narration": "Weiter in den Nahen Osten. Nahe der jemenitischen Stadt Taiz sind laut einer Wikipedia-Übersicht mindestens 18 Menschen durch eine ballistische Rakete getötet worden. Die Huthi werfen Saudi-Arabien den Angriff vor, die international anerkannte Regierung beschuldigt dagegen die Huthi.",
+    "level": "hoch",
+    "time": "2026-12-27T12:00:00.000Z",
+    "tab": "welt",
+    "storyId": "f031063beb27",
+    "image": null,
+    "sourceCount": 2,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+     },
+     {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
+     }
+    ]
+   },
+   {
+    "region": "Afrika",
     "place": "Demokratische Republik Kongo",
-    "lat": -4,
-    "lon": 21.75,
+    "lat": -4.04,
+    "lon": 21.76,
     "zoom": 2,
-    "headline": "Mehr als 14.000 Ebola-Fälle im Kongo registriert",
+    "headline": "Mehr als 14.000 Ebola-Fälle im Kongo",
     "facts": [
      "14.001 Fälle seit Ausbruch im Mai",
-     "7.066 Todesfälle laut Gesundheitsministerium",
-     "Angaben vom Sonntag"
+     "7.066 Todesfälle laut Ministerium",
+     "Angaben vom Gesundheitsministerium"
     ],
-    "narration": "Die Regierung der Demokratischen Republik Kongo hat die bisher höchsten Zahlen zum Ebola-Ausbruch veröffentlicht. Nach Angaben des Gesundheitsministeriums wurden seit dem Ausbruch im Mai insgesamt 14.001 Fälle registriert. Davon endeten 7.066 Fälle tödlich. Die Angaben nannte das Ministerium am Sonntag.",
+    "narration": "Auch in Afrika verschärft sich die Lage bei einer Epidemie. In der Demokratischen Republik Kongo sind laut Regierung seit dem Ausbruch im Mai insgesamt 14.001 Ebola-Fälle registriert worden. Das Gesundheitsministerium nennt 7.066 Todesfälle.",
     "level": "hoch",
     "time": "2026-12-27T19:07:38.000Z",
     "tab": "top",
@@ -47,148 +113,22 @@
     ]
    },
    {
-    "region": "Naher Osten",
-    "place": "Südlich von Beirut, Libanon",
-    "lat": 33.85,
-    "lon": 35.52,
-    "zoom": 4,
-    "headline": "Israelischer Angriff tötet ranghohen Hisbollah-Kommandeur",
-    "facts": [
-     "Hisbollah-Stabschef Mohammad Ali Sharf getötet",
-     "Angriff laut BBC der bedeutendste seit Juni",
-     "Trauerzug mit zahlreichen Menschen"
-    ],
-    "narration": "Im Libanon ist nach Angaben der BBC ein israelischer Luftangriff südlich von Beirut tödlich verlaufen. Getötet wurde der Stabschef der Hisbollah, Mohammad Ali Sharf. Laut BBC handelt es sich um den bedeutendsten israelischen Angriff auf die Hisbollah seit Anfang des Monats. Am Tag darauf versammelten sich zahlreiche Menschen zu seiner Beerdigung.",
-    "level": "hoch",
-    "time": "2026-12-27T17:51:10.000Z",
-    "tab": "welt",
-    "storyId": "24b515b7a16f",
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Yoniw"
-    },
-    "sourceCount": 3,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
-     },
-     {
-      "name": "The Times of Israel",
-      "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
-     }
-    ]
-   },
-   {
-    "region": "Afrika",
-    "place": "Jaunde, Kamerun",
-    "lat": 3.87,
-    "lon": 11.52,
-    "zoom": 4,
-    "headline": "Massenandrang bei Konzert in Jaunde: Mindestens 20 Tote",
-    "facts": [
-     "Mindestens 20 bis 21 Tote laut Berichten",
-     "Konzert des Rappers Tiakola",
-     "Verletzte nach Gedränge am Eingang"
-    ],
-    "narration": "In der kamerunischen Hauptstadt Jaunde sind bei einem Konzert des Rappers Tiakola mindestens 20 Menschen ums Leben gekommen. Laut BBC drängten Menschen am Eingang des Veranstaltungsorts, einige stürzten und wurden niedergetrampelt. Die Quelle Wikipedia nennt mindestens 21 Tote und 31 Verletzte. Die Veranstaltung war von Tausenden Fans besucht worden.",
-    "level": "hoch",
-    "time": "2026-12-27T15:37:15.000Z",
-    "tab": "welt",
-    "storyId": "e1da90dc1d71",
-    "image": null,
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ]
-   },
-   {
-    "region": "Naher Osten",
-    "place": "Riad, Saudi-Arabien",
-    "lat": 24.71,
-    "lon": 46.68,
-    "zoom": 4,
-    "headline": "Zwei Frauen in Riad durch Raketentrümmer getötet",
-    "facts": [
-     "Trümmer einer abgefangenen Houthi-Rakete",
-     "24 weitere Menschen verletzt",
-     "Erste Todesopfer in Riad seit Oktober"
-    ],
-    "narration": "Auch in Saudi-Arabien gibt es Opfer. In der Hauptstadt Riad kamen zwei Frauen durch Trümmerteile einer abgefangenen Rakete der Houthi-Rebellen ums Leben. Nach Angaben der Behörden handelt es sich um die ersten Todesopfer in Riad seit Oktober. Laut Reuters waren die Getöteten eine Ägypterin und eine Syrerin, außerdem wurden 24 Menschen verletzt.",
-    "level": "mittel",
-    "time": "2026-12-27T12:01:12.000Z",
-    "tab": "welt",
-    "storyId": "edd706b737ff",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "B.alotaby"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
-     }
-    ]
-   },
-   {
     "region": "Asien",
     "place": "Himalaya",
     "lat": 28,
     "lon": 85,
-    "zoom": 3,
-    "headline": "Schnee und Regen im Himalaya: Lawinengefahr steigt",
+    "zoom": 2,
+    "headline": "Rekordschnee im Himalaya erhöht Lawinengefahr",
     "facts": [
-     "Mindestens zehn Tote in 48 Stunden",
-     "Lawinen- und Erdrutschgefahr erhöht",
-     "Experten verweisen auf El Niño"
+     "Rekordschnee und Regen im Himalaya",
+     "Lawinen- und Erdrutschgefahr steigt",
+     "Mindestens zehn Tote in 48 Stunden"
     ],
-    "narration": "Im Himalaya haben außergewöhnlich starke Schneefälle und Regen die Gefahr von Lawinen und Erdrutschen erhöht. Laut BBC sind in der Region innerhalb von 48 Stunden mindestens zehn Menschen gestorben. Nach Angaben der BBC führen Experten die großen Niederschlagsmengen mit El Niño in Verbindung.",
+    "narration": "In Asien sorgt Rekordschnee im Himalaya für Sorgen. Laut BBC ist die Gefahr von Lawinen und Erdrutschen gestiegen. In der Region sind den Angaben zufolge in den vergangenen 48 Stunden mindestens zehn Menschen ums Leben gekommen.",
     "level": "mittel",
-    "time": "2026-12-27T18:18:37.000Z",
-    "tab": "welt",
-    "storyId": "42c70a6961c8",
+    "time": "2026-12-27T22:37:54.000Z",
+    "tab": "top",
+    "storyId": "436dcee84a38",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg",
@@ -205,140 +145,499 @@
     ]
    },
    {
-    "region": "Asien",
-    "place": "Bangladesch",
-    "lat": 23.81,
-    "lon": 90.41,
-    "zoom": 2,
-    "headline": "Bangladesch droht Ex-Premierministerin Hasina mit Festnahme",
+    "region": "Naher Osten",
+    "place": "Beqaa-Tal und Dahieh, Libanon",
+    "lat": 33.87,
+    "lon": 35.96,
+    "zoom": 3,
+    "headline": "Luftangriffe im Libanon auf Hisbollah-Ziele",
     "facts": [
-     "Oberster Staatsanwalt kündigt Festnahme an",
-     "Hasina lebt laut Wikipedia im indischen Exil",
-     "Unruhe in einer Grenzstadt"
+     "Angriffe im Beqaa-Tal laut Wikipedia",
+     "Gebäude in Nabi Chit getroffen",
+     "Drei Luftangriffe bei Beirut gemeldet"
     ],
-    "narration": "Aus Bangladesch kommt eine Drohung gegen die frühere Premierministerin Sheikh Hasina. Der oberste Staatsanwalt Aminul Islam hat angekündigt, sie festnehmen zu lassen, falls sie aus dem indischen Exil zurückkehrt. Nach Angaben der Nachrichtenagentur AFP wurde dieser Schritt ausdrücklich angekündigt. Gleichzeitig wächst die Unruhe in einer Grenzstadt.",
+    "narration": "Im Nahen Osten gibt es außerdem neue Luftangriffe im Libanon. Laut Wikipedia hat Israel Einrichtungen der Hisbollah im Beqaa-Tal im Osten des Landes angegriffen, darunter ein Gebäude in Nabi Chit. Auch in Dahieh bei Beirut sollen drei Luftangriffe auf ein Gebäude verübt worden sein, wobei israelische Medien eine Verantwortung zurückweisen.",
     "level": "mittel",
     "time": "2026-12-27T12:00:00.000Z",
     "tab": "welt",
-    "storyId": "aa7101f4dde8",
+    "storyId": "386c1935f9eb",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/HaretHreyk1.jpg/1280px-HaretHreyk1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:HaretHreyk1.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Bertramz"
     },
-    "sourceCount": 2,
+    "sourceCount": 1,
     "sources": [
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
      },
      {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+      "name": "Al Jazeera",
+      "url": "https://aje.news/9cu07l?update=5282349"
      },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
      }
     ]
    },
    {
-    "region": "Europa",
-    "place": "Belgrad, Serbien",
-    "lat": 44.79,
-    "lon": 20.45,
+    "region": "Amerika",
+    "place": "Havanna, Kuba",
+    "lat": 23.11,
+    "lon": -82.37,
     "zoom": 2,
-    "headline": "Serbien wählt einen neuen Präsidenten",
+    "headline": "US-Militär übt vor Kuba, Warnung an Trump",
     "facts": [
-     "Drei Kandidaten stehen zur Wahl",
-     "Wahllokale schließen am Abend",
-     "Wahlkampf überschattet von Fabrikexplosion"
+     "US-Militär übt nahe Kuba",
+     "US-Abgeordnete warnen vor Angriff",
+     "Kubas Präsident: Land ergibt sich nicht"
     ],
-    "narration": "In Serbien läuft die Präsidentenwahl, und die Wahllokale schließen. Laut BBC stehen drei Kandidaten zur Wahl. Nach Angaben der BBC wurde der Wahlkampf von einer Fabrikexplosion Anfang des Monats überschattet, bei der 20 Menschen getötet und 1.800 verletzt wurden. Wikipedia nennt als Kandidaten Radomir Saičić, Ivica Dačić und Bogoljub Karić.",
-    "level": "niedrig",
-    "time": "2026-12-27T20:01:39.000Z",
+    "narration": "Nach Amerika. Das US-Militär führt laut NPR Übungen nahe Kuba durch, während US-Abgeordnete Präsident Trump davor warnen, das Land anzugreifen. Kubas Präsident Miguel Díaz-Canel betont, sein Land werde sich nicht ergeben. Als Gründe für die angespannte Lage nennt der Sender verschärfte Sanktionen und Energiebeschränkungen.",
+    "level": "mittel",
+    "time": "2026-12-27T21:12:10.000Z",
     "tab": "top",
-    "storyId": "fcd7629e8dc8",
+    "storyId": "c68fe2646cbc",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
      "license": "Public domain",
      "licenseUrl": "",
-     "author": "NASA"
+     "author": "unbekannt"
     },
-    "sourceCount": 3,
+    "sourceCount": 1,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-     },
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+     }
+    ]
+   },
+   {
+    "region": "Heimat",
+    "place": "Berchtesgaden, Bad Reichenhall und …",
+    "lat": 47.63,
+    "lon": 13,
+    "zoom": 3,
+    "headline": "Wetterwarnungen für Berchtesgadener Land",
+    "facts": [
+     "Leichter Schneefall ab 1000 Metern",
+     "Glätte bis 12 Uhr, Schneefallgrenze 1500 Meter",
+     "Sturmböen bis 85 km/h oberhalb 1500 Meter"
+    ],
+    "narration": "Zum Schluss ins Berchtesgadener Land. Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall und Ramsau mehrere Warnungen herausgegeben. Oberhalb von 1000 Metern fällt leichter Schneefall, und es wird verbreitet glatt. Oberhalb von 1500 Metern sind bis Mitternacht Sturmböen bis 85 km/h möglich, weshalb Autofahrer ihre Fahrweise anpassen und lose Gegenstände sichern sollten.",
+    "level": "mittel",
+    "time": "2026-12-28T05:00:00.000Z",
+    "tab": "bgl",
+    "storyId": "11b4a6efa52e",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
+    },
+    "sourceCount": 1,
+    "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
     ]
    }
   ],
   "next": {
-   "label": "Morgen-Lagebericht",
-   "at": "2026-12-28T04:30:00.000Z"
+   "label": "Abend-Lagebericht",
+   "at": "2026-12-28T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-27-abend-my6a4ip9.mp3",
-   "duration": 156.493,
+   "src": "data/audio/2026-12-28-morgen-my6uldsg.mp3",
+   "duration": 139.305,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 18.73
+     "end": 16.28
     },
     {
-     "start": 19.43,
-     "end": 37.03
+     "start": 16.98,
+     "end": 32.77
     },
     {
-     "start": 37.73,
-     "end": 55.79
+     "start": 33.47,
+     "end": 47.68
     },
     {
-     "start": 56.49,
-     "end": 76.54
+     "start": 48.38,
+     "end": 62.62
     },
     {
-     "start": 77.24,
-     "end": 95.87
+     "start": 63.32,
+     "end": 76.11
     },
     {
-     "start": 96.57,
-     "end": 112.01
+     "start": 76.81,
+     "end": 94.78
     },
     {
-     "start": 112.71,
-     "end": 130.92
+     "start": 95.48,
+     "end": 112.28
     },
     {
-     "start": 131.62,
-     "end": 151.89
+     "start": 112.98,
+     "end": 134.35
     },
     {
-     "start": 152.59,
-     "end": 155.79
+     "start": 135.05,
+     "end": 138.6
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-27-abend",
+   "slot": "abend",
+   "label": "Abend-Lagebericht",
+   "generated": "2026-12-27T20:06:53.613Z",
+   "from": "2026-12-27T08:06:53.613Z",
+   "to": "2026-12-27T20:06:53.613Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Sonntagabend: Seuche, Nahost, Kamerun",
+   "overall": "angespannt",
+   "intro": "Guten Abend. Hier ist die Lage am Sonntag, dem 27. Dezember, um 21:06 Uhr, mit den Ereignissen der letzten 12 Stunden. Wir sprechen über Ebola im Kongo, Angriffe im Libanon und in Saudi-Arabien, ein Unglück bei einem Konzert in Kamerun, Wetterlagen im Himalaya, die Lage in Bangladesch und die Präsidentenwahl in Serbien.",
+   "outro": "Das war die Lage am Sonntagabend. Ich wünsche Ihnen eine gute Nacht.",
+   "segments": [
+    {
+     "region": "Afrika",
+     "place": "Demokratische Republik Kongo",
+     "lat": -4,
+     "lon": 21.75,
+     "zoom": 2,
+     "headline": "Mehr als 14.000 Ebola-Fälle im Kongo registriert",
+     "facts": [
+      "14.001 Fälle seit Ausbruch im Mai",
+      "7.066 Todesfälle laut Gesundheitsministerium",
+      "Angaben vom Sonntag"
+     ],
+     "narration": "Die Regierung der Demokratischen Republik Kongo hat die bisher höchsten Zahlen zum Ebola-Ausbruch veröffentlicht. Nach Angaben des Gesundheitsministeriums wurden seit dem Ausbruch im Mai insgesamt 14.001 Fälle registriert. Davon endeten 7.066 Fälle tödlich. Die Angaben nannte das Ministerium am Sonntag.",
+     "level": "hoch",
+     "time": "2026-12-27T19:07:38.000Z",
+     "tab": "top",
+     "storyId": "432d4fd95708",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Uwe Dedering"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Südlich von Beirut, Libanon",
+     "lat": 33.85,
+     "lon": 35.52,
+     "zoom": 4,
+     "headline": "Israelischer Angriff tötet ranghohen Hisbollah-Kommandeur",
+     "facts": [
+      "Hisbollah-Stabschef Mohammad Ali Sharf getötet",
+      "Angriff laut BBC der bedeutendste seit Juni",
+      "Trauerzug mit zahlreichen Menschen"
+     ],
+     "narration": "Im Libanon ist nach Angaben der BBC ein israelischer Luftangriff südlich von Beirut tödlich verlaufen. Getötet wurde der Stabschef der Hisbollah, Mohammad Ali Sharf. Laut BBC handelt es sich um den bedeutendsten israelischen Angriff auf die Hisbollah seit Anfang des Monats. Am Tag darauf versammelten sich zahlreiche Menschen zu seiner Beerdigung.",
+     "level": "hoch",
+     "time": "2026-12-27T17:51:10.000Z",
+     "tab": "welt",
+     "storyId": "24b515b7a16f",
+     "image": {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Yoniw"
+     },
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
+      },
+      {
+       "name": "The Times of Israel",
+       "url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+      }
+     ]
+    },
+    {
+     "region": "Afrika",
+     "place": "Jaunde, Kamerun",
+     "lat": 3.87,
+     "lon": 11.52,
+     "zoom": 4,
+     "headline": "Massenandrang bei Konzert in Jaunde: Mindestens 20 Tote",
+     "facts": [
+      "Mindestens 20 bis 21 Tote laut Berichten",
+      "Konzert des Rappers Tiakola",
+      "Verletzte nach Gedränge am Eingang"
+     ],
+     "narration": "In der kamerunischen Hauptstadt Jaunde sind bei einem Konzert des Rappers Tiakola mindestens 20 Menschen ums Leben gekommen. Laut BBC drängten Menschen am Eingang des Veranstaltungsorts, einige stürzten und wurden niedergetrampelt. Die Quelle Wikipedia nennt mindestens 21 Tote und 31 Verletzte. Die Veranstaltung war von Tausenden Fans besucht worden.",
+     "level": "hoch",
+     "time": "2026-12-27T15:37:15.000Z",
+     "tab": "welt",
+     "storyId": "e1da90dc1d71",
+     "image": null,
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/africa/least-21-killed-cameroon-stadium-crush-ahead-concert-2026-12-27/"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-top-1016-xml-mrss"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Riad, Saudi-Arabien",
+     "lat": 24.71,
+     "lon": 46.68,
+     "zoom": 4,
+     "headline": "Zwei Frauen in Riad durch Raketentrümmer getötet",
+     "facts": [
+      "Trümmer einer abgefangenen Houthi-Rakete",
+      "24 weitere Menschen verletzt",
+      "Erste Todesopfer in Riad seit Oktober"
+     ],
+     "narration": "Auch in Saudi-Arabien gibt es Opfer. In der Hauptstadt Riad kamen zwei Frauen durch Trümmerteile einer abgefangenen Rakete der Houthi-Rebellen ums Leben. Nach Angaben der Behörden handelt es sich um die ersten Todesopfer in Riad seit Oktober. Laut Reuters waren die Getöteten eine Ägypterin und eine Syrerin, außerdem wurden 24 Menschen verletzt.",
+     "level": "mittel",
+     "time": "2026-12-27T12:01:12.000Z",
+     "tab": "welt",
+     "storyId": "edd706b737ff",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "B.alotaby"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+      }
+     ]
+    },
+    {
+     "region": "Asien",
+     "place": "Himalaya",
+     "lat": 28,
+     "lon": 85,
+     "zoom": 3,
+     "headline": "Schnee und Regen im Himalaya: Lawinengefahr steigt",
+     "facts": [
+      "Mindestens zehn Tote in 48 Stunden",
+      "Lawinen- und Erdrutschgefahr erhöht",
+      "Experten verweisen auf El Niño"
+     ],
+     "narration": "Im Himalaya haben außergewöhnlich starke Schneefälle und Regen die Gefahr von Lawinen und Erdrutschen erhöht. Laut BBC sind in der Region innerhalb von 48 Stunden mindestens zehn Menschen gestorben. Nach Angaben der BBC führen Experten die großen Niederschlagsmengen mit El Niño in Verbindung.",
+     "level": "mittel",
+     "time": "2026-12-27T18:18:37.000Z",
+     "tab": "welt",
+     "storyId": "42c70a6961c8",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "NASA"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Asien",
+     "place": "Bangladesch",
+     "lat": 23.81,
+     "lon": 90.41,
+     "zoom": 2,
+     "headline": "Bangladesch droht Ex-Premierministerin Hasina mit Festnahme",
+     "facts": [
+      "Oberster Staatsanwalt kündigt Festnahme an",
+      "Hasina lebt laut Wikipedia im indischen Exil",
+      "Unruhe in einer Grenzstadt"
+     ],
+     "narration": "Aus Bangladesch kommt eine Drohung gegen die frühere Premierministerin Sheikh Hasina. Der oberste Staatsanwalt Aminul Islam hat angekündigt, sie festnehmen zu lassen, falls sie aus dem indischen Exil zurückkehrt. Nach Angaben der Nachrichtenagentur AFP wurde dieser Schritt ausdrücklich angekündigt. Gleichzeitig wächst die Unruhe in einer Grenzstadt.",
+     "level": "mittel",
+     "time": "2026-12-27T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "aa7101f4dde8",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Faisal Akram from Dhaka, Bangladesh"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+      },
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Belgrad, Serbien",
+     "lat": 44.79,
+     "lon": 20.45,
+     "zoom": 2,
+     "headline": "Serbien wählt einen neuen Präsidenten",
+     "facts": [
+      "Drei Kandidaten stehen zur Wahl",
+      "Wahllokale schließen am Abend",
+      "Wahlkampf überschattet von Fabrikexplosion"
+     ],
+     "narration": "In Serbien läuft die Präsidentenwahl, und die Wahllokale schließen. Laut BBC stehen drei Kandidaten zur Wahl. Nach Angaben der BBC wurde der Wahlkampf von einer Fabrikexplosion Anfang des Monats überschattet, bei der 20 Menschen getötet und 1.800 verletzt wurden. Wikipedia nennt als Kandidaten Radomir Saičić, Ivica Dačić und Bogoljub Karić.",
+     "level": "niedrig",
+     "time": "2026-12-27T20:01:39.000Z",
+     "tab": "top",
+     "storyId": "fcd7629e8dc8",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "NASA"
+     },
+     "sourceCount": 3,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+      },
+      {
+       "name": "AFP via France 24",
+       "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Morgen-Lagebericht",
+    "at": "2026-12-28T04:30:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-27-abend-my6a4ip9.mp3",
+    "duration": 156.493,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 18.73
+     },
+     {
+      "start": 19.43,
+      "end": 37.03
+     },
+     {
+      "start": 37.73,
+      "end": 55.79
+     },
+     {
+      "start": 56.49,
+      "end": 76.54
+     },
+     {
+      "start": 77.24,
+      "end": 95.87
+     },
+     {
+      "start": 96.57,
+      "end": 112.01
+     },
+     {
+      "start": 112.71,
+      "end": 130.92
+     },
+     {
+      "start": 131.62,
+      "end": 151.89
+     },
+     {
+      "start": 152.59,
+      "end": 155.79
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-27-morgen",
    "slot": "morgen",
@@ -943,50 +1242,6 @@
    "next": {
     "label": "Morgen-Lagebericht",
     "at": "2026-12-27T04:30:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-26-abend-my4zry2l.mp3",
-    "duration": 180.707,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 15.83
-     },
-     {
-      "start": 16.53,
-      "end": 43.07
-     },
-     {
-      "start": 43.77,
-      "end": 68.23
-     },
-     {
-      "start": 68.93,
-      "end": 90.52
-     },
-     {
-      "start": 91.22,
-      "end": 114.46
-     },
-     {
-      "start": 115.16,
-      "end": 133.56
-     },
-     {
-      "start": 134.26,
-      "end": 153.32
-     },
-     {
-      "start": 154.02,
-      "end": 176.52
-     },
-     {
-      "start": 177.22,
-      "end": 180.01
-     }
-    ]
    }
   },
   {
@@ -1677,318 +1932,20 @@
     "label": "Abend-Lagebericht",
     "at": "2026-12-25T20:00:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-24-abend",
-   "slot": "abend",
-   "label": "Abend-Lagebericht",
-   "generated": "2026-12-24T20:31:53.752Z",
-   "from": "2026-12-24T08:31:53.752Z",
-   "to": "2026-12-24T20:31:53.752Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Heiligabend: Unwetter, Anschläge, Krisen",
-   "overall": "angespannt",
-   "intro": "Guten Abend. Hier ist der Lagebericht für Donnerstag, den 24. Dezember, 21:31 Uhr, mit Blick auf die vergangenen zwölf Stunden. Im Mittelpunkt stehen Überschwemmungen in Kinshasa, ein Anschlag in Pakistan, ein Erdrutsch in Peru, Kämpfe im Jemen, die Weihnachtswaffenruhe zwischen Russland und der Ukraine sowie eine Unwetterwarnung für das Berchtesgadener Land.",
-   "outro": "Das war die Lage am Abend des 24. Dezember. Wir wünschen Ihnen eine ruhige Nacht und frohe Weihnachten.",
-   "segments": [
-    {
-     "region": "Afrika",
-     "place": "Kinshasa, Demokratische Republik Kongo",
-     "lat": -4.44,
-     "lon": 15.27,
-     "zoom": 4,
-     "headline": "Überschwemmungen in Kinshasa: 115 Tote",
-     "facts": [
-      "115 Todesopfer nach Überschwemmungen",
-      "Zwölf Menschen gelten als vermisst",
-      "Überschwemmungen im gesamten Stadtgebiet"
-     ],
-     "narration": "Wir beginnen in Afrika. In Kinshasa, der Hauptstadt der Demokratischen Republik Kongo, steigt nach heftigen Überschwemmungen der vergangenen Tage die Zahl der Todesopfer laut einer Übersicht von Wikipedia auf 115. Zwölf weitere Menschen gelten als vermisst. Die Angaben stammen aus einer Meldung der Nachrichtenagentur Xinhua.",
-     "level": "hoch",
-     "time": "2026-12-24T12:00:00.000Z",
-     "tab": "top",
-     "storyId": "6de7ab62504a",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:La_Gombe%2C_Kinshasa%2C_RDC_(cropped).jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": "Francis Shok Mweze"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-      },
-      {
-       "name": "Xinhua",
-       "url": "https://english.news.cn/20261225/7b6a9830586d4c10b451ffe880f4228c/c.html"
-      }
-     ]
-    },
-    {
-     "region": "Naher Osten und Südasien",
-     "place": "Qambar Khel, Khyber Pakhtunkhwa, …",
-     "lat": 34.2,
-     "lon": 71.5,
-     "zoom": 4,
-     "headline": "Selbstmordanschlag auf Beerdigung in Pakistan",
-     "facts": [
-      "Mindestens 27 Tote nach Anschlag",
-      "Attentäter sprengte sich unter Trauergästen in die Luft",
-      "Opferzahlen weichen zwischen Quellen ab"
-     ],
-     "narration": "Weiter nach Pakistan. Im Nordwesten des Landes hat sich ein Selbstmordattentäter bei einer Beerdigung in Qambar Khel in die Luft gesprengt. Mehrere Quellen melden 27 Tote, die Angaben zu den Verletzten schwanken. Nach Angaben von NPR gehört der Anschlag zu den tödlichsten im Land seit einigen Jahren.",
-     "level": "hoch",
-     "time": "2026-12-24T16:45:00.000Z",
-     "tab": "welt",
-     "storyId": "3f84d558fa90",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Lake_Swatvalley_x100.JPG/500px-Lake_Swatvalley_x100.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Lake_Swatvalley_x100.JPG",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-      "author": "Isruma"
-     },
-     "sourceCount": 6,
-     "sources": [
-      {
-       "name": "thedailystar.net",
-       "url": "https://www.thedailystar.net/news/world/asia/news/suicide-bomber-kills-least-27-northwest-pakistan-4368791"
-      },
-      {
-       "name": "wdsu.com",
-       "url": "https://www.wdsu.com/article/suicide-bomber-kills-injures-dozens-funeral-northwestern-pakistan/74788860"
-      },
-      {
-       "name": "wsbt.com",
-       "url": "https://wsbt.com/news/nation-world/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan"
-      },
-      {
-       "name": "illawarramercury.com.au",
-       "url": "https://www.illawarramercury.com.au/story/9414027/death-toll-climbs-as-suicide-bomber-targets-funeral/"
-      },
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Südamerika",
-     "place": "Peru",
-     "lat": -9.19,
-     "lon": -75.02,
-     "zoom": 2,
-     "headline": "Erdrutsch in Peru: Dutzende Tote",
-     "facts": [
-      "Mehrere Fahrzeuge verschüttet",
-      "Dutzende Menschen sollen gestorben sein",
-      "Angaben nach ersten Berichten"
-     ],
-     "narration": "Nach Südamerika. In Peru sind nach übereinstimmenden Überschriften mehrere Fahrzeuge von einem Erdrutsch verschüttet worden. Nach ersten Angaben sollen dabei Dutzende Menschen ums Leben gekommen sein. Weitere Einzelheiten liegen bislang nicht vor.",
-     "level": "hoch",
-     "time": "2026-12-24T16:45:00.000Z",
-     "tab": "welt",
-     "storyId": "d23747973ff7",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ica_dunes.JPG/500px-Ica_dunes.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:Ica_dunes.JPG",
-      "license": "GFDL",
-      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-      "author": "Hph at German Wikipedia"
-     },
-     "sourceCount": 11,
-     "sources": []
-    },
-    {
-     "region": "Naher Osten",
-     "place": "Taiz, Jemen",
-     "lat": 13.58,
-     "lon": 44.02,
-     "zoom": 4,
-     "headline": "Huthi erobern Anhöhe über Taiz im Jemen",
-     "facts": [
-      "Mindestens 25 Soldaten getötet",
-      "Huthi nahmen Anhöhe über der Stadt ein",
-      "Angaben zu 92 getöteten Kämpfern"
-     ],
-     "narration": "Im Jemen haben die Huthi nach Medienberichten den höchsten Punkt nahe der belagerten Stadt Taiz eingenommen. Dabei sollen mindestens 25 Soldaten der Regierung getötet worden sein. Die Zahlen der Kämpfer weichen zwischen den Quellen deutlich voneinander ab und lassen sich nicht ohne Weiteres abgleichen.",
-     "level": "hoch",
-     "time": "2026-12-24T16:00:00.000Z",
-     "tab": "welt",
-     "storyId": "da823c1ce955",
-     "image": null,
-     "sourceCount": 5,
-     "sources": [
-      {
-       "name": "naharnet.com",
-       "url": "https://www.naharnet.com:443/stories/en/324653-yemen-s-houthis-seize-key-peak-overlooking-besieged-city"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-      },
-      {
-       "name": "Times of Israel",
-       "url": "https://www.timesofisrael.com/iran-backed-houthis-seize-key-peak-overlooking-besieged-yemen-city/"
-      },
-      {
-       "name": "Arab News",
-       "url": "https://www.arabnews.com/middle-east/yemeni-forces-launch-913-operations-against-houthis-neutralizing-649-targets-3017569"
-      },
-      {
-       "name": "Middle East Eye",
-       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/strikes-sanaa-taiz-intensify-injuring-several-people"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Ukraine und Russland",
-     "lat": 49,
-     "lon": 32,
-     "zoom": 2,
-     "headline": "Weihnachtswaffenruhe zwischen Ukraine und Russland",
-     "facts": [
-      "Zweitägige Feuerpause unter Vermittlung der USA",
-      "Beide Seiten werfen sich Verstöße vor",
-      "Ukraine und Verbündete fordern Verlängerung"
-     ],
-     "narration": "Auch in Europa steht die Weihnachtswaffenruhe zwischen der Ukraine und Russland im Fokus. Nach Angaben beider Seiten hält die Feuerpause weitgehend, doch beide werfen sich gegenseitig Verstöße vor. Selenskyj beschreibt die Lage als weitgehend ruhig, Putin spricht von kleineren Verstößen ohne größere Folgen.",
-     "level": "mittel",
-     "time": "2026-12-24T17:14:35.000Z",
-     "tab": "welt",
-     "storyId": "c046f1d92064",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
-     },
-     "sourceCount": 10,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "kcci.com",
-       "url": "https://www.kcci.com/article/us-brokered-christmas-truce-begins-between-russia-ukraine/74789044"
-      },
-      {
-       "name": "vol.at",
-       "url": "https://www.vol.at/weihnachtswaffenruhe-in-der-ukraine-haelt-weitgehend/11699030"
-      },
-      {
-       "name": "sn.at",
-       "url": "https://www.sn.at/politik/weltpolitik/weihnachtswaffenruhe-in-der-ukraine-haelt-weitgehend-art-691027"
-      },
-      {
-       "name": "asiaone.com",
-       "url": "https://www.asiaone.com/world/us-brokered-christmas-truce-begins-between-russia-and-ukraine"
-      }
-     ]
-    },
-    {
-     "region": "Naher Osten",
-     "place": "Straße von Hormus",
-     "lat": 26.57,
-     "lon": 56.25,
-     "zoom": 3,
-     "headline": "Iran meldet Zerstörung in der Straße von Hormus",
-     "facts": [
-      "Revolutionsgarden melden Zerstörung eines US-Schiffs",
-      "Ein Tanker soll während der Durchfahrt angegriffen worden …",
-      "Unabhängige Bestätigung liegt nicht vor"
-     ],
-     "narration": "Zurück in den Nahen Osten, in die Straße von Hormus. Die iranische Revolutionsgarden-Marine teilt mit, ein unbemanntes Schiff der US-Marine zerstört zu haben. Zeitgleich soll ein Tanker auf der Durchfahrt angegriffen worden sein. Eine unabhängige Bestätigung liegt laut den vorliegenden Quellen nicht vor.",
-     "level": "mittel",
-     "time": "2026-12-24T12:00:00.000Z",
-     "tab": "welt",
-     "storyId": "0f090459b9a0",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1280px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "MODIS Land Rapid Response Team, NASA GSFC"
-     },
-     "sourceCount": 3,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_24"
-      },
-      {
-       "name": "Asharq al-Awsat",
-       "url": "https://english.aawsat.com/world/5356343-iran%E2%80%99s-revolutionary-guards-say-they-destroyed-us-unmanned-vessel-strait-hormuz"
-      },
-      {
-       "name": "Iran International",
-       "url": "https://www.iranintl.com/en/202612241188"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://aje.news/uocksi?update=5271828"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgadener Land",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 3,
-     "headline": "Schnee, Sturm und Dauerregen erwartet",
-     "facts": [
-      "Warnung bis 26.12.2026, 08:00 Uhr",
-      "Schnee über 1000 Metern, Sturmböen bis 90",
-      "Gefahr durch umstürzende Bäume"
-     ],
-     "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall, Ramsau und Freilassing vor Schneefall, Sturmböen und ergiebigem Dauerregen. Oberhalb von 1000 Metern werden 10 bis 20 Zentimeter Neuschnee erwartet, und es droht Glätte. Die Behörden empfehlen angepasste Fahrweise und den Verzicht auf unnötige Fahrten.",
-     "level": "mittel",
-     "time": "2026-12-24T23:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "cdbfcc32f495",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Morgen-Lagebericht",
-    "at": "2026-12-25T04:30:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 24,
-   "input": 196134,
-   "output": 87935
+   "calls": 25,
+   "input": 203889,
+   "output": 91605
   }
  },
- "generated": "2026-12-27T20:06:53.613Z",
+ "generated": "2026-12-28T05:39:52.720Z",
  "costThisMonth": {
-  "calls": 24,
-  "input": 196134,
-  "output": 87935,
-  "usd": 0.064
+  "calls": 25,
+  "input": 203889,
+  "output": 91605,
+  "usd": 0.066
  }
 }

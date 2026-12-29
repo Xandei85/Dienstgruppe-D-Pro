@@ -1,18 +1,18 @@
 {
  "current": {
-  "key": "2026-12-29-morgen",
-  "slot": "morgen",
-  "label": "Morgen-Lagebericht",
-  "generated": "2026-12-29T07:12:07.270Z",
-  "from": "2026-12-28T19:12:07.270Z",
-  "to": "2026-12-29T07:12:07.270Z",
+  "key": "2026-12-29-abend",
+  "slot": "abend",
+  "label": "Abend-Lagebericht",
+  "generated": "2026-12-29T22:05:18.570Z",
+  "from": "2026-12-29T10:05:18.570Z",
+  "to": "2026-12-29T22:05:18.570Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Dienstagmorgen: Kuba, Sudan, Hasina",
+  "title": "Lage am Abend: Spannungen und Katastrophen",
   "overall": "angespannt",
-  "intro": "Guten Morgen, willkommen zum Lagebericht von Dienstag, dem 29. Dezember, 08:12 Uhr. Wir blicken auf die letzten zwölf Stunden und die wichtigsten Themen: den Angriff der USA auf Kuba, Kämpfe im Sudan, die gescheiterte Rückkehr von Sheikh Hasina und einen Zwischenfall im finnischen Luftraum.",
-  "outro": "Das war die Lage am Dienstagmorgen. Wir melden uns wieder mit dem nächsten Lagebericht.",
+  "intro": "Guten Abend. Es ist Dienstag, der 29. Dezember, 23 Uhr 05, und wir blicken auf die vergangenen zwölf Stunden. Im Mittelpunkt stehen der US-Angriff in Havanna, Opfer durch Schnee in Kaschmir und Kämpfe im Sudan.",
+  "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
   "segments": [
    {
     "region": "Amerika",
@@ -20,15 +20,15 @@
     "lat": 23.11,
     "lon": -82.37,
     "zoom": 4,
-    "headline": "USA greifen laut Trump Ziele in Havanna an",
+    "headline": "USA greifen Hafen in Havanna an",
     "facts": [
-     "Laut Trump Marinewerft in Havanna angegriffen",
-     "Kuba weist Vorwürfe zurück und kündigt Widerstand an",
-     "Demokraten im Kongress wollen Kriegsbefugnisse begrenzen"
+     "Laut Trump traf der Schlag eine militärische Anlage",
+     "Mindestens ein Gebäude nahezu vollständig zerstört",
+     "UN-Generalsekretär spricht von Bruch des Völkerrechts"
     ],
-    "narration": "Die USA haben nach Angaben von Präsident Trump eine Militäranlage in Havanna angegriffen, darunter eine Marinewerft. Kuba weist die Vorwürfe zurück und kündigt Widerstand an. Laut BBC zweifeln einige Experten daran, ob das kubanische Militär das US-Festland überhaupt bedrohen kann. Im Kongress wächst der Widerstand, Demokraten wollen die Kriegsvollmachten des Präsidenten begrenzen. Die Europäische Kommission fordert größtmögliche Zurückhaltung und eine rasche Deeskalation.",
+    "narration": "Aus Havanna auf Kuba kommt die wichtigste Nachricht des Tages. Nach einem Angriff der USA auf eine Werft wächst die internationale Kritik, laut Trump traf der Schlag eine militärische Anlage. Generalsekretär Guterres sprach von einem Bruch des Völkerrechts, während China und Russland bei einer Dringlichkeitssitzung der Vereinten Nationen scharf widersprachen. Nach Angaben von Satellitenbildern wurde mindestens ein Gebäude nahezu vollständig zerstört. Auf Kuba herrscht Unsicherheit darüber, wie es weitergeht.",
     "level": "hoch",
-    "time": "2026-12-29T05:18:53.000Z",
+    "time": "2026-12-29T21:34:32.000Z",
     "tab": "welt",
     "storyId": "604e7b2b64a3",
     "image": {
@@ -38,41 +38,75 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
      "author": "Daniel Frey"
     },
-    "sourceCount": 6,
+    "sourceCount": 7,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "Europäische Kommission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
      },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c62334k5g27yo?at_medium=RSS&at_campaign=rss"
+      "name": "Cyprus Mail",
+      "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
      },
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+      "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ]
+   },
+   {
+    "region": "Asien",
+    "place": "Jammu und Kashmir, Indien",
+    "lat": 34.08,
+    "lon": 74.8,
+    "zoom": 3,
+    "headline": "Schnee und Felssturz in Kaschmir: 23 Tote",
+    "facts": [
+     "Dauerschneefall über 75 Stunden",
+     "Mehrere Lawinen und ein Felssturz",
+     "Mindestens 23 Menschen ums Leben gekommen"
+    ],
+    "narration": "Weiter nach Asien, in den indischen Bundesstaat Jammu und Kashmir. Dort sind nach einem rekordverdächtigen Dauerschneefall von 75 Stunden mindestens 23 Menschen ums Leben gekommen. Mehrere Lawinen und ein Felssturz werden als Ursache genannt.",
+    "level": "hoch",
+    "time": "2026-12-29T12:00:00.000Z",
+    "tab": "welt",
+    "storyId": "6d96b3f66318",
+    "image": null,
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     {
+      "name": "India Today",
+      "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
      }
     ]
    },
    {
     "region": "Afrika",
     "place": "Metemma, Region Amhara, Äthiopien",
-    "lat": 12.97,
+    "lat": 12.96,
     "lon": 36.17,
     "zoom": 4,
-    "headline": "Kämpfe im Sudan nahe äthiopischer Grenze",
+    "headline": "Kämpfe im Sudan fordern Zivilopfer",
     "facts": [
-     "Mindestens 23 Zivilisten laut Berichten getötet",
-     "Tausende Menschen auf der Flucht",
-     "UN sind alarmiert über die Lage"
+     "Laut Berichten mindestens 23 Zivilisten getötet",
+     "Nach Wikipedia mindestens 33 Verletzte",
+     "Tausende Menschen auf der Flucht"
     ],
-    "narration": "Weiter nach Afrika. Bei Gefechten zwischen der sudanesischen Armee und den Rapid Support Forces in und um Metemma sind laut Berichten mindestens 23 Zivilisten getötet worden. Nach Angaben der Wikipedia-Liste aktueller Ereignisse wurden mindestens 33 Menschen verletzt. Die Vereinten Nationen sind alarmiert, und tausende Menschen fliehen. Die Sorge wächst, dass sich der Konflikt über die Grenze ausweiten könnte.",
+    "narration": "Nach Afrika, an die Grenze zwischen Sudan und Äthiopien. Bei Gefechten zwischen der sudanesischen Armee und den Rapid Support Forces in und um Metemma sind laut Berichten mindestens 23 Zivilisten getötet worden. Die Vereinten Nationen zeigen sich alarmiert, denn Tausende Menschen fliehen vor den Kämpfen. Die Befürchtung wächst, dass sich der Konflikt über die Grenze ausweiten könnte.",
     "level": "hoch",
-    "time": "2026-12-29T05:11:42.000Z",
+    "time": "2026-12-29T11:22:35.000Z",
     "tab": "welt",
     "storyId": "f252e7613402",
     "image": {
@@ -99,244 +133,541 @@
     ]
    },
    {
-    "region": "Asien",
-    "place": "Petrapole, West-Bengal, Indien",
-    "lat": 22.92,
-    "lon": 88.87,
+    "region": "Europa",
+    "place": "Saporischschja, Ukraine",
+    "lat": 47.84,
+    "lon": 35.14,
     "zoom": 4,
-    "headline": "Hasina darf nicht nach Bangladesch einreisen",
+    "headline": "Drei Tote bei Angriff auf Saporischschja",
     "facts": [
-     "Ex-Premierministerin am Grenzübergang abgewiesen",
-     "Drei Männer mit Pistolen in Bongaon festgenommen",
-     "Behörden melden aufgedeckten Mordplan"
+     "Russischer Angriff laut Deutsche Welle",
+     "Drei Menschen ums Leben gekommen",
+     "Angriffe gehen nach Ende einer Feuerpause weiter"
     ],
-    "narration": "Ostwärts nach Asien. Die frühere bangladeschische Regierungschefin Sheikh Hasina ist am Grenzübergang Petrapole in West-Bengal gescheitert, nach Bangladesch zurückzukehren. Laut BBC belastet das die Beziehungen zu Dhaka und setzt Indien unter Druck. Die Polizei nahm in Bongaon drei Männer mit zwei Pistolen und 15 Patronen fest. Die Behörden erklärten, sie hätten einen mutmaßlichen Plan aufgedeckt, Hasina zu ermorden.",
+    "narration": "Auch in Europa bleibt die Lage in der Ukraine angespannt. In der Stadt Saporischschja sind laut Deutscher Welle bei einem russischen Angriff drei Menschen ums Leben gekommen. Die Angriffe gehen nach dem Ende einer Feuerpause weiter.",
     "level": "mittel",
-    "time": "2026-12-29T00:02:30.000Z",
-    "tab": "welt",
-    "storyId": "aa7101f4dde8",
+    "time": "2026-12-29T11:47:00.000Z",
+    "tab": "top",
+    "storyId": "9397aeb8efd9",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Валерий Дед"
     },
-    "sourceCount": 5,
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ]
+   },
+   {
+    "region": "Ostasien",
+    "place": "Ulaanbaatar, Mongolei",
+    "lat": 47.92,
+    "lon": 106.92,
+    "zoom": 4,
+    "headline": "Elfjähriger wird oberstes buddhistisches Oberhaupt",
+    "facts": [
+     "Einführung im Gandantegchinlen-Kloster",
+     "Zehnte Wiedergeburt des Jebtsundamba Khutuktu",
+     "China fordert Zurückdrängen des Dalai Lama"
+    ],
+    "narration": "Weiter nach Ostasien, in die Mongolei. In Ulaanbaatar ist ein Elfjähriger als zehnte Wiedergeburt des Jebtsundamba Khutuktu feierlich eingeführt worden. Die chinesische Regierung hat die mongolische Regierung nach Angaben aus den Quellen aufgefordert, den Einfluss des 14. Dalai Lama im Land zurückzudrängen.",
+    "level": "mittel",
+    "time": "2026-12-29T17:54:00.000Z",
+    "tab": "welt",
+    "storyId": "274c694aaf33",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UB_downtown.jpg/960px-UB_downtown.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Zazaa Mongolia"
+    },
+    "sourceCount": 4,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+      "name": "AFP",
+      "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
      },
      {
-      "name": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
-     },
-     {
-      "name": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
-     }
-    ]
-   },
-   {
-    "region": "Europa",
-    "place": "Finnland",
-    "lat": 60.17,
-    "lon": 24.94,
-    "zoom": 2,
-    "headline": "Putin räumt Eindringen russischer Rakete ein",
-    "facts": [
-     "Russische Rakete drang in finnischen Luftraum ein",
-     "Putin nennt technische Fehlfunktion",
-     "Vorfall ereignete sich in der Vorwoche"
-    ],
-    "narration": "Auch in Europa gibt es einen neuen Vorgang. Russlands Präsident Putin hat nach einem Telefonat mit Finnlands Präsident Stubb eingeräumt, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen ist. Als Ursache nannte er laut NPR eine technische Fehlfunktion. Der Vorfall hatte sich nach Angaben der BBC in der Vorwoche ereignet.",
-    "level": "mittel",
-    "time": "2026-12-28T20:03:17.000Z",
-    "tab": "welt",
-    "storyId": "4f6b4fa3a631",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "license": "CC BY-SA 2.5 ca",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
-     "author": "Óðinn"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+      "name": "AP",
+      "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
      },
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
      }
     ]
    },
    {
-    "region": "Naher Osten",
-    "place": "Gaza",
-    "lat": 31.5,
-    "lon": 34.47,
+    "region": "Asien",
+    "place": "Tamil Nadu, Indien",
+    "lat": 13.08,
+    "lon": 80.27,
     "zoom": 3,
-    "headline": "Gaza: Zahl der Todesopfer erreicht 75.000",
+    "headline": "Dürre: Notstand in allen 38 Distrikten",
     "facts": [
-     "Gesundheitsministerium meldet 75.000 Todesopfer",
-     "Marke am Montag erreicht",
-     "Israel verweist auf gezielte Angriffe"
+     "Notstand in allen 38 Distrikten ausgerufen",
+     "6.000 Crore Rupien für Hilfsmaßnahmen",
+     "Rund 640,7 Millionen US-Dollar"
     ],
-    "narration": "Im Nahen Osten hat das Gesundheitsministerium in Gaza gemeldet, dass die Zahl der palästinensischen Todesopfer im Krieg zwischen Israel und der Hamas auf 75.000 gestiegen ist. Laut dem Ministerium wurde diese Marke am Montag erreicht. Israel erklärt nach den Angaben, dass es gezielt Hamas und andere Kämpfer angreife.",
-    "level": "hoch",
-    "time": "2026-12-29T06:57:28.000Z",
-    "tab": "top",
-    "storyId": "33189d33c369",
+    "narration": "Im indischen Bundesstaat Tamil Nadu hat die Regierung wegen einer großflächigen Dürre den Notstand in allen 38 Distrikten erklärt. Für Hilfsmaßnahmen sollen 6.000 Crore Rupien bereitgestellt werden, umgerechnet rund 640,7 Millionen US-Dollar. Der Bundesstaat mit rund 77,6 Millionen Einwohnern reagiert damit auf die weit verbreitete Trockenheit.",
+    "level": "mittel",
+    "time": "2026-12-29T12:00:00.000Z",
+    "tab": "welt",
+    "storyId": "16e81beaf348",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Gus at Dutch Wikipedia"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
-     }
-    ]
-   },
-   {
-    "region": "Europa",
-    "place": "Großbritannien",
-    "lat": 51.5,
-    "lon": -0.12,
-    "zoom": 2,
-    "headline": "Weniger Kleinboote im Jahr 2026 angekommen",
-    "facts": [
-     "Weniger Menschen mit Kleinbooten angekommen",
-     "Regierung sieht Strategie gegen Schleuser als Erfolg",
-     "Opposition hält sie für gescheitert"
-    ],
-    "narration": "Im Jahr 2026 sind weniger Menschen mit kleinen Booten angekommen. Die Regierung sieht ihre Strategie gegen Schleuser als Erfolg, die Opposition hält sie für gescheitert. Welche Ursachen hinter dem Rückgang stecken, geht aus der Quelle nicht hervor.",
-    "level": "niedrig",
-    "time": "2026-12-29T05:48:49.000Z",
-    "tab": "top",
-    "storyId": "8639726481c3",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG/500px-N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
      "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
+     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+     "author": "Infocaster at English Wikipedia"
     },
     "sourceCount": 1,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
      },
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/frankreich-und-die-illusion-vom-mächtigen-präsidenten/a-80280524?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "India Today",
+      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
      }
     ]
    },
    {
     "region": "Heimat",
-    "place": "Berlin",
-    "lat": 52.52,
-    "lon": 13.4,
-    "zoom": 4,
-    "headline": "Silvester-Böller: Verbot spaltet Deutschland",
+    "place": "Berchtesgaden, Bad Reichenhall, Ramsau",
+    "lat": 47.63,
+    "lon": 13,
+    "zoom": 3,
+    "headline": "Frostwarnung für das Berchtesgadener Land",
     "facts": [
-     "Millionen wollen Böller verbieten, laut DW",
-     "Argumente: Feinstaub, Stress für Tiere, Müll",
-     "Rettungskräfte fordern Böllerverbot in Berlin"
+     "Leichter Frost bis minus drei Grad",
+     "Gilt am 30.12.2026 von 00:00 bis 09:00 Uhr",
+     "Mögliche Frostschäden laut Wetterdienst"
     ],
-    "narration": "Heimat. Die Debatte um ein Verbot privaten Silvesterfeuerwerks erhitzt die Gemüter. Laut Deutsche Welle wollen Millionen Deutsche Böller verbieten, andere möchten weiter böllern dürfen. Zu Berlin berichtet der US-Sender NPR, dass Rettungskräfte ein Böllerverbot fordern.",
+    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt morgen früh von 00:00 bis 09:00 Uhr, mit möglichen Frostschäden muss gerechnet werden.",
     "level": "niedrig",
-    "time": "2026-12-29T00:44:56.000Z",
-    "tab": "top",
-    "storyId": "0d542b623fd3",
+    "time": "2026-12-29T23:00:00.000Z",
+    "tab": "bgl",
+    "storyId": "5e765a78c0dc",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/New_Year_Berlin.jpg/1280px-New_Year_Berlin.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:New_Year_Berlin.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Marcel Berkmann"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
     },
-    "sourceCount": 2,
+    "sourceCount": 1,
     "sources": [
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/silvester-warum-kochen-beim-böllerverbot-so-viele-emotionen-hoch/a-80230244?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
     ]
    }
   ],
   "next": {
-   "label": "Abend-Lagebericht",
-   "at": "2026-12-29T20:00:00.000Z"
+   "label": "Morgen-Lagebericht",
+   "at": "2026-12-30T04:30:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-29-morgen-my8dbuxy.mp3",
-   "duration": 155.169,
+   "src": "data/audio/2026-12-29-abend-my998i96.mp3",
+   "duration": 139.994,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 15.02
+     "end": 13.16
     },
     {
-     "start": 15.72,
-     "end": 40.68
+     "start": 13.86,
+     "end": 38.77
     },
     {
-     "start": 41.38,
-     "end": 63.38
+     "start": 39.47,
+     "end": 53.15
     },
     {
-     "start": 64.08,
-     "end": 85.99
+     "start": 53.85,
+     "end": 72.8
     },
     {
-     "start": 86.69,
-     "end": 104.56
+     "start": 73.5,
+     "end": 84.1
     },
     {
-     "start": 105.26,
-     "end": 121.74
+     "start": 84.8,
+     "end": 100.22
     },
     {
-     "start": 122.44,
-     "end": 135.26
+     "start": 100.92,
+     "end": 121.28
     },
     {
-     "start": 135.96,
-     "end": 149.84
+     "start": 121.98,
+     "end": 135.7
     },
     {
-     "start": 150.54,
-     "end": 154.47
+     "start": 136.4,
+     "end": 139.29
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-29-morgen",
+   "slot": "morgen",
+   "label": "Morgen-Lagebericht",
+   "generated": "2026-12-29T07:12:07.270Z",
+   "from": "2026-12-28T19:12:07.270Z",
+   "to": "2026-12-29T07:12:07.270Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Dienstagmorgen: Kuba, Sudan, Hasina",
+   "overall": "angespannt",
+   "intro": "Guten Morgen, willkommen zum Lagebericht von Dienstag, dem 29. Dezember, 08:12 Uhr. Wir blicken auf die letzten zwölf Stunden und die wichtigsten Themen: den Angriff der USA auf Kuba, Kämpfe im Sudan, die gescheiterte Rückkehr von Sheikh Hasina und einen Zwischenfall im finnischen Luftraum.",
+   "outro": "Das war die Lage am Dienstagmorgen. Wir melden uns wieder mit dem nächsten Lagebericht.",
+   "segments": [
+    {
+     "region": "Amerika",
+     "place": "Havanna, Kuba",
+     "lat": 23.11,
+     "lon": -82.37,
+     "zoom": 4,
+     "headline": "USA greifen laut Trump Ziele in Havanna an",
+     "facts": [
+      "Laut Trump Marinewerft in Havanna angegriffen",
+      "Kuba weist Vorwürfe zurück und kündigt Widerstand an",
+      "Demokraten im Kongress wollen Kriegsbefugnisse begrenzen"
+     ],
+     "narration": "Die USA haben nach Angaben von Präsident Trump eine Militäranlage in Havanna angegriffen, darunter eine Marinewerft. Kuba weist die Vorwürfe zurück und kündigt Widerstand an. Laut BBC zweifeln einige Experten daran, ob das kubanische Militär das US-Festland überhaupt bedrohen kann. Im Kongress wächst der Widerstand, Demokraten wollen die Kriegsvollmachten des Präsidenten begrenzen. Die Europäische Kommission fordert größtmögliche Zurückhaltung und eine rasche Deeskalation.",
+     "level": "hoch",
+     "time": "2026-12-29T05:18:53.000Z",
+     "tab": "welt",
+     "storyId": "604e7b2b64a3",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "author": "Daniel Frey"
+     },
+     "sourceCount": 6,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Europäische Kommission",
+       "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c62334k5g27yo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+      }
+     ]
+    },
+    {
+     "region": "Afrika",
+     "place": "Metemma, Region Amhara, Äthiopien",
+     "lat": 12.97,
+     "lon": 36.17,
+     "zoom": 4,
+     "headline": "Kämpfe im Sudan nahe äthiopischer Grenze",
+     "facts": [
+      "Mindestens 23 Zivilisten laut Berichten getötet",
+      "Tausende Menschen auf der Flucht",
+      "UN sind alarmiert über die Lage"
+     ],
+     "narration": "Weiter nach Afrika. Bei Gefechten zwischen der sudanesischen Armee und den Rapid Support Forces in und um Metemma sind laut Berichten mindestens 23 Zivilisten getötet worden. Nach Angaben der Wikipedia-Liste aktueller Ereignisse wurden mindestens 33 Menschen verletzt. Die Vereinten Nationen sind alarmiert, und tausende Menschen fliehen. Die Sorge wächst, dass sich der Konflikt über die Grenze ausweiten könnte.",
+     "level": "hoch",
+     "time": "2026-12-29T05:11:42.000Z",
+     "tab": "welt",
+     "storyId": "f252e7613402",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "unbekannt"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      {
+       "name": "Mereja",
+       "url": "https://mereja.com/index/840927"
+      }
+     ]
+    },
+    {
+     "region": "Asien",
+     "place": "Petrapole, West-Bengal, Indien",
+     "lat": 22.92,
+     "lon": 88.87,
+     "zoom": 4,
+     "headline": "Hasina darf nicht nach Bangladesch einreisen",
+     "facts": [
+      "Ex-Premierministerin am Grenzübergang abgewiesen",
+      "Drei Männer mit Pistolen in Bongaon festgenommen",
+      "Behörden melden aufgedeckten Mordplan"
+     ],
+     "narration": "Ostwärts nach Asien. Die frühere bangladeschische Regierungschefin Sheikh Hasina ist am Grenzübergang Petrapole in West-Bengal gescheitert, nach Bangladesch zurückzukehren. Laut BBC belastet das die Beziehungen zu Dhaka und setzt Indien unter Druck. Die Polizei nahm in Bongaon drei Männer mit zwei Pistolen und 15 Patronen fest. Die Behörden erklärten, sie hätten einen mutmaßlichen Plan aufgedeckt, Hasina zu ermorden.",
+     "level": "mittel",
+     "time": "2026-12-29T00:02:30.000Z",
+     "tab": "welt",
+     "storyId": "aa7101f4dde8",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Faisal Akram from Dhaka, Bangladesh"
+     },
+     "sourceCount": 5,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+      },
+      {
+       "name": "The Hindu",
+       "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
+      },
+      {
+       "name": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Finnland",
+     "lat": 60.17,
+     "lon": 24.94,
+     "zoom": 2,
+     "headline": "Putin räumt Eindringen russischer Rakete ein",
+     "facts": [
+      "Russische Rakete drang in finnischen Luftraum ein",
+      "Putin nennt technische Fehlfunktion",
+      "Vorfall ereignete sich in der Vorwoche"
+     ],
+     "narration": "Auch in Europa gibt es einen neuen Vorgang. Russlands Präsident Putin hat nach einem Telefonat mit Finnlands Präsident Stubb eingeräumt, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen ist. Als Ursache nannte er laut NPR eine technische Fehlfunktion. Der Vorfall hatte sich nach Angaben der BBC in der Vorwoche ereignet.",
+     "level": "mittel",
+     "time": "2026-12-28T20:03:17.000Z",
+     "tab": "welt",
+     "storyId": "4f6b4fa3a631",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
+      "license": "CC BY-SA 2.5 ca",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
+      "author": "Óðinn"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Gaza",
+     "lat": 31.5,
+     "lon": 34.47,
+     "zoom": 3,
+     "headline": "Gaza: Zahl der Todesopfer erreicht 75.000",
+     "facts": [
+      "Gesundheitsministerium meldet 75.000 Todesopfer",
+      "Marke am Montag erreicht",
+      "Israel verweist auf gezielte Angriffe"
+     ],
+     "narration": "Im Nahen Osten hat das Gesundheitsministerium in Gaza gemeldet, dass die Zahl der palästinensischen Todesopfer im Krieg zwischen Israel und der Hamas auf 75.000 gestiegen ist. Laut dem Ministerium wurde diese Marke am Montag erreicht. Israel erklärt nach den Angaben, dass es gezielt Hamas und andere Kämpfer angreife.",
+     "level": "hoch",
+     "time": "2026-12-29T06:57:28.000Z",
+     "tab": "top",
+     "storyId": "33189d33c369",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "Gus at Dutch Wikipedia"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Großbritannien",
+     "lat": 51.5,
+     "lon": -0.12,
+     "zoom": 2,
+     "headline": "Weniger Kleinboote im Jahr 2026 angekommen",
+     "facts": [
+      "Weniger Menschen mit Kleinbooten angekommen",
+      "Regierung sieht Strategie gegen Schleuser als Erfolg",
+      "Opposition hält sie für gescheitert"
+     ],
+     "narration": "Im Jahr 2026 sind weniger Menschen mit kleinen Booten angekommen. Die Regierung sieht ihre Strategie gegen Schleuser als Erfolg, die Opposition hält sie für gescheitert. Welche Ursachen hinter dem Rückgang stecken, geht aus der Quelle nicht hervor.",
+     "level": "niedrig",
+     "time": "2026-12-29T05:48:49.000Z",
+     "tab": "top",
+     "storyId": "8639726481c3",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Kreuzschnabel"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/frankreich-und-die-illusion-vom-mächtigen-präsidenten/a-80280524?maca=de-rss-de-top-1016-xml-mrss"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berlin",
+     "lat": 52.52,
+     "lon": 13.4,
+     "zoom": 4,
+     "headline": "Silvester-Böller: Verbot spaltet Deutschland",
+     "facts": [
+      "Millionen wollen Böller verbieten, laut DW",
+      "Argumente: Feinstaub, Stress für Tiere, Müll",
+      "Rettungskräfte fordern Böllerverbot in Berlin"
+     ],
+     "narration": "Heimat. Die Debatte um ein Verbot privaten Silvesterfeuerwerks erhitzt die Gemüter. Laut Deutsche Welle wollen Millionen Deutsche Böller verbieten, andere möchten weiter böllern dürfen. Zu Berlin berichtet der US-Sender NPR, dass Rettungskräfte ein Böllerverbot fordern.",
+     "level": "niedrig",
+     "time": "2026-12-29T00:44:56.000Z",
+     "tab": "top",
+     "storyId": "0d542b623fd3",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/New_Year_Berlin.jpg/1280px-New_Year_Berlin.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:New_Year_Berlin.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author": "Marcel Berkmann"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/silvester-warum-kochen-beim-böllerverbot-so-viele-emotionen-hoch/a-80230244?maca=de-rss-de-top-1016-xml-mrss"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Abend-Lagebericht",
+    "at": "2026-12-29T20:00:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-29-morgen-my8dbuxy.mp3",
+    "duration": 155.169,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 15.02
+     },
+     {
+      "start": 15.72,
+      "end": 40.68
+     },
+     {
+      "start": 41.38,
+      "end": 63.38
+     },
+     {
+      "start": 64.08,
+      "end": 85.99
+     },
+     {
+      "start": 86.69,
+      "end": 104.56
+     },
+     {
+      "start": 105.26,
+      "end": 121.74
+     },
+     {
+      "start": 122.44,
+      "end": 135.26
+     },
+     {
+      "start": 135.96,
+      "end": 149.84
+     },
+     {
+      "start": 150.54,
+      "end": 154.47
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-28-abend",
    "slot": "abend",
@@ -935,50 +1266,6 @@
    "next": {
     "label": "Abend-Lagebericht",
     "at": "2026-12-28T20:00:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-28-morgen-my6uldsg.mp3",
-    "duration": 139.305,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 16.28
-     },
-     {
-      "start": 16.98,
-      "end": 32.77
-     },
-     {
-      "start": 33.47,
-      "end": 47.68
-     },
-     {
-      "start": 48.38,
-      "end": 62.62
-     },
-     {
-      "start": 63.32,
-      "end": 76.11
-     },
-     {
-      "start": 76.81,
-      "end": 94.78
-     },
-     {
-      "start": 95.48,
-      "end": 112.28
-     },
-     {
-      "start": 112.98,
-      "end": 134.35
-     },
-     {
-      "start": 135.05,
-      "end": 138.6
-     }
-    ]
    }
   },
   {
@@ -1837,237 +2124,20 @@
     "label": "Morgen-Lagebericht",
     "at": "2026-12-27T04:30:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-26-morgen",
-   "slot": "morgen",
-   "label": "Morgen-Lagebericht",
-   "generated": "2026-12-26T06:34:04.938Z",
-   "from": "2026-12-25T18:34:04.938Z",
-   "to": "2026-12-26T06:34:04.938Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Morgen des 26. Dezember",
-   "overall": "angespannt",
-   "intro": "Guten Morgen. Hier ist die Lage am Samstag, dem 26. Dezember, für die vergangenen zwölf Stunden von 19:34 bis 07:34 Uhr. Im Mittelpunkt stehen Erdrutsche in Ecuador, ein tödlicher Brand in Brasilien und großflächige Wasserausfälle in Kiew.",
-   "outro": "Das war die Lage am Morgen. Bleiben Sie aufmerksam, und achten Sie in der Region auf die Hinweise der Behörden.",
-   "segments": [
-    {
-     "region": "Südamerika",
-     "place": "Provinz Esmeraldas, Ecuador",
-     "lat": 0.96,
-     "lon": -79.7,
-     "zoom": 3,
-     "headline": "Erdrutsche in Ecuador: mindestens 17 Tote",
-     "facts": [
-      "Mindestens 17 Tote nach Erdrutschen",
-      "Auslöser laut Regierung: heftiger Regen",
-      "Rettungskräfte suchen nach Überlebenden"
-     ],
-     "narration": "In Ecuador sind nach Erdrutschen in der Provinz Esmeraldas nach Angaben der Regierung mindestens 17 Menschen ums Leben gekommen. Die Erdrutsche wurden laut Regierung durch heftige Regenfälle ausgelöst. Rettungskräfte suchen weiter nach Überlebenden, und nach weiteren Opfern wird noch gesucht. Laut einer Wikipedia-Chronik, die sich auf Reuters beruft, sind die Orte Atacames und Esmeraldas betroffen.",
-     "level": "hoch",
-     "time": "2026-12-26T03:50:18.000Z",
-     "tab": "welt",
-     "storyId": "f53293b03a2a",
-     "image": null,
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/business/environment/ecuador-landslides-triggered-by-heavy-rains-kill-17-2026-12-26/"
-      }
-     ]
-    },
-    {
-     "region": "Südamerika",
-     "place": "Porto Belo, Santa Catarina, Brasilien",
-     "lat": -27.16,
-     "lon": -48.55,
-     "zoom": 4,
-     "headline": "Brand in Seniorenheim in Brasilien: 13 bis 14 Tote",
-     "facts": [
-      "13 bis 14 ältere Menschen gestorben",
-      "Mehrere Bewohner aus dem Gebäude gerettet",
-      "Zahlen der Quellen unterscheiden sich"
-     ],
-     "narration": "Im südbrasilianischen Bundesstaat Santa Catarina sind bei einem Brand in einem Seniorenheim in Porto Belo mindestens 13 bis 14 ältere Menschen ums Leben gekommen. Mehrere weitere Bewohner konnten laut Behörden aus dem Gebäude gerettet werden. Die Opferzahlen unterscheiden sich je nach Quelle, da die BBC zuerst von mindestens 14 Toten berichtete. Sieben weitere Menschen wurden laut Wikipedia-Zusammenfassung verletzt.",
-     "level": "hoch",
-     "time": "2026-12-26T05:23:39.000Z",
-     "tab": "welt",
-     "storyId": "d90f48b288a3",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Av._Gov_Celso_Ramos_-_panoramio.jpg/1280px-Av._Gov_Celso_Ramos_-_panoramio.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Av._Gov_Celso_Ramos_-_panoramio.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "caetano051068"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Kiew, Ukraine",
-     "lat": 50.45,
-     "lon": 30.52,
-     "zoom": 4,
-     "headline": "Russische Angriffe: große Teile Kiews ohne Wasser",
-     "facts": [
-      "Wasserausfall im östlichen Teil Kiews",
-      "Mindestens 11 Menschen verletzt",
-      "Bürgermeister macht Angriffe verantwortlich"
-     ],
-     "narration": "Auch in Europa hat die Ukraine eine schwierige Lage. Nach Angaben des Bürgermeisters von Kiew ist nach russischen Angriffen die Wasserversorgung im gesamten östlichen Teil der Hauptstadt unterbrochen. Mindestens 11 Menschen sollen verletzt worden sein. Die Meldung stützt sich auf die Angaben des Bürgermeisters, die am frühen Morgen veröffentlicht wurden.",
-     "level": "hoch",
-     "time": "2026-12-26T04:59:12.000Z",
-     "tab": "welt",
-     "storyId": "610cb992d108",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": "Roman Naumov"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Nordamerika",
-     "place": "US-Nordosten",
-     "lat": 40.71,
-     "lon": -74,
-     "zoom": 3,
-     "headline": "Sturm legt US-Nordosten lahm: Tausende ohne Strom",
-     "facts": [
-      "Tausende Haushalte ohne Strom",
-      "Mehr als 2.700 Flüge verspätet",
-      "Mehr als 400 Flüge gestrichen"
-     ],
-     "narration": "Weiter in die USA. Dort hat ein Unwetter an Weihnachten den Nordosten des Landes stark getroffen. Laut BBC News sind Tausende Haushalte ohne Strom, und der Reiseverkehr ist gestört. Bisher wurden nach Angaben des Senders mehr als 2.700 Flüge verspätet und 400 gestrichen.",
-     "level": "mittel",
-     "time": "2026-12-25T21:15:05.000Z",
-     "tab": "top",
-     "storyId": "e0960291d535",
-     "image": null,
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Ostasien",
-     "place": "Japan",
-     "lat": 36.2,
-     "lon": 138.25,
-     "zoom": 2,
-     "headline": "Japan: Verteidigungsminister räumt Fehler ein",
-     "facts": [
-      "Mutmaßlicher Tod eines jungen Soldaten",
-      "Tod bei einer Übung",
-      "Minister räumt Kommunikationsmängel ein"
-     ],
-     "narration": "Nach Ostasien. In Japan hat Verteidigungsminister Versäumnisse in der Kommunikation eingeräumt. Hintergrund ist der mutmaßliche Tod eines jungen Soldaten bei einer Übung. Der Fall hat im Land nach Berichten der BBC für Entsetzen gesorgt.",
-     "level": "mittel",
-     "time": "2026-12-26T05:10:00.000Z",
-     "tab": "welt",
-     "storyId": "7df0b02d52a1",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/JASDF_C-130H_Iraq_dispatch_version.JPG/500px-JASDF_C-130H_Iraq_dispatch_version.JPG",
-      "page": "https://commons.wikimedia.org/wiki/File:JASDF_C-130H_Iraq_dispatch_version.JPG",
-      "license": "GFDL",
-      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-      "author": "100yen"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgadener Land",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 3,
-     "headline": "Unwetterwarnung im Berchtesgadener Land",
-     "facts": [
-      "Dauerregen bis 26.12., 08:00 Uhr",
-      "60 bis 90 Liter pro Quadratmeter erwartet",
-      "Gefahr von Überflutungen und Erdrutschen"
-     ],
-     "narration": "Zum Schluss aus der Heimat. Der Deutsche Wetterdienst warnt im Berchtesgadener Land noch bis heute Vormittag, 08:00 Uhr, vor ergiebigem Dauerregen. In den betroffenen Orten werden 60 bis 90 Liter pro Quadratmeter erwartet, in Staulagen bis zu 140 Liter. Die Behörde rät, überflutete Abschnitte zu meiden und Keller bei drohender Überflutung sofort zu verlassen.",
-     "level": "mittel",
-     "time": "2026-12-23T23:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "cdbfcc32f495",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Abend-Lagebericht",
-    "at": "2026-12-26T20:00:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 27,
-   "input": 220595,
-   "output": 96759
+   "calls": 28,
+   "input": 228794,
+   "output": 100453
   }
  },
- "generated": "2026-12-29T07:12:07.270Z",
+ "generated": "2026-12-29T22:05:18.570Z",
  "costThisMonth": {
-  "calls": 27,
-  "input": 220595,
-  "output": 96759,
-  "usd": 0.07
+  "calls": 28,
+  "input": 228794,
+  "output": 100453,
+  "usd": 0.073
  }
 }

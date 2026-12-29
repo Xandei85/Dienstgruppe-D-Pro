@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T07:09:40.342Z",
+ "generated": "2026-12-29T15:47:36.319Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -9,30 +9,30 @@
   "top": [
    {
     "id": "b30f3992120a",
-    "headline": "USA schlagen in Kuba zu – Trump spricht von Präzisionsschlägen",
-    "teaser": "Die USA haben nach Angaben von Präsident Trump eine Militäranlage auf Kuba angegriffen, darunter eine Marinewerft in Havanna. Kuba weist die Vorwürfe zurück und kündigt Widerstand an.",
+    "headline": "US-Angriff auf Havanna: Großbritannien auf Distanz",
+    "teaser": "Die USA haben Havanna auf Kuba mit einem militärischen Schlag angegriffen. Großbritannien stellt sich nicht hinter das Vorgehen, und der UN-Sicherheitsrat befasst sich in einer Dringlichkeitssitzung damit.",
     "paragraphs": [
-     "Laut BBC nannte Trump den Angriff nach Tagen der Spekulationen über eine Militäraktion. Nach Angaben von NPR traf er eine Werft der kubanischen Marine. Kuba bestreitet, über offensive militärische Fähigkeiten oder entsprechende Absichten zu verfügen. Laut BBC stellen einige Experten infrage, ob Kubas Militär das US-Festland überhaupt bedrohen kann.",
-     "Oppositionelle Demokraten im Kongress zeigen sich laut BBC mit der Begründung der Regierung unzufrieden und wollen eine Kriegsbefugnis-Maßnahme vorantreiben, die die Militärfinanzierung begrenzen könnte. Wie es weitergeht, ist nach BBC-Einschätzung offen. In Miami feierten laut NPR Hunderte Kubaner in Little Havana den Angriff."
+     "Satellitenbilder zeigten laut BBC, dass mindestens ein Gebäude fast vollständig zerstört wurde. Den Angriff bewertet der Sender als neue Eskalation einer Rivalität zwischen den USA und Kuba, die seit mehr als sechs Jahrzehnten andauert. US-Präsident Trump verteidigte die Schläge nach Angaben von NPR, während Havanna Widerstand ankündigte und Cubano-Amerikaner unterschiedlich reagierten.",
+     "Der britische Premierminister Burnham erklärte laut BBC, Großbritannien könne die US-Schläge nicht unterstützen, weil die Regierung keine Belege dafür gesehen habe. Der UN-Sicherheitsrat kommt laut NPR zu einer Dringlichkeitssitzung zusammen, die Angriffe stießen international auf breite Verurteilung. In den USA sind die Meinungen geteilt, wie BBC berichtet. Außerdem wirft NPR zufolge die Häufung neuer Polymarket-Wetten kurz vor dem Angriff Fragen nach Insiderhandel auf."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T06:13:22.000Z",
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T15:03:20.000Z",
     "dateOnly": false,
     "sourceCount": 3,
     "singleSource": false,
-    "contradiction": true,
+    "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c62334k5g27yo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+      "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code"
      }
     ],
     "importance": 9,
@@ -51,17 +51,131 @@
     }
    },
    {
-    "id": "f8a3a8c11bc1",
-    "headline": "Putin gibt Fehler zu: Russische Rakete in finnischem Luftraum",
-    "teaser": "Russlands Präsident Wladimir Putin hat eingeräumt, dass eine Rakete seines Landes in den finnischen Luftraum eingedrungen ist. Er spricht von einem unbeabsichtigten Vorfall.",
+    "id": "840c9328796f",
+    "headline": "UN schlägt Alarm: Berichte aus Sudan beunruhigen",
+    "teaser": "Die Vereinten Nationen zeigen sich besorgt über Berichte aus dem Sudan, wonach Menschen bei Kämpfen getötet wurden und Tausende fliehen.",
     "paragraphs": [
-     "Als Ursache nannte Putin laut NPR eine technische Fehlfunktion, nach Angaben der BBC war es ein technischer Fehler. Der Vorfall hatte sich in der Vorwoche ereignet, und Putin äußerte sich nach einem Telefonat mit dem finnischen Präsidenten Alexander Stubb."
+     "Der UN-Chef für humanitäre Hilfe äußert laut BBC News Sorge wegen mehrerer Opfer. Demnach sind Tausende Menschen auf der Flucht vor den Kämpfen nahe der Grenze zu Äthiopien.",
+     "Die Befürchtung wächst, dass sich der Konflikt über die Grenze ausweiten könnte. Weitere Einzelheiten nannte die Quelle nicht."
     ],
-    "category": "Politik",
+    "category": "Konflikte",
     "ai": true,
     "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T06:29:50.000Z",
+    "time": "2026-12-29T11:22:35.000Z",
     "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Sudan",
+     "url": "https://de.wikipedia.org/wiki/Sudan",
+     "text": "Die Republik Sudan ([ .mw-parser-output .IPA a{text-decoration:none} zu’daːn ], auch [ ’zuːdan ], englisch Republic of the Sudan , arabisch جمهورية السودان , DMG Ǧumhūriyyat as-Sūdān ) ist ein Staat in Nordost- Afrika mit Zugang zum Roten Meer . Er grenzt im Norden an Ägypten , im Osten an Eritrea , im Südosten an Äthiopien , im Süden an den Südsudan , im Südwesten an die Zentralafrikanische Republik , im Westen an den Tschad und im Nordwesten an Libyen . Mit einer Fläche von mehr als 1,8 Millionen Quadratkilometern ist das Land etwa fünfmal so groß wie Deutschland und drittgrößter Flächenstaat des afrikanischen Kontinents. Aufgrund regionaler Separatistenbewegungen und regelmäßiger …"
+    }
+   },
+   {
+    "id": "bc18b6a422f0",
+    "headline": "Über 200 Millionen Kinder 2027 auf Hilfe angewiesen",
+    "teaser": "Laut einer Schätzung von UNICEF Deutschland werden im kommenden Jahr mehr als 200 Millionen Kinder weltweit humanitäre Hilfe brauchen.",
+    "paragraphs": [
+     "Den Angaben zufolge ist etwa jedes zwölfte Kind auf der Welt betroffen. Als Hauptgründe nennt das Hilfswerk Hunger, bewaffnete Konflikte und die Auswirkungen der Erderwärmung.",
+     "Die Angaben stammen aus einer Meldung der Deutschen Welle vom 29. Dezember 2026."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T11:15:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/unicef-mehr-als-200-millionen-kinder-brauchen-2027-hilfe/a-80312452?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/UNICEF_Mitarbeiter_untersucht_Menschen_in_Aethiopien.jpg/1280px-UNICEF_Mitarbeiter_untersucht_Menschen_in_Aethiopien.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:UNICEF_Mitarbeiter_untersucht_Menschen_in_Aethiopien.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Nesbitt"
+    },
+    "background": {
+     "title": "UNICEF",
+     "url": "https://de.wikipedia.org/wiki/UNICEF",
+     "text": "Das Kinderhilfswerk der Vereinten Nationen (ursprünglich: englisch United Nations International Children’s Emergency Fund , seit 1953: United Nations Children’s Fund , UNICEF ) ist eine Sonderorganisation der Vereinten Nationen und fungiert als eine ihrer entwicklungspolitischen Organe . Sie wurde am 11. Dezember 1946 gegründet, zunächst um Kindern in Europa nach dem Zweiten Weltkrieg zu helfen. Heute arbeitet die Organisation weltweit in über 190 Staaten und Territorien. Der Schwerpunkt der Arbeit liegt in Entwicklungsländern und in den Krisengebieten der Erde. Dort unterstützt UNICEF Kinder und Mütter in den Bereichen Gesundheit , Familienplanung , Hygiene , Ernährung sowie Bildung und …"
+    }
+   },
+   {
+    "id": "d483a72c341b",
+    "headline": "Schüsse auf Sikh-Tempel: Ein Toter, fünf Verletzte",
+    "teaser": "In Kalifornien hat es am Sonntag bei Schüssen an einem Sikh-Tempel einen Toten und fünf Verletzte gegeben. Darüber berichtet die BBC.",
+    "paragraphs": [
+     "Nach Angaben der Polizei scheint es sich um eine isolierte Tat zu handeln. Derzeit gebe es keine Hinweise darauf, dass die Sikh-Gemeinde gezielt angegriffen wurde."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T14:27:41.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/California_ref_2001.jpg/500px-California_ref_2001.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:California_ref_2001.jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": "Shaded relief map with state boundaries, forest cover, place names, major highwa"
+    },
+    "background": {
+     "title": "Kalifornien",
+     "url": "https://de.wikipedia.org/wiki/Kalifornien",
+     "text": "Kalifornien ( englisch California \"}}\"> California \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"En-us-California.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> California [ .mw-parser-output .IPA a{text-decoration:none} kælɪˈfɔɹnjə ] und spanisch California [ kaliˈfoɾnja ] ) ist ein Bundesstaat im Westen der Vereinigten Staaten von Amerika , der die gesamte südwestliche Küstenregion des Landes ausmacht. Er grenzt im Westen an den Pazifik , im Norden an Oregon , im Osten an Nevada und Arizona und hat im Süden eine gemeinsame Grenze mit dem mexikanischen Bundesstaat Baja California (Niederkalifornien). Mit über 39 Millionen Einwohnern auf einer Fläche von …"
+    }
+   },
+   {
+    "id": "68de98af7505",
+    "headline": "Philippinen stoppen Entlassungen bei AirAsia",
+    "teaser": "Das philippinische Arbeitsministerium hat die geplante Entlassung von 235 Beschäftigten der AirAsia Philippines ausgesetzt. Auch ein für den 31. Dezember angekündigter Streik der Piloten ist gestoppt.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T12:00:00.000Z",
+    "dateOnly": true,
     "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
@@ -69,28 +183,60 @@
     "warning": false,
     "sources": [
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
      },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+      "name": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/"
+     },
+     {
+      "name": "The Philippine Star",
+      "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike"
      }
     ],
-    "importance": 7,
-    "breaking": true,
+    "importance": 4,
+    "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "license": "CC BY-SA 2.5 ca",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
-     "author": "Óðinn"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Air_Asia_Airbus_A320-200N_9M-NEO.jpg/500px-Air_Asia_Airbus_A320-200N_9M-NEO.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Air_Asia_Airbus_A320-200N_9M-NEO.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Melv L - MACASR"
     },
     "background": {
-     "title": "Finnland",
-     "url": "https://de.wikipedia.org/wiki/Finnland",
-     "text": "Finnland ( finnisch Suomi \"}}\"> Suomi \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fi-suomi.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Suomi [ .mw-parser-output .IPA a{text-decoration:none} ˈsuɔmi ] , schwedisch Finland \"}}\"> Finland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sv-Finland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Finland [ ˈfɪnland ] ), amtlich Republik Finnland (finnisch Suomen tasavalta , schwedisch Republiken Finland ), ist eine parlamentarische Republik in Nordeuropa , seit 1995 Mitglied der Europäischen Union und seit 2023 Mitglied der NATO . Finnland grenzt an Schweden , Norwegen , Russland und die …"
+     "title": "AirAsia",
+     "url": "https://de.wikipedia.org/wiki/AirAsia",
+     "text": "AirAsia Bhd. ist eine malaysische Billigfluggesellschaft mit Sitz in Kuala Lumpur und Basis auf dem Flughafen Kuala Lumpur ."
     }
+   },
+   {
+    "id": "8c7ba5ab5e7c",
+    "headline": "Billigkette Poundstretcher steht vor dem Aus",
+    "teaser": "Die britische Discountkette Poundstretcher steht laut BBC News kurz vor einem Insolvenzverfahren. Die Gläubiger gewähren dem Unternehmen zehn Geschäftstage Aufschub, während weiter nach einem neuen Eigentümer gesucht wird.",
+    "paragraphs": [
+     "Nach Angaben der BBC verschafft die Frist von zehn Werktagen dem Händler Luft. In dieser Zeit laufen die Bemühungen, einen neuen Besitzer zu finden, unverändert weiter."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T15:27:43.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": null
    },
    {
     "id": "33189d33c369",
@@ -116,7 +262,7 @@
      }
     ],
     "importance": 8,
-    "breaking": true,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
@@ -131,93 +277,14 @@
     }
    },
    {
-    "id": "840c9328796f",
-    "headline": "UN schlägt Alarm: Berichte aus Sudan beunruhigen",
-    "teaser": "Die Vereinten Nationen zeigen sich besorgt über Berichte aus dem Sudan, wonach Menschen bei Kämpfen getötet wurden und Tausende fliehen.",
-    "paragraphs": [
-     "Der UN-Chef für humanitäre Hilfe äußert laut BBC News Sorge wegen mehrerer Opfer. Demnach sind Tausende Menschen auf der Flucht vor den Kämpfen nahe der Grenze zu Äthiopien.",
-     "Die Befürchtung wächst, dass sich der Konflikt über die Grenze ausweiten könnte. Weitere Einzelheiten nannte die Quelle nicht."
-    ],
+    "id": "9397aeb8efd9",
+    "headline": "Drei Tote bei Angriff auf Saporischschja",
+    "teaser": "Bei einem russischen Angriff auf Saporischschja in der Ukraine sind laut Deutsche Welle drei Menschen ums Leben gekommen. Die Angriffe gehen nach dem Ende einer Feuerpause weiter.",
+    "paragraphs": [],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T05:11:42.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Sudan",
-     "url": "https://de.wikipedia.org/wiki/Sudan",
-     "text": "Die Republik Sudan ([ .mw-parser-output .IPA a{text-decoration:none} zu’daːn ], auch [ ’zuːdan ], englisch Republic of the Sudan , arabisch جمهورية السودان , DMG Ǧumhūriyyat as-Sūdān ) ist ein Staat in Nordost- Afrika mit Zugang zum Roten Meer . Er grenzt im Norden an Ägypten , im Osten an Eritrea , im Südosten an Äthiopien , im Süden an den Südsudan , im Südwesten an die Zentralafrikanische Republik , im Westen an den Tschad und im Nordwesten an Libyen . Mit einer Fläche von mehr als 1,8 Millionen Quadratkilometern ist das Land etwa fünfmal so groß wie Deutschland und drittgrößter Flächenstaat des afrikanischen Kontinents. Aufgrund regionaler Separatistenbewegungen und regelmäßiger …"
-    }
-   },
-   {
-    "id": "8639726481c3",
-    "headline": "Weniger Kleinboote im Jahr 2026: Streit um Schlepper-Kampf",
-    "teaser": "Im Jahr 2026 sind weniger Menschen mit kleinen Booten angekommen. Die Regierung sieht ihre Strategie gegen Schleuser als Erfolg, die Opposition hält sie für gescheitert.",
-    "paragraphs": [
-     "Nach Angaben der Regierung wirkt ihr Vorgehen gegen Schleuser. Oppositionsparteien werfen ihr dagegen vor, die Banden nicht zerschlagen zu können. Welche Ursachen hinter dem Rückgang stecken, geht aus der Quelle nicht hervor."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T05:48:49.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/2015_Swaledale_from_Kisdon_Hill.jpg/500px-2015_Swaledale_from_Kisdon_Hill.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2015_Swaledale_from_Kisdon_Hill.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Kreuzschnabel"
-    },
-    "background": {
-     "title": "Vereinigtes Königreich",
-     "url": "https://de.wikipedia.org/wiki/Vereinigtes_K%C3%B6nigreich",
-     "text": "Das Vereinigte Königreich Großbritannien und Nordirland ( englisch United Kingdom of Great Britain and Northern Ireland \"}}\"> United Kingdom of Great Britain and Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom of Great Britain and Northern Ireland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom of Great Britain and Northern Ireland ), kurz Vereinigtes Königreich (englisch ''United Kingdom'' \"}}\"> United Kingdom \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"GT United Kingdom.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> United Kingdom [ .mw-parser-output .IPA a{text-decoration:none} …"
-    }
-   },
-   {
-    "id": "c001c0c7b58f",
-    "headline": "Frankreichs Präsident: Der Spielraum wird enger",
-    "teaser": "Der französische Präsident soll im Fünfjahresrhythmus das Land prägen, doch sein Gestaltungsspielraum wird laut Deutsche Welle kleiner.",
-    "paragraphs": [
-     "Nach Angaben der Deutschen Welle wird das Amt in Frankreich alle fünf Jahre neu besetzt, mit dem Anspruch, das Land grundlegend zu verändern. Der Raum für tatsächliche Entscheidungen werde jedoch zunehmend eingeschränkt. Die Redaktion wirft deshalb die Frage auf, ob der Blick vieler Menschen auf den Élysée-Palast selbst zu einem politischen Problem werden könnte."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T06:31:00.000Z",
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T11:47:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -227,246 +294,35 @@
     "sources": [
      {
       "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/frankreich-und-die-illusion-vom-mächtigen-präsidenten/a-80280524?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_%2850610423656%29.jpg/1280px-Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_%2850610423656%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_(50610423656).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "U.S. Department of State from United States"
-    },
-    "background": {
-     "title": "Élysée-Palast",
-     "url": "https://de.wikipedia.org/wiki/%C3%89lys%C3%A9e-Palast",
-     "text": "Der Élysée-Palast [ .mw-parser-output .IPA a{text-decoration:none} eli'ze ] ( französisch Palais de l’Élysée ) in Paris ist das Präsidialamt der Französischen Republik und seit 1848 bzw. 1873 Amtssitz des Staatspräsidenten . Das im 18. Jahrhundert erbaute Stadtschloss, zeitweilig im Besitz der Bourbonen , ist seit napoleonischer Zeit nach der nahe gelegenen Avenue des Champs-Élysées benannt. Es befindet sich nördlich der Seine in der 55 Rue du Faubourg Saint-Honoré im 8. Arrondissement ."
-    }
-   },
-   {
-    "id": "6dd0021db195",
-    "headline": "Beethoven-Jubiläum: Konzerte für 2027 geplant",
-    "teaser": "Zum Beethovenjahr 2027 bereitet sich die Welt auf besondere Konzerte und neue Blickwinkel auf den Komponisten vor. Das berichtet die Deutsche Welle.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T05:45:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/200-jahre-beethoven-ein-todestag-der-zum-aufbruch-wird/a-80242404?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Beethoven.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beethoven.jpg",
-     "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "background": {
-     "title": "Ludwig van Beethoven",
-     "url": "https://de.wikipedia.org/wiki/Ludwig_van_Beethoven",
-     "text": "Ludwig van Beethoven [ .mw-parser-output .IPA a{text-decoration:none} fʌn ˈbeːtˌhoːfn̩ ] ( getauft am 17. Dezember 1770 in Bonn , Haupt- und Residenzstadt von Kurköln ; † 26. März 1827 in Wien , Kaisertum Österreich ) war ein deutscher Komponist und Pianist . Er führte die Wiener Klassik zu ihrer höchsten Entwicklung und bereitete der Musik der Romantik den Weg. Er wird zu den überragenden Komponisten der Musikgeschichte gezählt."
-    }
-   },
-   {
-    "id": "0056bad79268",
-    "headline": "Arsenal im Transfer-Dilemma: Jugend, Abgänge, Linksfuß",
-    "teaser": "BBC Sport analysiert, welche Umstände Arsenals Transfergeschäft im kommenden Monat und in künftigen Wechselfenstern bestimmen könnten.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T06:53:11.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Arsenal_1888_squad_photo.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Arsenal_1888_squad_photo.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Unknown authorUnknown author"
-    },
-    "background": {
-     "title": "FC Arsenal",
-     "url": "https://de.wikipedia.org/wiki/FC_Arsenal",
-     "text": "Der Arsenal Football Club – auch bekannt als FC Arsenal , Arsenal FC , (The) Arsenal , (The) Gunners (deutsche Übersetzung: „Schützen“ oder „Kanoniere“) oder im deutschsprachigen Raum auch Arsenal London genannt – ist ein 1886 gegründeter Fußballverein aus dem Stadtteil Holloway des Nordlondoner Bezirks Islington . Der Verein spielt in der Premier League und zählt mit 14 englischen Meisterschaften und 14 FA-Pokalsiegen zu den erfolgreichsten englischen Fußballvereinen ."
-    }
-   },
-   {
-    "id": "a560b9557937",
-    "headline": "Hasinas gescheiterte Rückkehr belastet Indiens Kurs gegenüber Bangladesch",
-    "teaser": "Die geplante Rückkehr der ehemaligen bangladeschischen Premierministerin Sheikh Hasina ist laut BBC News gescheitert. Das setzt Indien unter Druck, das auf die Awami-Liga setzt.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-29T00:06:38.992Z",
-    "time": "2026-12-29T00:02:30.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
     "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "Валерий Дед"
     },
     "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+     "title": "Saporischschja",
+     "url": "https://de.wikipedia.org/wiki/Saporischschja",
+     "text": "Saporischschja ( ukrainisch Запоріжжя \"}}\"> \\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Запоріжжя .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Zaporizhzhia [ .mw-parser-output .IPA a{text-decoration:none} zɐpoˈr⁽ʲ⁾iʒʲːɐ ] , früher ukrainisch Олександрівськ \"}}\"> …"
     }
    },
    {
-    "id": "fc5e7b32b12a",
-    "headline": "NHS warnt: Herzinfarkt-Risiko steigt über Weihnachten",
-    "teaser": "Der britische Gesundheitsdienst NHS warnt vor einem Anstieg von Herzinfarkten rund um den Jahreswechsel. Laut BBC News sieht der NHS die Feiertage als Phase mit erhöhtem Risiko.",
+    "id": "d2cb3b96cb10",
+    "headline": "Papst Leo XIV. bekommt einen Welpen",
+    "teaser": "Papst Leo XIV. hat einen neuen Begleiter: den etwa sechs Monate alten Chow-Chow-Welpen Max. Der Hund wurde dem Papst als Geschenk überreicht und ist inzwischen im Vatikan an seiner Seite zu sehen.",
     "paragraphs": [
-     "Nach Angaben der BBC News nennt der NHS, der staatliche Gesundheitsdienst Großbritanniens, auch die Warnsignale, auf die man achten sollte."
-    ],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T03:21:17.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/BevanMP.jpg/500px-BevanMP.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:BevanMP.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "background": {
-     "title": "National Health Service",
-     "url": "https://de.wikipedia.org/wiki/National_Health_Service",
-     "text": "National Health Service ( NHS ; deutsch Nationaler Gesundheitsdienst ) bezeichnet das staatliche Gesundheitssystem im Vereinigten Königreich ."
-    }
-   },
-   {
-    "id": "4f9b0754f72e",
-    "headline": "Samantha Morton: Rolle in The Odyssey hat ihr Leben verändert",
-    "teaser": "Die Schauspielerin Samantha Morton sagt, ihre Rolle in „The Odyssey“ habe ihr Leben verändert. Laut BBC News wurde sie dafür für einen Golden Globe nominiert.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T04:56:34.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 1,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Jean_Simmons_1956_crop.jpg/960px-Jean_Simmons_1956_crop.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Jean_Simmons_1956_crop.jpg",
-     "license": "CC BY 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-     "author": "Los Angeles Times"
-    },
-    "background": {
-     "title": "Golden Globe Award",
-     "url": "https://de.wikipedia.org/wiki/Golden_Globe_Award",
-     "text": "Die Golden Globe Awards sind jährlich vergebene Auszeichnungen für Kinofilme und Fernsehsendungen ."
-    }
-   },
-   {
-    "id": "b63c5c7c2fcf",
-    "headline": "Reform für Förderbedarf: Umsetzung laut Minister lückenhaft",
-    "teaser": "Ein Minister bezeichnet die Umsetzung der Reform zur sonderpädagogischen Förderung als lückenhaft. Die Meldung stammt von der BBC vom 29.12.2026.",
-    "paragraphs": [
-     "Nach Angaben der Kommunen gibt es einen chronischen Mangel an Sprach- und Sprechtherapeuten. Die Kommunen sehen darin eine Gefahr für die Umsetzung der geplanten Reform."
+     "Laut Deutsche Welle ist der Welpe nun das Haustier des Kirchenoberhaupts, das bisher vor allem von Geistlichen umgeben war. Nach Angaben der BBC wurde der Hund dem Papst geschenkt und war schon mehrfach bei ihm unterwegs."
     ],
     "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T03:11:34.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "0d542b623fd3",
-    "headline": "Silvester-Böller: Verbot spaltet Deutschland",
-    "teaser": "Die Debatte um ein Verbot privaten Silvesterfeuerwerks erhitzt die Gemüter. Laut Deutsche Welle wollen Millionen Deutsche Böller verbieten, andere möchten weiter böllern dürfen.",
-    "paragraphs": [
-     "Die Deutsche Welle nennt als Argumente der Verbotsbefürworter Feinstaub, Stress für Tiere und große Mengen Müll. Auf der anderen Seite stehen Menschen, die das private Feuerwerk weiterhin erlauben wollen.",
-     "Der Bericht fragt, warum die Fronten so verhärtet sind. Zu Berlin berichtet der US-Sender NPR, dass Rettungskräfte ein Böllerverbot fordern und ein Krankenhaus Kinder über Feuerwerkssicherheit aufklärt."
-    ],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T00:44:56.000Z",
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T13:42:00.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -475,38 +331,100 @@
     "warning": false,
     "sources": [
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/welpe-max-der-papst-ist-auf-den-hund-gekommen/a-80314267?maca=de-rss-de-top-1016-xml-mrss"
      },
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/silvester-warum-kochen-beim-böllerverbot-so-viele-emotionen-hoch/a-80230244?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/New_Year_Berlin.jpg/1280px-New_Year_Berlin.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:New_Year_Berlin.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Marcel Berkmann"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/View_from_Stpeters_bottomcropped.jpg/1920px-View_from_Stpeters_bottomcropped.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:View_from_Stpeters_bottomcropped.jpg",
+     "license": "CC BY 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+     "author": "View from Stpeters.jpg: William Hall Derivative work including cropping the bott"
     },
     "background": {
-     "title": "Silvester",
-     "url": "https://de.wikipedia.org/wiki/Silvester",
-     "text": "Als Silvester (regional auch Altjahrstag oder Altjahrestag ) wird in einigen europäischen Sprachen der 31. Dezember , der letzte Tag des Jahres im gregorianischen Kalender , bezeichnet. Nach dem Heiligenkalender der römisch-katholischen Kirche ist dies der Gedenktag des heiligen Papstes Silvester I. Auf Silvester folgt der Neujahrstag ."
+     "title": "Vatikanstadt",
+     "url": "https://de.wikipedia.org/wiki/Vatikanstadt",
+     "text": "Die Vatikanstadt (amtlich in Deutschland und der Schweiz Staat Vatikanstadt , in Österreich Staat der Vatikanstadt , italienisch Stato della Città del Vaticano ( IPA .mw-parser-output .IPA a{text-decoration:none} ['staːto della tʃitˈta del vatiˈkaːno] ), lateinisch Status Civitatis Vaticanae ) ist sowohl nach Fläche als auch nach Bevölkerungszahl der kleinste allgemein anerkannte Staat der Erde und der einzige mit Latein als Amtssprache. Der Stadtstaat liegt innerhalb der italienischen Hauptstadt Rom und ist damit als Enklave vollständig von Italien sowie als einziger Staat der Erde vollständig von einer Stadt (Rom) umgeben. Aufgrund ihrer geringen Fläche von 0,44 km² und ihren insgesamt …"
     }
    },
    {
-    "id": "fc484177bade",
-    "headline": "Waliser will Fußball auf Anguilla voranbringen",
-    "teaser": "Der 30-jährige Waliser Ewan Gunter versucht, den Fußball auf der karibischen Insel Anguilla weiterzuentwickeln. Laut BBC News gilt das Team als zweitschwächstes der Welt.",
+    "id": "e41fd62f65e4",
+    "headline": "Flugzeugabsturz in Nigeria: Vier Tote",
+    "teaser": "Nahe einem Flughafen in Nigeria ist ein Flugzeug abgestürzt, laut BBC News kamen vier Menschen ums Leben, darunter ein ukrainischer Pilot, ein Überlebender wurde geborgen.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T13:52:30.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "background": {
+     "title": "Nigeria",
+     "url": "https://de.wikipedia.org/wiki/Nigeria",
+     "text": "Nigeria [ .mw-parser-output .IPA a{text-decoration:none} niˈgeːʁi̯a ] (amtlich englisch Federal Republic of Nigeria [ naɪ̯ˈdʒɪ(ə)ɹɪ̯ə ], Bundesrepublik Nigeria , veraltet Nigerien ) ist ein Bundesstaat in Westafrika . Es ist mit etwa 230 Millionen Einwohnern (2024) mit Abstand das bevölkerungsreichste Land Afrikas und weltweit das Land mit der sechstgrößten Bevölkerung . Im Zeitraum von 1989 bis 2019 hat sich die Bevölkerungszahl des Landes verdoppelt; weiterhin steigt diese stark."
+    }
+   },
+   {
+    "id": "2f4eaf59ae69",
+    "headline": "Bande rammt Supermärkte: Haftstrafen verhängt",
+    "teaser": "Eine Bande, die mit Autos in Co-op-Filialen gerammt hat, ist verurteilt worden. Laut einem Gericht wurden zwischen Januar und März 2025 mehr als 50.000 Pfund aus verschiedenen Geschäften gestohlen.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T15:14:44.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0k7pkd4o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "c7572cd4cd34",
+    "headline": "Schluss! James McClean hört als Profi auf",
+    "teaser": "Der Fußballprofi James McClean hat laut BBC News seinen Rücktritt vom professionellen Fußball angekündigt.",
     "paragraphs": [],
     "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T04:45:25.000Z",
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T14:55:16.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -516,73 +434,135 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 1,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/d3/S%C3%BCdk%C3%BCste_von_Anguilla.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:S%C3%BCdk%C3%BCste_von_Anguilla.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Seebeer"
-    },
-    "background": {
-     "title": "Anguilla",
-     "url": "https://de.wikipedia.org/wiki/Anguilla",
-     "text": "Anguilla ist ein Überseegebiet des Vereinigten Königreichs (British Overseas Territory Anguilla). Es liegt in den Kleinen Antillen in der Karibik . Das Gebiet besteht aus der gleichnamigen Hauptinsel Anguilla und mehreren kleinen, unbewohnten Koralleninseln."
-    }
-   },
-   {
-    "id": "a7b34b280630",
-    "headline": "Kanada setzt auf Kulturhits als Machtinstrument",
-    "teaser": "Laut BBC News nutzt Kanada seine erfolgreichen Kulturproduktionen, um seine Souveränität zu betonen.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T00:08:40.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqrllxj2xd71o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/0/09/Borealforest.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Borealforest.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/1280px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Football_in_Bloomington%2C_Indiana%2C_1995.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Rick Dikeman"
     },
     "background": {
-     "title": "Kanada",
-     "url": "https://de.wikipedia.org/wiki/Kanada",
-     "text": "Kanada ( englisch und französisch Canada , Aussprache: [ˈkænədə] bzw. [kanaˈda]) ist ein föderaler Staat in Nordamerika , der zwischen dem Atlantik im Osten und dem Pazifik im Westen liegt und nordwärts bis zum Arktischen Ozean reicht. Bundeshauptstadt ist Ottawa , die bevölkerungsreichste Stadt ist Toronto , das zugleich die größte englischsprachige Stadt des Landes und kulturelles und wirtschaftliches Zentrum des anglophonen Kanadas ist. Die an ihrer Einwohnerzahl gemessen zweitgrößte Stadt des Landes und zugleich seine größte französischsprachige Stadt ist Montreal , das ebenfalls, nicht nur für das frankophone Kanada, ein wichtiges Zentrum darstellt."
+     "title": "Fußball",
+     "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball",
+     "text": "Fußball ist eine Ballsportart , bei der zwei Mannschaften mit dem Ziel gegeneinander antreten, mehr Tore als der Gegner zu erzielen und so das Spiel zu gewinnen. Die Spielzeit ist üblicherweise zweimal 45 Minuten, zuzüglich Nachspielzeit sowie gegebenenfalls Verlängerung und/oder Elfmeterschießen . Eine Mannschaft besteht in der Regel aus elf Spielern, von denen einer der Torwart ist. Der Ball darf mit dem ganzen Körper gespielt werden mit Ausnahme der Arme und Hände; vorwiegend wird er mit dem Fuß getreten. Nur der Torwart (innerhalb des eigenen Strafraums ) – bzw. die Feldspieler beim Einwurf – dürfen den Ball mit den Händen berühren."
+    }
+   },
+   {
+    "id": "324648c24566",
+    "headline": "Fleming lernt viel von Brook – England siegt klar",
+    "teaser": "Englands Trainer Stephen Fleming spricht über Harry Brooks anderen Schlagstil, nachdem England den zweiten Test in Centurion mit 191 Runs gewonnen hat.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T14:35:57.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/CenturionGautrainStation.jpg/1280px-CenturionGautrainStation.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:CenturionGautrainStation.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "George Thomas Stevenson"
+    },
+    "background": {
+     "title": "Centurion (Südafrika)",
+     "url": "https://de.wikipedia.org/wiki/Centurion_(S%C3%BCdafrika)",
+     "text": "Centurion (ehemals Irene , Lyttelton , später Verwoerdburg ) ist eine Stadt in der südafrikanischen Provinz Gauteng . Sie gehört zur Metropolgemeinde Tshwane ."
+    }
+   },
+   {
+    "id": "184496f0eb60",
+    "headline": "Fofana entschuldigt sich bei Chelsea-Fans",
+    "teaser": "Chelsea-Verteidiger Wesley Fofana hat sich bei den Anhängern entschuldigt. Laut BBC News sei es ein Fehler gewesen, zu schweigen, nachdem er ein umstrittenes Interview mit einem YouTuber gegeben hatte.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T14:17:07.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "89006faadc47",
+    "headline": "Cricket-Größe im Visier: Akte geht an Staatsanwaltschaft",
+    "teaser": "In England hat die Polizei nach BBC-Angaben eine Beweisakte an die Strafverfolgungsbehörde CPS übergeben. Es geht um Vorwürfe des Betäubens und sexueller Übergriffe gegen eine bekannte Figur im englischen Cricket.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T13:57:24.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/CricketSCG1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:CricketSCG1.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Cricket",
+     "url": "https://de.wikipedia.org/wiki/Cricket",
+     "text": "Cricket (englisch [ .mw-parser-output .IPA a{text-decoration:none} ˈkɹɪkɪt ]; in Deutschland amtlich auch Kricket , in den Anfängen auch Thorball ) ist ein Schlagballspiel , bei dem zwei Mannschaften mit jeweils elf Spielern gegeneinander antreten. Kernelement des Spiels ist das Duell zwischen dem Bowler (Werfer) und dem Batter (Schlagmann). Während der Bowler versucht, den Batter zu einem Fehler zu bewegen und damit ausscheiden zu lassen, versucht der Batter seinerseits, durch Wegschlagen des Balls sogenannte Runs (Punkte) zu erzielen. Der Bowler wird in seiner Aufgabe durch die anderen Feldspieler unterstützt, die versuchen, den Ball so schnell wie möglich zurückzubringen."
     }
    }
   ],
   "welt": [
    {
     "id": "604e7b2b64a3",
-    "headline": "USA greifen laut Trump militärische Ziele in Havanna an – Kritik und Zweifel wachsen",
-    "teaser": "Die USA haben nach Angaben von Präsident Trump eine Marineanlage in Havanna angegriffen. Im US-Kongress wächst der Widerstand gegen das militärische Vorgehen, und die Europäische Kommission ruft zur Zurückhaltung auf.",
+    "headline": "USA greifen Ziele auf Kuba an – Kongress streitet über Kriegsbefugnisse",
+    "teaser": "Die USA haben nach Angaben von Präsident Trump ein Marine-Gelände in Havanna angegriffen, nachdem tagelang über ein mögliches Militärvorgehen spekuliert worden war. Die Lage bleibt angespannt, und die Europäische Kommission ruft zu größter Zurückhaltung auf.",
     "paragraphs": [
-     "Trump begründete die Angriffe damit, Kuba stelle mit Drohnen und Waffen eine Gefahr für die USA dar. Laut BBC zweifeln Experten jedoch, ob das kubanische Militär technisch überhaupt in der Lage ist, das US-Festland zu bedrohen, und ein Analyst des Economist hält die von den USA veröffentlichten Drohnenbilder für wenig überzeugend. Zeugen in Havanna berichteten, sie hätten Drohnen gehört und Explosionen gespürt.",
-     "Demokratische Spitzenpolitiker zeigen sich laut BBC mit der Begründung der Regierung unzufrieden und haben einen Antrag zur Begrenzung der Kriegsvollmachten des Präsidenten eingebracht; sie drohen zudem, Mittel für das Militär zu kürzen. Die Europäische Kommission verfolgt die Lage nach eigenen Angaben aufmerksam und fordert größtmögliche Zurückhaltung sowie eine rasche Deeskalation."
+     "Trump hatte eine Bedrohung durch kubanische Drohnen und Waffen als Begründung genannt. Analysten äußern laut BBC Zweifel, ob die kubanischen Streitkräfte technisch in der Lage sind, das US-Festland zu bedrohen. Der Economist-Korrespondent in Washington bezeichnete die von den USA veröffentlichten Drohnenfotos als wenig beeindruckend und sprach von einer Lücke zwischen dargestellter und belegter Gefahr.",
+     "Führende Demokraten im US-Kongress zeigen sich mit der Begründung der Regierung unzufrieden und drohen damit, Militärgelder zu kürzen; sie wollen per Kriegsbefugnis-Antrag gegensteuern. Die EU-Kommission beobachtet die Lage nach eigenen Angaben und fordert schnelle Deeskalation und die Achtung des Völkerrechts. Die BBC verweist darauf, dass die Beziehungen beider Länder inzwischen abgebrochen sind."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
+    "aiAt": "2026-12-29T15:47:36.319Z",
     "time": "2026-12-29T05:18:53.000Z",
     "dateOnly": false,
     "sourceCount": 6,
@@ -626,7 +606,7 @@
     "category": "Konflikte",
     "ai": true,
     "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T05:11:42.000Z",
+    "time": "2026-12-29T11:22:35.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -706,6 +686,95 @@
     "background": null
    },
    {
+    "id": "7595b4fcef68",
+    "headline": "Russische Drohnenangriffe in Kiew und Charkiw fordern acht Todesopfer",
+    "teaser": "Bei russischen Drohnenangriffen in Kiew und in Barwinkowe im Gebiet Charkiw in der Ukraine sind laut Wikipedia-Aktualitäten acht Menschen getötet worden. Zudem berichtet der Energieversorger DTEK über Stromausfälle im Gebiet Kiew.",
+    "paragraphs": [
+     "Nach Angaben aus den Quellen traf ein Drohnenangriff auch einen Schutzbunker in Schostka im Gebiet Sumy, dabei kamen drei Menschen ums Leben. Die Meldung dazu stammt vom Kyiv Independent.",
+     "Die Angriffe in Kiew und Barwinkowe sowie der Vorfall in Schostka wurden am 28.12.2026 gemeldet, die Angaben beruhen auf den Berichten der Aktualitätenseite und der zitierten Medien."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-28T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+     },
+     {
+      "name": "The Kyiv Independent",
+      "url": "https://kyivindependent.com/3-killed-after-russian-drone-strikes-entrance-to-shelter-in-shostka-officials-say/"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
+    },
+    "background": {
+     "title": "Kiew",
+     "url": "https://de.wikipedia.org/wiki/Kiew",
+     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
+    }
+   },
+   {
+    "id": "3fa236b08e97",
+    "headline": "Ein Toter und fünf Verletzte nach Schüssen an Sikh-Tempel in Kalifornien",
+    "teaser": "Bei Schüssen an einem Sikh-Tempel in Kalifornien ist laut BBC News eine Person getötet und fünf weitere verletzt worden. Die Tat ereignete sich am Sonntag.",
+    "paragraphs": [
+     "Nach Angaben der Polizei scheint es sich um einen Einzelfall zu handeln. Derzeit gebe es keine Hinweise darauf, dass die Sikh-Gemeinschaft gezielt angegriffen wurde."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T14:27:41.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/California_ref_2001.jpg/500px-California_ref_2001.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:California_ref_2001.jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": "Shaded relief map with state boundaries, forest cover, place names, major highwa"
+    },
+    "background": {
+     "title": "Kalifornien",
+     "url": "https://de.wikipedia.org/wiki/Kalifornien",
+     "text": "Kalifornien ( englisch California \"}}\"> California \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"En-us-California.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> California [ .mw-parser-output .IPA a{text-decoration:none} kælɪˈfɔɹnjə ] und spanisch California [ kaliˈfoɾnja ] ) ist ein Bundesstaat im Westen der Vereinigten Staaten von Amerika , der die gesamte südwestliche Küstenregion des Landes ausmacht. Er grenzt im Westen an den Pazifik , im Norden an Oregon , im Osten an Nevada und Arizona und hat im Süden eine gemeinsame Grenze mit dem mexikanischen Bundesstaat Baja California (Niederkalifornien). Mit über 39 Millionen Einwohnern auf einer Fläche von …"
+    }
+   },
+   {
     "id": "8edb2f97d0b6",
     "headline": "Gazastreifen: Totenzahl laut Gesundheitsministerium über 75.000",
     "teaser": "Das Gesundheitsministerium im Gazastreifen meldet, dass die Zahl der seit Kriegsbeginn 2023 bei israelischen Militäroperationen getöteten Menschen 75.000 überschritten hat.",
@@ -748,10 +817,13 @@
     }
    },
    {
-    "id": "7595b4fcef68",
-    "headline": "Acht Tote bei russischen Drohnenangriffen in Kiew und Barvinkowe",
-    "teaser": "Bei russischen Drohnenangriffen in der ukrainischen Hauptstadt Kiew und im Ort Barvinkowe im Gebiet Charkiw sind acht Menschen ums Leben gekommen. Wie der Energieversorger DTEK meldet, kam es durch die Angriffe zudem zu Stromausfällen im Gebiet Kiew.",
-    "paragraphs": [],
+    "id": "2205ba655dfe",
+    "headline": "Bangladesch: Mindestens sieben Tote bei Zusammenstößen in Gopalganj und Narail",
+    "teaser": "Bei Auseinandersetzungen zwischen Anhängern der Awami-Liga, der BNP und Sicherheitskräften sind in Bangladesch nach Angaben aus Medienberichten mindestens sieben Menschen getötet worden. Über 80 weitere wurden verletzt, überwiegend durch Schüsse.",
+    "paragraphs": [
+     "Die Zusammenstöße ereigneten sich in den Distrikten Gopalganj und Narail, als Anhänger beider Parteien sowie Polizei- und Sicherheitskräfte aufeinandertrafen. Die Gruppen waren nach den vorliegenden Angaben auf dem Weg zum Grenzübergang Benapole.",
+     "Die Angaben stammen aus einem Eintrag der Wikipedia-Ereignisübersicht, der sich auf die Medien The Daily Star und The Business Standard beruft. Weitere Einzelheiten zu Ablauf und Ursachen lagen zum Zeitpunkt der Meldung nicht vor."
+    ],
     "category": "Konflikte",
     "ai": true,
     "aiAt": "2026-12-29T00:06:38.992Z",
@@ -768,37 +840,41 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
      },
      {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+      "name": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+      "name": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
     },
     "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
     }
    },
    {
     "id": "545bcccb96dd",
-    "headline": "Saudi-Arabien fängt Drohnen der Huthi ab – Berichte über Tote in Mocha",
-    "teaser": "Saudi-Arabien hat nach Angaben aus den Quellen drei Drohnen über seinem Luftraum abgefangen, die von der von den Huthi kontrollierten Region im Jemen aus gestartet worden sein sollen. Zugleich meldet die huthi-nahe Nachrichtenagentur Saba, bei einem saudischen Angriff in Mocha seien mehr als zehn Menschen getötet worden.",
-    "paragraphs": [],
+    "headline": "Huthi-Konflikt im Jemen: Drohnen abgefangen und Tote gemeldet",
+    "teaser": "Im Jemen eskaliert der Konflikt zwischen den Huthi und Saudi-Arabien erneut: Saudi-Arabien hat laut Quellen drei Drohnen über seinem Luftraum abgefangen, die von Huthi-kontrolliertem Gebiet aus gestartet worden sein sollen. Zudem werden Tote nach einem saudischen Luftangriff in Mocha und Kämpfen in Taiz gemeldet.",
+    "paragraphs": [
+     "Nach Angaben des Senders Al Jazeera wurden drei Drohnen, die die Huthi aus dem von ihnen kontrollierten Teil des Jemen abgefeuert haben sollen, über saudischem Luftraum abgefangen. Die Meldung stammt vom 28. Dezember.",
+     "Laut der von den Huthi betriebenen Nachrichtenagentur Saba sollen bei einem saudischen Luftangriff in Mocha 28 Menschen getötet und zwölf verletzt worden sein; mehrere weitere gelten als vermisst. Die Angaben beziehen sich auf die Berichterstattung von Reuters.",
+     "In Taiz wurden bei Kämpfen zwischen den Huthi und der international anerkannten jemenitischen Regierung, die von einer saudisch geführten Koalition unterstützt wird, nach Angaben von Al Jazeera mindestens drei Zivilisten getötet."
+    ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
+    "aiAt": "2026-12-29T15:47:36.319Z",
     "time": "2026-12-28T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 2,
@@ -872,17 +948,14 @@
     }
    },
    {
-    "id": "2205ba655dfe",
-    "headline": "Bangladesch: Mindestens sieben Tote bei Zusammenstößen in Gopalganj und Narail",
-    "teaser": "Bei Auseinandersetzungen zwischen Anhängern der Awami-Liga, der BNP und Sicherheitskräften sind in Bangladesch nach Angaben aus Medienberichten mindestens sieben Menschen getötet worden. Über 80 weitere wurden verletzt, überwiegend durch Schüsse.",
-    "paragraphs": [
-     "Die Zusammenstöße ereigneten sich in den Distrikten Gopalganj und Narail, als Anhänger beider Parteien sowie Polizei- und Sicherheitskräfte aufeinandertrafen. Die Gruppen waren nach den vorliegenden Angaben auf dem Weg zum Grenzübergang Benapole.",
-     "Die Angaben stammen aus einem Eintrag der Wikipedia-Ereignisübersicht, der sich auf die Medien The Daily Star und The Business Standard beruft. Weitere Einzelheiten zu Ablauf und Ursachen lagen zum Zeitpunkt der Meldung nicht vor."
-    ],
-    "category": "Konflikte",
+    "id": "b24f584667b4",
+    "headline": "Philippinisches Arbeitsministerium stoppt Entlassungen bei AirAsia Philippines",
+    "teaser": "Das philippinische Arbeitsministerium hat die geplante Entlassung von 235 Beschäftigten der AirAsia Philippines zum 1. Januar 2027 ausgesetzt. Ebenfalls gestoppt wurde ein für den 31. Dezember angekündigter Streik der Piloten-Gewerkschaft.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-29T00:06:38.992Z",
-    "time": "2026-12-28T12:00:00.000Z",
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 2,
     "singleSource": false,
@@ -892,125 +965,72 @@
     "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
      },
      {
-      "name": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
+      "name": "Philippine Daily Inquirer",
+      "url": "https://newsinfo.inquirer.net/2365138/dole-steps-in-to-halt-airasia-layoffs-avert-dec-31-strike/"
      },
      {
-      "name": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646"
+      "name": "The Philippine Star",
+      "url": "https://www.philstar.com/business/2026/12/29/2579839/dole-halts-airasia-philippines-job-cuts-bars-pilots-strike"
      }
     ],
-    "importance": 5,
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
-    },
-    "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
-    }
-   },
-   {
-    "id": "45b71b1dbadc",
-    "headline": "Japan vollstreckt Todesurteile gegen zwei Männer",
-    "teaser": "In Japan sind zwei Männer hingerichtet worden, darunter ein Täter eines der schwersten Massenmorde des Landes. Die Quellen berichten übereinstimmend über die Vollstreckung der Todesstrafe am 28. Dezember 2026.",
-    "paragraphs": [
-     "Verurteilt wurde Satoshi Uematsu wegen 19 Morden bei einem Messerangriff im Jahr 2016 auf Bewohner einer Einrichtung für betreut Wohnende in Sagamihara in der Präfektur Kanagawa. Der zweite Hingerichtete, Shozo Nishiyama, war für einen Mord an einer Frau während eines Raubüberfalls im Jahr 1992 verurteilt worden.",
-     "Laut BBC wurde Uematsu als Täter eines der tödlichsten Massaker des Landes beschrieben, während die Wikipedia-Liste der aktuellen Ereignisse die Hinrichtung ebenfalls nennt, jedoch ohne weitere Details zum Ablauf."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-29T00:06:38.992Z",
-    "time": "2026-12-28T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/live-news/20261228-japan-executes-two-inmates-including-care-home-mass-killer"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/japan-execution-uematsu-65c75528a514399b8cda1f1f2468a556"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Alexrk2"
-    },
-    "background": {
-     "title": "Japan",
-     "url": "https://de.wikipedia.org/wiki/Japan",
-     "text": "Japan (amtlicher deutscher Name; japanisch 日本 , ausgesprochen als Nihon oder Nippon ; anhören \"}},\"i\":0}}]}\"> anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ja-nippon nihonkoku.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist ein 14.125 Inseln umfassender ostasiatischer Staat, angrenzend an den Pazifik , der indirekt im Norden und Nordwesten an Russland , im Westen an Nord- und Südkorea und im Südwesten an Taiwan und China grenzt. Er ist von der Fläche her der viertgrößte und von der Bevölkerung her der zweitgrößte Inselstaat der Welt. De-facto -Hauptstadt und größte urbane Siedlung ist das als politische Einheit im Zweiten …"
-    }
-   },
-   {
-    "id": "cd81b5657bd2",
-    "headline": "Saddam Haftar übernimmt Kommando über die Libysch-Arabischen Streitkräfte",
-    "teaser": "In Libyen ist Saddam Haftar als Oberbefehlshaber der Libysch-Arabischen Streitkräfte vereidigt worden. Er folgt auf seinen Vater Khalifa Haftar und wird damit de facto Anführer der Regierung der Nationalen Stabilität.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-29T00:06:38.992Z",
-    "time": "2026-12-28T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
-     },
-     {
-      "name": "MENA via The New Arab",
-      "url": "https://www.newarab.com/news/new-commander-chief-eastern-libyas-army-sworn"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Libya_relief_location_map.jpg/960px-Libya_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Libya_relief_location_map.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippines_relief_location_map.jpg/960px-Philippines_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Philippines_relief_location_map.jpg",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
      "author": "Carport"
     },
     "background": {
-     "title": "Libyen",
-     "url": "https://de.wikipedia.org/wiki/Libyen",
-     "text": "Libyen ( .mw-parser-output .IPA a{text-decoration:none} [ˈliːbi̯ən] / [ˈliːby̆ən] / [ˈlyːbi̯ən] ; arabisch ليبيا Lībiyā [ ˈliːbijaˑ ] Aussprache \"}}\"> Aussprache \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ar-Libya.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Aussprache , amtlich Staat Libyen , arabisch دولة ليبيا , DMG Dawlat Lībiyā ; berberisch ⵍⵉⴱⵢⴰ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Libya ) ist ein 1.759.541 km² großer Maghrebstaat in Nordafrika …"
+     "title": "Philippinen",
+     "url": "https://de.wikipedia.org/wiki/Philippinen",
+     "text": "Die Philippinen ([ .mw-parser-output .IPA a{text-decoration:none} filɪˈpiːnən ], amtlich Republik der Philippinen , Filipino Republika ng Pilipinas [ ˌpɪlɪˈpinɐs ], englisch Republic of the Philippines , spanisch República de Filipinas ) sind ein Staat und Archipel mit 7641 Inseln im westlichen Pazifischen Ozean und gehören zu Südostasien . Sie bilden den fünftgrößten Inselstaat der Welt nach Fläche. Mit rund 110 Millionen Einwohnern sind die Philippinen der vierzehntgrößte Staat der Welt. Die Bevölkerung besteht aus dutzenden verschiedenen Ethnien und Kulturen."
     }
    }
   ],
   "bgl": [
+   {
+    "id": "5e765a78c0dc",
+    "headline": "Frostwarnung für Berchtesgaden, Bad Reichenhall und Ramsau",
+    "teaser": "Der Deutsche Wetterdienst warnt für die Orte Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt am 30.12.2026 von 00:00 bis 09:00 Uhr.",
+    "paragraphs": [
+     "Laut Deutschem Wetterdienst muss mit möglichen Frostschäden gerechnet werden. Als Vorsichtsmaßnahme wird empfohlen, gegebenenfalls Frostschutzmaßnahmen zu ergreifen."
+    ],
+    "category": "Wetter",
+    "ai": true,
+    "aiAt": "2026-12-29T15:47:36.319Z",
+    "time": "2026-12-29T23:00:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": true,
+    "sources": [
+     {
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Wikiuser100"
+    },
+    "background": {
+     "title": "Berchtesgaden",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
+     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+    }
+   },
    {
     "id": "31842d87607c",
     "headline": "WatzMobil fährt ab Januar 2027 in allen 15 Gemeinden des Landkreises",
@@ -1350,8 +1370,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 23,
-   "ms": 458,
+   "count": 26,
+   "ms": 219,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1359,8 +1379,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 20,
-   "ms": 278,
+   "count": 25,
+   "ms": 381,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1368,8 +1388,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "HTTP 429",
-   "ms": 21331,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18105,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1378,7 +1398,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 602,
+   "ms": 628,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1386,8 +1406,8 @@
    "name": "Bayerische Staatsregierung",
    "tab": "welt",
    "ok": true,
-   "count": 9,
-   "ms": 1780,
+   "count": 7,
+   "ms": 2624,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1396,7 +1416,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 18891,
+   "ms": 17113,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1405,7 +1425,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 9261,
+   "ms": 13110,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1413,8 +1433,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 0,
-   "ms": 1980,
+   "count": 1,
+   "ms": 2652,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1423,7 +1443,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2203,
+   "ms": 3130,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1432,7 +1452,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1942,
+   "ms": 3100,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1440,8 +1460,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 32,
-   "ms": 959,
+   "count": 37,
+   "ms": 1550,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1450,7 +1470,7 @@
    "tab": "top",
    "ok": true,
    "count": 13,
-   "ms": 1248,
+   "ms": 2139,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1459,7 +1479,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1476,
+   "ms": 2535,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1502,9 +1522,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1247,
-  "input": 2504404,
-  "output": 699520,
-  "usd": 0.6
+  "calls": 1270,
+  "input": 2551102,
+  "output": 712430,
+  "usd": 0.611
  }
 }

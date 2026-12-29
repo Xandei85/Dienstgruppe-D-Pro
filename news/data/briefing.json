@@ -1,304 +1,649 @@
 {
  "current": {
-  "key": "2026-12-28-morgen",
-  "slot": "morgen",
-  "label": "Morgen-Lagebericht",
-  "generated": "2026-12-28T05:39:52.720Z",
-  "from": "2026-12-27T17:39:52.720Z",
-  "to": "2026-12-28T05:39:52.720Z",
+  "key": "2026-12-28-abend",
+  "slot": "abend",
+  "label": "Abend-Lagebericht",
+  "generated": "2026-12-29T00:08:54.403Z",
+  "from": "2026-12-28T12:08:54.403Z",
+  "to": "2026-12-29T00:08:54.403Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Montagmorgen: Mehrere Krisen",
+  "title": "Lage: USA-Angriff auf Kuba dominiert",
   "overall": "angespannt",
-  "intro": "Guten Morgen, am Montag, dem 28. Dezember, um 06:39 Uhr. Der Blick zurück umfasst die letzten zwölf Stunden, und im Mittelpunkt stehen tödliche Unglücke in Kamerun und im Jemen, die Ebola-Epidemie im Kongo sowie Spannungen im Nahen Osten und zwischen den USA und Kuba.",
-  "outro": "Das war die Lage am Montagmorgen. Wir melden uns mit den nächsten Entwicklungen.",
+  "intro": "Guten Abend. Willkommen zum Lagebericht für Dienstag, den 29. Dezember, für die Zeit von 13:08 bis 01:08 Uhr. Im Mittelpunkt stehen der US-Angriff auf Kuba, Gewalt in Osteuropa und Bangladesch sowie ein Hauseinsturz in Leverkusen.",
+  "outro": "Das war die Lage für heute Abend. Wir wünschen Ihnen eine ruhige Nacht.",
   "segments": [
    {
-    "region": "Afrika",
-    "place": "Ngoa-Ekelle, Kamerun",
-    "lat": 3.87,
-    "lon": 11.52,
+    "region": "Karibik",
+    "place": "Havanna, Kuba",
+    "lat": 23.11,
+    "lon": -82.37,
     "zoom": 4,
-    "headline": "21 Tote bei Gedränge vor Konzert in Kamerun",
+    "headline": "USA greifen Marinestützpunkt in Havanna an",
     "facts": [
-     "Gedränge vor Konzert von Tiakola",
-     "Militärstadion Ngoa-Ekelle",
-     "Veranstalter festgenommen"
+     "Angriff laut Trump auf Marineanlage in Havanna",
+     "Kuba bricht diplomatische Beziehungen zu USA ab",
+     "Europäische Kommission ruft zu Zurückhaltung auf"
     ],
-    "narration": "Beginnen wir in Afrika. Im kamerunischen Militärstadion Ngoa-Ekelle sind laut der BBC 21 Menschen bei einem Gedränge vor einem Konzert ums Leben gekommen. Nach Angaben eines Regierungsministers waren weit mehr Besucher erschienen, als das Stadion fassen konnte. Die Veranstalter wurden festgenommen.",
+    "narration": "Die Vereinigten Staaten haben in der Nacht zum Montag Ziele auf Kuba angegriffen. Nach Angaben von Präsident Trump traf es eine Marineanlage in Havanna, das genaue Ausmaß ist noch unklar. Die kubanische Regierung hat daraufhin die diplomatischen Beziehungen zu Washington abgebrochen. Die Europäische Kommission ruft zu größter Zurückhaltung und rascher Entspannung auf. Auch aus Großbritannien wird der Druck auf Premierminister Burnham größer, den Angriff zu verurteilen.",
     "level": "hoch",
-    "time": "2026-12-28T01:13:42.000Z",
+    "time": "2026-12-28T23:12:47.000Z",
     "tab": "top",
-    "storyId": "c6e8895cfe7e",
+    "storyId": "b30f3992120a",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wouri.jpg/500px-Wouri.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Wouri.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Prosper Mekem"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "author": "Daniel Frey"
     },
-    "sourceCount": 1,
+    "sourceCount": 6,
     "sources": [
      {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+     },
+     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-top-1016-xml-mrss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
      }
     ]
    },
    {
-    "region": "Naher Osten",
-    "place": "Taiz, Jemen",
-    "lat": 13.58,
-    "lon": 44.02,
+    "region": "Europa",
+    "place": "Kiew und Barvinkowe, Ukraine",
+    "lat": 50.45,
+    "lon": 30.52,
     "zoom": 4,
-    "headline": "Rakete tötet mindestens 18 Menschen im Jemen",
+    "headline": "Acht Tote bei russischen Drohnenangriffen",
     "facts": [
-     "Ballistische Rakete nahe Taiz",
-     "Mindestens 18 Tote laut Wikipedia",
-     "Huthi beschuldigen Saudi-Arabien"
+     "Acht Menschen bei Angriffen ums Leben gekommen",
+     "Betroffen: Kiew und Barvinkowe im Gebiet Charkiw",
+     "Stromausfälle im Gebiet Kiew laut DTEK"
     ],
-    "narration": "Weiter in den Nahen Osten. Nahe der jemenitischen Stadt Taiz sind laut einer Wikipedia-Übersicht mindestens 18 Menschen durch eine ballistische Rakete getötet worden. Die Huthi werfen Saudi-Arabien den Angriff vor, die international anerkannte Regierung beschuldigt dagegen die Huthi.",
+    "narration": "Weiter nach Osteuropa. In der ukrainischen Hauptstadt Kiew und im Ort Barvinkowe im Gebiet Charkiw sind bei russischen Drohnenangriffen acht Menschen ums Leben gekommen. Wie der Energieversorger DTEK meldet, kam es zudem zu Stromausfällen im Gebiet Kiew.",
     "level": "hoch",
-    "time": "2026-12-27T12:00:00.000Z",
+    "time": "2026-12-28T12:00:00.000Z",
     "tab": "welt",
-    "storyId": "f031063beb27",
-    "image": null,
+    "storyId": "7595b4fcef68",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
+    },
     "sourceCount": 2,
     "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
      },
      {
       "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
+     },
+     {
+      "name": "France24",
+      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
      }
     ]
    },
    {
-    "region": "Afrika",
-    "place": "Demokratische Republik Kongo",
-    "lat": -4.04,
-    "lon": 21.76,
-    "zoom": 2,
-    "headline": "Mehr als 14.000 Ebola-Fälle im Kongo",
+    "region": "Südasien",
+    "place": "Gopalganj und Narail, Bangladesch",
+    "lat": 23,
+    "lon": 89.83,
+    "zoom": 3,
+    "headline": "Mindestens sieben Tote bei Zusammenstößen",
     "facts": [
-     "14.001 Fälle seit Ausbruch im Mai",
-     "7.066 Todesfälle laut Ministerium",
-     "Angaben vom Gesundheitsministerium"
+     "Mindestens sieben Tote laut Medienberichten",
+     "Über 80 Verletzte, überwiegend durch Schüsse",
+     "Sheikh Hasina scheiterte an der Grenze"
     ],
-    "narration": "Auch in Afrika verschärft sich die Lage bei einer Epidemie. In der Demokratischen Republik Kongo sind laut Regierung seit dem Ausbruch im Mai insgesamt 14.001 Ebola-Fälle registriert worden. Das Gesundheitsministerium nennt 7.066 Todesfälle.",
+    "narration": "Nach Südasien. In Bangladesch sind nach Medienberichten bei Zusammenstößen in den Distrikten Gopalganj und Narail mindestens sieben Menschen getötet worden. Über 80 weitere wurden verletzt, überwiegend durch Schüsse. Zeitgleich ist die frühere Ministerpräsidentin Sheikh Hasina am Grenzübergang Petrapole nicht nach Bangladesch eingelassen worden. Sie kündigte an, es erneut zu versuchen.",
     "level": "hoch",
-    "time": "2026-12-27T19:07:38.000Z",
-    "tab": "top",
-    "storyId": "432d4fd95708",
+    "time": "2026-12-28T12:00:00.000Z",
+    "tab": "welt",
+    "storyId": "2205ba655dfe",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
     },
-    "sourceCount": 1,
+    "sourceCount": 5,
     "sources": [
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+     },
+     {
+      "name": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646"
+     },
+     {
+      "name": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
+     },
+     {
+      "name": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
      }
     ]
    },
    {
-    "region": "Asien",
-    "place": "Himalaya",
-    "lat": 28,
-    "lon": 85,
+    "region": "Ostasien",
+    "place": "Japan",
+    "lat": 35.68,
+    "lon": 139.69,
     "zoom": 2,
-    "headline": "Rekordschnee im Himalaya erhöht Lawinengefahr",
+    "headline": "Japan vollstreckt zwei Todesurteile",
     "facts": [
-     "Rekordschnee und Regen im Himalaya",
-     "Lawinen- und Erdrutschgefahr steigt",
-     "Mindestens zehn Tote in 48 Stunden"
+     "Zwei Männer am 28. Dezember hingerichtet",
+     "Uematsu wegen 19 Morden verurteilt",
+     "Nishiyama wegen Mordes von 1992"
     ],
-    "narration": "In Asien sorgt Rekordschnee im Himalaya für Sorgen. Laut BBC ist die Gefahr von Lawinen und Erdrutschen gestiegen. In der Region sind den Angaben zufolge in den vergangenen 48 Stunden mindestens zehn Menschen ums Leben gekommen.",
+    "narration": "In Japan sind am 28. Dezember zwei Männer hingerichtet worden. Darunter ist Satoshi Uematsu, der wegen 19 Morden bei einem Messerangriff im Jahr 2016 in Sagamihara verurteilt war. Der zweite Hingerichtete war für einen Mord während eines Raubüberfalls im Jahr 1992 verurteilt worden.",
     "level": "mittel",
-    "time": "2026-12-27T22:37:54.000Z",
-    "tab": "top",
-    "storyId": "436dcee84a38",
+    "time": "2026-12-28T12:00:00.000Z",
+    "tab": "welt",
+    "storyId": "45b71b1dbadc",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Alexrk2"
     },
-    "sourceCount": 1,
+    "sourceCount": 2,
     "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261228-japan-executes-two-inmates-including-care-home-mass-killer"
+     },
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
-    "region": "Naher Osten",
-    "place": "Beqaa-Tal und Dahieh, Libanon",
-    "lat": 33.87,
-    "lon": 35.96,
+    "region": "Afrika und Nahost",
+    "place": "Metemma, Äthiopien, und Gazastreifen",
+    "lat": 12.95,
+    "lon": 36.17,
     "zoom": 3,
-    "headline": "Luftangriffe im Libanon auf Hisbollah-Ziele",
+    "headline": "Zivile Opfer bei Kämpfen und hohe Totenzahl",
     "facts": [
-     "Angriffe im Beqaa-Tal laut Wikipedia",
-     "Gebäude in Nabi Chit getroffen",
-     "Drei Luftangriffe bei Beirut gemeldet"
+     "Mindestens 23 Zivilisten in Metemma getötet",
+     "Gazastreifen: über 75.000 Tote laut Ministerium",
+     "Zahlen teils nicht unabhängig überprüfbar"
     ],
-    "narration": "Im Nahen Osten gibt es außerdem neue Luftangriffe im Libanon. Laut Wikipedia hat Israel Einrichtungen der Hisbollah im Beqaa-Tal im Osten des Landes angegriffen, darunter ein Gebäude in Nabi Chit. Auch in Dahieh bei Beirut sollen drei Luftangriffe auf ein Gebäude verübt worden sein, wobei israelische Medien eine Verantwortung zurückweisen.",
+    "narration": "Auch in Afrika gibt es zivile Opfer. Bei Gefechten in und um Metemma an der sudanesisch-äthiopischen Grenze sind laut einer Quelle mindestens 23 Zivilisten getötet worden. Im Gazastreifen meldet das Gesundheitsministerium, dass die Zahl der seit 2023 bei israelischen Militäroperationen getöteten Menschen 75.000 überschritten hat.",
     "level": "mittel",
-    "time": "2026-12-27T12:00:00.000Z",
+    "time": "2026-12-28T12:00:00.000Z",
     "tab": "welt",
-    "storyId": "386c1935f9eb",
+    "storyId": "40fcb08d4fb2",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/HaretHreyk1.jpg/1280px-HaretHreyk1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:HaretHreyk1.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Bertramz"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Gus at Dutch Wikipedia"
     },
     "sourceCount": 1,
     "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/9cu07l?update=5282349"
+      "name": "Mereja",
+      "url": "https://mereja.com/index/840927"
      },
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
-     }
-    ]
-   },
-   {
-    "region": "Amerika",
-    "place": "Havanna, Kuba",
-    "lat": 23.11,
-    "lon": -82.37,
-    "zoom": 2,
-    "headline": "US-Militär übt vor Kuba, Warnung an Trump",
-    "facts": [
-     "US-Militär übt nahe Kuba",
-     "US-Abgeordnete warnen vor Angriff",
-     "Kubas Präsident: Land ergibt sich nicht"
-    ],
-    "narration": "Nach Amerika. Das US-Militär führt laut NPR Übungen nahe Kuba durch, während US-Abgeordnete Präsident Trump davor warnen, das Land anzugreifen. Kubas Präsident Miguel Díaz-Canel betont, sein Land werde sich nicht ergeben. Als Gründe für die angespannte Lage nennt der Sender verschärfte Sanktionen und Energiebeschränkungen.",
-    "level": "mittel",
-    "time": "2026-12-27T21:12:10.000Z",
-    "tab": "top",
-    "storyId": "c68fe2646cbc",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+      "name": "Gulf Times",
+      "url": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry"
      }
     ]
    },
    {
     "region": "Heimat",
-    "place": "Berchtesgaden, Bad Reichenhall und …",
-    "lat": 47.63,
-    "lon": 13,
-    "zoom": 3,
-    "headline": "Wetterwarnungen für Berchtesgadener Land",
+    "place": "Leverkusen",
+    "lat": 51.03,
+    "lon": 6.98,
+    "zoom": 4,
+    "headline": "Wohnhaus in Leverkusen eingestürzt",
     "facts": [
-     "Leichter Schneefall ab 1000 Metern",
-     "Glätte bis 12 Uhr, Schneefallgrenze 1500 Meter",
-     "Sturmböen bis 85 km/h oberhalb 1500 Meter"
+     "Mindestens zwei Menschen ums Leben gekommen",
+     "Mehrere Personen gelten als vermisst",
+     "Rettungskräfte suchen weiter in den Trümmern"
     ],
-    "narration": "Zum Schluss ins Berchtesgadener Land. Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall und Ramsau mehrere Warnungen herausgegeben. Oberhalb von 1000 Metern fällt leichter Schneefall, und es wird verbreitet glatt. Oberhalb von 1500 Metern sind bis Mitternacht Sturmböen bis 85 km/h möglich, weshalb Autofahrer ihre Fahrweise anpassen und lose Gegenstände sichern sollten.",
-    "level": "mittel",
-    "time": "2026-12-28T05:00:00.000Z",
-    "tab": "bgl",
-    "storyId": "11b4a6efa52e",
+    "narration": "Im Inland ist in Leverkusen ein Wohnhaus eingestürzt. Mindestens zwei Menschen sind laut Deutscher Welle ums Leben gekommen, mehrere gelten als vermisst. Rettungskräfte suchen weiter in den Trümmern nach Opfern. Zur Ursache liegen noch keine Angaben vor.",
+    "level": "hoch",
+    "time": "2026-12-28T13:44:00.000Z",
+    "tab": "top",
+    "storyId": "596756aaa085",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Wikiuser100"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "DrTom"
     },
     "sourceCount": 1,
     "sources": [
      {
-      "name": "Deutscher Wetterdienst",
-      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/hauseinsturz-in-leverkusen-mindestens-zwei-tote-mehrere-vermisste/a-80307028?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ]
+   },
+   {
+    "region": "Heimat",
+    "place": "Berchtesgadener Land",
+    "lat": 47.63,
+    "lon": 13,
+    "zoom": 3,
+    "headline": "WatzMobil fährt ab Januar in allen Gemeinden",
+    "facts": [
+     "Ab 1. Januar 2027 in allen 15 Gemeinden",
+     "Betriebszeiten bis 22 Uhr",
+     "Buchung bis sieben Tage im Voraus"
+    ],
+    "narration": "Zum Schluss eine Meldung aus dem Berchtesgadener Land. Das Rufbusangebot WatzMobil wird ab dem 1. Januar 2027 in allen 15 Gemeinden des Landkreises angeboten. Laut Landratsamt gelten dann einheitliche Betriebszeiten bis 22 Uhr. Buchungen sind bis zu sieben Tage im Voraus möglich.",
+    "level": "niedrig",
+    "time": "2026-12-28T09:00:00.000Z",
+    "tab": "bgl",
+    "storyId": "31842d87607c",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Günter Seggebäing, Coesfeld"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/watzmobil-ab-jahresbeginn-im-ganzen-landkreis-unterwegs/"
      }
     ]
    }
   ],
   "next": {
-   "label": "Abend-Lagebericht",
-   "at": "2026-12-28T20:00:00.000Z"
+   "label": "Morgen-Lagebericht",
+   "at": "2026-12-29T04:30:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-28-morgen-my6uldsg.mp3",
-   "duration": 139.305,
+   "src": "data/audio/2026-12-28-abend-my7y7loj.mp3",
+   "duration": 150.842,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 16.28
+     "end": 15.53
     },
     {
-     "start": 16.98,
-     "end": 32.77
+     "start": 16.23,
+     "end": 40.13
     },
     {
-     "start": 33.47,
-     "end": 47.68
+     "start": 40.83,
+     "end": 53.9
     },
     {
-     "start": 48.38,
-     "end": 62.62
+     "start": 54.6,
+     "end": 74.67
     },
     {
-     "start": 63.32,
-     "end": 76.11
+     "start": 75.37,
+     "end": 93.67
     },
     {
-     "start": 76.81,
-     "end": 94.78
+     "start": 94.37,
+     "end": 114.14
     },
     {
-     "start": 95.48,
-     "end": 112.28
+     "start": 114.84,
+     "end": 127.39
     },
     {
-     "start": 112.98,
-     "end": 134.35
+     "start": 128.09,
+     "end": 146.31
     },
     {
-     "start": 135.05,
-     "end": 138.6
+     "start": 147.01,
+     "end": 150.14
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-28-morgen",
+   "slot": "morgen",
+   "label": "Morgen-Lagebericht",
+   "generated": "2026-12-28T05:39:52.720Z",
+   "from": "2026-12-27T17:39:52.720Z",
+   "to": "2026-12-28T05:39:52.720Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Montagmorgen: Mehrere Krisen",
+   "overall": "angespannt",
+   "intro": "Guten Morgen, am Montag, dem 28. Dezember, um 06:39 Uhr. Der Blick zurück umfasst die letzten zwölf Stunden, und im Mittelpunkt stehen tödliche Unglücke in Kamerun und im Jemen, die Ebola-Epidemie im Kongo sowie Spannungen im Nahen Osten und zwischen den USA und Kuba.",
+   "outro": "Das war die Lage am Montagmorgen. Wir melden uns mit den nächsten Entwicklungen.",
+   "segments": [
+    {
+     "region": "Afrika",
+     "place": "Ngoa-Ekelle, Kamerun",
+     "lat": 3.87,
+     "lon": 11.52,
+     "zoom": 4,
+     "headline": "21 Tote bei Gedränge vor Konzert in Kamerun",
+     "facts": [
+      "Gedränge vor Konzert von Tiakola",
+      "Militärstadion Ngoa-Ekelle",
+      "Veranstalter festgenommen"
+     ],
+     "narration": "Beginnen wir in Afrika. Im kamerunischen Militärstadion Ngoa-Ekelle sind laut der BBC 21 Menschen bei einem Gedränge vor einem Konzert ums Leben gekommen. Nach Angaben eines Regierungsministers waren weit mehr Besucher erschienen, als das Stadion fassen konnte. Die Veranstalter wurden festgenommen.",
+     "level": "hoch",
+     "time": "2026-12-28T01:13:42.000Z",
+     "tab": "top",
+     "storyId": "c6e8895cfe7e",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wouri.jpg/500px-Wouri.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Wouri.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Prosper Mekem"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Taiz, Jemen",
+     "lat": 13.58,
+     "lon": 44.02,
+     "zoom": 4,
+     "headline": "Rakete tötet mindestens 18 Menschen im Jemen",
+     "facts": [
+      "Ballistische Rakete nahe Taiz",
+      "Mindestens 18 Tote laut Wikipedia",
+      "Huthi beschuldigen Saudi-Arabien"
+     ],
+     "narration": "Weiter in den Nahen Osten. Nahe der jemenitischen Stadt Taiz sind laut einer Wikipedia-Übersicht mindestens 18 Menschen durch eine ballistische Rakete getötet worden. Die Huthi werfen Saudi-Arabien den Angriff vor, die international anerkannte Regierung beschuldigt dagegen die Huthi.",
+     "level": "hoch",
+     "time": "2026-12-27T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "f031063beb27",
+     "image": null,
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
+      }
+     ]
+    },
+    {
+     "region": "Afrika",
+     "place": "Demokratische Republik Kongo",
+     "lat": -4.04,
+     "lon": 21.76,
+     "zoom": 2,
+     "headline": "Mehr als 14.000 Ebola-Fälle im Kongo",
+     "facts": [
+      "14.001 Fälle seit Ausbruch im Mai",
+      "7.066 Todesfälle laut Ministerium",
+      "Angaben vom Gesundheitsministerium"
+     ],
+     "narration": "Auch in Afrika verschärft sich die Lage bei einer Epidemie. In der Demokratischen Republik Kongo sind laut Regierung seit dem Ausbruch im Mai insgesamt 14.001 Ebola-Fälle registriert worden. Das Gesundheitsministerium nennt 7.066 Todesfälle.",
+     "level": "hoch",
+     "time": "2026-12-27T19:07:38.000Z",
+     "tab": "top",
+     "storyId": "432d4fd95708",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Democratic_Republic_of_the_Congo_relief_location_map.jpg/960px-Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Democratic_Republic_of_the_Congo_relief_location_map.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Uwe Dedering"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+      }
+     ]
+    },
+    {
+     "region": "Asien",
+     "place": "Himalaya",
+     "lat": 28,
+     "lon": 85,
+     "zoom": 2,
+     "headline": "Rekordschnee im Himalaya erhöht Lawinengefahr",
+     "facts": [
+      "Rekordschnee und Regen im Himalaya",
+      "Lawinen- und Erdrutschgefahr steigt",
+      "Mindestens zehn Tote in 48 Stunden"
+     ],
+     "narration": "In Asien sorgt Rekordschnee im Himalaya für Sorgen. Laut BBC ist die Gefahr von Lawinen und Erdrutschen gestiegen. In der Region sind den Angaben zufolge in den vergangenen 48 Stunden mindestens zehn Menschen ums Leben gekommen.",
+     "level": "mittel",
+     "time": "2026-12-27T22:37:54.000Z",
+     "tab": "top",
+     "storyId": "436dcee84a38",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Himalaya_composite.jpg/1280px-Himalaya_composite.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Himalaya_composite.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "NASA"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+      }
+     ]
+    },
+    {
+     "region": "Naher Osten",
+     "place": "Beqaa-Tal und Dahieh, Libanon",
+     "lat": 33.87,
+     "lon": 35.96,
+     "zoom": 3,
+     "headline": "Luftangriffe im Libanon auf Hisbollah-Ziele",
+     "facts": [
+      "Angriffe im Beqaa-Tal laut Wikipedia",
+      "Gebäude in Nabi Chit getroffen",
+      "Drei Luftangriffe bei Beirut gemeldet"
+     ],
+     "narration": "Im Nahen Osten gibt es außerdem neue Luftangriffe im Libanon. Laut Wikipedia hat Israel Einrichtungen der Hisbollah im Beqaa-Tal im Osten des Landes angegriffen, darunter ein Gebäude in Nabi Chit. Auch in Dahieh bei Beirut sollen drei Luftangriffe auf ein Gebäude verübt worden sein, wobei israelische Medien eine Verantwortung zurückweisen.",
+     "level": "mittel",
+     "time": "2026-12-27T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "386c1935f9eb",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/HaretHreyk1.jpg/1280px-HaretHreyk1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:HaretHreyk1.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Bertramz"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://aje.news/9cu07l?update=5282349"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+      }
+     ]
+    },
+    {
+     "region": "Amerika",
+     "place": "Havanna, Kuba",
+     "lat": 23.11,
+     "lon": -82.37,
+     "zoom": 2,
+     "headline": "US-Militär übt vor Kuba, Warnung an Trump",
+     "facts": [
+      "US-Militär übt nahe Kuba",
+      "US-Abgeordnete warnen vor Angriff",
+      "Kubas Präsident: Land ergibt sich nicht"
+     ],
+     "narration": "Nach Amerika. Das US-Militär führt laut NPR Übungen nahe Kuba durch, während US-Abgeordnete Präsident Trump davor warnen, das Land anzugreifen. Kubas Präsident Miguel Díaz-Canel betont, sein Land werde sich nicht ergeben. Als Gründe für die angespannte Lage nennt der Sender verschärfte Sanktionen und Energiebeschränkungen.",
+     "level": "mittel",
+     "time": "2026-12-27T21:12:10.000Z",
+     "tab": "top",
+     "storyId": "c68fe2646cbc",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "unbekannt"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgaden, Bad Reichenhall und …",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 3,
+     "headline": "Wetterwarnungen für Berchtesgadener Land",
+     "facts": [
+      "Leichter Schneefall ab 1000 Metern",
+      "Glätte bis 12 Uhr, Schneefallgrenze 1500 Meter",
+      "Sturmböen bis 85 km/h oberhalb 1500 Meter"
+     ],
+     "narration": "Zum Schluss ins Berchtesgadener Land. Der Deutsche Wetterdienst hat für Berchtesgaden, Bad Reichenhall und Ramsau mehrere Warnungen herausgegeben. Oberhalb von 1000 Metern fällt leichter Schneefall, und es wird verbreitet glatt. Oberhalb von 1500 Metern sind bis Mitternacht Sturmböen bis 85 km/h möglich, weshalb Autofahrer ihre Fahrweise anpassen und lose Gegenstände sichern sollten.",
+     "level": "mittel",
+     "time": "2026-12-28T05:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "11b4a6efa52e",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Abend-Lagebericht",
+    "at": "2026-12-28T20:00:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-28-morgen-my6uldsg.mp3",
+    "duration": 139.305,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 16.28
+     },
+     {
+      "start": 16.98,
+      "end": 32.77
+     },
+     {
+      "start": 33.47,
+      "end": 47.68
+     },
+     {
+      "start": 48.38,
+      "end": 62.62
+     },
+     {
+      "start": 63.32,
+      "end": 76.11
+     },
+     {
+      "start": 76.81,
+      "end": 94.78
+     },
+     {
+      "start": 95.48,
+      "end": 112.28
+     },
+     {
+      "start": 112.98,
+      "end": 134.35
+     },
+     {
+      "start": 135.05,
+      "end": 138.6
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-27-abend",
    "slot": "abend",
@@ -923,50 +1268,6 @@
    "next": {
     "label": "Abend-Lagebericht",
     "at": "2026-12-27T20:00:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-27-morgen-my5l3gfc.mp3",
-    "duration": 160.185,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 15.04
-     },
-     {
-      "start": 15.73,
-      "end": 36.12
-     },
-     {
-      "start": 36.82,
-      "end": 54.27
-     },
-     {
-      "start": 54.97,
-      "end": 67.82
-     },
-     {
-      "start": 68.52,
-      "end": 90.47
-     },
-     {
-      "start": 91.17,
-      "end": 110.06
-     },
-     {
-      "start": 110.76,
-      "end": 132.48
-     },
-     {
-      "start": 133.18,
-      "end": 154.26
-     },
-     {
-      "start": 154.96,
-      "end": 159.48
-     }
-    ]
    }
   },
   {
@@ -1715,237 +2016,20 @@
     "label": "Morgen-Lagebericht",
     "at": "2026-12-26T04:30:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-25-morgen",
-   "slot": "morgen",
-   "label": "Morgen-Lagebericht",
-   "generated": "2026-12-25T07:03:25.649Z",
-   "from": "2026-12-24T19:03:25.649Z",
-   "to": "2026-12-25T07:03:25.649Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Weihnachtsmorgen",
-   "overall": "erhöht",
-   "intro": "Guten Morgen. Es ist Freitag, der 25. Dezember, 08:03 Uhr. In den vergangenen zwölf Stunden standen Überschwemmungen in Kinshasa, die Weihnachtswaffenruhe in der Ukraine, ein Buschfeuer in Neuseeland, die Lage rund um Bangladesch, Spekulationen über Kuba und Wetterwarnungen im Berchtesgadener Land im Mittelpunkt.",
-   "outro": "Das war die Lage am Morgen des ersten Weihnachtstages. Wir melden uns mit dem nächsten Bericht zurück.",
-   "segments": [
-    {
-     "region": "Afrika",
-     "place": "Kinshasa",
-     "lat": -4.44,
-     "lon": 15.27,
-     "zoom": 4,
-     "headline": "Dutzende Tote bei Überschwemmungen in Kinshasa",
-     "facts": [
-      "Überschwemmungen durch den Kongo-Fluss",
-      "Dutzende Menschen nach Behördenangaben tot",
-      "Einige ertranken, andere starben durch Strom"
-     ],
-     "narration": "Zuerst nach Afrika. In Kinshasa sind nach Behördenangaben Dutzende Menschen bei Überschwemmungen durch den Kongo-Fluss ums Leben gekommen. Laut den Behörden ertranken einige Opfer in dieser Woche, andere starben durch Stromschläge oder beim Einsturz von Gebäuden.",
-     "level": "hoch",
-     "time": "2026-12-24T23:14:26.000Z",
-     "tab": "top",
-     "storyId": "142d2fe4cf9b",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg/500px-La_Gombe%2C_Kinshasa%2C_RDC_%28cropped%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:La_Gombe%2C_Kinshasa%2C_RDC_(cropped).jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": "Francis Shok Mweze"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Ukraine, Region Sumy",
-     "lat": 50.9,
-     "lon": 34.8,
-     "zoom": 3,
-     "headline": "Weihnachtswaffenruhe zwischen Russland und Ukraine",
-     "facts": [
-      "48-stündige Waffenruhe hält laut BBC weitgehend",
-      "Soldaten bei Sumy in Alarmbereitschaft",
-      "Papst Leo betet für Frieden"
-     ],
-     "narration": "Weiter nach Europa. Die 48-stündige Weihnachtswaffenruhe zwischen Russland und der Ukraine hält laut BBC weitgehend. Papst Leo hat zu Weihnachten für den Frieden gebetet. Nahe der Front in der Region Sumy bleiben Soldaten jedoch wachsam und erklären, sie würden bei Anzeichen eines russischen Angriffs sofort reagieren.",
-     "level": "hoch",
-     "time": "2026-12-25T05:56:40.000Z",
-     "tab": "welt",
-     "storyId": "c046f1d92064",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg/1280px-%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D0%BE%D1%80%D1%83_%D0%B2_%D0%A1%D1%83%D0%BC%D0%B0%D1%85.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": "Roman Naumov"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Ozeanien",
-     "place": "West Melton bei Christchurch, Neuseeland",
-     "lat": -43.52,
-     "lon": 172.13,
-     "zoom": 4,
-     "headline": "Notstand nach Buschfeuer bei Christchurch",
-     "facts": [
-      "Notstand in Christchurch und Selwyn District",
-      "Rund 2.300 Hektar Fläche brennen",
-      "Häuser wurden nach Angaben zerstört"
-     ],
-     "narration": "Nach Neuseeland. In Christchurch und dem angrenzenden Selwyn District wurde der Notstand ausgerufen, weil ein Buschfeuer den Ort West Melton erreicht hat. Laut dem Wikipedia-Eintrag zu aktuellen Ereignissen brennen bereits rund 2.300 Hektar Fläche. Dabei seien Häuser zerstört worden, die Angaben stammen von One News New Zealand.",
-     "level": "hoch",
-     "time": "2026-12-25T07:01:36.026Z",
-     "tab": "welt",
-     "storyId": "e3ba1b21e499",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Christchurch_City.jpg/960px-Christchurch_City.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Christchurch_City.jpg",
-      "license": "GFDL",
-      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-      "author": "Photographer: P. Stalder (English user page) / P. Stalder (deutsche Benutzerseit"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-      },
-      {
-       "name": "One News New Zealand",
-       "url": "https://www.1news.co.nz/2026/12/25/homes-destroyed-as-blaze-continues-to-burn-in-canterbury/"
-      }
-     ]
-    },
-    {
-     "region": "Asien",
-     "place": "Bangladesch",
-     "lat": 23.81,
-     "lon": 90.41,
-     "zoom": 2,
-     "headline": "Hasina kündigt Rückkehr nach Bangladesch an",
-     "facts": [
-      "Abgesetzte Regierungschefin will zurückkehren",
-      "Todesurteil wegen Verbrechen gegen Menschlichkeit",
-      "Menschen fürchten Gewalt im Land"
-     ],
-     "narration": "Auch in Asien bleibt Bangladesch im Blick. Die abgesetzte Regierungschefin Sheikh Hasina will laut BBC bald in das Land zurückkehren. Nach ihrem Todesurteil wegen Verbrechen gegen die Menschlichkeit fürchten viele Menschen gewaltsame Auseinandersetzungen, berichtet die BBC.",
-     "level": "mittel",
-     "time": "2026-12-25T00:22:28.000Z",
-     "tab": "welt",
-     "storyId": "958d8b203d11",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "author": "Faisal Akram from Dhaka, Bangladesh"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Karibik",
-     "place": "Kuba",
-     "lat": 23.11,
-     "lon": -82.37,
-     "zoom": 2,
-     "headline": "Spekulationen über mögliche US-Militäraktion",
-     "facts": [
-      "Spekulationen über US-Militär gegen Kuba nehmen zu",
-      "BBC nennt drei Gründe dafür",
-      "Weitere Details liegen nicht vor"
-     ],
-     "narration": "Ein Blick in die Karibik. Laut BBC nehmen Spekulationen über mögliche militärische Schritte der Vereinigten Staaten gegen Kuba zu. Die Reporterin Ione Wells nennt dafür drei Gründe, weitere Details werden in den vorliegenden Angaben nicht genannt.",
-     "level": "mittel",
-     "time": "2026-12-24T19:30:36.000Z",
-     "tab": "welt",
-     "storyId": "acb8aa96560b",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "unbekannt"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgadener Land",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 3,
-     "headline": "Wetterwarnungen für Berchtesgaden und Umgebung",
-     "facts": [
-      "Sturmböen bis 15:00 Uhr am 25. Dezember",
-      "Neuschnee über 1000 Metern, Glätte möglich",
-      "Dauerregen bis 26. Dezember, 08:00 Uhr"
-     ],
-     "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor Sturmböen bis 15:00 Uhr am 25. Dezember. Oberhalb von 1000 Metern sind bis zu 20 Zentimeter Neuschnee zu erwarten, und es besteht Glättegefahr. Außerdem drohen bis zum 26. Dezember um 08:00 Uhr ergiebiger Dauerregen und Überflutungen, auch in Freilassing.",
-     "level": "mittel",
-     "time": "2026-12-24T23:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "cdbfcc32f495",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Abend-Lagebericht",
-    "at": "2026-12-25T20:00:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 25,
-   "input": 203889,
-   "output": 91605
+   "calls": 26,
+   "input": 213200,
+   "output": 94120
   }
  },
- "generated": "2026-12-28T05:39:52.720Z",
+ "generated": "2026-12-29T00:08:54.403Z",
  "costThisMonth": {
-  "calls": 25,
-  "input": 203889,
-  "output": 91605,
-  "usd": 0.066
+  "calls": 26,
+  "input": 213200,
+  "output": 94120,
+  "usd": 0.068
  }
 }

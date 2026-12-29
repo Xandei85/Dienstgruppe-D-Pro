@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T14:52:39.327Z",
+ "generated": "2026-12-29T00:06:38.992Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -9,38 +9,121 @@
   "top": [
    {
     "id": "b30f3992120a",
-    "headline": "USA greifen Kuba an – Havanna kappt Beziehungen",
-    "teaser": "Die USA haben Ziele auf Kuba angegriffen, laut Präsident Trump unter anderem eine Marineanlage in Havanna. Daraufhin hat Kuba die diplomatischen Beziehungen zu den USA abgebrochen.",
+    "headline": "Schlag gegen Kuba: USA treffen Marinestützpunkt",
+    "teaser": "Die USA haben in der Nacht zum Montag Ziele auf Kuba angegriffen. Laut Trump traf es einen Marinestützpunkt in Havanna, das Ausmaß ist noch unklar.",
     "paragraphs": [
-     "Trump erklärte, der Schlag in der Hauptstadt Havanna habe das Drohnen- und Raketenprogramm der Insel zerstören sollen. Nach Angaben der Deutschen Welle geschah der Angriff in den frühen Stunden des Montags, das genaue Ausmaß sei noch unklar. Kritiker bezeichnen den Militäreinsatz als Bruch des Völkerrechts.",
-     "Außenminister Rodríguez Parrilla gab in Havanna bekannt, dass der Karibikstaat seine diplomatischen Beziehungen zu Washington beendet. Die britische Regierung zeigte sich laut BBC besorgt. Ein Analyst des Economist kritisierte, die von den USA veröffentlichten Drohnenfotos blieben hinter der dargestellten Bedrohung zurück."
+     "Nach Angaben von Präsident Trump richtete sich der Angriff gegen eine Marineanlage in Havanna, nachdem es tagelang Spekulationen über ein militärisches Vorgehen gegeben hatte. Trump begründete den Einsatz unter anderem mit Drohnen und Waffen auf Kuba, die er als Bedrohung bezeichnete. Einige Experten bezweifeln laut BBC, dass das kubanische Militär die USA überhaupt technisch bedrohen kann. Der Angriff stützt sich nach NPR auf die Monroe-Doktrin, deren Geschichte bis in die Zeit früherer US-Präsidenten reicht.",
+     "Die kubanische Regierung hatte ihre Bevölkerung laut BBC seit Jahren auf einen möglichen US-Angriff vorbereitet, reagierte nach dem Angriff aber offiziell nur langsam. In Miami feierten laut NPR hunderte Kubaner im Stadtteil Little Havana den Angriff, viele in der kubanischen Exilgemeinde hatten zuvor auf mehr Druck gegen die kommunistisch geführte Regierung gehofft. Laut Deutsche Welle wächst die Kritik am Vorgehen Trumps, Kritiker halten den Militäreinsatz für völkerrechtswidrig. Wie es weitergeht, ist nach BBC noch unklar."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T14:47:15.000Z",
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T23:12:47.000Z",
     "dateOnly": false,
-    "sourceCount": 4,
+    "sourceCount": 3,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike"
+     },
+     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/28/g-s1-161274/up-first-newsletter-trump-cuba-strikes-megaspeed-nvidia-eisenkot-israel"
+      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
     "importance": 9,
     "breaking": true,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "author": "Daniel Frey"
+    },
+    "background": {
+     "title": "Havanna",
+     "url": "https://de.wikipedia.org/wiki/Havanna",
+     "text": "Havanna ( spanisch La Habana ), vollständige Bezeichnung Villa de San Cristóbal de la Habana , ist die Hauptstadt der Republik Kuba und zugleich eigenständige Provinz . Mit rund 2,10 Millionen Einwohnern und einer Fläche von 728,26 km² ist sie die zweitgrößte Metropole der Karibik nach Santo Domingo . Die Stadt grenzt im Norden an den Atlantischen Ozean bzw. die Straße von Florida und erstreckt sich südlich und westlich der Bucht von Havanna („ Bahía de La Habana “). Der Fluss Río Almendares durchquert die Stadt von Süden nach Norden und mündet schließlich westlich der Bucht in die Floridastraße. Die östlich des Zentrums gelegene Bucht beheimatet die drei großen Häfen der Stadt: Marimelena, …"
+    }
+   },
+   {
+    "id": "a560b9557937",
+    "headline": "Hasinas gescheiterte Rückkehr belastet Indiens Kurs gegenüber Bangladesch",
+    "teaser": "Die geplante Rückkehr der ehemaligen bangladeschischen Premierministerin Sheikh Hasina ist laut BBC News gescheitert. Das setzt Indien unter Druck, das auf die Awami-Liga setzt.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-29T00:02:30.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": true,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
+    },
+    "background": {
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+    }
+   },
+   {
+    "id": "cf5ce937aecd",
+    "headline": "Nach US-Angriff: Kuba kappt Beziehungen zu Washington",
+    "teaser": "Nach einem militärischen Schlag der USA gegen Kuba bricht Havanna die diplomatischen Beziehungen zu Washington ab. Das kubanische Außenministerium meldete den Schritt laut Deutsche Welle aus der Hauptstadt.",
+    "paragraphs": [
+     "Laut NPR griffen die USA Kuba über Nacht mit einem gezielten Militärschlag an. Aus mehreren Ländern kam daraufhin vor allem Kritik, genannt werden unter anderem Frankreich, Mexiko und Brasilien.",
+     "Die Europäische Kommission erklärte, sie beobachte die Lage auf Kuba genau und rufe zu größter Zurückhaltung und einer raschen Entspannung auf. Nach Angaben der Deutschen Welle reagierte die Regierung in Havanna mit dem Abbruch der diplomatischen Beziehungen zu den USA."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T15:10:48.000Z",
+    "dateOnly": false,
+    "sourceCount": 3,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+     },
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
@@ -55,244 +138,78 @@
     }
    },
    {
-    "id": "ce8e18dfacad",
-    "headline": "Hasina scheitert an der Grenze – Rückkehr blockiert",
-    "teaser": "Die frühere bangladeschische Regierungschefin Sheikh Hasina ist an der Grenze im indischen Westbengalen abgewiesen worden und darf nicht nach Bangladesch einreisen. Sie kündigte an, es erneut versuchen zu wollen.",
+    "id": "ba8eb85276b4",
+    "headline": "Burnham soll US-Angriff auf Kuba verurteilen",
+    "teaser": "Parteiübergreifende Abgeordnete und Mitglieder des Oberhauses fordern Premierminister Burnham auf, den US-Schlag gegen Havanna zu verurteilen. Die Gruppe sieht darin eine Umgehung des internationalen Rechts.",
     "paragraphs": [
-     "Hasina war am Grenzübergang Petrapole angekommen und hatte dort nach Angaben der Quellen gewartet, bevor ihr die Einreise verweigert wurde. Ihr drohen in Bangladesch wegen ihrer Verstrickung in das gewaltsame Vorgehen gegen Demonstranten die Todesstrafe.",
-     "Laut indischer Polizei in Bongaon wurden drei Männer festgenommen, die zwei Pistolen und 15 Patronen bei sich hatten. Die Ermittler werfen ihnen vor, einen Anschlag auf Hasina geplant zu haben, den ein Politiker der Bangladesh Nationalist Party aus Benapole bezahlt haben soll. Die Angaben dazu stammen von den Behörden und sind bisher nicht unabhängig bestätigt."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 6,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
-     },
-     {
-      "name": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
-     },
-     {
-      "name": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
-     },
-     {
-      "name": "The Tribune",
-      "url": "https://www.tribuneindia.com/news/world/plot-to-assassinate-sheikh-hasina-busted-3-held-in-west-bengal/"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "2f7180a4546f",
-    "headline": "Bangladesch: Tote und Verletzte bei Zusammenstößen",
-    "teaser": "In Bangladesch sind bei politischen Auseinandersetzungen mindestens sieben Menschen getötet und mehr als 50 verletzt worden. Auch mehrere Journalisten wurden bei Angriffen nahe dem Grenzübergang Benapole verletzt.",
-    "paragraphs": [
-     "Die Zusammenstöße ereigneten sich laut Wikipedia-Ticker in den Distrikten Gopalganj und Narail, unter anderem nahe der Kalna-Brücke. Beteiligt waren Anhänger der Awami-Liga, der Bangladesh Nationalist Party sowie Sicherheitskräfte, die auf dem Weg zum Grenzübergang Benapole waren. Die Verletzungen entstanden größtenteils durch Schüsse.",
-     "Nach Angaben aus den Quellen wurden außerdem mindestens zehn Journalisten verletzt, darunter Reporter der Nachrichtenagentur AFP und des Senders Channel One. Bewaffnete Anhänger der Bangladesh Nationalist Party und der Jamaat-e-Islami sollen bei Benapole in Jessore Medienvertreter angegriffen und mehrere Fernsehübertragungswagen beschädigt haben."
+     "Nach Angaben der BBC News haben die Abgeordneten und Peers in einer gemeinsamen Erklärung erklärt, der Angriff auf die kubanische Hauptstadt missachte die internationale Rechtsordnung. Der Druck auf Burnham wächst damit, sich klar zu positionieren."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T21:49:34.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
-     },
-     {
-      "name": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
-     },
-     {
-      "name": "Prothom Alo",
-      "url": "https://en.prothomalo.com/bangladesh/local-news/324vqctjrb"
-     },
-     {
-      "name": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/news/benapole-deserted-security-restrictions-block-roads-4371616"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "author": "Daniel Frey"
+    },
+    "background": {
+     "title": "Havanna",
+     "url": "https://de.wikipedia.org/wiki/Havanna",
+     "text": "Havanna ( spanisch La Habana ), vollständige Bezeichnung Villa de San Cristóbal de la Habana , ist die Hauptstadt der Republik Kuba und zugleich eigenständige Provinz . Mit rund 2,10 Millionen Einwohnern und einer Fläche von 728,26 km² ist sie die zweitgrößte Metropole der Karibik nach Santo Domingo . Die Stadt grenzt im Norden an den Atlantischen Ozean bzw. die Straße von Florida und erstreckt sich südlich und westlich der Bucht von Havanna („ Bahía de La Habana “). Der Fluss Río Almendares durchquert die Stadt von Süden nach Norden und mündet schließlich westlich der Bucht in die Floridastraße. Die östlich des Zentrums gelegene Bucht beheimatet die drei großen Häfen der Stadt: Marimelena, …"
+    }
+   },
+   {
+    "id": "f8a3a8c11bc1",
+    "headline": "Putin räumt Eindringen von Marschflugkörper in finnischen Luftraum ein",
+    "teaser": "Russlands Präsident Putin hat laut BBC eingeräumt, dass ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen ist. Als Ursache nannte er einen technischen Fehler.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T20:03:17.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
     "breaking": false,
     "image": null,
     "background": null
    },
    {
-    "id": "596756aaa085",
-    "headline": "Wohnhaus in Leverkusen eingestürzt",
-    "teaser": "In Leverkusen ist ein Wohnhaus eingestürzt, nach Angaben aus den Quellen gibt es mindestens zwei Tote. Retter suchen unter den Trümmern nach weiteren Menschen.",
-    "paragraphs": [
-     "Laut Deutsche Welle werden nach dem Einsturz mehrere Menschen vermisst, Rettungskräfte suchen zwischen den Trümmern nach Verschütteten. Die Angaben zur Zahl der Toten stimmen in den vorliegenden Quellen überein. Weitere Einzelheiten zur Ursache nennen die Quellen bislang nicht."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T13:44:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/hauseinsturz-in-leverkusen-mindestens-zwei-tote-mehrere-vermisste/a-80307028?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
-     },
-     {
-      "name": "RP Online",
-      "url": "https://rp-online.de/nrw/staedte/leverkusen/liveblog-wohnhaus-in-leverkusen-eingestuerzt-menschen-gerettet_aid-160658973"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "DrTom"
-    },
-    "background": {
-     "title": "Leverkusen",
-     "url": "https://de.wikipedia.org/wiki/Leverkusen",
-     "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
-    }
-   },
-   {
-    "id": "6b79332f4d05",
-    "headline": "Trump lässt KI-Chip-Gesetz ohne Unterschrift passieren",
-    "teaser": "US-Präsident Trump will ein Gesetz zu strengeren Exportbeschränkungen für KI-Chips nicht unterzeichnen, es soll dennoch ohne seine Unterschrift in Kraft treten. Die Entscheidung fiel nach Angaben der Deutschen Welle nach Drohungen aus China.",
-    "paragraphs": [
-     "Laut Deutsche Welle hatte Trump zuvor angekündigt, das Gesetz zu schärferen Exportkontrollen für KI-Chips zu unterzeichnen. Nun rückt er davon ab. Nach Angaben der BBC News sagte Trump, das Gesetz würde die Beziehungen der USA zu China belasten. Dennoch lässt er es die Hürden ohne seine Unterschrift passieren."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T11:19:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "(top)Cezary p(bottom)MattWade"
-    },
-    "background": {
-     "title": "Weißes Haus",
-     "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fes_Haus",
-     "text": "Das Weiße Haus ( englisch White House ) in Washington, D.C. ist Amts- und offizieller Regierungssitz des Präsidenten der Vereinigten Staaten von Amerika. Als Metonym ist es namensgebend für den Mitarbeiterstab des US-Präsidenten, das Executive Office of the President of the United States , ebenfalls meist als „Weißes Haus“ bezeichnet. Mitunter ist auch die ganze US-Regierung gemeint, vergleichbar den Begriffen 10 Downing Street , dem Ballhausplatz oder historisch der Wilhelmstraße ."
-    }
-   },
-   {
-    "id": "e83c8b575f9a",
-    "headline": "Japan vollstreckt zwei Todesurteile",
-    "teaser": "Japan hat zwei Männer hingerichtet. Einer von ihnen hatte 2016 in einem Pflegeheim in Sagamihara 19 Menschen getötet.",
-    "paragraphs": [
-     "Nach Angaben von AFP über France 24 wurde außerdem ein Mann exekutiert, der 1992 bei einem Raubüberfall eine Frau ermordet hatte. Die BBC meldet ebenfalls, dass zwei Männer hingerichtet wurden und einer davon für eines der tödlichsten Massaker des Landes verurteilt worden war."
-    ],
+    "id": "6514e7389f58",
+    "headline": "Britisches Paar in Iran bittet um Hilfe",
+    "teaser": "Ein britisches Paar, das seit Januar 2025 im Iran festgehalten wird, hat laut BBC einen Brief unterschrieben, in dem es um Hilfe bittet.",
+    "paragraphs": [],
     "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/live-news/20261228-japan-executes-two-inmates-including-care-home-mass-killer"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/South_Entrance_of_JR_Sagamihara_Station_in_2008.jpg/1280px-South_Entrance_of_JR_Sagamihara_Station_in_2008.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:South_Entrance_of_JR_Sagamihara_Station_in_2008.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Nikm"
-    },
-    "background": {
-     "title": "Sagamihara",
-     "url": "https://de.wikipedia.org/wiki/Sagamihara",
-     "text": "Sagamihara ( japanisch 相模原市 , -shi ) ist eine Großstadt in der Präfektur Kanagawa auf Honshū , der Hauptinsel von Japan . Sie liegt im Landesinnern auf dem Sagamihara-Plateau ."
-    }
-   },
-   {
-    "id": "1279a9145ae2",
-    "headline": "Ehepaar in Iran: Offener Brief bittet um Hilfe",
-    "teaser": "Ein Paar, das seit Januar 2025 im Iran festgehalten wird, hat einen offenen Brief unterzeichnet und um Hilfe gebeten.",
-    "paragraphs": [
-     "Laut BBC News sitzen die beiden seit Januar 2025 im Iran ein, nachdem sie zu zehn Jahren Haft verurteilt wurden."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T14:25:12.000Z",
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T18:24:06.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -305,7 +222,7 @@
       "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Iran_relief_location_map.jpg/960px-Iran_relief_location_map.jpg",
@@ -321,42 +238,16 @@
     }
    },
    {
-    "id": "508ba333b9e3",
-    "headline": "Meteorschauer startet ins Jahr 2027",
-    "teaser": "Der Quadrantiden-Meteorschauer ist laut BBC News bis 12. Januar 2027 aktiv, sein Höhepunkt wird für den 3. und 4. Januar erwartet.",
-    "paragraphs": [],
-    "category": "Wissenschaft",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T14:16:14.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "9d199745d60e",
-    "headline": "Mordanklagen: Zwei Männer vor Gericht in England",
-    "teaser": "In England sind zwei Männer wegen Mordes vor Gericht erschienen, einer in Hartlepool und einer in Bromley. Die BBC berichtet am Sonntag über beide Fälle.",
+    "id": "ec3f7b0629b1",
+    "headline": "Hund mit Kontaktlinsen tritt bei Crufts an",
+    "teaser": "Die Border-Collie-Hündin Shahla, die laut BBC News zu den wenigen Hunden der Welt mit Kontaktlinsen zählt, hat sich für die Crufts-Hundeshow qualifiziert.",
     "paragraphs": [
-     "Ein Mann ist in Hartlepool angeklagt, eine 41-jährige Frau am Weihnachtstag getötet zu haben. Ein 19-Jähriger steht in Bromley vor Gericht, weil er einen 17-Jährigen getötet haben soll. Weitere Angaben zu den Hintergründen nennt die Quelle nicht."
+     "Vor drei Jahren stand die arbeitende Bearded Collie-Hündin Shahla laut BBC News kurz vor dem Ruhestand. Inzwischen startet sie bei der Crufts."
     ],
-    "category": "Justiz",
+    "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T13:59:20.000Z",
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T21:34:38.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -366,215 +257,33 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr3ee1q3xpkjo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Buildings_at_Hartlepool_Historic_Quay_-_geograph.org.uk_-_318313.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Buildings_at_Hartlepool_Historic_Quay_-_geograph.org.uk_-_318313.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Oliver Dixon"
-    },
-    "background": {
-     "title": "Hartlepool",
-     "url": "https://de.wikipedia.org/wiki/Hartlepool",
-     "text": "Hartlepool [ .mw-parser-output .IPA a{text-decoration:none} ˈhɑːtlɪpuːl ] ist eine Hafenstadt an der Nordsee in der Unitary Authority Hartlepool im Nordosten Englands , die in der zeremoniellen Grafschaft County Durham liegt. Im Jahr 2021 hatte sie eine Bevölkerung von 89.201 und der Borough of Hartlepool 92.028."
-    }
-   },
-   {
-    "id": "fcd7629e8dc8",
-    "headline": "Serbien: Studenten-Kandidat Saičić wird Präsident",
-    "teaser": "In Serbien hat der Kandidat der Studentenliste, Radomir Saičić, die Präsidentschaftswahl laut ersten Angaben deutlich gewonnen. Die studentisch getragene Protestbewegung sieht sich damit als Siegerin.",
-    "paragraphs": [
-     "Laut vorläufigen Daten des Umfrageinstituts CRTA entfielen 83,7 Prozent der Stimmen auf Saičić. Für die Bewegung beginnt nun die eigentliche Herausforderung, nämlich die Arbeit an der Regierung. Der frühere Chemiker zieht damit in den Präsidentenpalast ein."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T06:27:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/serbien-studenten-kandidat-saicic-gewinnt-präsidentschaftswahl/a-80302727?maca=de-rss-de-top-1016-xml-mrss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Crufts_1891.jpg/500px-Crufts_1891.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Crufts_1891.jpg",
      "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": "Unknown authorUnknown author"
     },
     "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
+     "title": "Crufts",
+     "url": "https://de.wikipedia.org/wiki/Crufts",
+     "text": "Crufts ist eine jährlich im März stattfindende Hundeschau im National Exhibition Centre (NEC) in Birmingham , Großbritannien . Sie gilt als die größte Hundeausstellung weltweit. Crufts besteht aus mehreren Veranstaltungen, die gleichzeitig durchgeführt werden. Die bedeutendste ist die Zuchtschau. Hier ausgezeichnet zu werden gilt als höchste Auszeichnung für den Züchter und den Hund ."
     }
    },
    {
-    "id": "014a37c27edb",
-    "headline": "Stromnetz bremst Wirtschaft aus",
-    "teaser": "Das deutsche Stromnetz ist vielerorts überlastet, Unternehmen warten laut Deutsche Welle jahrelang auf neue Anschlüsse.",
-    "paragraphs": [
-     "Nach Angaben der Deutschen Welle gefährdet die Lage Investitionen und die Energiewende. Für den nötigen Ausbau der Netze werden laut Bericht Hunderte Milliarden Euro benötigt."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T10:05:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/deutschlands-stromnetz-bremst-wirtschaft-und-energiewende/a-80270286?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/RDK_Goldgrund.jpg/500px-RDK_Goldgrund.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:RDK_Goldgrund.jpg",
-     "license": "CC BY 3.0 de",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0/de/deed.en",
-     "author": "Michael Kauffmann"
-    },
-    "background": {
-     "title": "Stromnetz",
-     "url": "https://de.wikipedia.org/wiki/Stromnetz",
-     "text": "Der Begriff Stromnetz bezeichnet ein Netzwerk zur Übertragung ( Übertragungsnetz ) und Verteilung ( Verteilnetz ) elektrischer Energie . Es besteht aus elektrischen Leitungen wie Freileitungen und Erdkabeln sowie den dazugehörigen Einrichtungen wie Schalt- und Umspannwerken ."
-    }
-   },
-   {
-    "id": "63ea0e5b7ecb",
-    "headline": "Ägypten geht hart gegen unabhängige Medien vor",
-    "teaser": "Laut Deutsche Welle verschärfen Ägyptens Behörden ihr Vorgehen gegen unabhängige Medien. Dem Nachrichtenportal Mada Masr droht ein Schließungsurteil, einer ganzen Redaktion werden Terrorismusvorwürfe gemacht.",
-    "paragraphs": [],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T09:53:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/mada-masr-ägyptens-unabhängiger-journalismus-vor-gericht/a-80279364?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Egypt_relief_location_map.jpg/960px-Egypt_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Egypt_relief_location_map.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Eric Gaba (Sting - fr:Sting) and NordNordWest"
-    },
-    "background": {
-     "title": "Ägypten",
-     "url": "https://de.wikipedia.org/wiki/%C3%84gypten",
-     "text": "Ägypten ( bundesdeutsches Hochdeutsch [ .mw-parser-output .IPA a{text-decoration:none} ɛˈɡʏptn̩ ], österreichisches und Schweizer Hochdeutsch [ ɛˈɡɪptn̩ ]; arabisch مصر Miṣr , offiziell Arabische Republik Ägypten ) ist ein Staat im nordöstlichen Afrika mit mehr als 118 Millionen Einwohnern und einer Fläche von mehr als einer Million Quadratkilometern. Die Megastadt Kairo ist ägyptische Hauptstadt und die größte Metropole Afrikas und Arabiens . Der Ballungsraum „ Größeres Kairo “ ist eine der bevölkerungsreichsten Stadtregionen der Erde. Weitere Millionenstädte des Landes sind Alexandria und Gizeh . Hinsichtlich der Wirtschaftsleistung beim BIP pro Kopf (nominal) liegt Ägypten auf Platz 119 …"
-    }
-   },
-   {
-    "id": "af46425b4c1b",
-    "headline": "Immer weniger Amerikaner wollen Taiwan im Ernstfall verteidigen",
-    "teaser": "Laut einer Auswertung der Umfragedaten des US-Medienhauses NPR ist die Bereitschaft der Amerikaner, bei einem möglichen chinesischen Angriff auf Taiwan direkt einzugreifen, in diesem Jahr gesunken.",
-    "paragraphs": [
-     "Nach Angaben von NPR liegt die Unterstützung insgesamt weiterhin auf hohem Niveau. Experten führen den Rückgang laut dem Bericht auf eine wachsende Kriegsmüdigkeit zurück."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T09:49:18.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "06c48a56c2cb",
-    "headline": "Schnee-Rekord in Kaschmir: Heftigster Schneefall seit zehn Jahren",
-    "teaser": "Im indisch verwalteten Teil Kaschmirs ist so viel Schnee gefallen wie in keinem Winter des vergangenen Jahrzehnts. Das meldet die Wetterbehörde.",
-    "paragraphs": [
-     "Nach Angaben der Wetterbehörde hat die Schneemenge in dieser Saison alle Werte übertroffen, die in den Wintern der letzten zehn Jahre gemessen wurden. Weitere Details zu Orten oder Mengen nennt die Quelle nicht."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T10:32:44.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Kashmir_Region_November_2019.jpg/1280px-Kashmir_Region_November_2019.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Kashmir_Region_November_2019.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "US Central Intelligence Agency"
-    },
-    "background": {
-     "title": "Kaschmir",
-     "url": "https://de.wikipedia.org/wiki/Kaschmir",
-     "text": "Kaschmir ( Devanagari : .mw-parser-output .Deva{font-size:120%}@media all and (min-width:800px){.mw-parser-output .Deva{font-size:calc(120% - ((100vw - 800px)/80))}}@media all and (min-width:1000px){.mw-parser-output .Deva{font-size:100%}} कश्मीर , Urdu : کشمیر, Kaśmīr , auch Kashmir ) ist eine Region im Himalaya ."
-    }
-   },
-   {
-    "id": "adf8ec78d958",
-    "headline": "Premier League: Halbzeitbilanz aller Teams",
-    "teaser": "Die BBC zieht eine Zwischenbilanz der bisherigen Saison in der englischen Premier League. Chefreporter Phil McNulty bewertet dabei jedes Team.",
+    "id": "2a215f527b7e",
+    "headline": "Van Veen raus! Gurney dreht Partie bei der WM",
+    "teaser": "Bei der PDC-Darts-WM ist Gian van Veen, an Position zwei gesetzt, ausgeschieden. Daryl Gurney, an Position 31 gesetzt, hat laut BBC News mit einem starken Comeback gewonnen.",
     "paragraphs": [],
     "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T12:02:20.000Z",
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T23:10:35.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -584,40 +293,275 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dartscheibe_f%C3%BCr_Steeldarts.jpg/1280px-Dartscheibe_f%C3%BCr_Steeldarts.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Dartscheibe_f%C3%BCr_Steeldarts.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Oldtreesman22"
+    },
+    "background": {
+     "title": "Darts",
+     "url": "https://de.wikipedia.org/wiki/Darts",
+     "text": "Darts , auch Dart ( süddeutsch Spicken/Spicker/Spickern ), ist ein Wurf- und Präzisionssport sowie ein Geschicklichkeitsspiel , bei dem mit Pfeilen (den Darts ) auf eine runde Dartscheibe geworfen wird."
+    }
+   },
+   {
+    "id": "596756aaa085",
+    "headline": "Hauseinsturz in Leverkusen: Zwei Tote, Vermisste",
+    "teaser": "In Leverkusen ist ein Wohnhaus eingestürzt. Mindestens zwei Menschen sind laut Deutsche Welle ums Leben gekommen, mehrere gelten als vermisst.",
+    "paragraphs": [
+     "Rettungskräfte suchen nach Angaben der Deutschen Welle weiter nach Opfern unter den Trümmern des Gebäudes.",
+     "Weitere Details zur Ursache des Einsturzes nennt die Quelle nicht."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T13:44:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/hauseinsturz-in-leverkusen-mindestens-zwei-tote-mehrere-vermisste/a-80307028?maca=de-rss-de-top-1016-xml-mrss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "DrTom"
+    },
+    "background": {
+     "title": "Leverkusen",
+     "url": "https://de.wikipedia.org/wiki/Leverkusen",
+     "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
+    }
+   },
+   {
+    "id": "0d542b623fd3",
+    "headline": "Böllerverbot zu Silvester: Warum die Fronten so hart sind",
+    "teaser": "Laut Deutsche Welle wird über ein mögliches Verbot privater Silvesterböller heftig gestritten, unter anderem wegen Feinstaub, Stress für Tiere und Müll.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T19:30:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/silvester-warum-kochen-beim-böllerverbot-so-viele-emotionen-hoch/a-80230244?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Fulham_on_the_attack.jpg/500px-Fulham_on_the_attack.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Fulham_on_the_attack.jpg",
-     "license": "CC BY 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-     "author": "d.nuttall"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Duesseldorf_Firework_2007.jpg/960px-Duesseldorf_Firework_2007.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Duesseldorf_Firework_2007.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Ruben Wisniewski"
     },
     "background": {
-     "title": "Premier League",
-     "url": "https://de.wikipedia.org/wiki/Premier_League",
-     "text": "Die Premier League (außerhalb Englands auch English Premier League oder EPL ) ist die höchste Spielklasse im englischen Fußball und befindet sich damit auf der obersten Ebene des englischen Ligasystems . Derzeit nehmen 20 Vereine an einer Spielrunde, die zwischen August und Mai des Folgejahres ausgetragen wird, teil. Über eine Auf- und Abstiegsregelung mit dem darunter angesiedelten Football-League -Verband findet jährlich nach Ende der Saison ein Austausch von drei Klubs statt."
+     "title": "Feuerwerk",
+     "url": "https://de.wikipedia.org/wiki/Feuerwerk",
+     "text": "Ein Feuerwerk ist eine pyrotechnische Darbietung , zumeist am Nachthimmel, bei der Feuerwerkskörper planmäßig gezündet werden. Es zeichnet sich durch Licht- bzw. Farb- und Knalleffekte aus."
     }
+   },
+   {
+    "id": "80f98f1e434b",
+    "headline": "Everton in der Krise: Eigentümer und Moyes im Fokus",
+    "teaser": "Die abwesenden Eigentümer stehen im Mittelpunkt der jüngsten Krise beim FC Everton. Auch Trainer David Moyes trage Verantwortung, so BBC-Chefreporter Phil McNulty.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T19:25:37.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Evertonteam1891b.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Evertonteam1891b.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unknown - from Liverpool, UK"
+    },
+    "background": {
+     "title": "FC Everton",
+     "url": "https://de.wikipedia.org/wiki/FC_Everton",
+     "text": "Der Everton F.C. (offiziell Everton Football Club ) – auch bekannt als The Toffees oder The Blues – ist ein englischer Fußballverein aus Liverpool . Mit neun Meisterschaften , fünf FA-Cup -Siegen und einem Erfolg im Europapokal der Pokalsieger ist der Klub einer der erfolgreichsten englischen Fußballvereine. Der 1878 gegründete Klub spielt aktuell in der Premier League und hat als Gründungsmitglied der Football League bei lediglich vier zweitklassigen Jahren bis heute mehr Zeit in der höchsten englischen Liga verbracht als jeder andere Verein."
+    }
+   },
+   {
+    "id": "5d83be3fa109",
+    "headline": "Baker trotzt der Hitze: Starker Auftritt für England",
+    "teaser": "Im zweiten Test gegen Südafrika hat Sonny Baker am dritten Tag für England gezeigt, dass er mit der Hitze umgehen kann. Das berichtet die BBC.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T19:06:37.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/CricketSCG1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:CricketSCG1.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Cricket",
+     "url": "https://de.wikipedia.org/wiki/Cricket",
+     "text": "Cricket (englisch [ .mw-parser-output .IPA a{text-decoration:none} ˈkɹɪkɪt ]; in Deutschland amtlich auch Kricket , in den Anfängen auch Thorball ) ist ein Schlagballspiel , bei dem zwei Mannschaften mit jeweils elf Spielern gegeneinander antreten. Kernelement des Spiels ist das Duell zwischen dem Bowler (Werfer) und dem Batter (Schlagmann). Während der Bowler versucht, den Batter zu einem Fehler zu bewegen und damit ausscheiden zu lassen, versucht der Batter seinerseits, durch Wegschlagen des Balls sogenannte Runs (Punkte) zu erzielen. Der Bowler wird in seiner Aufgabe durch die anderen Feldspieler unterstützt, die versuchen, den Ball so schnell wie möglich zurückzubringen."
+    }
+   },
+   {
+    "id": "1f4b9743c8d5",
+    "headline": "Sir Tony Robinson kehrt zu EastEnders zurück",
+    "teaser": "Der Schauspieler und Moderator Sir Tony Robinson wird laut BBC News einen Sonderauftritt in der BBC-Seifenoper EastEnders haben.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T20:00:02.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "ab555a4d5544",
+    "headline": "Ehemaliger Fetisch-Club in Bristol soll Kirche werden",
+    "teaser": "Das frühere Gelände des Fetisch-Clubs Dare To in Bristol könnte laut BBC News als Kirche wiedereröffnet werden. Der Club hatte im Januar 2026 geschlossen, nachdem Sicherheitsbedenken beim Stadtrat von Bristol geäußert worden waren.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T19:53:59.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgg0r1gg5vo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/River.avon.from.balloon.bristol.arp.jpg/1280px-River.avon.from.balloon.bristol.arp.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:River.avon.from.balloon.bristol.arp.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Adrian Pingstone"
+    },
+    "background": {
+     "title": "Bristol",
+     "url": "https://de.wikipedia.org/wiki/Bristol",
+     "text": "Bristol [ .mw-parser-output .IPA a{text-decoration:none} ˈbɹɪstəl ] ( Anhören \"}}\"> Anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"En-uk-Bristol.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Anhören ) ist eine Stadt, eine Unitary Authority sowie eine zeremonielle Grafschaft im Südwesten von England . Mit rund 480.000 Einwohnern ist sie die bevölkerungsreichste Stadt der Region South West England und nach der Hauptstadt London die zweitgrößte Stadt im gesamten Süden des Landes. Bristol liegt am Fluss Avon und grenzt im Norden an die Grafschaften Gloucestershire und im Süden an Somerset . Die Grafschaft liegt im Verwaltungsbezirk (Unitary Authority) …"
+    }
+   },
+   {
+    "id": "c4f6784be714",
+    "headline": "Northampton siegt bei Elf-Try-Spektakel gegen Quins",
+    "teaser": "Northampton Saints gewinnen im Allianz Stadium gegen Harlequins in einem Duell mit elf Versuchen.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T19:47:10.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 1,
+    "breaking": false,
+    "image": null,
+    "background": null
    }
   ],
   "welt": [
    {
     "id": "604e7b2b64a3",
-    "headline": "US-Angriff auf Kuba: Militärschlag gegen Hafen von Havanna",
-    "teaser": "Die USA haben nach Angaben von Präsident Trump einen Marinestützpunkt bzw. Hafen in Havanna angegriffen; Kuba meldet mindestens einen verletzten Zivilisten. Die Berichte stammen von BBC News und Wikipedia (Current events).",
+    "headline": "USA greifen laut Berichten Ziele auf Kuba an – Reaktionen und Flugausfälle",
+    "teaser": "Die USA haben nach Angaben von Präsident Trump eine Marineanlage in Havanna getroffen; die Europäische Kommission zeigt sich besorgt und fordert Zurückhaltung. Die Quellen stammen vom 28.12.2026.",
     "paragraphs": [
-     "Trump erklärte laut BBC, die USA hätten einen Marinestützpunkt in Havanna präzise getroffen, nachdem tagelang über ein mögliches Militärvorgehen spekuliert worden war. Nach Darstellung von Wikipedia habe der Schlag Kubas Programme für offensive Drohnen und Raketen zerstört; ein kubanischer Zivilist sei verletzt worden.",
-     "Augenzeugen in Havanna berichteten der BBC, sie hätten Drohnen gehört und Explosionen gespürt. Ein Analyst des Economist sagte, die veröffentlichten Drohnenaufnahmen blieben hinter der von den USA dargestellten Bedrohung zurück. Kuba hatte den USA kurz vor dem Angriff vorgeworfen, das Land gefährlich als Sicherheitsbedrohung darzustellen."
+     "Laut BBC sagte Trump, die USA hätten nach Tagen der Spekulationen über ein mögliches Militärvorgehen eine Marineanlage in Havanna angegriffen. Zeugen in der kubanischen Hauptstadt berichteten, sie hätten Drohnen gehört und Explosionen gespürt. Wikipedia verweist zudem auf mindestens eine verletzte Person bei den Angriffen.",
+     "Die Europäische Kommission erklärte, sie beobachte die Lage aufmerksam und rufe zu größter Zurückhaltung und rascher Deeskalation auf. Die US-Luftfahrtbehörde FAA hat Einschränkungen für US-Flugzeuge im kubanischen Luftraum angeordnet, und American Airlines sowie Delta Air Lines haben Flüge nach Kuba gestrichen. Ein Analyst des Economist bewertete die von den USA veröffentlichten Drohnenaufnahmen als wenig eindrucksvoll im Verhältnis zur dargestellten Bedrohung."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T14:47:15.000Z",
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T20:28:25.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
+    "sourceCount": 6,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -625,7 +569,11 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Europäische Kommission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2928"
      },
      {
       "name": "Wikipedia (Current events)",
@@ -634,6 +582,14 @@
      {
       "name": "CNN",
       "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk"
+     },
+     {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+     },
+     {
+      "name": "CBS News",
+      "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
      }
     ],
     "importance": 9,
@@ -652,19 +608,16 @@
     }
    },
    {
-    "id": "4747a3e7713b",
-    "headline": "Gewalt bei politischen Auseinandersetzungen in Bangladesch fordert mehrere Todesopfer",
-    "teaser": "In Bangladesch sind bei Zusammenstößen zwischen Anhängern rivalisierender Parteien und Sicherheitskräften seit Samstag mehrere Menschen getötet und zahlreiche weitere verletzt worden. Betroffen sind unter anderem Orte in den Distrikten Gopalganj, Narail, Jessore, Rajbari und Faridpur.",
-    "paragraphs": [
-     "Nahe der Benapole-Grenzstation und in den Distrikten Gopalganj und Narail sollen am Sonntag laut Berichten mindestens sieben Menschen getötet und rund 50 weitere verletzt worden sein, überwiegend durch Schussverletzungen. Die Zusammenstöße ereigneten sich zwischen Anhängern der Awami-Liga, Anhängern der Bangladesh Nationalist Party und Sicherheitskräften, als Gruppen dorthin unterwegs waren.",
-     "Bei einem Angriff auf ein Sitzprotest in Pangsha im Distrikt Rajbari wurde laut bdnews24 ein lokaler Politiker der BNP getötet, zwei weitere Personen wurden verletzt. In Jessore erschossen laut The Daily Star Awami-Liga-Aktivisten einen Polizei-Unterinspektor und verletzten fünf weitere Personen, darunter vier Polizisten, schwer. In Bhanga im Distrikt Faridpur wurden nach Angaben der Medien mindestens zwölf Polizisten verletzt."
-    ],
+    "id": "7595b4fcef68",
+    "headline": "Acht Tote bei russischen Drohnenangriffen in Kiew und Barvinkowe",
+    "teaser": "Bei russischen Drohnenangriffen in der ukrainischen Hauptstadt Kiew und im Ort Barvinkowe im Gebiet Charkiw sind acht Menschen ums Leben gekommen. Wie der Energieversorger DTEK meldet, kam es durch die Angriffe zudem zu Stromausfällen im Gebiet Kiew.",
+    "paragraphs": [],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
+    "aiAt": "2026-12-29T00:06:38.992Z",
     "time": "2026-12-28T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 4,
+    "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -675,51 +628,43 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
      },
      {
-      "name": "The Business Standard",
-      "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
      },
      {
-      "name": "Prothom Alo",
-      "url": "https://en.prothomalo.com/bangladesh/local-news/324vqctjrb"
-     },
-     {
-      "name": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/news/benapole-deserted-security-restrictions-block-roads-4371616"
-     },
-     {
-      "name": "bdnews24",
-      "url": "https://bdnews24.com/bangladesh/0nl28ak37u"
+      "name": "France24",
+      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
      }
     ],
-    "importance": 6,
+    "importance": 8,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "Faisal Akram from Dhaka, Bangladesh"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Roman Naumov"
     },
     "background": {
-     "title": "Bangladesch",
-     "url": "https://de.wikipedia.org/wiki/Bangladesch",
-     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
+     "title": "Kiew",
+     "url": "https://de.wikipedia.org/wiki/Kiew",
+     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
     }
    },
    {
     "id": "aa7101f4dde8",
-    "headline": "Hasina scheitert bei Rückkehrversuch nach Bangladesch – Festnahmen in Indien",
-    "teaser": "Die entmachtete bangladeschische Ex-Premierministerin Sheikh Hasina ist am Grenzübergang Petrapole im indischen Westbengalen gescheitert, nach Bangladesch einzureisen. Zugleich meldete die Polizei in Westbengalen die Festnahme dreier Männer mit Waffen.",
+    "headline": "Sheikh Hasina scheitert an der Grenze bei Rückkehr nach Bangladesch",
+    "teaser": "Die frühere bangladeschische Ministerpräsidentin Sheikh Hasina ist am Grenzübergang Petrapole im indischen Westbengalen nicht nach Bangladesch eingelassen worden. Sie kündigte an, es erneut versuchen zu wollen.",
     "paragraphs": [
-     "Hasina, die 2024 gestürzt wurde und in Abwesenheit wegen ihrer Rolle beim Massaker im Juli zum Tode verurteilt wurde, wartete laut Berichten am Grenzposten vergeblich auf die Einreise und durfte nicht nach Bangladesch. Danach trat sie erstmals seit ihrem Sturz vor die Medien und kündigte an, nach Neu-Delhi zurückzukehren. Die 79-Jährige will laut BBC trotz der Todesstrafe aus dem Exil zurückkehren.",
-     "Nach Angaben der Polizei in Westbengalen wurden in Bongaon drei Männer mit zwei Pistolen und 15 Patronen festgenommen. Die Beamten sollen einen mutmaßlichen Mordplan gegen Hasina aufgedeckt haben, den ein Lokalpolitiker der Bangladesh Nationalist Party aus Benapole finanziert haben soll. Der Chefankläger Bangladeschs, Aminul Islam, hatte zuvor angekündigt, Hasina bei einer Rückkehr festnehmen zu lassen."
+     "Hasina reiste zum Grenzübergang Petrapole, wartete dort an der Einwanderungskontrolle und durfte schließlich nicht einreisen. Ihr droht in Bangladesch trotz laufender Verfahren ein Todesurteil wegen ihrer Rolle beim Massaker im Juli. Laut Berichten war es ihr erster öffentlicher Auftritt vor Medienvertretern seit ihrer Absetzung 2024, bei dem sie ankündigte, nach Neu-Delhi zurückzukehren. Die 79-Jährige will nach Angaben der BBC weiterhin aus dem Exil in ihre Heimat zurückkehren.",
+     "Die Polizei im Ort Bongaon in Westbengalen nahm drei Männer fest und stellte zwei Pistolen sowie 15 Patronen sicher. Laut Berichten soll ein BNP-Funktionär aus Benapole die Finanzierung eines Anschlags auf Hasina geplant haben, und zwar vor ihrer geplanten Rückkehr über den Grenzübergang. Die Hintergründe des mutmaßlichen Plans waren zunächst nicht weiter beschrieben."
     ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
+    "aiAt": "2026-12-29T00:06:38.992Z",
     "time": "2026-12-28T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 6,
+    "sourceCount": 5,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -748,189 +693,34 @@
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/hasina-will-be-arrested-immediately-if-she-returns-bangladesh-chief-prosecutor"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "65ffc78b59b9",
-    "headline": "Studentenbewegung in Serbien feiert Sieg bei Präsidentenwahl",
-    "teaser": "Bei der Präsidentschaftswahl in Serbien hat der Kandidat der Studentenliste, Radomir Saičić, nach vorläufigen Daten einen klaren Sieg errungen. Die Bewegung erklärte sich daraufhin zum Gewinner.",
-    "paragraphs": [
-     "Laut der Wahlbeobachtungsorganisation CRTA erreichte Saičić auf Basis vorläufiger Daten 83,7 Prozent der Stimmen. Die Angaben beruhen auf einer ersten Auszählung und sind noch nicht endgültig.",
-     "Zur Wahl standen drei Kandidaten: neben Saičić der Vorsitzende der Sozialisten, Ivica Dačić, und der Chef der Partei Stärke Serbiens, Bogoljub Karić. Nach Angaben einer Wikipedia-Übersicht zu aktuellen Ereignissen, die sich auf AP beruft, kam Saičić auf mindestens 85 Prozent, Dačić landete mit unter zehn Prozent auf Platz zwei. Die Zahlen weichen damit von der CRTA-Angabe ab."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T03:10:33.000Z",
-    "dateOnly": false,
-    "sourceCount": 4,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/serbia-presidential-election-blast-students-f1614757a0eecef97e35f4d5d737ae8d"
      }
     ],
     "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Syrmia_October_20_2000_HSV_457.jpg/500px-Syrmia_October_20_2000_HSV_457.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Syrmia_October_20_2000_HSV_457.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Serbien",
-     "url": "https://de.wikipedia.org/wiki/Serbien",
-     "text": "Serbien ( serbisch - kyrillisch Србија \"}}\"> \\u0421\\u0440\\u0431\\u0438\\u0458\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sr-srbija.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Србија [ .mw-parser-output .IPA a{text-decoration:none} sř̩bija ] ; amtlich Republik Serbien , serbisch-kyrillisch Република Србија [repǔblika sř̩bija]) ist ein Binnenstaat in Südost- und Mitteleuropa . Serbien liegt im Zentrum der Balkanhalbinsel und grenzt im Norden an Ungarn , im Osten an Rumänien und Bulgarien , im Süden an Nordmazedonien und Albanien bzw. Kosovo , im Südwesten an Montenegro und im Westen an Bosnien und Herzegowina und Kroatien ."
-    }
-   },
-   {
-    "id": "24b515b7a16f",
-    "headline": "Israelische Luftangriffe im Libanon treffen Ziele in Beirut und Beqaa-Tal",
-    "teaser": "Im Libanon hat Israel nach Angaben mehrerer Quellen Luftangriffe auf mutmaßliche Hisbollah-Ziele geflogen, darunter in Beirut und im Beqaa-Tal. Die Angriffe fanden am 27. Dezember 2026 statt.",
-    "paragraphs": [
-     "In Dahieh, einem Vorort von Beirut, sollen drei Luftangriffe auf ein Gebäude geflogen worden sein. Israelische Medien weisen laut einer Wikipedia-Übersicht eine Verantwortung dafür zurück, wie Al Jazeera berichtet.",
-     "Im Beqaa-Tal richteten sich Angriffe laut The Guardian gegen Infrastruktur der Hisbollah, unter anderem gegen ein Gebäude in Nabi Chit. Zudem wurde in einem Bericht der BBC die Beerdigung eines bei einem israelischen Angriff getöteten Hisbollah-Kommandeurs erwähnt, der als der bedeutendste israelische Angriff auf die Miliz seit dem Amtsantritt von Gadi Eisenkot als Ministerpräsident gilt."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-27T17:51:10.000Z",
-    "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://aje.news/9cu07l?update=5282349"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tea_garden_in_dooars.jpg/500px-Tea_garden_in_dooars.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Tea_garden_in_dooars.jpg",
      "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Yoniw"
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Rajibnandi"
     },
     "background": {
-     "title": "Beirut",
-     "url": "https://de.wikipedia.org/wiki/Beirut",
-     "text": "Beirut ([ .mw-parser-output .IPA a{text-decoration:none} ˈbeɪ̯ruːt ], auch [ baɪ̯ˈruːt ], arabisch بيروت Bayrūt , mundartlich Beyrūt ) ist die Hauptstadt des Libanon . Sie liegt am östlichen Mittelmeer , an der Küste der Levante , ungefähr in der Mitte von deren Nord-Süd-Ausdehnung."
+     "title": "Westbengalen",
+     "url": "https://de.wikipedia.org/wiki/Westbengalen",
+     "text": "Westbengalen ( bengalisch {{#parsoid\\u0000fragment:3}} পশ্চিমবঙ্গ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09aa\\u09b6\\u09cd\\u099a\\u09bf\\u09ae\\u09ac\\u0999\\u09cd\\u0997 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09aa\\u09b6\\u09cd\\u099a\\u09bf\\u09ae\\u09ac\\u0999\\u09cd\\u0997.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> পশ্চিমবঙ্গ , Paścimbaṅga , Pashchimbanga ; englisch West Bengal ) ist ein indischer Bundesstaat mit einer Fläche von 88.752 km² und 91 Millionen Einwohnern (Volkszählung 2011). Die Hauptstadt Westbengalens ist Kolkata (Kalkutta) im Süden des Bundesstaates. Die vorherrschende Sprache des Bundesstaates ist Bengalisch ."
     }
    },
    {
-    "id": "edd706b737ff",
-    "headline": "Zwei Frauen in Riad durch Trümmer abgefangener Houthi-Rakete getötet",
-    "teaser": "In der saudischen Hauptstadt Riad sind zwei Frauen durch Trümmerteile einer abgefangenen Rakete der Houthi-Miliz ums Leben gekommen. Nach Angaben der BBC sind es die ersten Todesopfer in Riad seit Oktober im Konflikt mit der Gruppe.",
+    "id": "2205ba655dfe",
+    "headline": "Bangladesch: Mindestens sieben Tote bei Zusammenstößen in Gopalganj und Narail",
+    "teaser": "Bei Auseinandersetzungen zwischen Anhängern der Awami-Liga, der BNP und Sicherheitskräften sind in Bangladesch nach Angaben aus Medienberichten mindestens sieben Menschen getötet worden. Über 80 weitere wurden verletzt, überwiegend durch Schüsse.",
     "paragraphs": [
-     "Laut BBC-Berichten gehen die Todesfälle auf Trümmer einer abgefangenen Rakete zurück, die von der Iran-nahen Rebellengruppe abgefeuert worden war. Die Quellen nennen die Vorfälle als Folge der Kämpfe zwischen den Houthi und Saudi-Arabien.",
-     "Zeitgleich meldet Wikipedia (Current events) unter Berufung auf Reuters und Al Jazeera, dass nahe der jemenitischen Stadt Taiz mindestens 18 Menschen durch eine ballistische Rakete getötet wurden. Die Houthi werfen Saudi-Arabien den Angriff vor, die international anerkannte Regierung Jemens macht dagegen die Houthi verantwortlich.",
-     "Nach Angaben von Middle East Eye traf eine Houthi-Rakete zudem einen Transformator eines Kraftwerks in Dschidda in Saudi-Arabien."
+     "Die Zusammenstöße ereigneten sich in den Distrikten Gopalganj und Narail, als Anhänger beider Parteien sowie Polizei- und Sicherheitskräfte aufeinandertrafen. Die Gruppen waren nach den vorliegenden Angaben auf dem Weg zum Grenzübergang Benapole.",
+     "Die Angaben stammen aus einem Eintrag der Wikipedia-Ereignisübersicht, der sich auf die Medien The Daily Star und The Business Standard beruft. Weitere Einzelheiten zu Ablauf und Ursachen lagen zum Zeitpunkt der Meldung nicht vor."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-27T12:01:12.000Z",
-    "dateOnly": false,
-    "sourceCount": 4,
-    "singleSource": false,
-    "contradiction": true,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports-2026-12-27/"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
-     },
-     {
-      "name": "Middle East Eye",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Riyadh_Skyline.jpg/1280px-Riyadh_Skyline.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "B.alotaby"
-    },
-    "background": {
-     "title": "Riad",
-     "url": "https://de.wikipedia.org/wiki/Riad",
-     "text": "Riad ( arabisch الرياض , DMG ar-Riyāḍ ‚die Gärten‘ ) ist die Hauptstadt des Königreichs Saudi-Arabien und der gleichnamigen Provinz . Die Stadt hat 7,8 Millionen Einwohner, die Provinz 8,5 Millionen (Stand 2024)."
-    }
-   },
-   {
-    "id": "29e1eabb3fc9",
-    "headline": "Japan richtet zwei Männer hin, darunter den Täter von Sagamihara",
-    "teaser": "In Japan sind zwei Männer hingerichtet worden, darunter Satoshi Uematsu, der 2016 in einem Pflegeheim in Sagamihara 19 Menschen getötet hat. Das berichten Wikipedia und die BBC.",
-    "paragraphs": [
-     "Nach Angaben der BBC handelt es sich bei einem der Hingerichteten um einen Mann, der für eines der tödlichsten Massaker des Landes verurteilt worden war. Laut Wikipedia wurde zudem Shozo Nishiyama hingerichtet, der 1992 bei einem Raubüberfall eine Frau getötet hatte."
-    ],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
+    "aiAt": "2026-12-29T00:06:38.992Z",
     "time": "2026-12-28T12:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 2,
@@ -944,69 +734,145 @@
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
      },
      {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/live-news/20261228-japan-executes-two-inmates-including-care-home-mass-killer"
+      "name": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/crime-justice/news/two-killed-shooting-near-kalna-bridge-amid-awami-league-march-4371646"
      },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+      "name": "The Business Standard",
+      "url": "https://www.tbsnews.net/bangladesh/2-killed-firing-near-kalna-bridge-1645011"
      }
     ],
-    "importance": 3,
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/South_Entrance_of_JR_Sagamihara_Station_in_2008.jpg/1280px-South_Entrance_of_JR_Sagamihara_Station_in_2008.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:South_Entrance_of_JR_Sagamihara_Station_in_2008.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Nikm"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Goodmorning_Keokaradang_%286830453822%29.jpg/500px-Goodmorning_Keokaradang_%286830453822%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Faisal Akram from Dhaka, Bangladesh"
     },
     "background": {
-     "title": "Sagamihara",
-     "url": "https://de.wikipedia.org/wiki/Sagamihara",
-     "text": "Sagamihara ( japanisch 相模原市 , -shi ) ist eine Großstadt in der Präfektur Kanagawa auf Honshū , der Hauptinsel von Japan . Sie liegt im Landesinnern auf dem Sagamihara-Plateau ."
+     "title": "Bangladesch",
+     "url": "https://de.wikipedia.org/wiki/Bangladesch",
+     "text": "Bangladesch ( bengalisch {{#parsoid\\u0000fragment:25}} বাংলাদেশ \"}}\"> '\\\"`UNIQ--parsoid-00000000-QINU`\\\"' \\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q9610 (ben)-Titodutta-\\u09ac\\u09be\\u0982\\u09b2\\u09be\\u09a6\\u09c7\\u09b6.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> বাংলাদেশ IAST .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Bāṃlādeś [ .mw-parser-output .IPA a{text-decoration:none} ˈbaŋlaˌd̪eʃ ] ; …"
     }
    },
    {
-    "id": "64bbfff69bce",
-    "headline": "Sudan erklärt Äthiopien zum Aggressorstaat",
-    "teaser": "Sudan hat Äthiopien als Aggressorstaat bezeichnet, weil Einheiten der Rapid Support Forces von äthiopischem Gebiet aus Angriffe an der Grenze Gallabat–Metemma ausgeführt haben sollen.",
-    "paragraphs": [],
+    "id": "40fcb08d4fb2",
+    "headline": "Kämpfe bei Metemma an der sudanesisch-äthiopischen Grenze fordern zivile Opfer",
+    "teaser": "Bei Gefechten zwischen sudanesischer Armee und Rapid Support Forces in und um Metemma in der äthiopischen Region Amhara sind laut einer Quelle mindestens 23 Zivilisten getötet und 33 verletzt worden.",
+    "paragraphs": [
+     "Die Angaben stammen aus einer Zusammenstellung der Wikipedia zu aktuellen Ereignissen, die sich auf den Medienbericht von Mereja beruft. Eine Oppositionsbewegung der Amhara-Region, die Amhara Fano National Movement, spricht dagegen von weit höheren Zahlen und nennt mehr als 102 Tote und 160 Verletzte, die sich jedoch nicht unabhängig überprüfen lassen."
+    ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-27T23:56:22.295Z",
-    "time": "2026-12-27T12:00:00.000Z",
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T12:00:00.000Z",
     "dateOnly": true,
-    "sourceCount": 3,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_27"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
      },
      {
-      "name": "AFP via Euronews",
-      "url": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks"
+      "name": "Mereja",
+      "url": "https://mereja.com/index/840927"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Metemma",
+     "url": "https://de.wikipedia.org/wiki/Metemma",
+     "text": "Metemma ( amharisch መተማ mätämma ) ist ein Ort in der Provinz Amhara in Äthiopien ."
+    }
+   },
+   {
+    "id": "8edb2f97d0b6",
+    "headline": "Gazastreifen: Totenzahl laut Gesundheitsministerium über 75.000",
+    "teaser": "Das Gesundheitsministerium im Gazastreifen meldet, dass die Zahl der seit Kriegsbeginn 2023 bei israelischen Militäroperationen getöteten Menschen 75.000 überschritten hat.",
+    "paragraphs": [
+     "Nach Angaben des Gesundheitsministeriums sind in dem Gebiet seit Beginn des Krieges im Jahr 2023 mehr als 75.000 Menschen bei israelischen Militäreinsätzen ums Leben gekommen. In dieser Zahl nicht enthalten sind Todesfälle durch Kälte, Unterernährung, Krankheiten, extreme Witterung oder einstürzende Gebäude. Die Meldung wurde über Berichte der Nachrichtenseite Gulf Times verbreitet."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border"
+      "name": "Gulf Times",
+      "url": "https://www.gulf-times.com/article/741062/region/gaza-war-death-toll-reaches-75000-health-ministry"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Gaza_Beach.jpg/500px-Gaza_Beach.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gaza_Beach.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Gus at Dutch Wikipedia"
+    },
+    "background": {
+     "title": "Gazastreifen",
+     "url": "https://de.wikipedia.org/wiki/Gazastreifen",
+     "text": "Der Gazastreifen oder Gasastreifen ( arabisch قطاع غزّة , DMG Qiṭāʿ Ġazza , kurz Gaza ) ist ein dicht besiedeltes Küstengebiet von Palästina am östlichen Mittelmeer zwischen Israel und Ägypten mit Gaza-Stadt als Zentrum. Den Namen „Gazastreifen“ und seine geografische Form erhielt er durch ein Waffenstillstandsabkommen nach dem Palästinakrieg (1948/49). Palästinensische Flüchtlinge aus dieser Zeit, beziehungsweise deren Nachkommen, stellen mehr als die Hälfte der Einwohner Gazas. Der Großteil der Bevölkerung sind muslimische Araber . Sie gelten in den Staaten, die Palästina nicht als Staat anerkennen , als staatenlos ."
+    }
+   },
+   {
+    "id": "cd81b5657bd2",
+    "headline": "Saddam Haftar übernimmt Kommando über die Libysch-Arabischen Streitkräfte",
+    "teaser": "In Libyen ist Saddam Haftar als Oberbefehlshaber der Libysch-Arabischen Streitkräfte vereidigt worden. Er folgt auf seinen Vater Khalifa Haftar und wird damit de facto Anführer der Regierung der Nationalen Stabilität.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
      },
      {
-      "name": "NYT",
-      "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
+      "name": "The New Arab",
+      "url": "https://www.newarab.com/news/new-commander-chief-eastern-libyas-army-sworn"
      }
     ],
     "importance": 5,
     "breaking": false,
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Libya_relief_location_map.jpg/960px-Libya_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Libya_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
+    },
     "background": {
-     "title": "Gallabat",
-     "url": "https://de.wikipedia.org/wiki/Gallabat",
-     "text": "Gallabat ( arabisch القلابات , DMG al-Qallābāt ; auch al-Qallab ) ist ein Ort im Bundesstaat al-Qadarif im Sudan ."
+     "title": "Libyen",
+     "url": "https://de.wikipedia.org/wiki/Libyen",
+     "text": "Libyen ( .mw-parser-output .IPA a{text-decoration:none} [ˈliːbi̯ən] / [ˈliːby̆ən] / [ˈlyːbi̯ən] ; arabisch ليبيا Lībiyā [ ˈliːbijaˑ ] Aussprache \"}}\"> Aussprache \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ar-Libya.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Aussprache , amtlich Staat Libyen , arabisch دولة ليبيا , DMG Dawlat Lībiyā ; berberisch ⵍⵉⴱⵢⴰ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Libya ) ist ein 1.759.541 km² großer Maghrebstaat in Nordafrika …"
     }
    },
    {
@@ -1032,7 +898,7 @@
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/USA-satellite.jpg/500px-USA-satellite.jpg",
@@ -1048,15 +914,62 @@
     }
    },
    {
-    "id": "3b02ace276c2",
-    "headline": "Selenskyj lobt Angriff auf Russland mit eigenen Raketen",
-    "teaser": "Der ukrainische Präsident Selenskyj hat nach Angaben der BBC einen Schlag gegen Russland gelobt, bei dem ausschließlich ukrainische ballistische und Marschflugkörper zum Einsatz kamen.",
+    "id": "45b71b1dbadc",
+    "headline": "Japan vollstreckt Todesurteile gegen zwei Männer",
+    "teaser": "In Japan sind zwei Männer hingerichtet worden, darunter ein Täter eines der schwersten Massenmorde des Landes. Die Quellen berichten übereinstimmend über die Vollstreckung der Todesstrafe am 28. Dezember 2026.",
+    "paragraphs": [
+     "Verurteilt wurde Satoshi Uematsu wegen 19 Morden bei einem Messerangriff im Jahr 2016 auf Bewohner einer Einrichtung für betreut Wohnende in Sagamihara in der Präfektur Kanagawa. Der zweite Hingerichtete, Shozo Nishiyama, war für einen Mord an einer Frau während eines Raubüberfalls im Jahr 1992 verurteilt worden.",
+     "Laut BBC wurde Uematsu als Täter eines der tödlichsten Massaker des Landes beschrieben, während die Wikipedia-Liste der aktuellen Ereignisse die Hinrichtung ebenfalls nennt, jedoch ohne weitere Details zum Ablauf."
+    ],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+     },
+     {
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261228-japan-executes-two-inmates-including-care-home-mass-killer"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg/960px-Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Japan_natural_location_map_with_side_map_of_the_Ryukyu_Islands.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Alexrk2"
+    },
+    "background": {
+     "title": "Japan",
+     "url": "https://de.wikipedia.org/wiki/Japan",
+     "text": "Japan (amtlicher deutscher Name; japanisch 日本 , ausgesprochen als Nihon oder Nippon ; anhören \"}},\"i\":0}}]}\"> anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ja-nippon nihonkoku.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist ein 14.125 Inseln umfassender ostasiatischer Staat, angrenzend an den Pazifik , der indirekt im Norden und Nordwesten an Russland , im Westen an Nord- und Südkorea und im Südwesten an Taiwan und China grenzt. Er ist von der Fläche her der viertgrößte und von der Bevölkerung her der zweitgrößte Inselstaat der Welt. De-facto -Hauptstadt und größte urbane Siedlung ist das als politische Einheit im Zweiten …"
+    }
+   },
+   {
+    "id": "545bcccb96dd",
+    "headline": "Saudi-Arabien fängt drei Drohnen der Huthi über seinem Luftraum ab",
+    "teaser": "Saudi-Arabien hat nach Angaben von Wikipedia drei Drohnen abgefangen, die von den Huthi aus dem von ihnen kontrollierten Gebiet im Jemen über den saudischen Luftraum geschickt wurden.",
     "paragraphs": [],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-28T05:37:53.264Z",
-    "time": "2026-12-27T23:05:52.000Z",
-    "dateOnly": false,
+    "aiAt": "2026-12-29T00:06:38.992Z",
+    "time": "2026-12-28T12:00:00.000Z",
+    "dateOnly": true,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -1064,66 +977,31 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
      }
     ],
-    "importance": 5,
+    "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Eurasian_steppe_belt.jpg/500px-Eurasian_steppe_belt.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Eurasian_steppe_belt.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Two-point-equidistant-asia.jpg: Mdf derivative work: Shattered Gnome earlier ver"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Yemen_relief_location_map.jpg/960px-Yemen_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Yemen_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Carport"
     },
     "background": {
-     "title": "Ukraine",
-     "url": "https://de.wikipedia.org/wiki/Ukraine",
-     "text": "Die Ukraine ( ukrainisch Україна \"}}\"> \\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q8798 (ukr)-Vshmorgun-\\u0423\\u043a\\u0440\\u0430\\u0457\\u043d\\u0430.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Україна .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Ukrajina [ .mw-parser-output .IPA a{text-decoration:none} ʊkraˈjina ] ; im Deutschen [ ukʁaˈiːnə ] oder [ uˈkʁaɪ̯nə ]) ist ein Staat in Osteuropa mit knapp 39 Millionen …"
+     "title": "Jemen",
+     "url": "https://de.wikipedia.org/wiki/Jemen",
+     "text": "Der Jemen bzw. Yemen (amtlich Jemenitische Republik , arabisch الجمهورية اليمنية , DMG al-Ǧumhūrija al-Yamanija ) ist ein Staat in Vorderasien , im Süden der Arabischen Halbinsel . Jemen grenzt im Norden an Saudi-Arabien , im Osten an Oman , im Süden an den Golf von Aden und das Arabische Meer , im Westen an das Rote Meer . Die Staaten Dschibuti und Eritrea liegen etwa 20 bzw. 30 Kilometer entfernt jenseits des Roten Meeres. Zum Jemen gehören auch die Inselgruppe Sokotra sowie zahlreiche kleinere Inseln im Bab al-Mandab im Roten Meer und im Arabischen Meer. Der Staat Jemen ist aufgrund des Bürgerkrieges allerdings gescheitert ; auf dem beschriebenen ehemaligen Staatsgebiet existieren …"
     }
    }
   ],
   "bgl": [
-   {
-    "id": "11b4a6efa52e",
-    "headline": "Windböen und Sturmwarnung für Teile des Berchtesgadener Landes",
-    "teaser": "Der Deutsche Wetterdienst warnt am Sonntag im Berchtesgadener Land vor Windböen und teils Sturmböen. Betroffen sind unter anderem Berchtesgaden, Bad Reichenhall, Freilassing und Ramsau.",
-    "paragraphs": [
-     "Laut Deutschem Wetterdienst treten Windböen um 55 km/h auf, anfangs aus südwestlicher, später aus westlicher Richtung. In Schauernähe und exponierten Lagen sind Sturmböen bis 65 km/h möglich, die Warnung gilt bis 18 Uhr.",
-     "Oberhalb von 1500 Metern rechnet der Wetterdienst laut einer zweiten Warnung mit Sturmböen bis 85 km/h, in exponierten Lagen sogar mit schweren Sturmböen bis 100 km/h. Vor herabstürzenden Ästen und umherfliegenden Gegenständen wird gewarnt; diese Warnung gilt bis 29.12., 0 Uhr."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
-    "time": "2026-12-28T05:00:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": true,
-    "sources": [
-     {
-      "name": "Deutscher Wetterdienst",
-      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Wikiuser100"
-    },
-    "background": {
-     "title": "Berchtesgaden",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
-     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
-    }
-   },
    {
     "id": "31842d87607c",
     "headline": "WatzMobil fährt ab Januar 2027 in allen 15 Gemeinden des Landkreises",
@@ -1464,7 +1342,7 @@
    "tab": "welt",
    "ok": true,
    "count": 23,
-   "ms": 261,
+   "ms": 265,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1472,8 +1350,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 23,
-   "ms": 180,
+   "count": 16,
+   "ms": 303,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1482,7 +1360,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 20413,
+   "ms": 21618,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1491,7 +1369,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 670,
+   "ms": 585,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1500,7 +1378,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 2234,
+   "ms": 1975,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1509,7 +1387,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 16664,
+   "ms": 16366,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1517,8 +1395,8 @@
    "name": "Nationalpark Berchtesgaden",
    "tab": "bgl",
    "ok": true,
-   "count": 8,
-   "ms": 12361,
+   "count": 0,
+   "ms": 7117,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1526,8 +1404,8 @@
    "name": "Deutscher Wetterdienst",
    "tab": "bgl",
    "ok": true,
-   "count": 2,
-   "ms": 2470,
+   "count": 0,
+   "ms": 2234,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1536,7 +1414,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2812,
+   "ms": 2712,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1545,7 +1423,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2833,
+   "ms": 2252,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1553,8 +1431,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 28,
-   "ms": 1289,
+   "count": 30,
+   "ms": 1404,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1562,8 +1440,8 @@
    "name": "Deutsche Welle",
    "tab": "top",
    "ok": true,
-   "count": 15,
-   "ms": 1882,
+   "count": 14,
+   "ms": 3497,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1572,7 +1450,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1619,
+   "ms": 1780,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1615,9 +1493,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1198,
-  "input": 2406465,
-  "output": 673474,
-  "usd": 0.577
+  "calls": 1225,
+  "input": 2460058,
+  "output": 686216,
+  "usd": 0.589
  }
 }

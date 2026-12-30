@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T02:43:09.383Z",
+ "generated": "2026-12-30T06:47:14.887Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -9,16 +9,16 @@
   "top": [
    {
     "id": "b30f3992120a",
-    "headline": "USA greifen Kuba an – scharfe Kritik aus aller Welt",
-    "teaser": "Die USA haben nach Angaben von Präsident Trump ein Marinegelände in Havanna angegriffen. Bei einer Dringlichkeitssitzung der UN hagelte es Kritik, UN-Generalsekretär Guterres warf Washington einen Bruch des Völkerrechts vor.",
+    "headline": "Nach US-Angriff auf Havanna: scharfe Kritik im UN-Sicherheitsrat",
+    "teaser": "Die USA haben einen Marinestützpunkt in Havanna angegriffen, was international auf scharfe Kritik stößt. Der UN-Generalsekretär sieht darin einen Verstoß gegen das Völkerrecht.",
     "paragraphs": [
-     "Trump bestätigte laut BBC, dass die USA eine Marineanlage in Havanna getroffen haben, nachdem tagelang über ein militärisches Vorgehen spekuliert worden war. Die Kubaner reagieren laut BBC verunsichert und fragen sich, was als Nächstes passiert. Im Stadtteil Casablanca, wo sich die Werft befindet, leben nach Angaben von NPR Fischer, die ohnehin unter Engpässen bei Lebensmitteln, Strom und Wasser leiden.",
-     "Bei der Sitzung des UN-Sicherheitsrats äußerten sich laut BBC China und Russland scharf kritisch, während die US-Regierung den Angriff verteidigte. Nach Darstellung von NPR wächst die internationale Kritik an den Schlägen, in Miami dagegen wird der Angriff gefeiert. Beobachter sehen laut BBC, dass sich die USA dabei von ihren europäischen Verbündeten entfernt haben. Die Deutsche Welle fragt in einer Analyse nach den Zielen von Präsident Trump und den Chancen auf eine Verhandlungslösung."
+     "Nach Angaben der BBC rechtfertigte US-Präsident Trump den Angriff auf Kuba, der am Montag erfolgte, und brachte dabei den Iran ins Spiel: Dieser könnte Kuba mit Waffen versorgt haben. Laut Süddeutscher Zeitung betonte US-Außenminister Rubio, Washington strebe keine Herrschaft über Kuba an, und die kubanische Bevölkerung solle selbst über ihre Führung entscheiden. Bei einer Dringlichkeitssitzung des UN-Sicherheitsrats gab es jedoch deutliche Kritik an den USA.",
+     "Laut BBC wirkte die Sitzung wie ein Keil zwischen die USA und ihre europäischen Verbündeten. Während in Miami Berichten zufolge Jubel über den Angriff herrschte, fielen die Reaktionen in Havanna nach NPR deutlich anders aus. Kubanische Bewohner beschrieben laut BBC Unsicherheit und Sorge darüber, was nach den Angriffen folgen könnte."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-30T01:33:11.000Z",
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T06:20:15.000Z",
     "dateOnly": false,
     "sourceCount": 3,
     "singleSource": false,
@@ -28,15 +28,16 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-rubio-un-sicherheitsrat-li.3593852",
+      "paid": true
      },
      {
       "name": "NPR",
       "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
     "importance": 9,
@@ -48,6 +49,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
      "author": "Daniel Frey"
     },
+    "paidSources": 1,
     "background": {
      "title": "Havanna",
      "url": "https://de.wikipedia.org/wiki/Havanna",
@@ -55,15 +57,162 @@
     }
    },
    {
-    "id": "12c50d0ff7d4",
-    "headline": "Elfjähriger wird Mongolens oberster Buddhisten-Führer",
-    "teaser": "In der Mongolei ist ein elfjähriger Junge als neues geistliches Oberhaupt des Buddhismus eingesetzt worden. China übt dafür Kritik.",
+    "id": "c99ee34bd575",
+    "headline": "Tote und Verletzte in der Ukraine vor geplanter Silvester-Waffenruhe",
+    "teaser": "Vor einer kurzen Waffenruhe zum Jahreswechsel hat Russland die Ukraine erneut angegriffen, dabei gab es Tote und Verletzte. Die Süddeutsche Zeitung berichtete am Morgen des 30. Dezember 2026.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T03:58:28.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521",
+      "paid": true
+     }
+    ],
+    "importance": 8,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Spoilt.exile_24.11.2013_%2811189664925%29.jpg/500px-Spoilt.exile_24.11.2013_%2811189664925%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Spoilt.exile_24.11.2013_(11189664925).jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "spoilt.exile from Kiev, Ukraine"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Russisch-Ukrainischer Krieg",
+     "url": "https://de.wikipedia.org/wiki/Russisch-Ukrainischer_Krieg",
+     "text": "Der Russisch-Ukrainische Krieg (bis Februar 2022 hauptsächlich als Russisch-Ukrainischer Konflikt , allgemein als Ukrainekrise , Ukrainekrieg oder Russlands Krieg gegen die Ukraine bezeichnet) begann Ende Februar 2014 in Form eines regionalen bewaffneten Konflikts auf der ukrainischen Halbinsel Krim . Im Anschluss an die völkerrechtswidrige Annexion der Krim folgten weitere Eskalationen durch Russland insbesondere mit dem Aufbau prorussischer bewaffneter Milizen im ostukrainischen Donbass , die dort gemeinsam mit regulären russischen Truppen gegen die ukrainischen Streitkräfte und Freiwilligenmilizen kämpften. Die mit internationaler Hilfe zustande gekommenen Minsker Abkommen von September …"
+    }
+   },
+   {
+    "id": "43d6e9ccf97d",
+    "headline": "Leverkusen: Sieben Tote nach Einsturz eines Hauses",
+    "teaser": "In Leverkusen sind nach dem Einsturz eines Hauses sieben Menschen ums Leben gekommen. Für einen weiteren Vermissten dauert der Rettungseinsatz an.",
     "paragraphs": [
-     "Der Dalai Lama hatte den Jungen bereits 2023 als Nachfolger in der Bogd-Linie anerkannt, wie die BBC berichtet. Laut NPR wurde er nun in sein Amt eingesetzt, was in China auf Widerspruch stößt. Die Auswahl von Führungspersonen im tibetischen Buddhismus gilt als politisch umstritten, wobei China und der Dalai Lama gegensätzliche Positionen vertreten."
+     "Ermittelt wird gegen einen 56-jährigen Bewohner des Hauses wegen des Verdachts, eine Sprengstoffexplosion herbeigeführt zu haben. Weitere Angaben zur Ursache liegen in der vorliegenden Meldung nicht vor."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T04:19:44.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-explosion-tote-identifiziert-suche-ermittlungen-li.3602347",
+      "paid": true
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "DrTom"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Leverkusen",
+     "url": "https://de.wikipedia.org/wiki/Leverkusen",
+     "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
+    }
+   },
+   {
+    "id": "d7fa8ea1ceb8",
+    "headline": "Google meldet Diebstahl von KI-Code bei Weihnachts-Hackerangriff",
+    "teaser": "Google hat nach Angaben des Konzerns einen Diebstahl von hochentwickeltem KI-Code bei einem Hackerangriff über die Weihnachtsfeiertage gemeldet. Die Quelle ordnet den Vorfall in eine Reihe von Cyberangriffen ein, die mit dem Aufkommen fortgeschrittener neuer KI-Systeme in Verbindung gebracht werden.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T03:43:45.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "paidSources": 0,
+    "background": {
+     "title": "Google",
+     "url": "https://de.wikipedia.org/wiki/Google",
+     "text": "Die Suchmaschine ist in viele Webbrowser standardmäßig integriert, so z. B. in Googles eigenem Webbrowser Google Chrome . Es existieren Google- Apps für iOS , Android und Windows , in denen unter anderem auch mit Sprache gesucht werden kann. Zudem gab es bis 2021 die Google Toolbar ."
+    }
+   },
+   {
+    "id": "be833f8f738a",
+    "headline": "Nigeria: Umstrittene Kampagne gegen Wahlbetrug sorgt für Kritik",
+    "teaser": "In Nigeria steht eine Kampagne gegen mögliche Wahlmanipulation in der Kritik, weil ihr Slogan auch als Drohung verstanden werden könnte. Darüber berichtet die BBC.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T03:31:51.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Nigeria",
+     "url": "https://de.wikipedia.org/wiki/Nigeria",
+     "text": "Nigeria [ .mw-parser-output .IPA a{text-decoration:none} niˈgeːʁi̯a ] (amtlich englisch Federal Republic of Nigeria [ naɪ̯ˈdʒɪ(ə)ɹɪ̯ə ], Bundesrepublik Nigeria , veraltet Nigerien ) ist ein Bundesstaat in Westafrika . Es ist mit etwa 230 Millionen Einwohnern (2024) mit Abstand das bevölkerungsreichste Land Afrikas und weltweit das Land mit der sechstgrößten Bevölkerung . Im Zeitraum von 1989 bis 2019 hat sich die Bevölkerungszahl des Landes verdoppelt; weiterhin steigt diese stark."
+    }
+   },
+   {
+    "id": "12c50d0ff7d4",
+    "headline": "Elfjähriger Junge in der Mongolei als oberster Buddhisten-Führer eingesetzt",
+    "teaser": "In der Mongolei ist ein elfjähriger Junge als neues geistliches Oberhaupt des Buddhismus eingesetzt worden. Die Entscheidung stößt laut NPR auf Kritik aus China.",
+    "paragraphs": [
+     "Nach Angaben von NPR wurde der Junge in der Mongolei inthronisiert, was in China auf Kritik stieß. Die Auswahl von Führungspersonen im tibetischen Buddhismus gilt demnach als politisch umstritten, wobei sich China und der Dalai Lama gegenüberstehen.",
+     "Laut BBC hatte der Dalai Lama das Kind bereits 2023 als neuen Nachfolger in der Bogd-Linie öffentlich anerkannt."
     ],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
+    "aiAt": "2026-12-30T06:47:14.887Z",
     "time": "2026-12-30T02:07:07.000Z",
     "dateOnly": false,
     "sourceCount": 2,
@@ -81,7 +230,7 @@
       "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
      }
     ],
-    "importance": 6,
+    "importance": 3,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jurte_in_der_Gobi.jpg/500px-Jurte_in_der_Gobi.jpg",
@@ -90,6 +239,7 @@
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
      "author": "Aineias at German Wikipedia"
     },
+    "paidSources": 0,
     "background": {
      "title": "Mongolei",
      "url": "https://de.wikipedia.org/wiki/Mongolei",
@@ -97,14 +247,14 @@
     }
    },
    {
-    "id": "d7fa8ea1ceb8",
-    "headline": "Google: KI-Code bei Weihnachts-Hack gestohlen",
-    "teaser": "Google meldet laut BBC News, dass Teile eines hochentwickelten KI-Codes bei einem Hackerangriff zur Weihnachtszeit entwendet wurden.",
+    "id": "fcb360419cfc",
+    "headline": "Russland: Geburtenrate auf Tiefstand seit Jahrzehnten",
+    "teaser": "Die Geburtenrate in Russland ist laut Deutsche Welle auf den niedrigsten Stand seit Jahrzehnten gesunken. Der Kreml setzt dabei auf millionenschwere Kampagnen gegen Schwangerschaftsabbrüche.",
     "paragraphs": [],
-    "category": "Wirtschaft",
+    "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-30T02:07:18.000Z",
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T05:48:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -113,30 +263,37 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/wie-die-anti-abtreibungspolitik-in-russland-funktioniert/a-80066503?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
-    "importance": 6,
+    "importance": 3,
     "breaking": false,
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Narva_j%C3%B5gi_1999.jpg/500px-Narva_j%C3%B5gi_1999.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Narva_j%C3%B5gi_1999.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "LHOON"
+    },
+    "paidSources": 0,
     "background": {
-     "title": "Google",
-     "url": "https://de.wikipedia.org/wiki/Google",
-     "text": "Die Suchmaschine ist in viele Webbrowser standardmäßig integriert, so z. B. in Googles eigenem Webbrowser Google Chrome . Es existieren Google- Apps für iOS , Android und Windows , in denen unter anderem auch mit Sprache gesucht werden kann. Zudem gab es bis 2021 die Google Toolbar ."
+     "title": "Russland",
+     "url": "https://de.wikipedia.org/wiki/Russland",
+     "text": "Russland ( russisch Россия \"}}\"> \\u0420\\u043e\\u0441\\u0441\\u0438\\u044f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ru-Rossiya.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Россия .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Rossija [ .mw-parser-output .IPA a{text-decoration:none} rɐˈsʲijə ] ), amtlich Russische Föderation (russisch Российская Федерация \"}}\"> \\u0420\\u043e\\u0441\\u0441\\u0438\\u0439\\u0441\\u043a\\u0430\\u044f …"
     }
    },
    {
     "id": "de72ab01a56a",
-    "headline": "Vier Tote nach Stürmen im US-Nordosten",
-    "teaser": "Im Nordosten der USA sind nach schweren Unwettern vier Menschen ums Leben gekommen. Die Westküste bereitet sich laut BBC News auf weiteres Unwetter vor.",
+    "headline": "Vier Tote nach Unwettern im Nordosten der USA",
+    "teaser": "Im Nordosten der USA sind laut BBC News bei Unwettern vier Menschen ums Leben gekommen, während sich die Westküste auf schweres Wetter einstellt.",
     "paragraphs": [
-     "Im östlichen Teil der USA kämpfen Regionen mit Stromausfällen und überfluteten Straßen. Die aktuellen Unwetter folgen auf schwere Stürme der Vorwoche.",
-     "Die BBC berichtet, dass sich die US-Westküste auf starkes Wetter einstellt."
+     "Nach Angaben der BBC leiden Teile des östlichen US-Gebiets unter Stromausfällen und überfluteten Straßen. Die Unwetter treffen die Region, die bereits in der Vorwoche von schweren Stürmen betroffen war.",
+     "Die Westküste der USA bereitet sich der Quelle zufolge ebenfalls auf starke Unwetter vor."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
+    "aiAt": "2026-12-30T06:47:14.887Z",
     "time": "2026-12-30T02:28:36.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -150,46 +307,33 @@
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 5,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "f05922c27c8b",
-    "headline": "Weltuntergang 2026? Experten sind uneins",
-    "teaser": "Die BBC berichtet, dass Experten bei der Frage nach einem möglichen Weltuntergang unterschiedlich besorgt sind. Der Artikel fragt nach den tatsächlichen Bedrohungen.",
-    "paragraphs": [],
-    "category": "Wissenschaft",
-    "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-30T01:03:49.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
     "importance": 4,
     "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Sturmfront_auf_Doppler-Radar-Schirm.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sturmfront_auf_Doppler-Radar-Schirm.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Sturm",
+     "url": "https://de.wikipedia.org/wiki/Sturm",
+     "text": "Als Sturm werden Winde mit Geschwindigkeiten von mindestens 20,8 m/s (74,9 km/h) oder 9 Beaufort bezeichnet. Ein Sturm mit einer Windgeschwindigkeit von mindestens 32,7 m/s (117,7 km/h) oder 12 Beaufort wird als Orkan bezeichnet. Dazwischen spricht man bei 10 Beaufort von einem schweren und bei 11 Beaufort von einem orkanartigen Sturm . Erreicht der Wind nur kurzzeitig (für wenige Sekunden) Sturmstärke, so spricht man von einer Sturm böe ."
+    }
    },
    {
-    "id": "eaefa6fb7900",
-    "headline": "Philomena Lee ist im Alter von 93 Jahren gestorben",
-    "teaser": "Die Adoptionsrechte-Aktivistin Philomena Lee ist laut BBC News im Alter von 93 Jahren gestorben.",
-    "paragraphs": [],
+    "id": "2a977f82ecea",
+    "headline": "Adoptionsrechtlerin Philomena Lee gestorben",
+    "teaser": "Die irische Aktivistin Philomena Lee ist im Alter von 93 Jahren gestorben. Ihre jahrzehntelange Suche nach dem Sohn, den sie zur Adoption abgeben musste, war Vorlage für den oscarnominierten Film „Philomena“.",
+    "paragraphs": [
+     "Laut BBC News wurde die Nachricht vom Tod am Morgen des 30. Dezember 2026 verbreitet. Die Suche Lees nach ihrem Sohn dauerte rund 50 Jahre und hatte, wie es in der Berichterstattung heißt, auch praktische Veränderungen angestoßen."
+    ],
     "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-30T00:47:02.000Z",
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T05:07:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -205,16 +349,196 @@
     "importance": 3,
     "breaking": false,
     "image": null,
+    "paidSources": 0,
+    "background": {
+     "title": "Philomena (Film)",
+     "url": "https://de.wikipedia.org/wiki/Philomena_(Film)",
+     "text": "Philomena ist ein britisches Filmdrama aus dem Jahr 2013 , das auf wahren Begebenheiten und dem Buch The Lost Child of Philomena Lee von Martin Sixsmith beruht. Unter der Regie von Stephen Frears und mit Judi Dench und Steve Coogan in den Hauptrollen, erzählt der Film die Geschichte der fast 70-jährigen Philomena Lee (1933–2026), die sich zusammen mit dem Journalisten Martin Sixsmith auf die Suche nach ihrem vor 50 Jahren zur Adoption freigegebenen Sohn begibt. Der Film thematisiert den weitreichenden Skandal der Zwangsadoptionen in Irland , bei dem tausende unverheiratete Mütter in katholischen Einrichtungen gezwungen wurden, ihre Kinder zur Adoption freizugeben."
+    }
+   },
+   {
+    "id": "e6fc2478bb59",
+    "headline": "Castro-Tochter Alina Fernández fordert Demokratie für Kuba",
+    "teaser": "Alina Fernández, die im Exil in den USA lebt und eine Tochter von Fidel Castro ist, sagt laut BBC, sie hoffe, dass ein militärisches Vorgehen gegen Kuba politischen Wandel in ihrer Heimat bringt. Die BBC berichtete am Dienstagmorgen darüber.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T06:10:02.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "a7bede200e1c",
+    "headline": "Luca Parmitano trainiert als Pilot für Nasas Artemis-Start 2027",
+    "teaser": "Der italienische Astronaut Luca Parmitano bereitet sich laut BBC News als Pilot auf den nächsten Artemis-Start der Nasa im Jahr 2027 vor.",
+    "paragraphs": [],
+    "category": "Wissenschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T06:05:25.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Altair-orion.jpg/960px-Altair-orion.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Altair-orion.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Artemis-Programm",
+     "url": "https://de.wikipedia.org/wiki/Artemis-Programm",
+     "text": "Das Artemis-Programm ist ein bemanntes Raumfahrtprojekt der NASA in Zusammenarbeit mit internationalen Partnern wie der europäischen, der japanischen und der kanadischen Raumfahrtagentur ( ESA , JAXA und CSA ). Ziel des Programms ist es, erstmals seit Apollo 17 wieder Astronauten auf dem Mond zu landen . Anschließend sollen jährlich bemannte Mondlandungen stattfinden. Das Projekt wurde 2019 von US-Präsident Donald Trump initiiert. In Anspielung auf das Apollo-Programm wurde es nach Artemis benannt, der Mondgöttin und Zwillingsschwester Apollons in der griechischen Mythologie ."
+    }
+   },
+   {
+    "id": "6cb288a41d51",
+    "headline": "Magazin entfernt Texte eines australischen Autors nach KI-Vorwürfen",
+    "teaser": "Ein Magazin hat Geschichten des preisgekrönten australischen Schriftstellers Kailum Graves von seiner Website genommen, nachdem Vorwürfe laut wurden, die Texte seien KI-generiert.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T05:09:28.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "paidSources": 0,
     "background": null
    },
    {
+    "id": "f8af3afce544",
+    "headline": "Singapur erhebt Anklage wegen Angriffs auf älteren Standbetreiber",
+    "teaser": "In Singapur hat die Justiz einen Mann angeklagt, der einen älteren Nudelstand-Betreiber angegriffen haben soll. Laut BBC News sorgte ein Video der mutmaßlichen Tat im August für großes Mitgefühl.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T05:02:01.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2005_Singapore_%2830849229036%29.jpg/500px-2005_Singapore_%2830849229036%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:2005_Singapore_(30849229036).jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Central Intelligence Agency from Washington, D.C."
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Singapur",
+     "url": "https://de.wikipedia.org/wiki/Singapur",
+     "text": "Singapur (amtlich Republik Singapur , malaiisch Republik Singapura , chinesisch .mw-parser-output .Hani{font-size:110%} 新加坡共和国 , Pinyin Xīnjiāpō Gònghéguó , meist: 新加坡 , Xīnjiāpō , IPA (hochchinesisch) .mw-parser-output .IPA a{text-decoration:none} [ɕin.tɕiɑ.pʰuɔ] , Tamil சிங்கப்பூர் குடியரசு Ciṅkappūr Kudiyarasu , englisch Republic of Singapore [ ɹɪˈpʰʌb.lɪkʰ.əv.ˈsɪŋ.(g)ə.pʰɔː ], Abkürzung: SG ) ist ein Insel- und Stadtstaat in Südostasien . Er liegt vor der Südspitze der Malaiischen Halbinsel und wird von dieser durch die Straße von Johor getrennt. Mit einer Fläche von 728,6 Quadratkilometern hat Singapur das kleinste Staatsgebiet Südostasiens. Mit sechs Millionen Einwohnern ist Singapur …"
+    }
+   },
+   {
+    "id": "0ef1625a1177",
+    "headline": "Neue Videospiele und Branchentrends für 2027 im Blick",
+    "teaser": "Die BBC stellt Spiele und Entwicklungen vor, auf die man 2027 achten sollte.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T02:56:15.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/GT40_Lunar_Lander.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:GT40_Lunar_Lander.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "unbekannt"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Computerspiel",
+     "url": "https://de.wikipedia.org/wiki/Computerspiel",
+     "text": "Ein Computerspiel oder Videospiel (veraltet auch Telespiel oder verkürzt aus dem englischen Game ) ist ein elektronisches Spiel , das durch Interaktion über ein Eingabegerät visuelles Feedback auf einer Anzeige ( TV , Monitor , Handy , Brille ) generiert. Es gilt als ein besonders immersives Medium , da es durch Interaktivität , Storytelling und Leveldesign ein starkes Eintauchen in die Spielwelt ermöglicht. Dabei hängt der Grad der Immersion von der Gestaltungsqualität und der Spielplattform (z. B. PC , Mobile , Spielkonsole , XR ) ab. In Deutschland wurde 2023 mit dem Gestalter für immersive Medien erstmals auch ein staatlich anerkannter Ausbildungsberuf eingeführt, der sich mit dem …"
+    }
+   },
+   {
     "id": "46ac3fa8fd4d",
-    "headline": "Silvester-Check: Welche Läden und Züge fahren an Neujahr?",
-    "teaser": "Die BBC hat eine Übersicht zur Feiertagszeit zum Jahreswechsel veröffentlicht. Sie beantwortet, welche Angebote rund um Neujahr verfügbar sind.",
+    "headline": "Feiertagsbetrieb zum Jahreswechsel: Was an Neujahr geöffnet ist und fährt",
+    "teaser": "Ein Ratgeber der BBC beantwortet, welche Läden an Neujahr geöffnet haben und ob Züge fahren. Auch Angaben zu Hausärzten und Zahnärzten sind Teil des Überblicks.",
     "paragraphs": [],
     "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
+    "aiAt": "2026-12-30T06:47:14.887Z",
     "time": "2026-12-30T02:22:06.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -231,18 +555,55 @@
     "importance": 2,
     "breaking": false,
     "image": null,
+    "paidSources": 0,
     "background": null
    },
    {
-    "id": "6002dc7b12a1",
-    "headline": "Neue Akten zeigen Sorgen um George Bests Beerdigung",
-    "teaser": "Neu freigegebene Regierungsakten zeigen laut BBC News NI Bedenken rund um die Beerdigung von George Best.",
-    "paragraphs": [
-     "Die BBC News NI hat sich einige Angaben aus neu veröffentlichten Regierungsakten angesehen. Darin geht es unter anderem um Sorgen im Zusammenhang mit der Beerdigung von George Best."
-    ],
+    "id": "4701c15ec1ab",
+    "headline": "Rubio und Kuba: Wie die Lage in Havanna Washington beschäftigt",
+    "teaser": "US-Außenminister Marco Rubio könnte nach einem Bericht der Süddeutschen Zeitung politisch viel von der Entwicklung in Kuba abhängen. Das Blatt schreibt, die Lage in Havanna entscheide darüber, ob Rubio später Präsident werden könne oder politisch scheitere.",
+    "paragraphs": [],
     "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T01:20:25.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/us-aussenpolitik-praesidentschaft-karibik-sicherheitspolitik-kongress-demokraten-republikaner-wahlen-li.3602468",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "6002dc7b12a1",
+    "headline": "Freigegebene Regierungsakten werfen Fragen zur Finanzierung von George Bests Beerdigung auf",
+    "teaser": "Neu veröffentlichte Regierungsakten zeigen laut BBC News NI Bedenken im Zusammenhang mit der Beerdigung des nordirischen Fußballstars George Best.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
     "time": "2026-12-30T01:20:21.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -259,26 +620,54 @@
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/NImap-CIA.jpg/960px-NImap-CIA.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:NImap-CIA.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "U.S. Central Intelligence Agency"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/George_best_1976.jpg/960px-George_best_1976.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:George_best_1976.jpg",
+     "license": "CC0",
+     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "author": "Bert Verhoeff for Anefo , NL-HaNA, ANEFO / neg. stroken, 1945-1989"
     },
+    "paidSources": 0,
     "background": {
-     "title": "Nordirland",
-     "url": "https://de.wikipedia.org/wiki/Nordirland",
-     "text": "Nordirland ( englisch Northern Ireland \"}}\"> Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q1860 (eng)-Vealhurl-Northern Ireland.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Northern Ireland , irisch Tuaisceart Éireann \"}}\"> Tuaisceart \\u00c9ireann \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Tuaisceart Eireann.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Tuaisceart Éireann ) ist ein Landesteil des Vereinigten Königreichs Großbritannien und Nordirland . Es besteht aus sechs der neun Grafschaften der historischen irischen Provinz Ulster im Nordosten der Insel Irland ."
+     "title": "George Best",
+     "url": "https://de.wikipedia.org/wiki/George_Best",
+     "text": "George Best (* 22. Mai 1946 in Belfast ; † 25. November 2005 in London ) war ein nordirischer Fußballspieler . Er ist vor allem für seine erfolgreiche Karriere bei Manchester United bekannt."
     }
    },
    {
+    "id": "f05922c27c8b",
+    "headline": "Experten streiten über Weltuntergangsszenarien und reale Bedrohungen",
+    "teaser": "Die BBC greift die Debatte auf, ob Weltuntergangsprognosen, die im Jahr 2026 kursierten, ernst zu nehmen sind. Laut Bericht gehen die Einschätzungen unter Fachleuten auseinander.",
+    "paragraphs": [],
+    "category": "Wissenschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T01:03:49.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "paidSources": 0,
+    "background": null
+   },
+   {
     "id": "a2033ef69953",
-    "headline": "Weltweite Kritik nach US-Militärschlägen auf Kuba",
-    "teaser": "Die weltweite Verurteilung der US-Militärschläge gegen Kuba steht laut BBC-Pressespiegel im Mittelpunkt der Zeitungen.",
+    "headline": "Weltweite Kritik an US-Militärschlägen gegen Kuba",
+    "teaser": "Die BBC verweist in ihrer Presseschau darauf, dass die internationale Verurteilung der US-Militärschläge gegen Kuba im Mittelpunkt der britischen Zeitungen steht.",
     "paragraphs": [],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
+    "aiAt": "2026-12-30T06:47:14.887Z",
     "time": "2026-12-30T00:28:54.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -301,6 +690,7 @@
      "licenseUrl": "",
      "author": "unbekannt"
     },
+    "paidSources": 0,
     "background": {
      "title": "Kuba",
      "url": "https://de.wikipedia.org/wiki/Kuba",
@@ -309,12 +699,12 @@
    },
    {
     "id": "e746d8f26941",
-    "headline": "Rob Cross stoppt Beau Greaves' Rekordlauf bei der Darts-WM",
-    "teaser": "Bei der Darts-Weltmeisterschaft hat Rob Cross den Siegeszug von Beau Greaves beendet, Luke Littler zog ins Viertelfinale ein und Michael van Gerwen schied überraschend früh aus.",
+    "headline": "Greaves scheitert bei der Darts-WM an Ex-Weltmeister Cross",
+    "teaser": "Bei der Darts-Weltmeisterschaft hat Rob Cross die Siegesserie von Beau Greaves beendet. Laut BBC News erreicht zugleich Luke Littler das Viertelfinale, während Michael van Gerwen früh ausscheidet.",
     "paragraphs": [],
     "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
+    "aiAt": "2026-12-30T06:47:14.887Z",
     "time": "2026-12-29T23:45:50.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -331,340 +721,31 @@
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Dartscheibe_f%C3%BCr_Steeldarts.jpg/1280px-Dartscheibe_f%C3%BCr_Steeldarts.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Dartscheibe_f%C3%BCr_Steeldarts.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/APalace_1.jpg/1280px-APalace_1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:APalace_1.jpg",
      "license": "CC BY-SA 4.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Oldtreesman22"
+     "author": "Jack Rose"
     },
+    "paidSources": 0,
     "background": {
-     "title": "Darts",
-     "url": "https://de.wikipedia.org/wiki/Darts",
-     "text": "Darts , auch Dart ( süddeutsch Spicken/Spicker/Spickern ), ist ein Wurf- und Präzisionssport sowie ein Geschicklichkeitsspiel , bei dem mit Pfeilen (den Darts ) auf eine runde Dartscheibe geworfen wird."
-    }
-   },
-   {
-    "id": "7af785f5a7da",
-    "headline": "Spurs stark, doch der Stürmer fehlt",
-    "teaser": "Tottenham Hotspur hat sich unter Roberto de Zerbi deutlich verbessert, doch laut BBC-Fußballchef Phil McNulty könnte das ins Stocken geraten, wenn im Januar kein fähiger Stürmer kommt.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-29T23:23:18.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "bed968d859f7",
-    "headline": "Leeds träumt von Europa",
-    "teaser": "Leeds United steht in der Premier League auf Platz vier, so hoch wie zu diesem Zeitpunkt einer Saison seit 2002 nicht mehr.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-29T23:12:26.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Leeds_United-Galatasaray_match_in_20_April_2000.jpg/500px-Leeds_United-Galatasaray_match_in_20_April_2000.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Leeds_United-Galatasaray_match_in_20_April_2000.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "John Seb Barber from Leeds, UK"
-    },
-    "background": {
-     "title": "Leeds United",
-     "url": "https://de.wikipedia.org/wiki/Leeds_United",
-     "text": "Leeds United (offiziell: Leeds United Football Club ) – auch bekannt als The Whites ( deutsch Die Weißen ), The Peacocks ( deutsch Die Pfauen ) oder einfach nur United – ist ein professioneller Fußballverein aus der nordenglischen Stadt Leeds , die in der Grafschaft West Yorkshire liegt."
-    }
-   },
-   {
-    "id": "702dd79c6613",
-    "headline": "Northern-Soul-DJ Russ Winstanley gestorben",
-    "teaser": "Der britische DJ Russ Winstanley ist gestorben, wie die BBC meldet. Er gilt als eine der großen Figuren der Northern-Soul-Szene.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-29T22:12:18.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Northernsoul.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Northernsoul.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Unknown authorUnknown author"
-    },
-    "background": {
-     "title": "Northern Soul",
-     "url": "https://de.wikipedia.org/wiki/Northern_Soul",
-     "text": "Northern Soul [ .mw-parser-output .IPA a{text-decoration:none} ˌnɔːðən ˈsoʊl ] (auch als Rare Soul bezeichnet) ist eine britische Musikbewegung, die sich Ende der 1960er Jahre herausbildete. Northern Soul beinhaltet nicht nur eine kaum abgrenzbare Musikrichtung, sondern auch eine Subkultur , welche sich hauptsächlich über das Wiederentdecken und leidenschaftliche Sammeln gut tanzbarer, seltener und weitestgehend unbekannter Soulmusik vorwiegend amerikanischer Herkunft sowie einer sich damit identifizierenden Clubszene definiert. Die Northern-Soul-Bewegung gehört mit ihrer über 40-jährigen Geschichte zu den ältesten noch bestehenden Musikszenen der Popkultur ."
-    }
-   },
-   {
-    "id": "32a4d986b8f6",
-    "headline": "Stubb: Putin soll sich für abgestürzte Rakete entschuldigt haben",
-    "teaser": "Finnlands Präsident Alexander Stubb hat der BBC laut Quelle berichtet, dass Wladimir Putin sich für eine abgeschossene russische Rakete entschuldigt habe.",
-    "paragraphs": [
-     "Stubb bezeichnete eine solche Entschuldigung von Putin laut BBC als eher selten. Weitere Details nennt die Quelle in der verfügbaren Meldung nicht."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T16:44:33.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "license": "CC BY-SA 2.5 ca",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
-     "author": "Óðinn"
-    },
-    "background": {
-     "title": "Finnland",
-     "url": "https://de.wikipedia.org/wiki/Finnland",
-     "text": "Finnland ( finnisch Suomi \"}}\"> Suomi \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fi-suomi.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Suomi [ .mw-parser-output .IPA a{text-decoration:none} ˈsuɔmi ] , schwedisch Finland \"}}\"> Finland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sv-Finland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Finland [ ˈfɪnland ] ), amtlich Republik Finnland (finnisch Suomen tasavalta , schwedisch Republiken Finland ), ist eine parlamentarische Republik in Nordeuropa , seit 1995 Mitglied der Europäischen Union und seit 2023 Mitglied der NATO . Finnland grenzt an Schweden , Norwegen , Russland und die …"
-    }
-   },
-   {
-    "id": "d47f42268a55",
-    "headline": "Uralte Höhlenkunst in Gefahr: Bergbau-Boom in der Türkei",
-    "teaser": "Laut NPR bedroht der Ausbau von Tagebauen im Westen der Türkei rund 8.000 Jahre alte Höhlenmalereien und die Gesundheit der Dorfbewohner.",
-    "paragraphs": [],
-    "category": "Umwelt",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T20:01:21.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ayder_Plateau_%40_Rize-Turkey.JPG/500px-Ayder_Plateau_%40_Rize-Turkey.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Ayder_Plateau_%40_Rize-Turkey.JPG",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Dr. Zeynel Cebeci"
-    },
-    "background": {
-     "title": "Türkei",
-     "url": "https://de.wikipedia.org/wiki/T%C3%BCrkei",
-     "text": "Die Türkei ( türkisch Türkiye \"}}\"> T\\u00fcrkiye \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q256 (tur)-ToprakM-T\\u00fcrkiye.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Türkiye ; amtlich Republik Türkei , in der Schweiz amtlich und in deutscher förmlicher Kommunikation Republik Türkiye , türkisch Türkiye Cumhuriyeti , kurz T.C. ) ist ein Einheitsstaat im vorderasiatischen Anatolien und südosteuropäischen Ostthrakien ."
+     "title": "Alexandra Palace",
+     "url": "https://de.wikipedia.org/wiki/Alexandra_Palace",
+     "text": "Der Alexandra Palace (auch bekannt unter dem Spitznamen Ally Pally ) wurde 1873 als Freizeit- und Erholungspark The People’s Palace auf einer Anhöhe im Norden des Londoner Stadtbezirks Haringey eröffnet. Benannt wurden das Gebäude und der umliegende Park nach der damaligen Prinzessin von Wales und späteren Queen Consort Alexandra von Dänemark ."
     }
    }
   ],
-  "welt": [
+  "bayern": [
    {
-    "id": "604e7b2b64a3",
-    "headline": "USA verteidigen Angriff auf Kuba nach scharfer Kritik bei UN-Sondersitzung",
-    "teaser": "Nach einem US-Angriff auf eine Marineanlage in Havanna haben China und Russland bei einer Dringlichkeitssitzung der Vereinten Nationen scharfe Kritik geübt. Die USA verteidigen das Vorgehen, UN-Generalsekretär António Guterres wirft Washington einen Bruch des Völkerrechts vor.",
-    "paragraphs": [
-     "Laut BBC News hat Präsident Trump erklärt, die USA hätten einen militärischen Stützpunkt in Havanna getroffen, nachdem es tagelang Spekulationen über ein militärisches Vorgehen gegeben hatte. Satellitenbilder zeigten, dass mindestens ein Gebäude nahezu vollständig zerstört wurde. Auf der Dringlichkeitssitzung der UN sei zudem deutlich geworden, dass sich die USA von ihren europäischen Verbündeten etwas entfernt haben, so die Berichterstattung.",
-     "Nach Angaben der BBC sind die Menschen in Kuba verunsichert, wie es nach den Angriffen weitergeht. In Nikosia auf Zypern demonstrierten Hunderte vor der US-Botschaft gegen die Angriffe, die sie als Verletzung der UN-Charta und der Souveränität Kubas bewerten. Die US-Luftfahrtbehörde FAA hat ihr Flugverbot nach Kuba inzwischen teilweise zurückgenommen."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-30T01:33:11.000Z",
-    "dateOnly": false,
-    "sourceCount": 4,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "Miami Herald",
-      "url": "https://www.miamiherald.com/news/business/article318773303.html"
-     },
-     {
-      "name": "Cyprus Mail",
-      "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
-     }
-    ],
-    "importance": 9,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
-     "license": "CC BY-SA 3.0 de",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "author": "Daniel Frey"
-    },
-    "background": {
-     "title": "Havanna",
-     "url": "https://de.wikipedia.org/wiki/Havanna",
-     "text": "Havanna ( spanisch La Habana ), vollständige Bezeichnung Villa de San Cristóbal de la Habana , ist die Hauptstadt der Republik Kuba und zugleich eigenständige Provinz . Mit rund 2,10 Millionen Einwohnern und einer Fläche von 728,26 km² ist sie die zweitgrößte Metropole der Karibik nach Santo Domingo . Die Stadt grenzt im Norden an den Atlantischen Ozean bzw. die Straße von Florida und erstreckt sich südlich und westlich der Bucht von Havanna („ Bahía de La Habana “). Der Fluss Río Almendares durchquert die Stadt von Süden nach Norden und mündet schließlich westlich der Bucht in die Floridastraße. Die östlich des Zentrums gelegene Bucht beheimatet die drei großen Häfen der Stadt: Marimelena, …"
-    }
-   },
-   {
-    "id": "65c1006b07c4",
-    "headline": "Unwetter in den USA: Mehrere Tote im Nordosten, Westküste bereitet sich vor",
-    "teaser": "Im Nordosten der USA sind nach heftigen Winterstürmen mindestens vier Menschen ums Leben gekommen. Auch die Westküste bereitet sich laut BBC auf schweres Wetter vor.",
-    "paragraphs": [
-     "Nach Angaben der BBC kämpfen Teile des Ostens der USA mit Stromausfällen und überfluteten Straßen, nachdem die Region bereits in der Vorwoche von schweren Stürmen getroffen worden war. Laut Wikipedia sind in Rockbridge County in Virginia und in Clarkstown im Bundesstaat New York mindestens drei Menschen durch umstürzende Bäume ums Leben gekommen, die durch den Wintersturm ausgelöst wurden."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-30T02:28:36.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "274c694aaf33",
-    "headline": "Elfjähriger als oberster buddhistischer Geistlicher der Mongolei eingesetzt",
-    "teaser": "In der Mongolei ist ein elfjähriger Junge als 10. Jebtsundamba Khutuktu feierlich in sein Amt eingeführt worden. Die chinesische Regierung hat die mongolische Regierung daraufhin aufgefordert, den Einfluss des 14. Dalai Lama im Land zurückzudrängen.",
-    "paragraphs": [
-     "Die Zeremonie fand im Gandantegchinlen-Kloster in der Hauptstadt Ulaanbaatar statt. Nach Angaben der Quellen wird der Junge als Wiedergeburt des Jebtsundamba Khutuktu verehrt.",
-     "Der Dalai Lama hatte die Anerkennung des Kindes als neuestes Oberhaupt der Bogd-Linie bereits im Jahr 2023 öffentlich bekannt gegeben, wie die BBC berichtet. Die Angaben zum Zeitpunkt der Einführung unterscheiden sich zwischen den Quellen nicht."
-    ],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-30T02:07:07.000Z",
-    "dateOnly": false,
-    "sourceCount": 3,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UB_downtown.jpg/960px-UB_downtown.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Zazaa Mongolia"
-    },
-    "background": {
-     "title": "Ulaanbaatar",
-     "url": "https://de.wikipedia.org/wiki/Ulaanbaatar",
-     "text": "Ulaanbaatar ( mongolisch Улаанбаатар \"}}\"> \\u0423\\u043b\\u0430\\u0430\\u043d\\u0431\\u0430\\u0430\\u0442\\u0430\\u0440 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Mn-Ulaanbaatar.oga\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Улаанбаатар [ .mw-parser-output .IPA a{text-decoration:none} ʊˌɮaːm‿ˈpaːʰtə̆r ] , in der klassischen mongolischen Schriftsprache .mw-parser-output .Mong{font-size:130%} ᠤᠯᠠᠭᠠᠨᠪᠠᠭᠠᠲᠤᠷ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} ulaɣanbaɣatur , deutsch …"
-    }
-   },
-   {
-    "id": "eea1daae99e5",
-    "headline": "Elfenbeinküste entsendet 750 Soldaten nach Haiti",
-    "teaser": "Die Elfenbeinküste schickt 750 Militärangehörige nach Haiti, um sich der UN-Mission zur Bekämpfung von Banden anzuschließen. Es ist der erste Militäreinsatz des Landes außerhalb Afrikas.",
+    "id": "ddabb7a0018b",
+    "headline": "Krankenhausreform in Bayern: Zehn Klinikträger klagen gegen Bescheide des Ministeriums",
+    "teaser": "",
     "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
+    "category": "",
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-29T12:21:18.000Z",
+    "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
@@ -672,219 +753,88 @@
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      "name": "Süddeutsche Zeitung (Bayern)",
+      "url": "https://www.sueddeutsche.de/bayern/krankenhausreform-bayern-kliniken-gesundheitsministerium-klagen-li.3602480",
+      "paid": true
      },
      {
-      "name": "AP",
-      "url": "https://apnews.com/article/ivory-coast-haiti-gangs-troops-db64904c025e76453ff85682055864d6"
-     },
-     {
-      "name": "UPI",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/"
+      "name": "Bayerische Staatsregierung",
+      "url": "http://www.bayern.de/gerlach-alle-bayerischen-krankenhaeuser-haben-jetzt-klarheit-ueber-kuenftige-schwerpunkte-bayerns-gesundheitsministerium-hat-die-entscheidungen-ueber-die-rund-3-400-leistungsgruppen-antraege-von-25/"
      }
     ],
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Haiti_relief_location_map.jpg/960px-Haiti_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Haiti_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Alexrk2"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Softeis"
     },
+    "paidSources": 1,
     "background": {
-     "title": "Haiti",
-     "url": "https://de.wikipedia.org/wiki/Haiti",
-     "text": "Haiti (gesprochen [ .mw-parser-output .IPA a{text-decoration:none} haˈiːti ]; Haitianisch-Kreolisch Ayiti \"}}\"> Ayiti \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q33491 (hat)-AFRO-Ha\\u00efti-Ayiti.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Ayiti , französisch Haïti \"}}\"> Ha\\u00efti \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q150 (fra)-Mecanautes-Ha\\u00efti.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Haïti [ a.i.ti ] ), amtlich Republik Haiti , ist ein auf der Insel Hispaniola in den Großen Antillen gelegener Inselstaat . Er umfasst den westlichen Teil der Karibikinsel, deren Ostteil die Dominikanische Republik …"
+     "title": "Bayern",
+     "url": "https://de.wikipedia.org/wiki/Bayern",
+     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
     }
    },
    {
-    "id": "78d503eac6d9",
-    "headline": "Huthi melden 37 Tote nach saudischem Luftangriff auf Mocha",
-    "teaser": "Die Huthi haben die Opferzahl nach einem saudi-arabischen Luftangriff auf die jemenitische Stadt Mocha mit 37 Toten angegeben.",
-    "paragraphs": [],
-    "category": "Konflikte",
+    "id": "4114e3296e6d",
+    "headline": "Silvesterfeuerwerk: Verkauf läuft, Verbotszonen und Sicherheitsregeln gelten",
+    "teaser": "Ab 29. Dezember ist Silvesterfeuerwerk in Bayern im Handel erhältlich, und Innenminister Joachim Herrmann ruft zu einem umsichtigen Jahreswechsel auf. Die Kommunen haben vielerorts Böller- und Feuerwerksverbotszonen eingerichtet, die laut BR24 zu beachten sind.",
+    "paragraphs": [
+     "Nach Angaben der Bayerischen Staatsregierung kündigte Herrmann an, dass die Polizei die Einhaltung der Verbote konsequent kontrollieren werde. Besonders warnte er vor selbstgebastelten oder illegalen Feuerwerkskörpern, die laut seiner Aussage schwere Verletzungen verursachen können.",
+     "Herrmann empfahl, ausschließlich zugelassene Pyrotechnik mit CE-Kennzeichnung bei seriösen Händlern zu kaufen und die Anwendungshinweise genau zu beachten. Den Umgang mit illegaler Pyrotechnik stuft er als Straftat nach dem Sprengstoffgesetz ein, die mit Freiheitsstrafe oder einem Bußgeld geahndet werden kann.",
+     "Zudem dankte der Minister Polizei, Feuerwehr, Rettungsdienst und Klinikpersonal, die in der Silvesternacht im Einsatz sind. BR24 weist darauf hin, dass einige Feuerwerksregeln nicht nur lokal, sondern für ganz Bayern gelten."
+    ],
+    "category": "Polizei",
     "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-29T18:51:23.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/verbotszonen-and-co-was-beim-silvesterfeuerwerk-erlaubt-ist,Ve9T9zz"
      },
      {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "f252e7613402",
-    "headline": "UN warnen vor alarmierenden Berichten aus dem Sudan",
-    "teaser": "Die UN haben nach Angaben der BBC vor besorgniserregenden Meldungen aus dem Sudan gewarnt. Nahe der Grenze zu Äthiopien sollen zahlreiche Menschen durch Kämpfe zur Flucht gezwungen worden sein.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-29T11:22:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 7,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Sudan",
-     "url": "https://de.wikipedia.org/wiki/Sudan",
-     "text": "Die Republik Sudan ([ .mw-parser-output .IPA a{text-decoration:none} zu’daːn ], auch [ ’zuːdan ], englisch Republic of the Sudan , arabisch جمهورية السودان , DMG Ǧumhūriyyat as-Sūdān ) ist ein Staat in Nordost- Afrika mit Zugang zum Roten Meer . Er grenzt im Norden an Ägypten , im Osten an Eritrea , im Südosten an Äthiopien , im Süden an den Südsudan , im Südwesten an die Zentralafrikanische Republik , im Westen an den Tschad und im Nordwesten an Libyen . Mit einer Fläche von mehr als 1,8 Millionen Quadratkilometern ist das Land etwa fünfmal so groß wie Deutschland und drittgrößter Flächenstaat des afrikanischen Kontinents. Aufgrund regionaler Separatistenbewegungen und regelmäßiger …"
-    }
-   },
-   {
-    "id": "718f3abbde7d",
-    "headline": "Google meldet Diebstahl von KI-Code bei Weihnachts-Hackerangriff",
-    "teaser": "Google teilt mit, dass bei einem Hackerangriff zu Weihnachten hochentwickelter KI-Code entwendet wurde.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-30T02:07:18.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      "name": "Bayerische Staatsregierung",
+      "url": "http://www.bayern.de/sicher-und-besonnen-ins-neue-jahr-innenminister-joachim-herrmann-warnt-vor-gefahren-an-silvester-kommunale-bller-und-feuerwerksverbotszonen-beachten-keine-illegalen-oder-selbstgebastelten/"
      }
     ],
     "importance": 4,
     "breaking": false,
-    "image": null,
-    "background": {
-     "title": "Google",
-     "url": "https://de.wikipedia.org/wiki/Google",
-     "text": "Die Suchmaschine ist in viele Webbrowser standardmäßig integriert, so z. B. in Googles eigenem Webbrowser Google Chrome . Es existieren Google- Apps für iOS , Android und Windows , in denen unter anderem auch mit Sprache gesucht werden kann. Zudem gab es bis 2021 die Google Toolbar ."
-    }
-   },
-   {
-    "id": "1309ef9c4963",
-    "headline": "Iraks Regierungschef ordnet Umgliederung von Milizeinheiten an",
-    "teaser": "Der irakische Ministerpräsident Ali al-Zaidi hat laut Wikipedia angeordnet, Einheiten der Miliz Harakat Hezbollah al-Nujaba von dieser abzutrennen und der Popular Mobilization Forces zu unterstellen.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "veröffentlicht von der NASA"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Softeis"
     },
+    "paidSources": 0,
     "background": {
-     "title": "Irak",
-     "url": "https://de.wikipedia.org/wiki/Irak",
-     "text": "Die Republik Irak (amtlich: arabisch جمهورية العراق , DMG Ǧumhūriyyat al-ʿIrāq , kurdisch كۆماری عێراق .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Komarî Êraq ), kurz (der) Irak (oder international auch Iraq ), ist ein Staat in Vorderasien . Der Irak grenzt an Kuwait , Saudi-Arabien , Jordanien , Syrien , die Türkei , Iran und den Persischen Golf und umfasst den größten Teil des zwischen Euphrat und Tigris gelegenen „Zweistromlandes“ Mesopotamien , in dem die frühesten Hochkulturen …"
+     "title": "Bayern",
+     "url": "https://de.wikipedia.org/wiki/Bayern",
+     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
     }
    },
    {
-    "id": "ad6fb6396e99",
-    "headline": "Zwölf Soldaten in Kamerun bei Hinterhalt nahe dem Tschadsee getötet",
-    "teaser": "Laut dem Verteidigungsministerium Kameruns sind am Wochenende zwölf Soldaten bei einem Hinterhalt islamistischer Milizionäre in der Nähe des Tschadsees ums Leben gekommen.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-30T02:43:09.383Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7"
-     }
+    "id": "ee1358d77399",
+    "headline": "Zwei 18-Jährige nach Tour auf die Zugspitze vermisst",
+    "teaser": "Zwei 18-jährige Wanderer werden nach einer geplanten Besteigung der Zugspitze vermisst, teilt die Polizei mit.",
+    "paragraphs": [
+     "Ursprünglich waren die jungen Männer zu dritt unterwegs gewesen. Ein Teilnehmer trat aufgrund ungünstiger Verhältnisse vorzeitig den Rückweg an. Bis zum Abend war von den beiden Verbliebenen niemand in der Unterkunft eingetroffen, wie die Behörde angibt."
     ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/ShrinkingLakeChad-1973-1997-EO.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:ShrinkingLakeChad-1973-1997-EO.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "background": {
-     "title": "Tschadsee",
-     "url": "https://de.wikipedia.org/wiki/Tschadsee",
-     "text": "Der Tschadsee ist ein abflussloser See in West -, Zentralafrika . Er liegt am Südrand der Sahara im Tschadbecken und ist aufgeteilt unter den Staaten Tschad , Kamerun , Nigeria und Niger . Zwei Dreiländerecke befinden sich im See: Kamerun-Tschad-Nigeria im südöstlichen Teil und Niger-Tschad-Nigeria im nordwestlichen Teil. Beide werden nicht mehr von der Wasserfläche des Sees bedeckt, die verbleibende Wasserfläche verteilt sich auf den Tschad und Kamerun."
-    }
-   },
-   {
-    "id": "6d96b3f66318",
-    "headline": "Schneelawinen und Felssturz in Jammu und Kashmir fordern mindestens 23 Todesopfer",
-    "teaser": "Im indischen Jammu und Kashmir sind nach einem rekordverdächtigen Dauerschneefall von 75 Stunden mindestens 23 Menschen ums Leben gekommen. Mehrere Lawinen und ein Felssturz werden als Ursache genannt.",
-    "paragraphs": [],
     "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T05:57:42.000Z",
+    "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -892,20 +842,226 @@
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "India Today",
-      "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/geplante-zugspitzbesteigung-zwei-18-jaehrige-wanderer-vermisst,VfGCvn0"
      }
     ],
-    "importance": 6,
+    "importance": 4,
     "breaking": false,
-    "image": null,
-    "background": null
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Zugspitzmassiv-von-Almkopf-2024.jpg/1280px-Zugspitzmassiv-von-Almkopf-2024.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Zugspitzmassiv-von-Almkopf-2024.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Tuxyso"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Zugspitze",
+     "url": "https://de.wikipedia.org/wiki/Zugspitze",
+     "text": "Die Zugspitze ist mit 2962 m ü. NHN der höchste Gipfel des Wettersteingebirges und gleichzeitig Deutschlands höchster Berg ."
+    }
+   },
+   {
+    "id": "978d94ec2c03",
+    "headline": "Bayern entlastet Pflegeeinrichtungen: Regelprüfungen künftig nur durch Medizinischen Dienst",
+    "teaser": "Ab dem 1. Januar 2027 entfallen in Bayern die verpflichtenden Regelprüfungen stationärer Pflegeeinrichtungen durch die Fachstellen FQA, wie die Staatsregierung mitteilt. Die Änderung des Bayerischen Pflege- und Wohnqualitätsgesetzes soll den Bürokratieaufwand verringern.",
+    "paragraphs": [
+     "Nach Angaben der Bayerischen Staatsregierung werden die Regelprüfungen in stationären Pflegeeinrichtungen künftig allein vom Medizinischen Dienst vorgenommen. Die Fachstellen für Pflege- und Behinderteneinrichtungen konzentrieren sich laut Mitteilung stärker auf Beratung der Einrichtungen und auf anlassbezogene Prüfungen.",
+     "Gesundheits- und Pflegeministerin Judith Gerlach erklärte, dass Hinweisen auf Missstände weiterhin nachgegangen werde. Zudem sollen Prüfinstitutionen durch einen verbesserten digitalen Informationsaustausch enger zusammenarbeiten, um Qualitätsdefizite früher zu erkennen.",
+     "Außerdem werden die Regeln für ambulant betreute Wohngemeinschaften und Wohnformen der Eingliederungshilfe an die jeweiligen Bedürfnisse angepasst. Hinweise auf Missstände können weiterhin über die zentrale Anlaufstelle Pflege-SOS Bayern gemeldet werden."
+    ],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T04:28:17.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Bayerische Staatsregierung",
+      "url": "http://www.bayern.de/gerlach-weniger-buerokratie-und-mehr-zeit-fuer-die-pflege-bayerns-gesundheits-und-pflegeministerin-zum-inkrafttreten-der-reform-der-heimaufsicht-am-1-januar/"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Softeis"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Bayern",
+     "url": "https://de.wikipedia.org/wiki/Bayern",
+     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
+    }
+   },
+   {
+    "id": "8a9eb95ec7d8",
+    "headline": "Vogelgrippe-Verdacht in Legehennenbetrieb im Landkreis Augsburg",
+    "teaser": "Im Landkreis Augsburg gibt es einen Verdacht auf Vogelgrippe in einem Legehennenbetrieb, eine Bestätigung steht noch aus.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-29T17:56:02.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Süddeutsche Zeitung (Bayern)",
+      "url": "https://www.sueddeutsche.de/bayern/vogelgrippe-landkreis-augsburg-legehennenbetrieb-h5n1-bayern-li.3602696",
+      "paid": true
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fischach_-_Willmatshofen_v_NW.JPG/500px-Fischach_-_Willmatshofen_v_NW.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Fischach_-_Willmatshofen_v_NW.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Flodur63"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Landkreis Augsburg",
+     "url": "https://de.wikipedia.org/wiki/Landkreis_Augsburg",
+     "text": "Der Landkreis Augsburg im bayerischen Regierungsbezirk Schwaben ist mit mehr als 260.000 Einwohnern der bevölkerungsmäßig zweitgrößte Landkreis Bayerns."
+    }
+   },
+   {
+    "id": "ac668ce2d387",
+    "headline": "Polizei warnt in der Oberpfalz vor Betrug mit gefälschten QR-Codes",
+    "teaser": "In der nördlichen Oberpfalz sind der Polizei mehrere Fälle des sogenannten Quishing bekannt geworden. Dabei werden Betrüger über manipulierte QR-Codes aktiv, auch Privatleute geraten inzwischen ins Visier.",
+    "paragraphs": [
+     "Bei der Masche handelt es sich um eine Weiterentwicklung des Phishings, bei dem Kriminelle Daten im Internet abgreifen, um an das Geld ihrer Opfer zu gelangen. Beim Quishing werden dafür QR-Codes eingesetzt, etwa in gefälschten Bankbriefen.",
+     "Nach Angaben der Polizei waren zunächst vor allem Unternehmen betroffen. Inzwischen seien jedoch auch Privatpersonen von solchen Fällen betroffen, wie die Süddeutsche Zeitung berichtet, die sich dabei auf die Polizei in der Oberpfalz beruft."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-29T12:56:52.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/gefaelschte-bankbriefe-warum-die-qr-code-masche-so-perfide-ist,VfBkKGR"
+     },
+     {
+      "name": "Süddeutsche Zeitung (Bayern)",
+      "url": "https://www.sueddeutsche.de/bayern/quishing-oberpfalz-qr-code-betrug-phishing-li.3602229",
+      "paid": true
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG/500px-Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": "Johannes Baptist Homann, Nürnberg"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Oberpfalz",
+     "url": "https://de.wikipedia.org/wiki/Oberpfalz",
+     "text": "Die Oberpfalz ist ein Regierungsbezirk und flächengleich auch ein Bezirk (dritte kommunale Ebene) im Nordosten des Freistaates Bayern . Sie grenzt an Tschechien und an die bayerischen Regierungsbezirke Oberbayern , Niederbayern , Mittelfranken und Oberfranken ."
+    }
+   },
+   {
+    "id": "c91402e0fa80",
+    "headline": "Suche nach Jungen in der Naab beendet: Rettete er sich selbst?",
+    "teaser": "",
+    "paragraphs": [],
+    "category": "",
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-29T10:47:31.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/suche-nach-jungen-in-der-naab-beendet-rettete-er-sich-selbst,VfBMDtk"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Softeis"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Bayern",
+     "url": "https://de.wikipedia.org/wiki/Bayern",
+     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
+    }
+   },
+   {
+    "id": "d9d4d15870eb",
+    "headline": "Maut, Baustellen und Co. – das ist neu im Verkehr in 2027",
+    "teaser": "",
+    "paragraphs": [],
+    "category": "",
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-30T04:07:31.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/deutschland-welt/maut-baustellen-pickerl-oesterreich-fuehrerschein-das-ist-neu-im-verkehr-in-2027,VceOnv6"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Softeis"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Bayern",
+     "url": "https://de.wikipedia.org/wiki/Bayern",
+     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
+    }
    }
   ],
+  "welt": [],
   "bgl": [
    {
     "id": "5e765a78c0dc",
@@ -939,6 +1095,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
      "author": "Wikiuser100"
     },
+    "paidSources": 0,
     "background": {
      "title": "Berchtesgaden",
      "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
@@ -979,6 +1136,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
      "author": "Günter Seggebäing, Coesfeld"
     },
+    "paidSources": 0,
     "background": {
      "title": "Berchtesgadener Land",
      "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
@@ -1019,6 +1177,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
      "author": "Günter Seggebäing, Coesfeld"
     },
+    "paidSources": 0,
     "background": {
      "title": "Berchtesgadener Land",
      "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
@@ -1058,6 +1217,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
      "author": "Jörg Braukmann"
     },
+    "paidSources": 0,
     "background": {
      "title": "Jenner (Berg)",
      "url": "https://de.wikipedia.org/wiki/Jenner_(Berg)",
@@ -1098,6 +1258,7 @@
      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
      "author": "w:de:Johann Faistenauer (1577/78–1643) / Simon Stangastager (Zeitgenosse Faisten"
     },
+    "paidSources": 0,
     "background": {
      "title": "Landkreis Berchtesgadener Land",
      "url": "https://de.wikipedia.org/wiki/Landkreis_Berchtesgadener_Land",
@@ -1138,6 +1299,7 @@
      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
      "author": "w:de:Johann Faistenauer (1577/78–1643) / Simon Stangastager (Zeitgenosse Faisten"
     },
+    "paidSources": 0,
     "background": {
      "title": "Landkreis Berchtesgadener Land",
      "url": "https://de.wikipedia.org/wiki/Landkreis_Berchtesgadener_Land",
@@ -1178,6 +1340,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
      "author": "Lukas Beck"
     },
+    "paidSources": 0,
     "background": {
      "title": "Biotonne",
      "url": "https://de.wikipedia.org/wiki/Biotonne",
@@ -1218,6 +1381,7 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
      "author": "Jörg Braukmann"
     },
+    "paidSources": 0,
     "background": {
      "title": "Biosphärenreservat Berchtesgadener Land",
      "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Berchtesgadener_Land",
@@ -1284,8 +1448,8 @@
    "name": "BBC News",
    "tab": "welt",
    "ok": true,
-   "count": 28,
-   "ms": 261,
+   "count": 30,
+   "ms": 224,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1293,8 +1457,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 15,
-   "ms": 378,
+   "count": 16,
+   "ms": 227,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1303,7 +1467,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 20214,
+   "ms": 19585,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1312,16 +1476,16 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 712,
+   "ms": 505,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
    "id": "bayern",
    "name": "Bayerische Staatsregierung",
-   "tab": "welt",
+   "tab": "bayern",
    "ok": true,
    "count": 7,
-   "ms": 2277,
+   "ms": 4262,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1330,7 +1494,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 20319,
+   "ms": 13240,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1339,7 +1503,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 10257,
+   "ms": 11232,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1348,7 +1512,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 2261,
+   "ms": 4502,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1357,7 +1521,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2518,
+   "ms": 4713,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1366,7 +1530,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2262,
+   "ms": 4351,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1374,8 +1538,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 38,
-   "ms": 1230,
+   "count": 34,
+   "ms": 1030,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1383,8 +1547,8 @@
    "name": "Deutsche Welle",
    "tab": "top",
    "ok": true,
-   "count": 14,
-   "ms": 1555,
+   "count": 16,
+   "ms": 3777,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1393,8 +1557,89 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1321,
+   "ms": 3885,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
+  },
+  {
+   "id": "welt-de",
+   "name": "WELT",
+   "tab": "top",
+   "ok": false,
+   "error": "robots.txt verbietet /feeds/topnews.rss",
+   "ms": 1470,
+   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+  },
+  {
+   "id": "spiegel",
+   "name": "DER SPIEGEL",
+   "tab": "top",
+   "ok": false,
+   "error": "robots.txt verbietet /schlagzeilen/tops/index.rss",
+   "ms": 1929,
+   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+  },
+  {
+   "id": "faz",
+   "name": "FAZ",
+   "tab": "top",
+   "ok": false,
+   "error": "robots.txt verbietet /rss/aktuell/",
+   "ms": 1941,
+   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+  },
+  {
+   "id": "sz",
+   "name": "Süddeutsche Zeitung",
+   "tab": "top",
+   "ok": true,
+   "count": 15,
+   "ms": 3963,
+   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+  },
+  {
+   "id": "zeit",
+   "name": "ZEIT ONLINE",
+   "tab": "top",
+   "ok": false,
+   "error": "robots.txt verbietet /index",
+   "ms": 2273,
+   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+  },
+  {
+   "id": "br24",
+   "name": "BR24",
+   "tab": "bayern",
+   "ok": true,
+   "count": 40,
+   "ms": 4805,
+   "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
+  },
+  {
+   "id": "sz-bayern",
+   "name": "Süddeutsche Zeitung (Bayern)",
+   "tab": "bayern",
+   "ok": true,
+   "count": 15,
+   "ms": 3124,
+   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+  },
+  {
+   "id": "merkur-bayern",
+   "name": "Münchner Merkur (Bayern)",
+   "tab": "bayern",
+   "ok": false,
+   "error": "robots.txt verbietet /bayern/rssfeed.rdf",
+   "ms": 3847,
+   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+  },
+  {
+   "id": "az-bayern",
+   "name": "Abendzeitung (Bayern)",
+   "tab": "bayern",
+   "ok": false,
+   "error": "HTTP 404",
+   "ms": 4088,
+   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   }
  ],
  "excluded": [
@@ -1427,18 +1672,18 @@
    "reason": "Die robots.txt sperrt Übersichtsseiten und RSS-Feeds für automatische Abrufe."
   },
   {
-   "name": "BILD, SPIEGEL, FAZ, Welt, SZ, Zeit",
-   "reason": "Teile hinter Bezahlschranke (BILDplus, SPIEGEL+ usw.) und Nutzungsbedingungen erlauben keine Weiterverwendung. Stattdessen frei zugängliche Quellen; Bezahl-Artikel werden zusätzlich herausgefiltert."
-  },
-  {
    "name": "The Guardian, Al Jazeera",
    "reason": "Die robots.txt sperrt den RSS-Feed für automatische Abrufe."
+  },
+  {
+   "name": "BILD",
+   "reason": "Laut Nutzungsbedingungen keine Weiterverwendung; boulevardesk, passt nicht zum Stil."
   }
  ],
  "costThisMonth": {
-  "calls": 1312,
-  "input": 2635428,
-  "output": 733021,
-  "usd": 0.63
+  "calls": 1344,
+  "input": 2711868,
+  "output": 747745,
+  "usd": 0.645
  }
 }

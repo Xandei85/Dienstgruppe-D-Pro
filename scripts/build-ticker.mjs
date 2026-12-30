@@ -374,10 +374,11 @@ const fetchers = {
   gnews: fetchGnews,
   rss: async (s) => {
     const list = parseRss(await getFirst(s), s);
-    const keep = s.placesOnly ? list.filter((i) => PLACES.test(i.title + " " + i.text)) : list;
-    if (s.readDetails) for (const i of keep) {
+    // Detailseiten zuerst lesen: Polizei-Überschriften nennen den Ort oft nicht, erst der Text („… Polizeiinspektion Berchtesgaden …“)
+    if (s.readDetails) for (const i of list) {
       try { const p = await readPage(i.url); if (p.text.length > (i.text || "").length) i.text = p.text; } catch (e) { log(`  ${s.id}: ${i.url} → ${e.message}`); }
     }
+    const keep = s.placesOnly ? list.filter((i) => PLACES.test(i.title + " " + i.text)) : list;
     if (s.readMeta) for (const i of keep.slice(0, 15)) { const fresh = !cache.pages[i.url]; await addMeta(s, i); if (fresh) await sleep(300); }
     if (s.placesOnly && s.tab === "bgl") log(`  ${s.id}: ${list.length} Meldungen im Feed, ${keep.length} aus den fünf Gemeinden`);
     if (s.tab === "polizei") log(`  ${s.id}: ${list.length} Meldungen im Feed, ${keep.length} aus dem Raum Berchtesgaden`);
@@ -423,7 +424,16 @@ const welt = items.filter((i) => i.tab === "welt" && ageH(i) < 36 && ageH(i) > -
 // Schlagzeilen: frischeste Weltnachrichten (12 Std.), eigene Quellen + Welt-Quellen, ohne Bezahl-Artikel
 const top = items.filter((i) => (i.tab === "top" || (i.tab === "welt" && !i.viaGdelt)) && ageH(i) < 12 && ageH(i) > -2 && !PAYWALL.test(pathOf(i.url)) && !/\b(plus|premium|abo)\b\s*[:|]|\+\s*$|^\s*\+|BILDplus|SPIEGEL\+|F\+|Z\+|SZ Plus/i.test(i.title));
 const bgl = items.filter((i) => i.tab === "bgl" && !i.warning && ageH(i) < 24 * 21 && ageH(i) > -2);
-for (const i of items.filter((i) => i.tab === "polizei")) { const { tok, ...rest } = i; cache.police[i.id] = rest; }
+// Polizei-Reiter: amtliche Meldungen plus Berichte der Regionalmedien über Unfälle, Straftaten,
+// Ordnungswidrigkeiten und besondere Lagen (Einsätze von Feuerwehr, Bergwacht, Rettung) in den fünf Gemeinden
+const POLICE_RE = new RegExp(cfg.policeKeywords || "Polizei|Unfall|unfall|Einbruch|Diebstahl|gestohlen|Betrug|Betrüger|Brand\\b|Feuer\\b|Feuerwehr|Bergwacht|Bergrettung|Rettungseinsatz|Großeinsatz|Hubschrauber|vermisst|Vermisste|Festnahme|festgenommen|Körperverletzung|Schlägerei|Trunkenheit|betrunken|alkoholisiert|Drogen|Fahrerflucht|Unfallflucht|Sachbeschädigung|Ermittlung|ermittelt|Täter|Straftat|Strafanzeige|angezeigt|Ordnungswidrigkeit|Bußgeld|Blitzer|Geschwindigkeitskontrolle|Verkehrskontrolle|Lawine|abgestürzt|Absturz|verletzt|tödlich|Leiche|Bombe|Evakuierung|Sperrung|gesperrt", "");
+const POLICE_SKIP = new RegExp(cfg.policeSkip || "Versammlung|Ehrung|geehrt|Jubiläum|Übung|Spende|Neujahrsempfang|Fest\\b|Ausbildung|Nachwuchs|Kinderfeuerwehr|Jugendfeuerwehr", "i");
+const policeLike = (i) => i.tab === "bgl" && !POLICE_SKIP.test(i.title) && !i.warning && !i.viaGnews && PLACES.test(i.title + " " + (i.text || "").slice(0, 1500)) && POLICE_RE.test(i.title + " " + (i.text || "").slice(0, 600));
+for (const i of items.filter((i) => i.tab === "polizei" || policeLike(i))) {
+  const { tok, ...rest } = i;
+  cache.police[i.id] = { ...rest, tab: "polizei", ...(i.tab === "polizei" ? {} : { viaMedia: true }) };
+}
+log(`Polizei-Reiter: ${items.filter((i) => i.tab === "polizei").length} amtliche Meldungen, ${items.filter(policeLike).length} passende Regionalberichte in diesem Lauf, ${Object.keys(cache.police).length} im 30-Tage-Speicher`);
 for (const [k, v] of Object.entries(cache.police)) if (NOW - Date.parse(v.date) > 30 * 24 * HOUR) delete cache.police[k];
 const pol = Object.values(cache.police).filter((i) => ageH(i) < 24 * 30 && ageH(i) > -2);
 

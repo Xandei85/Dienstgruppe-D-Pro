@@ -132,7 +132,7 @@ function render() {
     if (list.length) html += `<div class="bList">${list.map((s, k) => `<a ${openAttr(k + 5)}><div>${bKick(s, tab)}<h3>${esc(s.headline)}</h3><p>${esc(teaserOf(s))}</p></div></a>`).join("")}</div>`;
   } else if (tab === "polizei") {
     html += `<div class="rows">${stories.map((s, i) => row(s, i)).join("")}</div>`;
-    html += `<p class="hint">Nur Meldungen, die die Polizei bereits veröffentlicht hat. Im Notfall immer <a href="tel:110">110</a>.</p>`;
+    html += `<p class="hint">Meldungen der Polizei und Berichte regionaler Medien über Unfälle, Straftaten und Einsätze, jeweils mit Quelle. Im Notfall immer <a href="tel:110">110</a>.</p>`;
   } else {
     const [first, ...rest] = stories;
     html += hero(first);

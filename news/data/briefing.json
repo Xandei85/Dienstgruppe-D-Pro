@@ -236,42 +236,38 @@
    "at": "2026-12-30T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-30-morgen-my9s1dd7.mp3",
-   "duration": 127.03,
-   "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-   "provider": "piper",
+   "src": "data/audio/2026-12-30-morgen-my9sa1cs-helmut.mp3",
+   "duration": 140.952,
+   "voice": "ElevenLabs v4 · Helmut (Creative Claw)",
+   "provider": "creativeclaw",
    "scenes": [
     {
      "start": 0.4,
-     "end": 14.08
+     "end": 28.29
     },
     {
-     "start": 14.78,
-     "end": 36.11
+     "start": 28.99,
+     "end": 54.57
     },
     {
-     "start": 36.8,
-     "end": 57.65
+     "start": 55.27,
+     "end": 69.98
     },
     {
-     "start": 58.35,
-     "end": 70.51
+     "start": 70.68,
+     "end": 95.77
     },
     {
-     "start": 71.21,
-     "end": 90.07
+     "start": 96.47,
+     "end": 113.5
     },
     {
-     "start": 90.77,
-     "end": 104.33
+     "start": 114.2,
+     "end": 135.05
     },
     {
-     "start": 105.03,
-     "end": 122.25
-    },
-    {
-     "start": 122.95,
-     "end": 126.33
+     "start": 135.75,
+     "end": 140.19
     }
    ]
   }

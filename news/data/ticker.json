@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:53:48.282Z",
+ "generated": "2026-12-30T07:01:03.952Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -1121,12 +1121,16 @@
    },
    {
     "id": "3ee1f09b1246",
-    "headline": "Alle vier KSOB-Standorte auf Jahre hinaus gesichert – Krankenhausreform: Zuweisung der Leistungsgruppen läuft",
-    "teaser": "",
-    "paragraphs": [],
-    "category": "",
-    "ai": false,
-    "aiAt": null,
+    "headline": "Krankenhausreform: Vier Standorte der KSOB sollen langfristig erhalten bleiben",
+    "teaser": "Im Berchtesgadener Land läuft in Bayern die Zuweisung von Leistungsgruppen an Krankenhäuser im Rahmen der Krankenhausreform. Nach Angaben des Berichts zeichnet sich ab, dass alle vier Standorte der Kliniken Südostbayern (KSOB) auf Jahre hinaus bestehen bleiben.",
+    "paragraphs": [
+     "Fast alle Bescheide zur Zuweisung der Leistungsgruppen an Plankrankenhäuser im Freistaat sind bereits verschickt worden. Künftig sollen Kliniken Vergütungen für ihre Leistungen nur noch erhalten, wenn sie festgelegte Anforderungen an Technik, Fachkräfte und das Vorhalten verwandter Fachbereiche erfüllen.",
+     "Leistungsgruppen fassen medizinische Behandlungen zusammen, darunter Innere Medizin, Chirurgie, Intensivmedizin, Gelenkersatz bei Hüfte und Knie, Wirbelsäulenoperationen, Kardiologie, Geburtshilfe, Kinderheilkunde, Urologie und Palliativmedizin. Laut KSOB wird die Kreisklinik Bad Reichenhall zu einer Zentralklinik ausgebaut.",
+     "Auch die Fachklinik Berchtesgaden soll nach Angaben der KSOB noch für einige Jahre in Betrieb bleiben. Der Bericht stützt sich auf die Informationen der Klinikgesellschaft; weitere Quellen liegen nicht vor."
+    ],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-30T07:01:03.952Z",
     "time": "2026-12-30T06:53:48.282Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1143,16 +1147,16 @@
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Lattengebirge.jpg/500px-Lattengebirge.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lattengebirge.jpg",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Wikiuser100"
+     "author": "Chrischei bgl"
     },
     "background": {
-     "title": "Berchtesgaden",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
-     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+     "title": "Bad Reichenhall",
+     "url": "https://de.wikipedia.org/wiki/Bad_Reichenhall",
+     "text": "Bad Reichenhall ist eine Große Kreisstadt und die Kreisstadt des Landkreises Berchtesgadener Land im Regierungsbezirk Oberbayern . Die Stadt blickt auf eine viertausendjährige Siedlungsgeschichte zurück, die eng mit der Gewinnung von Salz aus Sole verknüpft ist. Das Bad Reichenhaller Alpensalz hat in Deutschland einen Marktanteil von über 50 %. Seit der Mitte des 19. Jahrhunderts ist die Stadt als Kur- und Urlaubsort bekannt, seit 1890 trägt sie das Bad im Namen und 1899 wurde der Stadt das Prädikat eines Königlich Bayerischen Staatsbads verliehen. Die Kurstadt liegt im Saalachtal , eingerahmt von den Ausläufern der Berchtesgadener und Chiemgauer Alpen . Bad Reichenhall bildet zusammen mit …"
     }
    },
    {
@@ -1395,7 +1399,47 @@
     }
    }
   ],
-  "polizei": []
+  "polizei": [
+   {
+    "id": "d930558a1dc8",
+    "headline": "Hohlweg am Jenner nach Lawinengefahr wieder freigegeben",
+    "teaser": "Die Gemeinde Schönau am Königssee hat die Sperrung des Hohlwegs im Jennergebiet aufgehoben, weil sich die Lawinensituation entspannt hat. Laut Landratsamt Berchtesgadener Land besteht dort keine konkrete Gefahr mehr.",
+    "paragraphs": [
+     "Die Sperrung betraf den Wegabschnitt zwischen der Bergstation an der Krautkaser und der Mitterkaseralm. Sie war am Freitag, 18. Dezember, um 12 Uhr per Allgemeinverfügung angeordnet worden, um Menschen vor möglichen Lawinenabgängen zu schützen.",
+     "Die Aufhebung erfolgte am Montag, 21. Dezember, am Mittag. Laut Landratsamt Berchtesgadener Land ist die Gefährdung nicht mehr gegeben, der Weg ist somit wieder begehbar und befahrbar."
+    ],
+    "category": "Verkehr",
+    "ai": true,
+    "aiAt": "2026-12-30T07:01:03.952Z",
+    "time": "2026-12-21T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/hohlweg-am-jenner-wegen-akuter-lawinengefahr-gesperrt/"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Jenner_von_K%C3%B6nigssee.jpg/1280px-Jenner_von_K%C3%B6nigssee.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Jenner_von_K%C3%B6nigssee.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Jörg Braukmann"
+    },
+    "background": {
+     "title": "Jenner (Berg)",
+     "url": "https://de.wikipedia.org/wiki/Jenner_(Berg)",
+     "text": "Der Jenner ist ein 1874 m ü. NHN hoher Berg, der zum Göllstock in den Berchtesgadener Alpen gehört. Er ist einer der wenigen Berge in der Region, der mit einer Seilbahn erschlossen wurde und mit ihr über alle Jahreszeiten hinweg besucht wird. Wiewohl Ende der Skisaison 2024 der Betrieb der alpinen Skipisten auf dem Jenner endgültig eingestellt wurde, stiegen die Besucherzahlen in der Wintersaison 2025 dank alternativer Angebote sogar wieder etwas an."
+    }
+   }
+  ]
  },
  "webcams": [
   {
@@ -1455,7 +1499,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 315,
+   "ms": 91,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1464,7 +1508,7 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 523,
+   "ms": 110,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1472,8 +1516,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "HTTP 429",
-   "ms": 19765,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18484,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1482,7 +1526,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 717,
+   "ms": 456,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1491,7 +1535,7 @@
    "tab": "welt",
    "ok": true,
    "count": 7,
-   "ms": 4124,
+   "ms": 1701,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1500,7 +1544,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4242,
+   "ms": 3897,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1509,7 +1553,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 7252,
+   "ms": 3726,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1518,7 +1562,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 5216,
+   "ms": 1654,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1527,7 +1571,7 @@
    "tab": "bgl",
    "ok": false,
    "error": "robots.txt verbietet /",
-   "ms": 2219,
+   "ms": 872,
    "license": "Nur Überschrift, Anreißer und Fakten werden ausgewertet; der Bericht ist eigenständig formuliert, mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1536,7 +1580,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 0,
-   "ms": 7202,
+   "ms": 799,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1545,16 +1589,16 @@
    "tab": "bgl",
    "ok": true,
    "count": 6,
-   "ms": 8852,
+   "ms": 1498,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
    "id": "br24",
    "name": "BR24",
    "tab": "bgl",
-   "ok": false,
-   "error": "robots.txt verbietet /nachrichten/bayern",
-   "ms": 2813,
+   "ok": true,
+   "count": 0,
+   "ms": 2168,
    "license": "Öffentlich-rechtlich, frei zugänglich; nur Fakten, eigener Text mit Quellenlink"
   },
   {
@@ -1563,7 +1607,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 5028,
+   "ms": 3237,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1572,7 +1616,7 @@
    "tab": "top",
    "ok": true,
    "count": 33,
-   "ms": 2595,
+   "ms": 739,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1581,7 +1625,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 6005,
+   "ms": 982,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1590,7 +1634,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 4486,
+   "ms": 799,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1645,9 +1689,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1343,
-  "input": 2707346,
-  "output": 749328,
-  "usd": 0.645
+  "calls": 1346,
+  "input": 2715386,
+  "output": 751414,
+  "usd": 0.647
  }
 }

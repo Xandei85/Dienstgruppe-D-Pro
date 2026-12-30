@@ -190,7 +190,9 @@
     if (b && b.key === nb.key && !el.hidden) return true;
     stopAll();
     b = nb;
-    scenes = [{ kind: "intro", text: b.intro }, ...b.segments.map((s, k) => ({ kind: "seg", s, k, text: s.narration })), { kind: "outro", text: b.outro }];
+    // Ohne Einleitung: das Video beginnt direkt mit der ersten Meldung (nur ohne Meldungen bleibt der Hinweistext)
+    const segScenes = b.segments.map((s, k) => ({ kind: "seg", s, k, text: s.narration }));
+    scenes = segScenes.length ? [...segScenes, { kind: "outro", text: b.outro }] : [{ kind: "intro", text: b.intro }, { kind: "outro", text: b.outro }];
     scenes.forEach((sc) => (sc.lines = splitSentences(sc.text)));
     si = 0; li = 0; started = false;
     setupAudio();
@@ -248,7 +250,7 @@
     if (useAudio) {
       au.muted = muted;
       const sc = scenes[si];
-      if (sc?.t && (au.currentTime < sc.t.start - 0.3 || au.currentTime > sc.t.end + 1)) au.currentTime = sc.t.start;
+      if (sc?.t && (au.currentTime < sc.t.start - 0.3 || au.currentTime > sc.t.end + 1)) seekAudio(sc.t.start);
       au.play().catch(() => { useAudio = false; speakLine(); }); // Datei nicht abspielbar → Gerätestimme
       return;
     }
@@ -257,13 +259,20 @@
   function pause() { playing = false; if (au) au.pause(); stopLine(); audioOff(); updateCtl(); }
 
   // ---- Sprecherdatei
+  // Springen geht erst, wenn die Datei ihre Länge kennt – sonst beim Laden nachholen
+  function seekAudio(t) {
+    au.currentTime = t;
+    if (au.readyState < 1 || Math.abs(au.currentTime - t) > 0.5) au.addEventListener("loadedmetadata", () => { au.currentTime = t; }, { once: true });
+  }
   function setupAudio() {
     if (au) { au.pause(); au.removeAttribute("src"); au.load(); }
     const a = b.audio;
-    useAudio = !!(a && a.src && /^data\/audio\/[\w.-]+\.mp3$/.test(a.src) && a.scenes?.length === scenes.length);
+    // ältere Sprecherdateien enthalten noch die gesprochene Einleitung: deren Zeitmarke überspringen
+    const marks = a?.scenes?.length === scenes.length + 1 && b.segments.length ? a.scenes.slice(1) : a?.scenes;
+    useAudio = !!(a && a.src && /^data\/audio\/[\w.-]+\.mp3$/.test(a.src) && marks?.length === scenes.length);
     if (!useAudio) return;
     scenes.forEach((sc, k) => {
-      sc.t = a.scenes[k];
+      sc.t = marks[k];
       // Untertitel: Zeit der Szene nach Länge der Sätze aufteilen
       const total = sc.lines.reduce((n, l) => n + l.length + 12, 0) || 1;
       let acc = sc.t.start;
@@ -307,7 +316,7 @@
     if (!started) { started = true; $("#lgStart", el).hidden = true; }
     si = n; li = 0;
     showScene(si, true);
-    if (useAudio) { au.currentTime = scenes[si].t.start; li = -1; if (playing) au.play().catch(() => {}); else updateCtl(); return; }
+    if (useAudio) { seekAudio(scenes[si].t.start); li = -1; if (playing) au.play().catch(() => {}); else updateCtl(); return; }
     if (playing) speakLine(); else updateCtl();
   }
   function speakLine() {
@@ -346,7 +355,7 @@
     $("#lgStart", el).innerHTML = `<div class="lgStartIn"><div class="lgStartKick">ENDE DES LAGEBERICHTS</div><h2>${esc(b.title || "")}</h2>
       ${b.next ? `<p>Nächster Lagebericht: ${esc(b.next.label)}, ${esc(dayShort(b.next.at))} ${esc(hm(b.next.at))} Uhr</p>` : ""}
       <div class="lgEndBtns"><button class="lgGo" id="lgAgain"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg>Nochmal</button><button class="lgGo ghost" id="lgDone">Zur Startseite</button></div></div>`;
-    $("#lgAgain", el).onclick = () => { started = false; si = 0; li = 0; if (useAudio) au.currentTime = 0; showScene(0, true); play(); };
+    $("#lgAgain", el).onclick = () => { started = false; si = 0; li = 0; if (useAudio) seekAudio(scenes[0].t.start); showScene(0, true); play(); };
     $("#lgDone", el).onclick = () => close(true);
     setCam(worldView(), 2200);
   }

@@ -3,30 +3,30 @@
   "key": "2026-12-30-morgen",
   "slot": "morgen",
   "label": "Morgen-Lagebericht",
-  "generated": "2026-12-30T06:49:54.204Z",
-  "from": "2026-12-29T18:49:54.204Z",
-  "to": "2026-12-30T06:49:54.204Z",
+  "generated": "2026-12-30T06:51:38.347Z",
+  "from": "2026-12-29T18:51:38.347Z",
+  "to": "2026-12-30T06:51:38.347Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Morgen: Kuba, Unwetter, Mongolei",
-  "overall": "angespannt",
-  "intro": "Guten Morgen, willkommen zum Lagebericht am Mittwoch, dem 30. Dezember, 07:49 Uhr. Wir blicken auf die vergangenen zwölf Stunden und sprechen über die Lage nach den US-Angriffen auf Kuba, Unwetter in den USA und die Amtseinführung eines Elfjährigen in der Mongolei.",
-  "outro": "Das war die Lage am Morgen. Wir melden uns wieder mit den neuesten Entwicklungen.",
+  "title": "Lage am Morgen: Kuba, Unwetter, Cyberangriff",
+  "overall": "erhöht",
+  "intro": "Guten Morgen. Es ist Mittwoch, der 30. Dezember, 07:51 Uhr. Ich berichte über die Lage der letzten zwölf Stunden, mit dem Angriff auf Kuba, Unwettern in den Vereinigten Staaten, einem Hackerangriff bei Google und Meldungen aus dem Berchtesgadener Land.",
+  "outro": "Das war die Lage am Morgen. Ich wünsche Ihnen einen guten Start in den Tag.",
   "segments": [
    {
-    "region": "Karibik",
-    "place": "Havanna",
+    "region": "Naher Osten",
+    "place": "Havanna, Kuba",
     "lat": 23.11,
-    "lon": -82.37,
+    "lon": -82.38,
     "zoom": 4,
-    "headline": "US-Angriff auf Kuba löst internationale Kritik aus",
+    "headline": "US-Angriff auf Kuba sorgt für internationale Kritik",
     "facts": [
-     "US-Luftschlag auf Marinestätte in Havanna am Montag",
+     "Militärschlag gegen eine Marineanlage in Havanna",
      "UN-Generalsekretär sieht Verstoß gegen Völkerrecht",
-     "Protest vor US-Botschaft in Nikosia"
+     "Trump verteidigt den Angriff"
     ],
-    "narration": "Die internationale Kritik am US-Angriff auf eine Marinestätte in Havanna wächst. Nach Angaben der BBC zeigte sich bei einer Dringlichkeitssitzung der Vereinten Nationen eine Distanz zwischen Washington und europäischen Verbündeten. Der UN-Generalsekretär sieht in dem Schlag einen Verstoß gegen das Völkerrecht. US-Präsident Trump verteidigte den Angriff und brachte laut BBC News eine mögliche Waffenlieferung aus dem Iran an Kuba ins Spiel. In Nikosia auf Zypern protestierten Hunderte vor der US-Botschaft.",
+    "narration": "Wir beginnen mit Kuba. Nach einem US-Militärschlag gegen eine Marineanlage in Havanna wächst die internationale Kritik. Laut BBC News verteidigt Präsident Trump den Angriff, während der UN-Generalsekretär darin einen Verstoß gegen das Völkerrecht sieht. Bei einer Dringlichkeitssitzung der Vereinten Nationen wirkten die Vereinigten Staaten nach Angaben der BBC isoliert, weil sich einige europäische Verbündete deutlich distanzierten.",
     "level": "hoch",
     "time": "2026-12-30T06:20:15.000Z",
     "tab": "welt",
@@ -63,58 +63,18 @@
     ]
    },
    {
-    "region": "Karibik",
-    "place": "Havanna",
-    "lat": 23.11,
-    "lon": -82.37,
-    "zoom": 4,
-    "headline": "Angst und Engpässe im Viertel Casablanca",
-    "facts": [
-     "Bewohner berichten von Angst und Unsicherheit",
-     "Engpässe bei Essen, Strom und Wasser",
-     "Alina Fernández fordert Demokratie für Kuba"
-    ],
-    "narration": "Auch in Havanna selbst wächst die Verunsicherung. Laut BBC berichten Menschen von Angst darüber, was nach dem Angriff folgen könnte. Im Viertel Casablanca, wo sich das Marinegelände befindet, kämpfen die Bewohner nach Angaben von NPR bereits mit Engpässen bei Essen, Strom und Wasser. Alina Fernández, die Tochter von Fidel Castro, fordert laut BBC Demokratie für Kuba um jeden Preis.",
-    "level": "hoch",
-    "time": "2026-12-30T06:20:15.000Z",
-    "tab": "top",
-    "storyId": "b30f3992120a",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
-     "license": "CC BY-SA 3.0 de",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "author": "Daniel Frey"
-    },
-    "sourceCount": 2,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
     "region": "Nordamerika",
-    "place": "Nordosten der USA",
-    "lat": 42.65,
-    "lon": -73.75,
+    "place": "Nordosten der Vereinigten Staaten",
+    "lat": 42.5,
+    "lon": -75,
     "zoom": 3,
     "headline": "Mindestens vier Tote nach Winterstürmen in den USA",
     "facts": [
      "Mindestens vier Tote im Nordosten",
-     "Umstürzende Bäume in Virginia und New York",
+     "Umstürzende Bäume töteten mehrere Menschen",
      "Stromausfälle und überflutete Straßen im Osten"
     ],
-    "narration": "Im Nordosten der USA sind nach heftigen Winterstürmen mindestens vier Menschen ums Leben gekommen. Laut Wikipedia starben mindestens drei davon durch umstürzende Bäume in Rockbridge County in Virginia und in Clarkstown im Bundesstaat New York. Im Osten des Landes kämpfen Regionen mit Stromausfällen und überfluteten Straßen. Die Westküste bereitet sich laut BBC News auf weiteres Unwetter vor.",
+    "narration": "Weiter in die Vereinigten Staaten. Im Nordosten sind nach heftigen Winterstürmen laut BBC News mindestens vier Menschen ums Leben gekommen. Nach Angaben von Wikipedia starben mindestens drei Menschen durch umstürzende Bäume in Virginia und im Bundesstaat New York. Im Osten des Landes kämpfen Regionen mit Stromausfällen und überfluteten Straßen, und auch die Westküste bereitet sich auf schweres Wetter vor.",
     "level": "hoch",
     "time": "2026-12-30T02:28:36.000Z",
     "tab": "welt",
@@ -137,19 +97,45 @@
     ]
    },
    {
+    "region": "Welt",
+    "place": "Nicht genannt",
+    "lat": 20,
+    "lon": 0,
+    "zoom": 1,
+    "headline": "Google meldet Diebstahl von KI-Code bei Hackerangriff",
+    "facts": [
+     "Angriff zur Weihnachtszeit",
+     "Hochentwickelter KI-Code wurde entwendet",
+     "Meldung laut BBC News"
+    ],
+    "narration": "Im Bereich der Technik meldet Google einen Diebstahl. Laut BBC News wurden bei einem Hackerangriff zur Weihnachtszeit Teile eines hochentwickelten KI-Codes entwendet. Weitere Angaben zum Ausmaß des Angriffs liegen bislang nicht vor.",
+    "level": "mittel",
+    "time": "2026-12-30T03:43:45.000Z",
+    "tab": "welt",
+    "storyId": "718f3abbde7d",
+    "image": null,
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   },
+   {
     "region": "Ostasien",
-    "place": "Ulaanbaatar",
+    "place": "Ulaanbaatar, Mongolei",
     "lat": 47.92,
     "lon": 106.92,
     "zoom": 4,
-    "headline": "Elfjähriger als oberster Buddhist der Mongolei",
+    "headline": "Elfjähriger wird oberster buddhistischer Geistlicher",
     "facts": [
      "Feierliche Einführung im Gandantegchinlen-Kloster",
-     "China fordert Zurückdrängen des Dalai Lama",
-     "Anerkennung durch Dalai Lama bereits 2023"
+     "Dalai Lama erkannte das Kind bereits 2023 an",
+     "China fordert Zurückdrängen des Dalai Lama"
     ],
-    "narration": "In der Mongolei ist ein elfjähriger Junge als 10. Jebtsundamba Khutuktu feierlich in sein Amt eingeführt worden. Die Zeremonie fand im Gandantegchinlen-Kloster in der Hauptstadt Ulaanbaatar statt. Die chinesische Regierung hat laut AFP die mongolische Regierung aufgefordert, den Einfluss des 14. Dalai Lama im Land zurückzudrängen. Der Dalai Lama hatte die Anerkennung des Kindes bereits im Jahr 2023 öffentlich bekannt gegeben.",
-    "level": "mittel",
+    "narration": "Nach Ostasien. In der Mongolei wurde ein Elfjähriger in der Hauptstadt Ulaanbaatar feierlich als oberster buddhistischer Geistlicher eingeführt. Nach Angaben der BBC hatte der Dalai Lama das Kind bereits im Jahr 2023 anerkannt. Die chinesische Regierung hat die mongolische Regierung daraufhin aufgefordert, den Einfluss des Dalai Lama im Land zurückzudrängen.",
+    "level": "niedrig",
     "time": "2026-12-30T02:07:07.000Z",
     "tab": "welt",
     "storyId": "274c694aaf33",
@@ -188,12 +174,12 @@
     "zoom": 2,
     "headline": "Russlands Geburtenrate auf Tiefstand seit Jahrzehnten",
     "facts": [
-     "Geburtenrate so niedrig wie seit Jahrzehnten nicht",
-     "Kreml finanziert Kampagnen gegen Abtreibungen",
-     "Millionenvolumen laut Deutscher Welle"
+     "Geburtenrate so niedrig wie seit Jahrzehnten",
+     "Millionen für Kampagnen gegen Abtreibungen",
+     "Meldung laut Deutscher Welle"
     ],
-    "narration": "Die Geburtenrate in Russland ist laut Deutscher Welle auf den tiefsten Wert seit Jahrzehnten gesunken. Parallel fließt nach Angaben der Deutschen Welle staatliches Geld aus dem Kreml in Kampagnen gegen Schwangerschaftsabbrüche, deren Volumen in die Millionen geht. Wer genau hinter diesen Maßnahmen steckt, bleibt in der Meldung offen.",
-    "level": "mittel",
+    "narration": "Auch in Europa gibt es Neuigkeiten aus Russland. Die Deutsche Welle berichtet, dass die Geburtenrate so niedrig ist wie seit Jahrzehnten nicht mehr. Nach ihren Angaben fließen zugleich Millionen in Kampagnen gegen Schwangerschaftsabbrüche, wobei die Meldung offenlässt, wer dahintersteckt.",
+    "level": "niedrig",
     "time": "2026-12-30T05:48:00.000Z",
     "tab": "top",
     "storyId": "fcb360419cfc",
@@ -214,33 +200,33 @@
    },
    {
     "region": "Heimat",
-    "place": "Bischofswiesen",
+    "place": "Berchtesgaden, Bad Reichenhall und …",
     "lat": 47.63,
-    "lon": 13.04,
-    "zoom": 4,
-    "headline": "Zwangsversteigerung des Schönhäusls aufgehoben",
+    "lon": 13,
+    "zoom": 3,
+    "headline": "Frostwarnung für Berchtesgaden und Umgebung",
     "facts": [
-     "Termin für 15. Januar beim Amtsgericht Traunstein aufgehoben",
-     "Verfahren laut Anzeiger noch nicht beendet",
-     "Denkmalgeschütztes Haus in der Stanggaß"
+     "Leichter Frost bis minus drei Grad",
+     "Warnung gilt von 00:00 bis 09:00 Uhr",
+     "Mögliche Frostschäden laut Wetterdienst"
     ],
-    "narration": "In Bischofswiesen ist der Termin für die Zwangsversteigerung des denkmalgeschützten Schönhäusls aufgehoben worden. Die Versteigerung war für den 15. Januar beim Amtsgericht Traunstein vorgesehen. Laut Berchtesgadener Anzeiger ist das Verfahren selbst noch nicht beendet.",
-    "level": "niedrig",
-    "time": "2026-12-30T06:47:17.750Z",
+    "narration": "Zum Schluss ein Blick in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt heute von 00:00 bis 09:00 Uhr. Es muss mit möglichen Frostschäden gerechnet werden, daher wird empfohlen, gegebenenfalls Frostschutzmaßnahmen zu ergreifen.",
+    "level": "mittel",
+    "time": "2026-12-29T23:00:00.000Z",
     "tab": "bgl",
-    "storyId": "6b747dd5d6f2",
+    "storyId": "5e765a78c0dc",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Stanggass.JPG/500px-Stanggass.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Stanggass.JPG",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Papa1234"
+     "author": "Wikiuser100"
     },
     "sourceCount": 1,
     "sources": [
      {
-      "name": "Berchtesgadener Anzeiger",
-      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-schoenhaeuslversteigerung-vorerst-gestoppt-haus-ist-firmensitz-der-projektgesellschaft-des-gescheiter-_arid,1033800.html"
+      "name": "Deutscher Wetterdienst",
+      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
      }
     ]
    }
@@ -250,42 +236,42 @@
    "at": "2026-12-30T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-30-morgen-my9rz50c.mp3",
-   "duration": 144.646,
+   "src": "data/audio/2026-12-30-morgen-my9s1dd7.mp3",
+   "duration": 127.03,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 14.85
+     "end": 14.08
     },
     {
-     "start": 15.55,
-     "end": 42.63
+     "start": 14.78,
+     "end": 36.11
     },
     {
-     "start": 43.33,
-     "end": 63.23
+     "start": 36.8,
+     "end": 57.65
     },
     {
-     "start": 63.93,
-     "end": 84.9
+     "start": 58.35,
+     "end": 70.51
     },
     {
-     "start": 85.6,
-     "end": 109.55
+     "start": 71.21,
+     "end": 90.07
     },
     {
-     "start": 110.25,
-     "end": 125.87
+     "start": 90.77,
+     "end": 104.33
     },
     {
-     "start": 126.56,
-     "end": 139.65
+     "start": 105.03,
+     "end": 122.25
     },
     {
-     "start": 140.35,
-     "end": 143.95
+     "start": 122.95,
+     "end": 126.33
     }
    ]
   }
@@ -2101,15 +2087,15 @@
  "usage": {
   "2026-12": {
    "calls": 29,
-   "input": 238084,
-   "output": 102808
+   "input": 235843,
+   "output": 104077
   }
  },
- "generated": "2026-12-30T06:49:54.204Z",
+ "generated": "2026-12-30T06:51:38.347Z",
  "costThisMonth": {
   "calls": 29,
-  "input": 238084,
-  "output": 102808,
-  "usd": 0.075
+  "input": 235843,
+  "output": 104077,
+  "usd": 0.076
  }
 }

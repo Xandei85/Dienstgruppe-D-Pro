@@ -20,6 +20,7 @@ let data = null;
 let tab = "top";
 let loading = false;
 let lastError = "";
+let sealedSample = null; // verschlüsselte Daten, solange dieses Gerät noch nicht entsperrt ist
 let query = "";
 // Persönliche Einstellungen (nur auf diesem Gerät gespeichert)
 const settings = Object.assign({ start: "top", hidden: [], ticker: false, scale: 1, newMarks: true, lage: true, voice: "" }, load$("ticker-settings", {}));
@@ -116,6 +117,7 @@ function render() {
   if (tab === "einstellungen") { main.innerHTML = head + renderSettings(); $("#foot").innerHTML = ""; return; }
   if (tab === "merkliste") { main.innerHTML = head + renderBookmarks(); $("#foot").innerHTML = ""; return; }
   if (tab === "suche") { main.innerHTML = head + `<div class="searchBox"><input id="q" type="search" placeholder="Suchbegriff, z. B. Königssee" value="${esc(query)}" autocomplete="off" enterkeyhint="search"></div><div id="results">${renderResults()}</div>`; $("#foot").innerHTML = ""; const q = $("#q"); q.oninput = () => { query = q.value; $("#results").innerHTML = renderResults(); }; if (!matchMedia("(pointer: coarse)").matches || !query) q.focus(); return; }
+  if (!data && sealedSample) { main.innerHTML = lockHtml(); $("#foot").innerHTML = ""; bindLock(); return; }
   if (!data) {
     main.innerHTML = head + `<div class="loading">${loading ? "Lade Meldungen …" : esc(lastError || "Noch keine Daten.")}</div>`;
     $("#foot").innerHTML = "";
@@ -239,6 +241,7 @@ function renderSettings() {
       <label>Schriftgröße im Artikel: <select data-set="scale">${[[0.9, "klein"], [1, "normal"], [1.15, "groß"], [1.3, "sehr groß"]].map(([v, n]) => `<option value="${v}"${+settings.scale === v ? " selected" : ""}>${n}</option>`).join("")}</select></label>
     </div>
     <div class="setGroup"><h3>Auf dem Handy installieren</h3><p class="hint">iPhone: in Safari auf „Teilen“ → „Zum Home-Bildschirm“. Android: im Chrome-Menü „App installieren“. Dann startet der Ticker wie eine eigene App.</p></div>
+    ${window.Sealed?.hasKey() ? `<div class="setGroup"><h3>Zugang</h3><p class="hint">Dieses Gerät ist entsperrt.</p><button class="btn" id="lockNow">Gerät sperren</button></div>` : ""}
     <div class="setGroup"><h3>Merkliste</h3><p class="hint">${bookmarks.length} gespeicherte Artikel.</p>${bookmarks.length ? `<button class="btn" id="bmClear">Merkliste leeren</button>` : ""}</div>
   </div>`;
 }
@@ -260,6 +263,8 @@ function bindSettings() {
     if (settings.hidden.length >= TABS.length) settings.hidden = settings.hidden.filter((x) => x !== "top");
     saveSettings(); render(); bindSettings();
   }));
+  const ln = $("#lockNow");
+  if (ln) ln.onclick = () => { Sealed.lock(); data = null; try { localStorage.removeItem(STORE); localStorage.removeItem("lage-v1"); } catch {} location.hash = "#top"; load(); };
   const c = $("#bmClear");
   if (c) c.onclick = () => { bookmarks = []; save$("ticker-bm", bookmarks); updateBmCount(); render(); bindSettings(); };
   const vt = $("#voiceTest");
@@ -272,6 +277,39 @@ function bindSettings() {
   };
 }
 const applyScale = () => document.documentElement.style.setProperty("--reader", settings.scale || 1);
+
+// ---------------------------------------------------------------- Zugangsschutz
+function lockHtml() {
+  return `<form class="lock" id="lockForm" autocomplete="on">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+    <h1>Privater Ticker</h1>
+    <p>Bitte einmal das Passwort eingeben. Dieses Gerät bleibt danach entsperrt.</p>
+    <input type="text" name="username" value="Watzmann-Ticker" autocomplete="username" hidden>
+    <input id="lockPw" type="password" autocomplete="current-password" placeholder="Passwort" required enterkeyhint="go">
+    <button class="btn primary" type="submit">Entsperren</button>
+    <p class="err" id="lockErr" aria-live="polite"></p>
+  </form>`;
+}
+function bindLock() {
+  const f = $("#lockForm");
+  if (!f) return;
+  if (!matchMedia("(pointer: coarse)").matches) $("#lockPw").focus();
+  f.onsubmit = async (e) => {
+    e.preventDefault();
+    const btn = f.querySelector("button");
+    btn.disabled = true; btn.textContent = "Prüfe …"; $("#lockErr").textContent = "";
+    try {
+      data = await Sealed.unlock($("#lockPw").value, sealedSample);
+      sealedSample = null;
+      try { localStorage.setItem(STORE, JSON.stringify(data)); } catch {}
+      window.Lage?.load();
+      route();
+    } catch {
+      btn.disabled = false; btn.textContent = "Entsperren";
+      $("#lockErr").textContent = "Das Passwort stimmt nicht.";
+    }
+  };
+}
 
 // ---------------------------------------------------------------- Wetter im Kopf
 function loadWeatherMini() { $("#wxMini").textContent = window.Wetter?.mini() || ""; }
@@ -402,9 +440,14 @@ async function load() {
   try {
     const r = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
     if (!r.ok) throw new Error("HTTP " + r.status);
-    data = await r.json();
-    try { localStorage.setItem(STORE, JSON.stringify(data)); } catch {}
-    markSeenLater();
+    const j = await r.json();
+    const open = window.Sealed ? await Sealed.open(j) : j;
+    if (!open) { sealedSample = j; data = null; try { localStorage.removeItem(STORE); } catch {} }
+    else {
+      sealedSample = null; data = open;
+      try { localStorage.setItem(STORE, JSON.stringify(data)); } catch {}
+      markSeenLater();
+    }
   } catch {
     lastError = navigator.onLine === false ? "Offline – gespeicherter Stand" : "Aktualisieren fehlgeschlagen – gespeicherter Stand";
   } finally {

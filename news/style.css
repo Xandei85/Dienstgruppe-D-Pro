@@ -549,6 +549,16 @@ mark { background: #ffe58a; color: #000; padding: 0 2px; border-radius: 2px; }
 .more h4 { font-family: var(--head); color: var(--ink); border-top: 3px solid var(--ink); padding-top: 8px; }
 .foot { border-top: 3px solid var(--ink); }
 
+/* Zugangsschutz */
+.lock { max-width: 380px; margin: 48px auto; display: grid; gap: 12px; text-align: center; }
+.lock svg { width: 40px; height: 40px; margin: 0 auto; color: var(--accent); }
+.lock h1 { margin: 0; font-family: var(--head); font-size: 26px; }
+.lock p { margin: 0; color: var(--muted); font-size: 15px; }
+.lock input[type="password"] { font: inherit; font-size: 18px; padding: 12px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); }
+.lock input:focus { outline: 2px solid var(--accent); border-color: transparent; }
+.btn.primary { background: var(--mast); color: #fff; border-color: var(--mast); padding: 12px 16px; font-size: 16px; }
+.lock .err { min-height: 1.4em; color: var(--eil); }
+
 /* ---------- Wetter ---------- */
 /* Regenradar */
 .wRadar { padding-bottom: 10px; }

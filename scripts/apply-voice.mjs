@@ -7,6 +7,7 @@
 //   node scripts/apply-voice.mjs --apply <ordner>
 //       → nimmt <ordner>/s0.mp3, s1.mp3 … (eine Datei je Szene, gleiche Reihenfolge),
 //         baut daraus die Sprecherdatei mit Zeitmarken und trägt sie in news/data/briefing.json ein.
+import { readData, writeData, sealing } from "./sealed.mjs";
 import { readFile, writeFile, unlink } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -18,7 +19,7 @@ const OUT = join(root, "news/data/briefing.json");
 const PROVIDER = "creativeclaw";
 const LABEL = "ElevenLabs v4 · Helmut (Creative Claw)";
 
-const state = JSON.parse(await readFile(OUT, "utf8"));
+const state = await readData(OUT);
 const b = state.current;
 if (!b) { console.error("Kein aktueller Lagebericht."); process.exit(1); }
 // gleiche Szenen wie build-briefing.mjs: Meldungen + Schluss (ohne Einleitung)
@@ -42,6 +43,6 @@ if (!res) { console.error("Zusammenbau fehlgeschlagen."); process.exit(1); }
 const old = b.audio?.src?.split("/").pop();
 b.audio = { src: `data/audio/${name}`, duration: res.duration, voice: LABEL, provider: PROVIDER, scenes: res.scenes };
 delete b.audioTried;
-await writeFile(OUT, JSON.stringify(state, null, 1));
+await writeData(OUT, state, 1);
 if (old && old !== name && !state.archive?.some((a) => a.audio?.src?.endsWith(old))) await unlink(join(root, "news/data/audio", old)).catch(() => {});
 console.log(`Lagebericht ${b.key}: Helmut eingetragen, ${res.duration.toFixed(0)} s, ${res.scenes.length} Szenen.`);

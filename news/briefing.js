@@ -62,7 +62,8 @@
     try {
       const r = await fetch(`${URL_}?t=${Date.now()}`, { cache: "no-store" });
       if (!r.ok) return;
-      const j = await r.json();
+      let j = await r.json();
+      if (j?.sealed) j = window.Sealed ? await Sealed.open(j) : null; // verschlüsselt: erst nach dem Entsperren lesbar
       if (!j?.current) return;
       const changed = j.current.key !== state?.current?.key || j.current.generated !== state?.current?.generated;
       state = { current: j.current, archive: j.archive || [] };

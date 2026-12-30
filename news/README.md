@@ -70,6 +70,15 @@ eingetragen. Von ihnen wird **nichts hinter der Bezahlschranke abgerufen**: genu
 (BBC, DW, NPR, BR24 …) zu einem eigenständig formulierten Bericht zusammen. In der Artikelansicht steht die Quelle mit dem
 Zusatz „Abo“ und Link zum Original.
 
+## Zugangsschutz (Passwort)
+
+Das Repository ist öffentlich. Damit Texte und Bildadressen nicht für jeden lesbar sind, verschlüsselt der Server
+`ticker.json`, `briefing.json` und den Zwischenspeicher mit **AES-256-GCM**, sobald das Actions-Secret **`TICKER_PASSWORD`**
+gesetzt ist (`scripts/sealed.mjs`). Die App fragt dann einmal je Gerät nach dem Passwort und merkt sich nur den daraus
+abgeleiteten Schlüssel (`news/sealed.js`, „Gerät sperren“ unter Einstellungen). Zeitungsfotos (`pressImages`) gibt es nur
+in verschlüsselten Daten. Das Wetter (`wetter.json`) und die Sprecherdateien bleiben unverschlüsselt.
+Passwort ändern: Secret neu setzen und den Zwischenspeicher `news/data/ticker-cache.json` löschen, alle Geräte einmal neu entsperren.
+
 ## Fotos und Hintergrund
 
 **Zeitungsfotos:** `ticker-sources.json` → `pressImages` (Standard `false`). Mit `true` (oder einer Liste von Quellen-IDs)

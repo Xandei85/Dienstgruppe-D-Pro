@@ -5,6 +5,7 @@
 //
 // Ergebnis:  news/data/ticker.json        (das liest die App)
 //            news/data/ticker-cache.json  (Zwischenspeicher: Texte, Ereignisse, Kosten)
+import { readData, writeData, sealing } from "./sealed.mjs";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { dirname, join } from "node:path";
@@ -30,7 +31,7 @@ const hash = (s) => createHash("sha1").update(s).digest("hex").slice(0, 12);
 const log = (...a) => console.log(...a);
 
 let cache = {};
-try { cache = JSON.parse(await readFile(CACHE, "utf8")); } catch {}
+try { cache = await readData(CACHE); } catch (e) { if (/TICKER_PASSWORD/.test(e.message)) throw e; } // falsches Passwort: abbrechen statt Zwischenspeicher verlieren
 cache.pages ||= {}; // Detailseiten (Landratsamt, Nationalpark)
 cache.stories ||= {}; // erzeugte Texte je Ereignis
 cache.cluster ||= { at: 0, events: [] };
@@ -645,7 +646,7 @@ async function topicInfo(topic) {
 // Das Bild wird direkt vom Server der Zeitung geladen, verlinkt auf den Originalartikel und nennt die Zeitung.
 function pressImage(its) {
   const mode = cfg.pressImages;
-  if (!mode) return null;
+  if (!mode || !sealing) return null; // Zeitungsfotos nur, wenn die Daten verschlüsselt gespeichert werden
   const allow = Array.isArray(mode) ? new Set(mode) : null;
   const i = its.find((i) => i.media && (!allow || allow.has(i.src)));
   return i ? { src: i.media, page: i.url, author: i.publisher, license: "Foto: " + i.publisher, licenseUrl: "", press: true } : null;
@@ -758,6 +759,7 @@ const result = {
   generated: new Date(NOW).toISOString(),
   intervalMinutes: 15,
   ai: { enabled: !!client, model: MODEL },
+  sealed: sealing,
   tabs: stories,
   webcams,
   webcamLicense: cfg.webcamLicense || "",
@@ -766,6 +768,6 @@ const result = {
   costThisMonth: { ...u, usd: costUsd },
 };
 await mkdir(dirname(OUT), { recursive: true });
-await writeFile(OUT, JSON.stringify(result, null, 1));
-await writeFile(CACHE, JSON.stringify(cache));
+await writeData(OUT, result, 1);
+await writeData(CACHE, cache);
 log(`KI-Kosten diesen Monat: ${u.calls} Aufrufe, ca. ${costUsd} US-Dollar`);

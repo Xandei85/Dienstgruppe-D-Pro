@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:03:14.953Z",
+ "generated": "2026-12-30T02:43:09.383Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -9,37 +9,37 @@
   "top": [
    {
     "id": "b30f3992120a",
-    "headline": "US-Angriff auf Havanna: Kuba bangt um die Zukunft",
-    "teaser": "Die USA haben laut Trump ein Marinegelände in Havanna angegriffen, nachdem tagelang über einen möglichen Militärschlag spekuliert worden war. Auf Kuba wächst die Sorge vor dem, was als Nächstes folgen könnte.",
+    "headline": "USA greifen Kuba an – scharfe Kritik aus aller Welt",
+    "teaser": "Die USA haben nach Angaben von Präsident Trump ein Marinegelände in Havanna angegriffen. Bei einer Dringlichkeitssitzung der UN hagelte es Kritik, UN-Generalsekretär Guterres warf Washington einen Bruch des Völkerrechts vor.",
     "paragraphs": [
-     "Bei einer Dringlichkeitssitzung der Vereinten Nationen stellten sich China und Russland gegen das Vorgehen der USA, die den Angriff verteidigten. UN-Generalsekretär António Guterres warf Washington laut BBC News vor, mit dem Schlag gegen internationales Recht verstoßen zu haben. Auch der britische Premierminister Burnham erklärte, sein Land könne die Militäraktion nicht unterstützen, weil bislang keine Belege dafür vorlägen.",
-     "In Kuba herrscht laut BBC News Unsicherheit darüber, wie es weitergeht. Im Stadtviertel Casablanca, wo sich die Werft befindet, kämpfen die Menschen laut NPR ohnehin schon mit Engpässen bei Lebensmitteln, Strom und Wasser. In den USA gehen die Meinungen auseinander: Manche begrüßen den Einsatz, andere fürchten eine weitere Verwicklung in einen Konflikt. Die Deutsche Welle analysiert, welche Ziele Trump verfolgt und ob eine Verhandlungslösung noch möglich ist."
+     "Trump bestätigte laut BBC, dass die USA eine Marineanlage in Havanna getroffen haben, nachdem tagelang über ein militärisches Vorgehen spekuliert worden war. Die Kubaner reagieren laut BBC verunsichert und fragen sich, was als Nächstes passiert. Im Stadtteil Casablanca, wo sich die Werft befindet, leben nach Angaben von NPR Fischer, die ohnehin unter Engpässen bei Lebensmitteln, Strom und Wasser leiden.",
+     "Bei der Sitzung des UN-Sicherheitsrats äußerten sich laut BBC China und Russland scharf kritisch, während die US-Regierung den Angriff verteidigte. Nach Darstellung von NPR wächst die internationale Kritik an den Schlägen, in Miami dagegen wird der Angriff gefeiert. Beobachter sehen laut BBC, dass sich die USA dabei von ihren europäischen Verbündeten entfernt haben. Die Deutsche Welle fragt in einer Analyse nach den Zielen von Präsident Trump und den Chancen auf eine Verhandlungslösung."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T21:41:24.000Z",
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T01:33:11.000Z",
     "dateOnly": false,
-    "sourceCount": 4,
+    "sourceCount": 3,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
      },
      {
       "name": "Deutsche Welle",
       "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-top-1016-xml-mrss"
      }
     ],
-    "importance": 10,
+    "importance": 9,
     "breaking": true,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
@@ -56,18 +56,17 @@
    },
    {
     "id": "12c50d0ff7d4",
-    "headline": "Elfjähriger wird neues geistliches Oberhaupt in der Mongolei",
-    "teaser": "In Ulaanbaatar ist ein Elfjähriger als Wiedergeburt des Jebtsundamba Khutuktu inthronisiert worden, was in China auf Kritik stößt.",
+    "headline": "Elfjähriger wird Mongolens oberster Buddhisten-Führer",
+    "teaser": "In der Mongolei ist ein elfjähriger Junge als neues geistliches Oberhaupt des Buddhismus eingesetzt worden. China übt dafür Kritik.",
     "paragraphs": [
-     "Die Zeremonie fand im Gandantegchinlen-Kloster in Ulaanbaatar statt, wie Wikipedia unter Berufung auf AFP und AP berichtet. Der Junge gilt als zehnte Wiedergeburt des Jebtsundamba Khutuktu, einer der höchsten Autoritäten des tibetischen Buddhismus in der Mongolei.",
-     "Der Dalai Lama hatte das Kind laut BBC bereits 2023 als neuestes Oberhaupt der Bogd-Linie öffentlich anerkannt. Die chinesische Regierung forderte die mongolische Regierung nach Angaben aus den Quellen auf, dem Einfluss des 14. Dalai Lama im Land entgegenzutreten."
+     "Der Dalai Lama hatte den Jungen bereits 2023 als Nachfolger in der Bogd-Linie anerkannt, wie die BBC berichtet. Laut NPR wurde er nun in sein Amt eingesetzt, was in China auf Widerspruch stößt. Die Auswahl von Führungspersonen im tibetischen Buddhismus gilt als politisch umstritten, wobei China und der Dalai Lama gegensätzliche Positionen vertreten."
     ],
-    "category": "Gesellschaft",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T17:54:00.000Z",
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T02:07:07.000Z",
     "dateOnly": false,
-    "sourceCount": 4,
+    "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -80,46 +79,65 @@
      {
       "name": "NPR",
       "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
      }
     ],
-    "importance": 5,
+    "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UB_downtown.jpg/960px-UB_downtown.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Zazaa Mongolia"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jurte_in_der_Gobi.jpg/500px-Jurte_in_der_Gobi.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Jurte_in_der_Gobi.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Aineias at German Wikipedia"
     },
     "background": {
-     "title": "Ulaanbaatar",
-     "url": "https://de.wikipedia.org/wiki/Ulaanbaatar",
-     "text": "Ulaanbaatar ( mongolisch Улаанбаатар \"}}\"> \\u0423\\u043b\\u0430\\u0430\\u043d\\u0431\\u0430\\u0430\\u0442\\u0430\\u0440 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Mn-Ulaanbaatar.oga\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Улаанбаатар [ .mw-parser-output .IPA a{text-decoration:none} ʊˌɮaːm‿ˈpaːʰtə̆r ] , in der klassischen mongolischen Schriftsprache .mw-parser-output .Mong{font-size:130%} ᠤᠯᠠᠭᠠᠨᠪᠠᠭᠠᠲᠤᠷ .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} ulaɣanbaɣatur , deutsch …"
+     "title": "Mongolei",
+     "url": "https://de.wikipedia.org/wiki/Mongolei",
+     "text": "Die Mongolei ([ .mw-parser-output .IPA a{text-decoration:none} mɔŋɡoˈla͜i ]; amtlicher deutscher Name; amtlich in mongolisch Монгол Улс .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Mongol Uls , .mw-parser-output .Mong{font-size:130%} ᠮᠤᠩᠭᠤᠯ ᠤᠯᠤᠰ mongɣol ulus , wörtlich Mongolischer Staat ) ist ein Binnenstaat in Ostasien , zwischen Russland und China . Territorial über viermal so groß wie Deutschland , ist das Land mit rund drei Millionen Einwohnern der am dünnsten besiedelte Staat der Erde. …"
     }
    },
    {
-    "id": "a97733640d50",
-    "headline": "Drei Tote nach Stürmen im US-Nordosten",
-    "teaser": "Im Nordosten der USA sind nach Unwettern drei Menschen gestorben, berichtet die BBC. Die Westküste bereitet sich laut Quelle auf weitere schwere Wetterlagen vor.",
+    "id": "d7fa8ea1ceb8",
+    "headline": "Google: KI-Code bei Weihnachts-Hack gestohlen",
+    "teaser": "Google meldet laut BBC News, dass Teile eines hochentwickelten KI-Codes bei einem Hackerangriff zur Weihnachtszeit entwendet wurden.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T02:07:18.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "background": {
+     "title": "Google",
+     "url": "https://de.wikipedia.org/wiki/Google",
+     "text": "Die Suchmaschine ist in viele Webbrowser standardmäßig integriert, so z. B. in Googles eigenem Webbrowser Google Chrome . Es existieren Google- Apps für iOS , Android und Windows , in denen unter anderem auch mit Sprache gesucht werden kann. Zudem gab es bis 2021 die Google Toolbar ."
+    }
+   },
+   {
+    "id": "de72ab01a56a",
+    "headline": "Vier Tote nach Stürmen im US-Nordosten",
+    "teaser": "Im Nordosten der USA sind nach schweren Unwettern vier Menschen ums Leben gekommen. Die Westküste bereitet sich laut BBC News auf weiteres Unwetter vor.",
     "paragraphs": [
-     "Nach Angaben der BBC leiden Teile des Ostens der USA unter Stromausfällen und überfluteten Straßen. Die aktuellen Unwetter folgen auf schwere Stürme der vergangenen Woche."
+     "Im östlichen Teil der USA kämpfen Regionen mit Stromausfällen und überfluteten Straßen. Die aktuellen Unwetter folgen auf schwere Stürme der Vorwoche.",
+     "Die BBC berichtet, dass sich die US-Westküste auf starkes Wetter einstellt."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T18:33:55.000Z",
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T02:28:36.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -132,26 +150,20 @@
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": null,
-    "background": {
-     "title": "Nordosten der Vereinigten Staaten",
-     "url": "https://de.wikipedia.org/wiki/Nordosten_der_Vereinigten_Staaten",
-     "text": "Der Nordosten der Vereinigten Staaten (englisch Northeastern United States oder Northeast ) ist eine Großregion im nordöstlichen Teil der USA ."
-    }
+    "background": null
    },
    {
-    "id": "d483a72c341b",
-    "headline": "Schüsse auf Sikh-Tempel: Ein Toter, fünf Verletzte",
-    "teaser": "In Kalifornien hat es am Sonntag bei Schüssen an einem Sikh-Tempel einen Toten und fünf Verletzte gegeben. Darüber berichtet die BBC.",
-    "paragraphs": [
-     "Nach Angaben der Polizei scheint es sich um eine isolierte Tat zu handeln. Derzeit gebe es keine Hinweise darauf, dass die Sikh-Gemeinde gezielt angegriffen wurde."
-    ],
-    "category": "Polizei",
+    "id": "f05922c27c8b",
+    "headline": "Weltuntergang 2026? Experten sind uneins",
+    "teaser": "Die BBC berichtet, dass Experten bei der Frage nach einem möglichen Weltuntergang unterschiedlich besorgt sind. Der Artikel fragt nach den tatsächlichen Bedrohungen.",
+    "paragraphs": [],
+    "category": "Wissenschaft",
     "ai": true,
-    "aiAt": "2026-12-29T15:47:36.319Z",
-    "time": "2026-12-29T14:27:41.000Z",
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T01:03:49.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -161,33 +173,149 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 6,
+    "importance": 4,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "eaefa6fb7900",
+    "headline": "Philomena Lee ist im Alter von 93 Jahren gestorben",
+    "teaser": "Die Adoptionsrechte-Aktivistin Philomena Lee ist laut BBC News im Alter von 93 Jahren gestorben.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T00:47:02.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "46ac3fa8fd4d",
+    "headline": "Silvester-Check: Welche Läden und Züge fahren an Neujahr?",
+    "teaser": "Die BBC hat eine Übersicht zur Feiertagszeit zum Jahreswechsel veröffentlicht. Sie beantwortet, welche Angebote rund um Neujahr verfügbar sind.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T02:22:06.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "6002dc7b12a1",
+    "headline": "Neue Akten zeigen Sorgen um George Bests Beerdigung",
+    "teaser": "Neu freigegebene Regierungsakten zeigen laut BBC News NI Bedenken rund um die Beerdigung von George Best.",
+    "paragraphs": [
+     "Die BBC News NI hat sich einige Angaben aus neu veröffentlichten Regierungsakten angesehen. Darin geht es unter anderem um Sorgen im Zusammenhang mit der Beerdigung von George Best."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T01:20:21.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/California_ref_2001.jpg/500px-California_ref_2001.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:California_ref_2001.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/NImap-CIA.jpg/960px-NImap-CIA.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:NImap-CIA.jpg",
      "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": "Shaded relief map with state boundaries, forest cover, place names, major highwa"
+     "licenseUrl": "",
+     "author": "U.S. Central Intelligence Agency"
     },
     "background": {
-     "title": "Kalifornien",
-     "url": "https://de.wikipedia.org/wiki/Kalifornien",
-     "text": "Kalifornien ( englisch California \"}}\"> California \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"En-us-California.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> California [ .mw-parser-output .IPA a{text-decoration:none} kælɪˈfɔɹnjə ] und spanisch California [ kaliˈfoɾnja ] ) ist ein Bundesstaat im Westen der Vereinigten Staaten von Amerika , der die gesamte südwestliche Küstenregion des Landes ausmacht. Er grenzt im Westen an den Pazifik , im Norden an Oregon , im Osten an Nevada und Arizona und hat im Süden eine gemeinsame Grenze mit dem mexikanischen Bundesstaat Baja California (Niederkalifornien). Mit über 39 Millionen Einwohnern auf einer Fläche von …"
+     "title": "Nordirland",
+     "url": "https://de.wikipedia.org/wiki/Nordirland",
+     "text": "Nordirland ( englisch Northern Ireland \"}}\"> Northern Ireland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q1860 (eng)-Vealhurl-Northern Ireland.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Northern Ireland , irisch Tuaisceart Éireann \"}}\"> Tuaisceart \\u00c9ireann \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Tuaisceart Eireann.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Tuaisceart Éireann ) ist ein Landesteil des Vereinigten Königreichs Großbritannien und Nordirland . Es besteht aus sechs der neun Grafschaften der historischen irischen Provinz Ulster im Nordosten der Insel Irland ."
     }
    },
    {
-    "id": "c10144e737aa",
-    "headline": "Van Gerwen fliegt bei der Darts-WM früh raus",
-    "teaser": "Michael van Gerwen ist bei der Darts-WM überraschend früh gegen Ryan Joyce ausgeschieden, während sich Stephen Bunting gegen Raymond van Barneveld durchsetzte.",
+    "id": "a2033ef69953",
+    "headline": "Weltweite Kritik nach US-Militärschlägen auf Kuba",
+    "teaser": "Die weltweite Verurteilung der US-Militärschläge gegen Kuba steht laut BBC-Pressespiegel im Mittelpunkt der Zeitungen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T00:28:54.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "e746d8f26941",
+    "headline": "Rob Cross stoppt Beau Greaves' Rekordlauf bei der Darts-WM",
+    "teaser": "Bei der Darts-Weltmeisterschaft hat Rob Cross den Siegeszug von Beau Greaves beendet, Luke Littler zog ins Viertelfinale ein und Michael van Gerwen schied überraschend früh aus.",
     "paragraphs": [],
     "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T21:04:49.000Z",
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-29T23:45:50.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -216,15 +344,15 @@
     }
    },
    {
-    "id": "4e9f48364bf3",
-    "headline": "Schnee-Chaos in Kaschmir: Mindestens 23 Tote",
-    "teaser": "Im indischen Jammu und Kashmir sind mindestens 23 Menschen ums Leben gekommen, nachdem ein rekordverdächtiger Dauerschneefall über 75 Stunden mehrere Lawinen und einen Felssturz ausgelöst hat.",
+    "id": "7af785f5a7da",
+    "headline": "Spurs stark, doch der Stürmer fehlt",
+    "teaser": "Tottenham Hotspur hat sich unter Roberto de Zerbi deutlich verbessert, doch laut BBC-Fußballchef Phil McNulty könnte das ins Stocken geraten, wenn im Januar kein fähiger Stürmer kommt.",
     "paragraphs": [],
-    "category": "Unglück",
+    "category": "Sport",
     "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-29T23:23:18.000Z",
+    "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -232,18 +360,86 @@
     "warning": false,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "India Today",
-      "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 7,
+    "importance": 2,
     "breaking": false,
     "image": null,
     "background": null
+   },
+   {
+    "id": "bed968d859f7",
+    "headline": "Leeds träumt von Europa",
+    "teaser": "Leeds United steht in der Premier League auf Platz vier, so hoch wie zu diesem Zeitpunkt einer Saison seit 2002 nicht mehr.",
+    "paragraphs": [],
+    "category": "Sport",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-29T23:12:26.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Leeds_United-Galatasaray_match_in_20_April_2000.jpg/500px-Leeds_United-Galatasaray_match_in_20_April_2000.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Leeds_United-Galatasaray_match_in_20_April_2000.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "John Seb Barber from Leeds, UK"
+    },
+    "background": {
+     "title": "Leeds United",
+     "url": "https://de.wikipedia.org/wiki/Leeds_United",
+     "text": "Leeds United (offiziell: Leeds United Football Club ) – auch bekannt als The Whites ( deutsch Die Weißen ), The Peacocks ( deutsch Die Pfauen ) oder einfach nur United – ist ein professioneller Fußballverein aus der nordenglischen Stadt Leeds , die in der Grafschaft West Yorkshire liegt."
+    }
+   },
+   {
+    "id": "702dd79c6613",
+    "headline": "Northern-Soul-DJ Russ Winstanley gestorben",
+    "teaser": "Der britische DJ Russ Winstanley ist gestorben, wie die BBC meldet. Er gilt als eine der großen Figuren der Northern-Soul-Szene.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-29T22:12:18.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Northernsoul.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Northernsoul.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Unknown authorUnknown author"
+    },
+    "background": {
+     "title": "Northern Soul",
+     "url": "https://de.wikipedia.org/wiki/Northern_Soul",
+     "text": "Northern Soul [ .mw-parser-output .IPA a{text-decoration:none} ˌnɔːðən ˈsoʊl ] (auch als Rare Soul bezeichnet) ist eine britische Musikbewegung, die sich Ende der 1960er Jahre herausbildete. Northern Soul beinhaltet nicht nur eine kaum abgrenzbare Musikrichtung, sondern auch eine Subkultur , welche sich hauptsächlich über das Wiederentdecken und leidenschaftliche Sammeln gut tanzbarer, seltener und weitestgehend unbekannter Soulmusik vorwiegend amerikanischer Herkunft sowie einer sich damit identifizierenden Clubszene definiert. Die Northern-Soul-Bewegung gehört mit ihrer über 40-jährigen Geschichte zu den ältesten noch bestehenden Musikszenen der Popkultur ."
+    }
    },
    {
     "id": "32a4d986b8f6",
@@ -268,7 +464,7 @@
       "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
@@ -304,7 +500,7 @@
       "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art"
      }
     ],
-    "importance": 2,
+    "importance": 3,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ayder_Plateau_%40_Rize-Turkey.JPG/500px-Ayder_Plateau_%40_Rize-Turkey.JPG",
@@ -318,287 +514,23 @@
      "url": "https://de.wikipedia.org/wiki/T%C3%BCrkei",
      "text": "Die Türkei ( türkisch Türkiye \"}}\"> T\\u00fcrkiye \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q256 (tur)-ToprakM-T\\u00fcrkiye.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Türkiye ; amtlich Republik Türkei , in der Schweiz amtlich und in deutscher förmlicher Kommunikation Republik Türkiye , türkisch Türkiye Cumhuriyeti , kurz T.C. ) ist ein Einheitsstaat im vorderasiatischen Anatolien und südosteuropäischen Ostthrakien ."
     }
-   },
-   {
-    "id": "5440c56beef6",
-    "headline": "England: Fleming braucht Zeit für Test-Batting",
-    "teaser": "Der neue Coach Stephen Fleming soll laut BBC News Zeit bekommen, um Englands Schlagmänner im Test-Cricket zu verbessern. Die Quelle sieht das Team vor allem von Root und Harry Brook getragen.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T19:13:29.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e5/CricketSCG1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:CricketSCG1.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Cricket",
-     "url": "https://de.wikipedia.org/wiki/Cricket",
-     "text": "Cricket (englisch [ .mw-parser-output .IPA a{text-decoration:none} ˈkɹɪkɪt ]; in Deutschland amtlich auch Kricket , in den Anfängen auch Thorball ) ist ein Schlagballspiel , bei dem zwei Mannschaften mit jeweils elf Spielern gegeneinander antreten. Kernelement des Spiels ist das Duell zwischen dem Bowler (Werfer) und dem Batter (Schlagmann). Während der Bowler versucht, den Batter zu einem Fehler zu bewegen und damit ausscheiden zu lassen, versucht der Batter seinerseits, durch Wegschlagen des Balls sogenannte Runs (Punkte) zu erzielen. Der Bowler wird in seiner Aufgabe durch die anderen Feldspieler unterstützt, die versuchen, den Ball so schnell wie möglich zurückzubringen."
-    }
-   },
-   {
-    "id": "60ef8488c621",
-    "headline": "Dürre in Tamil Nadu: Notstand in allen 38 Distrikten",
-    "teaser": "Die Regierung des indischen Bundesstaats Tamil Nadu hat wegen weitverbreiteter Dürre den Notstand in allen 38 Distrikten ausgerufen. Für Hilfsmaßnahmen stellt sie 6.000 Crore Rupien bereit, umgerechnet rund 640,7 Millionen US-Dollar.",
-    "paragraphs": [],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "India Today",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG/500px-N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Infocaster at English Wikipedia"
-    },
-    "background": {
-     "title": "Tamil Nadu",
-     "url": "https://de.wikipedia.org/wiki/Tamil_Nadu",
-     "text": "Tamil Nadu ( Tamil தமிழ் நாடு Tamiḻ Nāṭu .mw-parser-output .IPA a{text-decoration:none} [ ˈt̪amɨɻˌnaːɖɯ ] ), bis 1969 Madras , ist ein Bundesstaat Indiens . Er liegt im südlichsten Teil des Subkontinents und hat rund 72 Millionen Einwohner (Volkszählung 2011) auf einer Fläche von 130.058 Quadratkilometern. Damit ist er gemessen an der Einwohnerzahl der siebtgrößte, der Fläche nach der zehntgrößte Bundesstaat Indiens. Die Hauptstadt Tamil Nadus ist Chennai (Madras)."
-    }
-   },
-   {
-    "id": "9397aeb8efd9",
-    "headline": "Drei Tote bei Angriff auf Saporischschja",
-    "teaser": "Bei einem russischen Angriff auf Saporischschja in der Ukraine sind laut Deutsche Welle drei Menschen ums Leben gekommen. Die Angriffe gehen nach dem Ende einer Feuerpause weiter.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-29T15:47:36.319Z",
-    "time": "2026-12-29T11:47:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "Валерий Дед"
-    },
-    "background": {
-     "title": "Saporischschja",
-     "url": "https://de.wikipedia.org/wiki/Saporischschja",
-     "text": "Saporischschja ( ukrainisch Запоріжжя \"}}\"> \\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u0417\\u0430\\u043f\\u043e\\u0440\\u0456\\u0436\\u0436\\u044f.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Запоріжжя .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Zaporizhzhia [ .mw-parser-output .IPA a{text-decoration:none} zɐpoˈr⁽ʲ⁾iʒʲːɐ ] , früher ukrainisch Олександрівськ \"}}\"> …"
-    }
-   },
-   {
-    "id": "840c9328796f",
-    "headline": "UN schlägt Alarm: Berichte aus Sudan beunruhigen",
-    "teaser": "Die Vereinten Nationen zeigen sich besorgt über Berichte aus dem Sudan, wonach Menschen bei Kämpfen getötet wurden und Tausende fliehen.",
-    "paragraphs": [
-     "Der UN-Chef für humanitäre Hilfe äußert laut BBC News Sorge wegen mehrerer Opfer. Demnach sind Tausende Menschen auf der Flucht vor den Kämpfen nahe der Grenze zu Äthiopien.",
-     "Die Befürchtung wächst, dass sich der Konflikt über die Grenze ausweiten könnte. Weitere Einzelheiten nannte die Quelle nicht."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T11:22:35.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "background": {
-     "title": "Sudan",
-     "url": "https://de.wikipedia.org/wiki/Sudan",
-     "text": "Die Republik Sudan ([ .mw-parser-output .IPA a{text-decoration:none} zu’daːn ], auch [ ’zuːdan ], englisch Republic of the Sudan , arabisch جمهورية السودان , DMG Ǧumhūriyyat as-Sūdān ) ist ein Staat in Nordost- Afrika mit Zugang zum Roten Meer . Er grenzt im Norden an Ägypten , im Osten an Eritrea , im Südosten an Äthiopien , im Süden an den Südsudan , im Südwesten an die Zentralafrikanische Republik , im Westen an den Tschad und im Nordwesten an Libyen . Mit einer Fläche von mehr als 1,8 Millionen Quadratkilometern ist das Land etwa fünfmal so groß wie Deutschland und drittgrößter Flächenstaat des afrikanischen Kontinents. Aufgrund regionaler Separatistenbewegungen und regelmäßiger …"
-    }
-   },
-   {
-    "id": "bc18b6a422f0",
-    "headline": "Über 200 Millionen Kinder 2027 auf Hilfe angewiesen",
-    "teaser": "Laut einer Schätzung von UNICEF Deutschland werden im kommenden Jahr mehr als 200 Millionen Kinder weltweit humanitäre Hilfe brauchen.",
-    "paragraphs": [
-     "Den Angaben zufolge ist etwa jedes zwölfte Kind auf der Welt betroffen. Als Hauptgründe nennt das Hilfswerk Hunger, bewaffnete Konflikte und die Auswirkungen der Erderwärmung.",
-     "Die Angaben stammen aus einer Meldung der Deutschen Welle vom 29. Dezember 2026."
-    ],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-29T15:47:36.319Z",
-    "time": "2026-12-29T11:15:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/unicef-mehr-als-200-millionen-kinder-brauchen-2027-hilfe/a-80312452?maca=de-rss-de-top-1016-xml-mrss"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/UNICEF_Mitarbeiter_untersucht_Menschen_in_Aethiopien.jpg/1280px-UNICEF_Mitarbeiter_untersucht_Menschen_in_Aethiopien.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:UNICEF_Mitarbeiter_untersucht_Menschen_in_Aethiopien.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Nesbitt"
-    },
-    "background": {
-     "title": "UNICEF",
-     "url": "https://de.wikipedia.org/wiki/UNICEF",
-     "text": "Das Kinderhilfswerk der Vereinten Nationen (ursprünglich: englisch United Nations International Children’s Emergency Fund , seit 1953: United Nations Children’s Fund , UNICEF ) ist eine Sonderorganisation der Vereinten Nationen und fungiert als eine ihrer entwicklungspolitischen Organe . Sie wurde am 11. Dezember 1946 gegründet, zunächst um Kindern in Europa nach dem Zweiten Weltkrieg zu helfen. Heute arbeitet die Organisation weltweit in über 190 Staaten und Territorien. Der Schwerpunkt der Arbeit liegt in Entwicklungsländern und in den Krisengebieten der Erde. Dort unterstützt UNICEF Kinder und Mütter in den Bereichen Gesundheit , Familienplanung , Hygiene , Ernährung sowie Bildung und …"
-    }
-   },
-   {
-    "id": "e71dc52cd8d0",
-    "headline": "Kilauea spuckt wieder Lava: 59. Ausbruch seit 2024",
-    "teaser": "Der Vulkan Kilauea auf Hawaii ist am 28. Dezember zum 59. Mal seit 2024 ausgebrochen, wie die BBC berichtet.",
-    "paragraphs": [
-     "Laut BBC News standen die Lavafontänen rund zwei Ststunden lang. Der Vulkan liegt auf der Insel Big Island im US-Bundesstaat Hawaii."
-    ],
-    "category": "Natur",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T17:48:33.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Halemaumau.jpg/960px-Halemaumau.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Halemaumau.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Ingo Wölbern"
-    },
-    "background": {
-     "title": "Kīlauea",
-     "url": "https://de.wikipedia.org/wiki/K%C4%ABlauea",
-     "text": "Der Kīlauea ( deutsch Kilauea ) ist ein aktiver Schildvulkan auf der zu Hawaii gehörenden Insel Big Island . In der hawaiischen Sprache bedeutet kīlauea „spucken“ oder „viel verbreiten“. In der derzeit erstarrten Caldera des Kīlauea eingebettet liegt der Halemaʻumaʻu -Krater, in dessen Boden sich bis zum Mai 2018 ein aktiver Lavasee befand, der sich seit Dezember 2020 wieder neu bildet."
-    }
-   },
-   {
-    "id": "e41fd62f65e4",
-    "headline": "Flugzeugabsturz in Nigeria: Vier Tote",
-    "teaser": "Nahe einem Flughafen in Nigeria ist ein Flugzeug abgestürzt, laut BBC News kamen vier Menschen ums Leben, darunter ein ukrainischer Pilot, ein Überlebender wurde geborgen.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-29T15:47:36.319Z",
-    "time": "2026-12-29T13:52:30.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "background": {
-     "title": "Nigeria",
-     "url": "https://de.wikipedia.org/wiki/Nigeria",
-     "text": "Nigeria [ .mw-parser-output .IPA a{text-decoration:none} niˈgeːʁi̯a ] (amtlich englisch Federal Republic of Nigeria [ naɪ̯ˈdʒɪ(ə)ɹɪ̯ə ], Bundesrepublik Nigeria , veraltet Nigerien ) ist ein Bundesstaat in Westafrika . Es ist mit etwa 230 Millionen Einwohnern (2024) mit Abstand das bevölkerungsreichste Land Afrikas und weltweit das Land mit der sechstgrößten Bevölkerung . Im Zeitraum von 1989 bis 2019 hat sich die Bevölkerungszahl des Landes verdoppelt; weiterhin steigt diese stark."
-    }
    }
   ],
   "welt": [
    {
     "id": "604e7b2b64a3",
-    "headline": "USA greifen Hafen in Havanna an – Kritik aus China, Russland und von den UN",
-    "teaser": "Nach einem US-Angriff auf eine Werft in Havanna wächst die internationale Kritik. Laut Trump traf der Schlag eine militärische Anlage, UN-Generalsekretär Guterres spricht von einem Bruch des Völkerrechts.",
+    "headline": "USA verteidigen Angriff auf Kuba nach scharfer Kritik bei UN-Sondersitzung",
+    "teaser": "Nach einem US-Angriff auf eine Marineanlage in Havanna haben China und Russland bei einer Dringlichkeitssitzung der Vereinten Nationen scharfe Kritik geübt. Die USA verteidigen das Vorgehen, UN-Generalsekretär António Guterres wirft Washington einen Bruch des Völkerrechts vor.",
     "paragraphs": [
-     "Bei einer Dringlichkeitssitzung der Vereinten Nationen verteidigten die USA ihren Angriff auf Kuba, während China und Russland scharf widersprachen. Nach Angaben von Satellitenbildern wurde mindestens ein Gebäude nahezu vollständig zerstört. Vor der US-Botschaft in Nikosia auf Zypern protestierten laut Wikipedia hunderte Menschen gegen die Angriffe und werteten sie als Verstoß gegen die UN-Charta.",
-     "Die Lage in Kuba ist für viele Menschen von Unsicherheit geprägt, wie die BBC berichtet. In den US-Demokraten gibt es Kritik an der Begründung der Regierung; sie drohen laut BBC damit, die Finanzierung des Militärs einzuschränken."
+     "Laut BBC News hat Präsident Trump erklärt, die USA hätten einen militärischen Stützpunkt in Havanna getroffen, nachdem es tagelang Spekulationen über ein militärisches Vorgehen gegeben hatte. Satellitenbilder zeigten, dass mindestens ein Gebäude nahezu vollständig zerstört wurde. Auf der Dringlichkeitssitzung der UN sei zudem deutlich geworden, dass sich die USA von ihren europäischen Verbündeten etwas entfernt haben, so die Berichterstattung.",
+     "Nach Angaben der BBC sind die Menschen in Kuba verunsichert, wie es nach den Angriffen weitergeht. In Nikosia auf Zypern demonstrierten Hunderte vor der US-Botschaft gegen die Angriffe, die sie als Verletzung der UN-Charta und der Souveränität Kubas bewerten. Die US-Luftfahrtbehörde FAA hat ihr Flugverbot nach Kuba inzwischen teilweise zurückgenommen."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T21:34:32.000Z",
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T01:33:11.000Z",
     "dateOnly": false,
-    "sourceCount": 7,
+    "sourceCount": 4,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -606,11 +538,15 @@
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     {
+      "name": "Miami Herald",
+      "url": "https://www.miamiherald.com/news/business/article318773303.html"
      },
      {
       "name": "Cyprus Mail",
@@ -633,45 +569,40 @@
     }
    },
    {
-    "id": "f252e7613402",
-    "headline": "Kämpfe zwischen Sudans Armee und RSF nahe der äthiopischen Grenze fordern Zivilopfer",
-    "teaser": "Bei Gefechten zwischen der sudanesischen Armee und den Rapid Support Forces in und um Metemma in der äthiopischen Region Amhara sind laut Berichten mindestens 23 Zivilisten getötet worden. Die UN zeigen sich alarmiert über die Lage.",
+    "id": "65c1006b07c4",
+    "headline": "Unwetter in den USA: Mehrere Tote im Nordosten, Westküste bereitet sich vor",
+    "teaser": "Im Nordosten der USA sind nach heftigen Winterstürmen mindestens vier Menschen ums Leben gekommen. Auch die Westküste bereitet sich laut BBC auf schweres Wetter vor.",
     "paragraphs": [
-     "Nach Angaben der Wikipedia-Liste aktueller Ereignisse sind bei Kämpfen in und um Metemma mindestens 33 weitere Menschen verletzt worden. Die Amhara-Fano-Nationalbewegung spricht dagegen von über 102 Toten und 160 Verletzten, diese Zahlen sind jedoch nicht unabhängig überprüft.",
-     "Der UN-Nothilfekoordinator äußerte laut BBC News Sorge über Opferzahlen und tausende Menschen, die vor den Kämpfen nahe der äthiopischen Grenze fliehen."
+     "Nach Angaben der BBC kämpfen Teile des Ostens der USA mit Stromausfällen und überfluteten Straßen, nachdem die Region bereits in der Vorwoche von schweren Stürmen getroffen worden war. Laut Wikipedia sind in Rockbridge County in Virginia und in Clarkstown im Bundesstaat New York mindestens drei Menschen durch umstürzende Bäume ums Leben gekommen, die durch den Wintersturm ausgelöst wurden."
     ],
-    "category": "Konflikte",
+    "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T11:22:35.000Z",
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T02:28:36.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
-    "contradiction": true,
+    "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
      },
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
      },
      {
-      "name": "Mereja",
-      "url": "https://mereja.com/index/840927"
+      "name": "AP",
+      "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
      }
     ],
-    "importance": 6,
+    "importance": 5,
     "breaking": false,
     "image": null,
-    "background": {
-     "title": "Metemma",
-     "url": "https://de.wikipedia.org/wiki/Metemma",
-     "text": "Metemma ( amharisch መተማ mätämma ) ist ein Ort in der Provinz Amhara in Äthiopien ."
-    }
+    "background": null
    },
    {
     "id": "274c694aaf33",
@@ -684,7 +615,7 @@
     "category": "Gesellschaft",
     "ai": true,
     "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T17:54:00.000Z",
+    "time": "2026-12-30T02:07:07.000Z",
     "dateOnly": false,
     "sourceCount": 3,
     "singleSource": false,
@@ -725,53 +656,224 @@
     }
    },
    {
-    "id": "aa7101f4dde8",
-    "headline": "Ex-Premierministerin Hasina darf nicht nach Bangladesch einreisen",
-    "teaser": "Die frühere bangladischer Regierungschefin Sheikh Hasina ist an der Grenze in West-Bengal gescheitert, nach Bangladesch zurückzukehren. Sie kündigte an, nach Neu-Delhi zurückzukehren.",
-    "paragraphs": [
-     "Hasina war nach ihrer Absetzung 2024 erstmals wieder öffentlich aufgetreten, als sie am Grenzübergang Petrapole sprach. Nach Angaben aus einem Wikipedia-Überblick zu aktuellen Ereignissen wartete sie dort am Kontrollposten der Einwanderungsbehörde und wurde schließlich abgewiesen, obwohl ihr in Bangladesch ein Todesurteil im Zusammenhang mit dem Massaker im Juli droht. Laut BBC zeigt die gescheiterte Rückkehr die Risiken für Indien, das auf die Awami-Liga setzt, und belastet die Beziehungen zu Dhaka.",
-     "Die Polizei von West-Bengal nahm laut den Berichten in Bongaon drei Männer fest, die zwei Pistolen und 15 Patronen bei sich hatten. Die Behörden erklärten, sie hätten einen mutmaßlichen Plan aufgedeckt, Hasina vor ihrer geplanten Rückkehr über den Grenzübergang zu ermorden. Demnach soll ein Lokalpolitiker der BNP aus Benapole den Auftrag finanziert haben."
-    ],
-    "category": "Politik",
+    "id": "eea1daae99e5",
+    "headline": "Elfenbeinküste entsendet 750 Soldaten nach Haiti",
+    "teaser": "Die Elfenbeinküste schickt 750 Militärangehörige nach Haiti, um sich der UN-Mission zur Bekämpfung von Banden anzuschließen. Es ist der erste Militäreinsatz des Landes außerhalb Afrikas.",
+    "paragraphs": [],
+    "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-29T07:09:40.342Z",
-    "time": "2026-12-29T00:02:30.000Z",
-    "dateOnly": false,
-    "sourceCount": 5,
+    "aiAt": "2026-12-29T22:03:14.953Z",
+    "time": "2026-12-29T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 2,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
      },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/ivory-coast-haiti-gangs-troops-db64904c025e76453ff85682055864d6"
+     },
+     {
+      "name": "UPI",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Haiti_relief_location_map.jpg/960px-Haiti_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Haiti_relief_location_map.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Alexrk2"
+    },
+    "background": {
+     "title": "Haiti",
+     "url": "https://de.wikipedia.org/wiki/Haiti",
+     "text": "Haiti (gesprochen [ .mw-parser-output .IPA a{text-decoration:none} haˈiːti ]; Haitianisch-Kreolisch Ayiti \"}}\"> Ayiti \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q33491 (hat)-AFRO-Ha\\u00efti-Ayiti.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Ayiti , französisch Haïti \"}}\"> Ha\\u00efti \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q150 (fra)-Mecanautes-Ha\\u00efti.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Haïti [ a.i.ti ] ), amtlich Republik Haiti , ist ein auf der Insel Hispaniola in den Großen Antillen gelegener Inselstaat . Er umfasst den westlichen Teil der Karibikinsel, deren Ostteil die Dominikanische Republik …"
+    }
+   },
+   {
+    "id": "78d503eac6d9",
+    "headline": "Huthi melden 37 Tote nach saudischem Luftangriff auf Mocha",
+    "teaser": "Die Huthi haben die Opferzahl nach einem saudi-arabischen Luftangriff auf die jemenitische Stadt Mocha mit 37 Toten angegeben.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-29T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
      {
       "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
-     },
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": null,
+    "background": null
+   },
+   {
+    "id": "f252e7613402",
+    "headline": "UN warnen vor alarmierenden Berichten aus dem Sudan",
+    "teaser": "Die UN haben nach Angaben der BBC vor besorgniserregenden Meldungen aus dem Sudan gewarnt. Nahe der Grenze zu Äthiopien sollen zahlreiche Menschen durch Kämpfe zur Flucht gezwungen worden sein.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-29T11:22:35.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
      {
-      "name": "The Hindu",
-      "url": "https://www.thehindu.com/news/international/sheikh-hasina-return-to-bangladesh-awami-league-west-bengal-border-protests-celebrations-live-updates-december-28-2026/article71863153.ece"
-     },
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Sudan",
+     "url": "https://de.wikipedia.org/wiki/Sudan",
+     "text": "Die Republik Sudan ([ .mw-parser-output .IPA a{text-decoration:none} zu’daːn ], auch [ ’zuːdan ], englisch Republic of the Sudan , arabisch جمهورية السودان , DMG Ǧumhūriyyat as-Sūdān ) ist ein Staat in Nordost- Afrika mit Zugang zum Roten Meer . Er grenzt im Norden an Ägypten , im Osten an Eritrea , im Südosten an Äthiopien , im Süden an den Südsudan , im Südwesten an die Zentralafrikanische Republik , im Westen an den Tschad und im Nordwesten an Libyen . Mit einer Fläche von mehr als 1,8 Millionen Quadratkilometern ist das Land etwa fünfmal so groß wie Deutschland und drittgrößter Flächenstaat des afrikanischen Kontinents. Aufgrund regionaler Separatistenbewegungen und regelmäßiger …"
+    }
+   },
+   {
+    "id": "718f3abbde7d",
+    "headline": "Google meldet Diebstahl von KI-Code bei Weihnachts-Hackerangriff",
+    "teaser": "Google teilt mit, dass bei einem Hackerangriff zu Weihnachten hochentwickelter KI-Code entwendet wurde.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-30T02:07:18.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
      {
-      "name": "The New York Times",
-      "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
-     },
-     {
-      "name": "The Tribune",
-      "url": "https://www.tribuneindia.com/news/world/plot-to-assassinate-sheikh-hasina-busted-3-held-in-west-bengal/"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
      }
     ],
     "importance": 4,
     "breaking": false,
     "image": null,
-    "background": null
+    "background": {
+     "title": "Google",
+     "url": "https://de.wikipedia.org/wiki/Google",
+     "text": "Die Suchmaschine ist in viele Webbrowser standardmäßig integriert, so z. B. in Googles eigenem Webbrowser Google Chrome . Es existieren Google- Apps für iOS , Android und Windows , in denen unter anderem auch mit Sprache gesucht werden kann. Zudem gab es bis 2021 die Google Toolbar ."
+    }
+   },
+   {
+    "id": "1309ef9c4963",
+    "headline": "Iraks Regierungschef ordnet Umgliederung von Milizeinheiten an",
+    "teaser": "Der irakische Ministerpräsident Ali al-Zaidi hat laut Wikipedia angeordnet, Einheiten der Miliz Harakat Hezbollah al-Nujaba von dieser abzutrennen und der Popular Mobilization Forces zu unterstellen.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-29T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     {
+      "name": "The National",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "veröffentlicht von der NASA"
+    },
+    "background": {
+     "title": "Irak",
+     "url": "https://de.wikipedia.org/wiki/Irak",
+     "text": "Die Republik Irak (amtlich: arabisch جمهورية العراق , DMG Ǧumhūriyyat al-ʿIrāq , kurdisch كۆماری عێراق .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Komarî Êraq ), kurz (der) Irak (oder international auch Iraq ), ist ein Staat in Vorderasien . Der Irak grenzt an Kuwait , Saudi-Arabien , Jordanien , Syrien , die Türkei , Iran und den Persischen Golf und umfasst den größten Teil des zwischen Euphrat und Tigris gelegenen „Zweistromlandes“ Mesopotamien , in dem die frühesten Hochkulturen …"
+    }
+   },
+   {
+    "id": "ad6fb6396e99",
+    "headline": "Zwölf Soldaten in Kamerun bei Hinterhalt nahe dem Tschadsee getötet",
+    "teaser": "Laut dem Verteidigungsministerium Kameruns sind am Wochenende zwölf Soldaten bei einem Hinterhalt islamistischer Milizionäre in der Nähe des Tschadsees ums Leben gekommen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-30T02:43:09.383Z",
+    "time": "2026-12-29T12:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/cameroon-attack-militants-deaths-lake-chad-afe0bb42265de002235423e21a7663e7"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/ShrinkingLakeChad-1973-1997-EO.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:ShrinkingLakeChad-1973-1997-EO.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "NASA"
+    },
+    "background": {
+     "title": "Tschadsee",
+     "url": "https://de.wikipedia.org/wiki/Tschadsee",
+     "text": "Der Tschadsee ist ein abflussloser See in West -, Zentralafrika . Er liegt am Südrand der Sahara im Tschadbecken und ist aufgeteilt unter den Staaten Tschad , Kamerun , Nigeria und Niger . Zwei Dreiländerecke befinden sich im See: Kamerun-Tschad-Nigeria im südöstlichen Teil und Niger-Tschad-Nigeria im nordwestlichen Teil. Beide werden nicht mehr von der Wasserfläche des Sees bedeckt, die verbleibende Wasserfläche verteilt sich auf den Tschad und Kamerun."
+    }
    },
    {
     "id": "6d96b3f66318",
@@ -802,207 +904,6 @@
     "breaking": false,
     "image": null,
     "background": null
-   },
-   {
-    "id": "eea1daae99e5",
-    "headline": "Elfenbeinküste entsendet 750 Soldaten nach Haiti",
-    "teaser": "Die Elfenbeinküste schickt 750 Militärangehörige nach Haiti, um sich der UN-Mission zur Bekämpfung von Banden anzuschließen. Es ist der erste Militäreinsatz des Landes außerhalb Afrikas.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "UPI",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/29/1671798559056/"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Haiti_relief_location_map.jpg/960px-Haiti_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Haiti_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Alexrk2"
-    },
-    "background": {
-     "title": "Haiti",
-     "url": "https://de.wikipedia.org/wiki/Haiti",
-     "text": "Haiti (gesprochen [ .mw-parser-output .IPA a{text-decoration:none} haˈiːti ]; Haitianisch-Kreolisch Ayiti \"}}\"> Ayiti \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q33491 (hat)-AFRO-Ha\\u00efti-Ayiti.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Ayiti , französisch Haïti \"}}\"> Ha\\u00efti \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"LL-Q150 (fra)-Mecanautes-Ha\\u00efti.wav\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Haïti [ a.i.ti ] ), amtlich Republik Haiti , ist ein auf der Insel Hispaniola in den Großen Antillen gelegener Inselstaat . Er umfasst den westlichen Teil der Karibikinsel, deren Ostteil die Dominikanische Republik …"
-    }
-   },
-   {
-    "id": "16e81beaf348",
-    "headline": "Tamil Nadu ruft wegen Dürre Notstand in allen 38 Distrikten aus",
-    "teaser": "Die Regierung des indischen Bundesstaats Tamil Nadu hat wegen einer großflächigen Dürre den Notstand in allen 38 Distrikten erklärt. Zugleich sollen 6.000 Crore Rupien, umgerechnet rund 640,7 Millionen US-Dollar, für Hilfsmaßnahmen bereitgestellt werden.",
-    "paragraphs": [
-     "Der Bundesstaat, in dem rund 77,6 Millionen Menschen leben, reagiert damit auf die weit verbreitete Trockenheit. Die Mittel sollen laut Berichten, auf die sich die Wikipedia-Liste der aktuellen Ereignisse stützt, für Hilfsmaßnahmen eingesetzt werden. Die Meldung steht im Zusammenhang mit dem El-Niño-Ereignis der Jahre 2026 und 2027."
-    ],
-    "category": "Wetter",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "India Today",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG/500px-N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Infocaster at English Wikipedia"
-    },
-    "background": {
-     "title": "Tamil Nadu",
-     "url": "https://de.wikipedia.org/wiki/Tamil_Nadu",
-     "text": "Tamil Nadu ( Tamil தமிழ் நாடு Tamiḻ Nāṭu .mw-parser-output .IPA a{text-decoration:none} [ ˈt̪amɨɻˌnaːɖɯ ] ), bis 1969 Madras , ist ein Bundesstaat Indiens . Er liegt im südlichsten Teil des Subkontinents und hat rund 72 Millionen Einwohner (Volkszählung 2011) auf einer Fläche von 130.058 Quadratkilometern. Damit ist er gemessen an der Einwohnerzahl der siebtgrößte, der Fläche nach der zehntgrößte Bundesstaat Indiens. Die Hauptstadt Tamil Nadus ist Chennai (Madras)."
-    }
-   },
-   {
-    "id": "7595b4fcef68",
-    "headline": "Russische Drohnenangriffe in Kiew und Charkiw: acht Tote",
-    "teaser": "Bei russischen Drohnenangriffen in Kiew und in Barwinkowe im Gebiet Charkiw in der Ukraine sind acht Menschen getötet worden, in der Region Kiew fiel nach Angaben von DTEK zudem der Strom aus.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-28T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
-     },
-     {
-      "name": "AFP via France 24",
-      "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Roman Naumov"
-    },
-    "background": {
-     "title": "Kiew",
-     "url": "https://de.wikipedia.org/wiki/Kiew",
-     "text": "Kiew ([ .mw-parser-output .IPA a{text-decoration:none} ˈkiːɛf ]; {{Internetquelle |titel=Auswärtiges Amt ändert Schreibweise: Für deutsche Behörden wird Kiew zu Kyjiw |werk=[[Der Spiegel (online)|Der Spiegel]] |datum=2024-02-23 |url=https://www.spiegel.de/politik/deutschland/kiew-wird-kyjiw-auswaertiges-amt-aendert-schreibweise-a-377a8acd-0b49-45b5-a9a6-1f3d337c3e40 |sprache=de |abruf=2025-09-29}} \"},\"Audio\":{\"wt\":\"Uk-Київ.ogg\"},\"IPA\":{\"wt\":\"ˈkɪjɪu̯\"}},\"i\":0}}]}\"> ukrainisch Київ \"}}\"> \\u041a\\u0438\\u0457\\u0432 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0438\\u0457\\u0432.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Київ Kyjiw [ ˈkɪjɪu̯ ] ; …"
-    }
-   },
-   {
-    "id": "545bcccb96dd",
-    "headline": "Saudi-Arabien fängt Drohnen über eigenem Luftraum ab",
-    "teaser": "Saudi-Arabien hat nach Angaben aus Wikipedia-Aktualitäten drei Drohnen abgefangen, die von den Huthi aus dem von ihnen kontrollierten Jemen gestartet worden sein sollen. Zudem berichtet die von den Huthi betriebene Nachrichtenagentur Saba von einem saudischen Luftangriff in Mocha mit mehreren Todesopfern.",
-    "paragraphs": [
-     "Die Drohnen sollen aus dem von den Huthi kontrollierten Gebiet des Jemen abgeschossen worden sein, wie es in der Meldung heißt, die sich auf Al Jazeera beruft.",
-     "Die Huthi-nahe Agentur Saba meldet laut Reuters, bei einem saudischen Luftangriff in Mocha seien 28 Menschen getötet und zwölf verletzt worden; mehrere weitere gelten als vermisst."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-28T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
-     },
-     {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/middle-east/houthi-run-saba-says-more-than-10-killed-reported-saudi-strike-yemens-mocha-2026-12-28/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": null,
-    "background": null
-   },
-   {
-    "id": "3b26c3ca7b9f",
-    "headline": "Finnlands Präsident berichtet von Entschuldigung Putins für abgeschossene Rakete",
-    "teaser": "Finnlands Präsident Alexander Stubb hat laut BBC erzählt, dass Wladimir Putin sich für eine abgeschossene russische Rakete entschuldigt hat.",
-    "paragraphs": [
-     "Stubb sagte gegenüber der BBC, eine solche Entschuldigung von Putin sei eher selten."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-29T22:03:14.953Z",
-    "time": "2026-12-29T16:44:33.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 3,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Granodiorite_of_the_Fennoscandian_Shield.jpg/500px-Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Granodiorite_of_the_Fennoscandian_Shield.jpg",
-     "license": "CC BY-SA 2.5 ca",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en",
-     "author": "Óðinn"
-    },
-    "background": {
-     "title": "Finnland",
-     "url": "https://de.wikipedia.org/wiki/Finnland",
-     "text": "Finnland ( finnisch Suomi \"}}\"> Suomi \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Fi-suomi.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Suomi [ .mw-parser-output .IPA a{text-decoration:none} ˈsuɔmi ] , schwedisch Finland \"}}\"> Finland \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Sv-Finland.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Finland [ ˈfɪnland ] ), amtlich Republik Finnland (finnisch Suomen tasavalta , schwedisch Republiken Finland ), ist eine parlamentarische Republik in Nordeuropa , seit 1995 Mitglied der Europäischen Union und seit 2023 Mitglied der NATO . Finnland grenzt an Schweden , Norwegen , Russland und die …"
-    }
    }
   ],
   "bgl": [
@@ -1384,7 +1285,7 @@
    "tab": "welt",
    "ok": true,
    "count": 28,
-   "ms": 367,
+   "ms": 261,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1392,8 +1293,8 @@
    "name": "Wikipedia (Current events)",
    "tab": "welt",
    "ok": true,
-   "count": 32,
-   "ms": 202,
+   "count": 15,
+   "ms": 378,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1401,8 +1302,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18115,
+   "error": "HTTP 429",
+   "ms": 20214,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1411,7 +1312,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 669,
+   "ms": 712,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1420,7 +1321,7 @@
    "tab": "welt",
    "ok": true,
    "count": 7,
-   "ms": 2207,
+   "ms": 2277,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1429,7 +1330,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 17158,
+   "ms": 20319,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1438,7 +1339,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 9620,
+   "ms": 10257,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1447,7 +1348,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 2093,
+   "ms": 2261,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1456,7 +1357,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2391,
+   "ms": 2518,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1465,7 +1366,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2149,
+   "ms": 2262,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1473,8 +1374,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 33,
-   "ms": 923,
+   "count": 38,
+   "ms": 1230,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1483,7 +1384,7 @@
    "tab": "top",
    "ok": true,
    "count": 14,
-   "ms": 868,
+   "ms": 1555,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1492,7 +1393,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1372,
+   "ms": 1321,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1535,9 +1436,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1290,
-  "input": 2592696,
-  "output": 723213,
-  "usd": 0.621
+  "calls": 1312,
+  "input": 2635428,
+  "output": 733021,
+  "usd": 0.63
  }
 }

@@ -4,10 +4,12 @@
 
 const DATA_URL = "data/ticker.json";
 const STORE = "ticker-v2";
-const TABS = ["top", "welt", "bgl", "polizei", "wetter", "webcams"];
+const TABS = ["top", "bgl", "polizei", "wetter", "webcams"];
 const VIEWS = ["suche", "merkliste", "einstellungen"];
-const NEWS_TABS = ["top", "welt", "bgl", "polizei"];
-const TAB_NAMES = { top: "Schlagzeilen", welt: "Welt", bgl: "Berchtesgaden", polizei: "Polizei", wetter: "Wetter", webcams: "Webcams" };
+// "bayern" ist eine Rubrik auf der Startseite (kein eigener Reiter); "welt" gibt es nur noch für alte Daten
+const NEWS_TABS = ["top", "bayern", "welt", "bgl", "polizei"];
+const READ_ONLY = ["bayern", "welt"]; // Artikel lesbar, Übersicht = Startseite
+const TAB_NAMES = { top: "Schlagzeilen", bayern: "Bayern", welt: "Welt", bgl: "Berchtesgaden", polizei: "Polizei", wetter: "Wetter", webcams: "Webcams" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const safeUrl = (u) => (/^https:\/\//i.test(String(u || "")) ? String(u) : "");
@@ -29,8 +31,7 @@ const seenBefore = new Set(load$("ticker-seen", []));
 const firstVisit = seenBefore.size === 0;
 
 const TITLES = {
-  top: ["Schlagzeilen", "Die neuesten Nachrichten aus aller Welt – nur frei zugängliche Quellen, ohne Abo"],
-  welt: ["Welt", "Die wichtigsten Ereignisse – zusammengefasst aus mehreren Quellen"],
+  top: ["Schlagzeilen", "Deutschland, Welt und Bayern – eigene Berichte aus freien und Abo-Quellen"],
   bgl: ["Berchtesgadener Land", "Meldungen aus Ort und Landkreis"],
   polizei: ["Polizeimeldungen", "Berchtesgaden · Schönau a. Königssee · Ramsau · Marktschellenberg · Bischofswiesen"],
   wetter: ["Wetter", "Berchtesgaden und Berge · Morgenbericht mit Flugwetter"],
@@ -41,7 +42,6 @@ const TITLES = {
 };
 const EMPTY = {
   top: "Gerade keine Schlagzeilen verfügbar. Gleich nochmal probieren.",
-  welt: "Gerade keine Meldungen verfügbar.",
   bgl: "Aktuell keine Meldungen aus dem Berchtesgadener Land. Es wird nichts erfunden – sobald eine Quelle etwas meldet, steht es hier.",
   polizei: "Aktuell keine Polizeimeldungen aus Berchtesgaden, Schönau a. Königssee, Ramsau, Marktschellenberg oder Bischofswiesen. Das ist eine gute Nachricht.",
 };
@@ -106,11 +106,11 @@ function render() {
   document.querySelectorAll(".iconBtn[href]").forEach((a) => a.setAttribute("aria-current", a.getAttribute("href") === "#" + tab ? "page" : "false"));
   renderTop();
   const main = $("#main");
-  main.className = "wrap" + (tab === "top" ? " blv" : "");
+  main.className = "wrap" + (tab === "top" ? " front" : "");
   const [title, sub] = TITLES[tab];
   // Lagebericht-Video ganz oben auf der Startseite (und bei den Schlagzeilen)
   const lage = settings.lage && window.Lage && (tab === "top" || tab === settings.start) ? `<div class="lageSlot">${Lage.cardHtml()}</div>` : "";
-  const head = lage + `<div class="secHead"><h1>${esc(title)}</h1><p>${esc(sub)}</p></div>`;
+  const head = lage + (tab === "top" ? `<h1 class="vh">${esc(title)}</h1>` : `<div class="secHead"><h1>${esc(title)}</h1><p>${esc(sub)}</p></div>`);
   if (tab === "webcams") { main.innerHTML = head + renderCams(); renderFoot(); return; }
   if (tab === "wetter") { main.innerHTML = head + (window.Wetter ? Wetter.html() : ""); $("#foot").innerHTML = ""; return; }
   if (tab === "einstellungen") { main.innerHTML = head + renderSettings(); $("#foot").innerHTML = ""; return; }
@@ -124,13 +124,8 @@ function render() {
   const stories = data.tabs?.[tab] || [];
   let html = head;
   if (!stories.length) html += `<div class="empty">${EMPTY[tab]}</div>`;
-  else if (tab === "top") {
-    const [first, ...rest] = stories;
-    html += `<a class="bHero" ${openAttr(0)}>${pic(first, tab, true)}<div class="bOver">${bKick(first, tab)}<h2>${esc(first.headline)}</h2><p>${esc(teaserOf(first))}</p></div></a>`;
-    const grid = rest.slice(0, 4), list = rest.slice(4);
-    if (grid.length) html += `<div class="bGrid">${grid.map((s, k) => `<a class="bCard" ${openAttr(k + 1)}>${pic(s, tab)}<div class="bOver">${bKick(s, tab)}<h3>${esc(s.headline)}</h3></div></a>`).join("")}</div>`;
-    if (list.length) html += `<div class="bList">${list.map((s, k) => `<a ${openAttr(k + 5)}><div>${bKick(s, tab)}<h3>${esc(s.headline)}</h3><p>${esc(teaserOf(s))}</p></div></a>`).join("")}</div>`;
-  } else if (tab === "polizei") {
+  else if (tab === "top") html += renderFront(stories);
+  else if (tab === "polizei") {
     html += `<div class="rows">${stories.map((s, i) => row(s, i)).join("")}</div>`;
     html += `<p class="hint">Nur Meldungen, die die Polizei bereits veröffentlicht hat. Im Notfall immer <a href="tel:110">110</a>.</p>`;
   } else {
@@ -144,6 +139,52 @@ function render() {
 }
 
 const openAttr = (i, t = tab) => `href="#${t}/${i}"`;
+
+// ---------------------------------------------------------------- Startseite im Zeitungs-Layout
+const RESSORTS = [
+  ["Politik", ["Politik", "Konflikte", "Justiz"]],
+  ["Wirtschaft & Wissen", ["Wirtschaft", "Wissenschaft", "Gesundheit", "Verkehr"]],
+  ["Panorama", null],
+];
+function secBar(name, sub = "", href = "") {
+  return `<div class="secBar"><h2>${href ? `<a href="${href}">${esc(name)}</a>` : esc(name)}</h2>${sub ? `<span>${esc(sub)}</span>` : ""}</div>`;
+}
+function fKick(s, t) {
+  const lbl = s.breaking ? `<span class="eil">Eilmeldung</span>` : "";
+  return `<div class="fKick">${lbl}${isNew(s) ? `<span class="newDot">NEU</span>` : ""}<span class="dz">${esc(categoryOf(s, t))}</span></div>`;
+}
+const fMeta = (s) => `<div class="fMeta"><time datetime="${esc(s.time)}">${esc(timeLabel(s.time, s.dateOnly))}</time>${s.sourceCount > 1 ? `<span>${s.sourceCount} Quellen</span>` : ""}</div>`;
+function teaserCard(s, i, t, cls = "fCard", withText = true) {
+  return `<a class="${cls}" href="#${t}/${i}">${pic(s, t, cls === "fLead")}<div class="fBody">${fKick(s, t)}<h3>${esc(s.headline)}</h3>${withText ? `<p>${esc(teaserOf(s))}</p>` : ""}${fMeta(s)}</div></a>`;
+}
+function renderFront(stories) {
+  const idx = new Map(stories.map((s, i) => [s, i]));
+  const [lead, ...rest] = stories;
+  const side = rest.slice(0, 3), row = rest.slice(3, 7), more = rest.slice(7);
+  let h = `<section class="fTop">${teaserCard(lead, 0, "top", "fLead")}<div class="fSide">${side.map((s) => teaserCard(s, idx.get(s), "top", "fMini", false)).join("")}</div></section>`;
+  if (row.length) h += secBar("Top-Themen") + `<section class="fRow">${row.map((s) => teaserCard(s, idx.get(s), "top")).join("")}</section>`;
+  // Bayern
+  const bay = data?.tabs?.bayern || [];
+  if (bay.length) {
+    const [b0, ...bRest] = bay;
+    h += secBar("Bayern", "Nachrichten aus dem Freistaat");
+    h += `<section class="fBay">${teaserCard(b0, 0, "bayern", "fLead small")}<div class="fList">${bRest.slice(0, 6).map((s, k) => `<a href="#bayern/${k + 1}">${fKick(s, "bayern")}<h3>${esc(s.headline)}</h3>${fMeta(s)}</a>`).join("")}</div></section>`;
+  }
+  // Ressorts mit den übrigen Schlagzeilen
+  if (more.length) {
+    const used = new Set();
+    const cols = RESSORTS.map(([name, cats]) => {
+      const list = more.filter((s) => !used.has(s) && (!cats || cats.includes(categoryOf(s, "top"))));
+      list.forEach((s) => used.add(s));
+      return [name, list];
+    }).filter(([, l]) => l.length);
+    h += `<section class="fCols">${cols.map(([name, list]) => `<div class="fCol">${secBar(name)}${list.map((s, k) => k === 0 ? teaserCard(s, idx.get(s), "top", "fCard") : `<a class="fLine" href="#top/${idx.get(s)}">${fKick(s, "top")}<h3>${esc(s.headline)}</h3></a>`).join("")}</div>`).join("")}</section>`;
+  }
+  // Meistbeachtet: Themen, über die die meisten unabhängigen Quellen berichten
+  const most = [...stories].sort((a, b) => (b.sourceCount || 0) - (a.sourceCount || 0)).slice(0, 5).filter((s) => s.sourceCount > 1);
+  if (most.length >= 3) h += secBar("Meistbeachtet", "worüber die meisten Medien berichten") + `<ol class="fMost">${most.map((s) => `<li><a href="#top/${idx.get(s)}"><h3>${esc(s.headline)}</h3><span>${s.sourceCount} Quellen</span></a></li>`).join("")}</ol>`;
+  return h;
+}
 function hero(s) {
   return `<a class="hero" ${openAttr(0)}>${pic(s, tab, true)}<div>${kicker(s, tab)}<h2>${esc(s.headline)}</h2><p class="teaser">${esc(teaserOf(s))}</p>${chips(s)}</div></a>`;
 }
@@ -245,7 +286,7 @@ function openReader(t, i) {
   stopSpeaking();
   const paras = paragraphsOf(s);
   const img = s.image && safeUrl(s.image.src);
-  const credit = img ? `Foto: ${s.image.author && s.image.author !== "unbekannt" ? esc(s.image.author) + " · " : ""}<a href="${esc(safeUrl(s.image.licenseUrl) || safeUrl(s.image.page))}" target="_blank" rel="noopener">${esc(s.image.license)}</a> · <a href="${esc(safeUrl(s.image.page))}" target="_blank" rel="noopener">Wikimedia Commons</a>${s.background ? ` · Symbolbild: ${esc(s.background.title)}` : ""}` : "";
+  const credit = img && s.image.press ? `Foto: ${esc(s.image.author)} · <a href="${esc(safeUrl(s.image.page))}" target="_blank" rel="noopener">zum Originalartikel</a>` : img ? `Foto: ${s.image.author && s.image.author !== "unbekannt" ? esc(s.image.author) + " · " : ""}<a href="${esc(safeUrl(s.image.licenseUrl) || safeUrl(s.image.page))}" target="_blank" rel="noopener">${esc(s.image.license)}</a> · <a href="${esc(safeUrl(s.image.page))}" target="_blank" rel="noopener">Wikimedia Commons</a>${s.background ? ` · Symbolbild: ${esc(s.background.title)}` : ""}` : "";
   const others = list.map((o, k) => ({ o, k })).filter(({ k }) => k !== i).slice(0, 5);
   const canSpeak = "speechSynthesis" in window;
   $("#reader").innerHTML = `
@@ -262,14 +303,16 @@ function openReader(t, i) {
       ${kicker(s, t)}
       <h1 id="readerTitle">${esc(s.headline)}</h1>
       <p class="lead">${esc(teaserOf(s))}</p>
-      <div class="rMeta">${s.breaking ? `<span class="chip new">Eilmeldung</span>` : ""}${s.singleSource ? `<span class="chip">Eine Quelle</span>` : `<span class="chip ok">${s.sourceCount} unabhängige Quellen</span>`}${s.ai ? `<span>Mit KI erstellt</span>` : ""}<span>${esc(Math.max(1, Math.round([teaserOf(s), ...paras].join(" ").split(/\s+/).length / 200)))} Min. Lesezeit</span></div>
+      <div class="rByline"><b>Watzmann-Ticker-Redaktion</b>${s.ai ? " · mit KI erstellt" : ""}<br><time datetime="${esc(s.time)}">Stand: ${esc(timeLabel(s.time, s.dateOnly))}</time> · ${esc(Math.max(1, Math.round([teaserOf(s), ...paras].join(" ").split(/\s+/).length / 200)))} Min. Lesezeit</div>
+      <div class="rMeta">${s.breaking ? `<span class="chip new">Eilmeldung</span>` : ""}${s.singleSource ? `<span class="chip">Eine Quelle</span>` : `<span class="chip ok">${s.sourceCount} unabhängige Quellen</span>`}${(s.sources || []).some((l) => l.paid) ? `<span class="chip abo">Auch aus Abo-Artikeln zusammengefasst</span>` : ""}</div>
       ${img ? `<figure class="rFig">${pic(s, t, true)}<figcaption>${credit}</figcaption></figure>` : ""}
       ${s.contradiction ? `<div class="box warnBox"><h4>Achtung</h4><p>Die Quellen widersprechen sich in einzelnen Angaben. Details im Text.</p></div>` : ""}
       <div class="rText">${paras.map((p) => `<p>${esc(p)}</p>`).join("") || (s.headlineOnly ? `<p class="hint">Bisher liegt nur die Überschrift der Quelle vor. Mehr steht in der Originalmeldung.</p>` : "")}</div>
       ${s.background?.text ? `<aside class="box bg"><h4>Hintergrund: ${esc(s.background.title)}</h4><p>${esc(s.background.text)}</p><small>Aus <a href="${esc(safeUrl(s.background.url))}" target="_blank" rel="noopener">Wikipedia</a>, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-SA 4.0</a></small></aside>` : ""}
-      <h4 class="hint" style="margin:26px 0 4px;text-transform:uppercase;letter-spacing:.08em;font-size:12px">Quellen – Originalartikel frei lesbar</h4>
-      <ul class="srcList">${(s.sources || []).map((l) => `<li><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.name)} ↗</a></li>`).join("")}</ul>
-      ${s.ai ? `<p class="aiNote">Dieser Bericht wurde mit KI (${esc(data?.ai?.model || "Claude")}) ausschließlich aus den verlinkten Quellen formuliert. Fehler sind möglich – im Zweifel gilt die Originalquelle.</p>` : ""}
+      <section class="srcBox"><h4>Grundlage dieses Artikels</h4>
+      <ul class="srcList">${(s.sources || []).map((l) => `<li><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.name)} ↗</a>${l.paid ? `<span class="abo">Abo</span>` : ""}</li>`).join("")}</ul>
+      ${(s.sources || []).some((l) => l.paid) ? `<p class="hint">Bei Abo-Quellen wurden nur die frei sichtbaren Angaben (Überschrift, Anreißer) genutzt und mit frei zugänglichen Berichten zu einem eigenen Text zusammengeführt. Der Originalartikel kann ein Abo erfordern.</p>` : ""}</section>
+      ${s.ai ? `<p class="aiNote">Dieser Bericht wurde mit KI (${esc(data?.ai?.model || "Claude")}) ausschließlich aus den genannten Quellen eigenständig formuliert. Fehler sind möglich – im Zweifel gilt die Originalquelle.</p>` : ""}
       ${others.length ? `<nav class="more"><h4>Weitere Meldungen</h4>${others.map(({ o, k }) => `<a href="#${t}/${k}">${esc(o.headline)}</a>`).join("")}</nav>` : ""}
     </div>`;
   $("#reader").hidden = false;
@@ -297,6 +340,7 @@ function stopSpeaking() {
   const b = $("#rSpeak"); if (b) { b.classList.remove("on"); b.querySelector("span").textContent = "Vorlesen"; }
 }
 function closeReader(nav, back = tab) {
+  if (READ_ONLY.includes(back)) back = "top";
   if ($("#reader").hidden) return;
   stopSpeaking();
   $("#reader").hidden = true;
@@ -324,16 +368,15 @@ function renderCams() {
 
 function renderFoot() {
   if (!data) { $("#foot").innerHTML = ""; return; }
-  const used = (data.sources || []).filter((s) => s.tab === tab);
+  const used = (data.sources || []).filter((s) => s.tab === tab || (tab === "top" && (s.tab === "welt" || s.tab === "bayern")));
   const down = used.filter((s) => !s.ok);
   $("#foot").innerHTML = `
-    <p><b>Mit KI erstellt:</b> Die Berichte formuliert eine KI (${esc(data.ai?.model || "Claude")}) nur aus den verlinkten, frei zugänglichen Quellen. Fehler sind möglich – im Zweifel gilt die Originalquelle. Fotos und Hintergrundtexte stammen aus Wikipedia und Wikimedia Commons (freie Lizenzen, Urheber jeweils am Bild) und sind Symbolbilder zum Ort oder Thema.</p>
+    <p><b>Mit KI erstellt:</b> Die Berichte formuliert eine KI (${esc(data.ai?.model || "Claude")}) eigenständig aus den verlinkten Quellen; bei Abo-Artikeln nur aus den frei sichtbaren Angaben. Fehler sind möglich – im Zweifel gilt die Originalquelle. Fotos und Hintergrundtexte stammen aus Wikipedia und Wikimedia Commons (freie Lizenzen, Urheber jeweils am Bild) und sind Symbolbilder zum Ort oder Thema.</p>
     <p>Der Server prüft die Quellen alle ${esc(data.intervalMinutes || 15)} Minuten. Keine Werbung, kein Tracking.</p>
     ${down.length ? `<p class="err">Gerade nicht erreichbar: ${down.map((s) => esc(s.name)).join(", ")} – der Rest läuft weiter.</p>` : ""}
     ${used.length ? `<details><summary>Quellen und Nutzungsrechte</summary>
       <ul>${used.map((s) => `<li><b>${esc(s.name)}</b>${s.ok ? "" : " (gerade nicht erreichbar)"} – ${esc(s.license || "")}</li>`).join("")}</ul>
-      ${tab === "top" ? `<p>Schlagzeilen kommen nur aus frei zugänglichen Quellen ohne Abo. Artikel hinter Bezahlschranken (z. B. „Plus“-Artikel) werden automatisch aussortiert. Zusätzlich fließen die Quellen des Reiters „Welt“ ein.</p>` : ""}
-      ${tab === "welt" ? `<p>Texte auf Grundlage von Wikipedia stehen unter <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Daten von <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a>.</p>` : ""}
+      ${tab === "top" ? `<p>Von Bezahlartikeln (z. B. „Plus“-Artikeln) wird nichts hinter der Bezahlschranke abgerufen: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen Feed als Faktenquelle, zusammen mit frei zugänglichen Berichten zum selben Thema. Texte auf Grundlage von Wikipedia stehen unter <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Daten von <a href="https://www.gdeltproject.org/" target="_blank" rel="noopener">The GDELT Project</a>.</p>` : ""}
     </details>` : ""}`;
 }
 
@@ -394,6 +437,15 @@ function route() {
     return;
   }
   window.Lage?.close(false);
+  // Bayern (und alte Welt-Links): Artikel über der Startseite öffnen
+  if (READ_ONLY.includes(t)) {
+    const changedRO = tab !== "top";
+    tab = "top";
+    if (i === undefined) { location.replace("#top"); return; }
+    if ($("#main").children.length === 0 || changedRO) render();
+    openReader(t, Number(i));
+    return;
+  }
   const nt = all.includes(t) ? t : fallback;
   const changed = nt !== tab;
   tab = nt;

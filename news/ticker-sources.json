@@ -33,6 +33,8 @@
       "elev": 572
     }
   },
+  "pressImages": false,
+  "_pressImages": "false = nur freie Fotos (Wikimedia Commons). true = Titelbilder der Zeitungen aus deren RSS-Feeds (Bild wird direkt von der Zeitung geladen und mit Namen gekennzeichnet). Oder Liste von Quellen-IDs, z. B. [\"bbc-top\", \"dw\"].",
   "sources": [
     {
       "id": "bbc",
@@ -73,7 +75,7 @@
     },
     {
       "id": "bayern",
-      "tab": "welt",
+      "tab": "bayern",
       "type": "rss",
       "name": "Bayerische Staatsregierung",
       "url": "https://www.bayern.de/feed/",
@@ -174,6 +176,95 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "lang": "en",
       "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
+    },
+    {
+      "id": "welt-de",
+      "tab": "top",
+      "type": "rss",
+      "name": "WELT",
+      "url": "https://www.welt.de/feeds/topnews.rss",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "spiegel",
+      "tab": "top",
+      "type": "rss",
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/schlagzeilen/tops/index.rss",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "faz",
+      "tab": "top",
+      "type": "rss",
+      "name": "FAZ",
+      "url": "https://www.faz.net/rss/aktuell/",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "sz",
+      "tab": "top",
+      "type": "rss",
+      "name": "Süddeutsche Zeitung",
+      "url": "https://rss.sueddeutsche.de/rss/Topthemen",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "zeit",
+      "tab": "top",
+      "type": "rss",
+      "name": "ZEIT ONLINE",
+      "url": "https://newsfeed.zeit.de/index",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "br24",
+      "tab": "bayern",
+      "type": "rss",
+      "name": "BR24",
+      "url": "https://feeds.br24.de/rss/nachrichten",
+      "lang": "de",
+      "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
+    },
+    {
+      "id": "sz-bayern",
+      "tab": "bayern",
+      "type": "rss",
+      "name": "Süddeutsche Zeitung (Bayern)",
+      "url": "https://rss.sueddeutsche.de/rss/Bayern",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "merkur-bayern",
+      "tab": "bayern",
+      "type": "rss",
+      "name": "Münchner Merkur (Bayern)",
+      "url": "https://www.merkur.de/bayern/rssfeed.rdf",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "az-bayern",
+      "tab": "bayern",
+      "type": "rss",
+      "name": "Abendzeitung (Bayern)",
+      "url": "https://www.abendzeitung-muenchen.de/bayern/rss",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
     }
   ],
   "excluded": [
@@ -206,12 +297,12 @@
       "reason": "Die robots.txt sperrt Übersichtsseiten und RSS-Feeds für automatische Abrufe."
     },
     {
-      "name": "BILD, SPIEGEL, FAZ, Welt, SZ, Zeit",
-      "reason": "Teile hinter Bezahlschranke (BILDplus, SPIEGEL+ usw.) und Nutzungsbedingungen erlauben keine Weiterverwendung. Stattdessen frei zugängliche Quellen; Bezahl-Artikel werden zusätzlich herausgefiltert."
-    },
-    {
       "name": "The Guardian, Al Jazeera",
       "reason": "Die robots.txt sperrt den RSS-Feed für automatische Abrufe."
+    },
+    {
+      "name": "BILD",
+      "reason": "Laut Nutzungsbedingungen keine Weiterverwendung; boulevardesk, passt nicht zum Stil."
     }
   ],
   "places": "(Berchtesgaden(?!er)|Sch(ö|oe)nau|K(ö|oe)nigs+ee|Ramsau|Marktschellenberg|Bischofswiesen|Jenner|Watzmann|Ro(ß|ss)feld|Obersalzberg|Kehlstein|Hintersee|Untersberg|Stangga(ß|ss)|Loipl|Wimbachklamm|Hochkalter|Scharitzkehl|Ettenberg)",
@@ -257,5 +348,6 @@
   "webcamLicense": "Bilder direkt von foto-webcam.eu und ramsau.de geladen; Rechte bei den jeweiligen Kamerabetreibern",
   "webcamExclude": [
     "hotel-lindenhof"
-  ]
+  ],
+  "paywallPattern": "(^|[/\\-_.])(plus|premium|abo|paid|paywall|subscriber)([/\\-_.]|$)"
 }

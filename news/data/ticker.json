@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:47:17.750Z",
+ "generated": "2026-12-30T06:53:48.282Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -1120,14 +1120,14 @@
     }
    },
    {
-    "id": "95948cd59972",
-    "headline": "Fotogalerien aus dem Berchtesgadener Land zu Klettern, Ringen und Eisbahn",
-    "teaser": "Der Berchtesgadener Anzeiger hat am 30.12.2026 mehrere Bildergalerien veröffentlicht, unter anderem zur internationalen Klettermeisterschaft der Bergführer in Berchtesgaden, zu Ringkämpfen des TSV Berchtesgaden und zur Wiedereröffnung der Kunsteisbahn am Königssee.",
+    "id": "3ee1f09b1246",
+    "headline": "Alle vier KSOB-Standorte auf Jahre hinaus gesichert – Krankenhausreform: Zuweisung der Leistungsgruppen läuft",
+    "teaser": "",
     "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:17.750Z",
-    "time": "2026-12-30T06:47:17.750Z",
+    "category": "",
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-30T06:53:48.282Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -1137,118 +1137,10 @@
     "sources": [
      {
       "name": "Berchtesgadener Anzeiger",
-      "url": "https://www.berchtesgadener-anzeiger.de/fotos_galerie,-int-klettermeisterschaft-der-bergfuehrer-in-berchtesgaden-_mediagalid,10955.html"
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-alle-vier-ksobstandorte-auf-jahre-hinaus-gesichert-krankenhausreform-zuweisung-der-leistungsgruppen-_arid,1033798.html"
      }
     ],
     "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Wikiuser100"
-    },
-    "background": {
-     "title": "Berchtesgaden",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
-     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
-    }
-   },
-   {
-    "id": "c64b2943597d",
-    "headline": "Heizkosten im Berchtesgadener Land um gut ein Drittel gestiegen",
-    "teaser": "Im Landkreis Berchtesgadener Land sind die Heizkosten laut einer Lokalmeldung um gut 33 Prozent gestiegen. Betroffen sind rund 55 000 Wohnungen im Landkreis.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:17.750Z",
-    "time": "2026-12-30T06:47:17.750Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Berchtesgadener Anzeiger",
-      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land.html"
-     }
-    ],
-    "importance": 1,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg/960px-Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Johann-Faistenauer_Karte_Berchtesgadener-Land_(1626).jpg",
-     "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": "w:de:Johann Faistenauer (1577/78–1643) / Simon Stangastager (Zeitgenosse Faisten"
-    },
-    "background": {
-     "title": "Landkreis Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Landkreis_Berchtesgadener_Land",
-     "text": "Der Landkreis Berchtesgadener Land ist eine Gebietskörperschaft mit 105.118 Einwohnern ( 31. Dezember 2025 ) im Freistaat Bayern . Der Landkreis liegt im Südosten Oberbayerns an der Grenze zum österreichischen Salzburg . Kreisstadt des Landkreises ist Bad Reichenhall . Der Landkreis wurde 1972 im Zuge der Gebietsreform in Bayern aus dem ehemaligen Landkreis Berchtesgaden , einem Teil des ehemaligen Landkreises Laufen und der vormals kreisfreien Stadt Bad Reichenhall gebildet. Wie sonst üblich, wurde der Landkreis erst nach seinem Verwaltungssitz in Bad Reichenhall benannt, 1973 erfolgte auf Beschluss der Bayerischen Staatsregierung eine bis heute gültige Umbenennung nach der …"
-    }
-   },
-   {
-    "id": "702af07d1c4c",
-    "headline": "Regionalsport im Berchtesgadener Land mit Berichten zum Jahresende",
-    "teaser": "Der Berchtesgadener Anzeiger fasst aktuelle Ergebnisse, Spielberichte und Tabellenstände aus dem Regional- und Heimatsport im Berchtesgadener Land und Landkreis Traunstein zusammen.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:17.750Z",
-    "time": "2026-12-30T06:47:17.750Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Berchtesgadener Anzeiger",
-      "url": "https://www.berchtesgadener-anzeiger.de/sport/sport-aus-der-region.html"
-     }
-    ],
-    "importance": 1,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Günter Seggebäing, Coesfeld"
-    },
-    "background": {
-     "title": "Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
-     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
-    }
-   },
-   {
-    "id": "89b58cb1f4da",
-    "headline": "Beilagen beim Berchtesgadener Anzeiger anfragen",
-    "teaser": "Der Berchtesgadener Anzeiger bietet auf seiner Website ein Formular an, mit dem Unternehmen Angebote für Beilagen anfragen können.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:17.750Z",
-    "time": "2026-12-30T06:47:17.750Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Berchtesgadener Anzeiger",
-      "url": "https://www.berchtesgadener-anzeiger.de/anzeigen/baz-beilagen.html"
-     }
-    ],
-    "importance": 1,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
@@ -1563,7 +1455,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 301,
+   "ms": 315,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1572,7 +1464,7 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 254,
+   "ms": 523,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1581,7 +1473,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 20040,
+   "ms": 19765,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1590,7 +1482,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 873,
+   "ms": 717,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1599,7 +1491,7 @@
    "tab": "welt",
    "ok": true,
    "count": 7,
-   "ms": 2758,
+   "ms": 4124,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1608,7 +1500,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 10504,
+   "ms": 4242,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1617,7 +1509,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 13217,
+   "ms": 7252,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1626,7 +1518,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3405,
+   "ms": 5216,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1634,8 +1526,8 @@
    "name": "BGLand24",
    "tab": "bgl",
    "ok": false,
-   "error": "robots.txt verbietet /bgland/rssfeed.rdf",
-   "ms": 2062,
+   "error": "robots.txt verbietet /",
+   "ms": 2219,
    "license": "Nur Überschrift, Anreißer und Fakten werden ausgewertet; der Bericht ist eigenständig formuliert, mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1644,7 +1536,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 0,
-   "ms": 3638,
+   "ms": 7202,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1652,8 +1544,8 @@
    "name": "Berchtesgadener Anzeiger",
    "tab": "bgl",
    "ok": true,
-   "count": 16,
-   "ms": 15262,
+   "count": 6,
+   "ms": 8852,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1661,18 +1553,9 @@
    "name": "BR24",
    "tab": "bgl",
    "ok": false,
-   "error": "robots.txt verbietet /nachrichten/bayern/rss",
-   "ms": 2377,
+   "error": "robots.txt verbietet /nachrichten/bayern",
+   "ms": 2813,
    "license": "Öffentlich-rechtlich, frei zugänglich; nur Fakten, eigener Text mit Quellenlink"
-  },
-  {
-   "id": "gnews-bgl",
-   "name": "Google News (Regionalmedien)",
-   "tab": "bgl",
-   "ok": false,
-   "error": "robots.txt verbietet /rss/search",
-   "ms": 1807,
-   "license": "Nur Überschriften und Mediennamen als Hinweis auf weitere Berichte; Link führt zum Original"
   },
   {
    "id": "polizei-bayern",
@@ -1680,7 +1563,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 3397,
+   "ms": 5028,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1688,8 +1571,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 34,
-   "ms": 2081,
+   "count": 33,
+   "ms": 2595,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1698,7 +1581,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 2368,
+   "ms": 6005,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1707,7 +1590,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2771,
+   "ms": 4486,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1755,12 +1638,16 @@
   {
    "name": "Deutscher Wetterdienst im Berchtesgaden-Reiter",
    "reason": "Auf Wunsch entfernt (Frost- und Unwetterwarnungen standen immer oben). Die Warnungen bleiben im Wetter-Reiter."
+  },
+  {
+   "name": "Google News, RSS-Feeds von BGLand24 und BR24",
+   "reason": "Die robots.txt sperrt diese Feeds für automatische Abrufe; BGLand24 und BR24 werden stattdessen über ihre Übersichtsseiten gelesen, soweit erlaubt."
   }
  ],
  "costThisMonth": {
-  "calls": 1341,
-  "input": 2701532,
-  "output": 748103,
-  "usd": 0.644
+  "calls": 1343,
+  "input": 2707346,
+  "output": 749328,
+  "usd": 0.645
  }
 }

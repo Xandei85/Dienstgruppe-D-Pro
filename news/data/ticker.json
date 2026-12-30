@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:55:07.944Z",
+ "generated": "2026-12-30T06:57:05.493Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -445,6 +445,44 @@
     }
    },
    {
+    "id": "281177ddf9d3",
+    "headline": "Leverkusen: Mutmaßlich letzte vermisste Person geborgen",
+    "teaser": "In Leverkusen haben Retter bis zum Mittwochmorgen vier weitere Leichen geborgen, die Zahl der Todesopfer steigt damit auf acht. Die Quelle berichtet zudem, dass Polizei und Staatsanwaltschaft Ermittlungen gegen einen Hausbewohner eingeleitet haben.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-30T06:57:05.493Z",
+    "time": "2026-12-30T06:47:54.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen-mutmassliche-letzte-vermisste-person-accg-201811803.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "DrTom"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Leverkusen",
+     "url": "https://de.wikipedia.org/wiki/Leverkusen",
+     "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
+    }
+   },
+   {
     "id": "27b1fe53b5a4",
     "headline": "Aktienfavoriten der Deutschen und Chancen der Finanzprofis",
     "teaser": "Laut einer Auswertung von Tradegate und Wikifolio haben die Deutschen zuletzt bestimmte Aktien bevorzugt. Die Erhebungen zeigen zudem, welche Gewinner Finanzprofis für die Zukunft sehen.",
@@ -719,44 +757,6 @@
      "url": "https://de.wikipedia.org/wiki/Kuba",
      "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
     }
-   },
-   {
-    "id": "8c49ecfa8f05",
-    "headline": "Frankfurter Gastronomie zwischen Sternen und Schließungen",
-    "teaser": "Die Frankfurter Gastronomie verändert sich laut einem Bericht der FAZ: An der Spitze gibt es Zuwachs, zugleich entstehen mehr Konzepte, die Hochwertiges in lockerem Ambiente anbieten.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:23:15.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gastronomie-in-frankfurt-mehr-spitzenrestaurants-weniger-landgasthoefe-accg-201796324.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg/500px-Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
-     "license": "GFDL 1.2",
-     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-     "author": "Mylius"
-    },
-    "paidSources": 1,
-    "background": {
-     "title": "Frankfurt am Main",
-     "url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
-     "text": "Frankfurt am Main ( anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"De-Frankfurt a. M..ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist mit 760.656 Einwohnern ( 31. Dezember 2025 ) die bevölkerungsreichste Stadt des Landes Hessen und die fünftgrößte Deutschlands . Sie ist kreisfrei und bildet das Zentrum der Region Frankfurt am Main mit mehr als 2,3 Millionen Einwohnern. In der Metropolregion Frankfurt/Rhein-Main (Rhein-Main-Gebiet) leben etwa 5,8 Millionen Menschen."
-    }
    }
   ],
   "bayern": [
@@ -928,6 +928,44 @@
     }
    },
    {
+    "id": "8a9eb95ec7d8",
+    "headline": "Vogelgrippe-Verdacht in Legehennenbetrieb im Landkreis Augsburg",
+    "teaser": "Im Landkreis Augsburg gibt es einen Verdacht auf Vogelgrippe in einem Legehennenbetrieb, eine Bestätigung steht noch aus.",
+    "paragraphs": [],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-29T17:56:02.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Süddeutsche Zeitung (Bayern)",
+      "url": "https://www.sueddeutsche.de/bayern/vogelgrippe-landkreis-augsburg-legehennenbetrieb-h5n1-bayern-li.3602696",
+      "paid": true
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fischach_-_Willmatshofen_v_NW.JPG/500px-Fischach_-_Willmatshofen_v_NW.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Fischach_-_Willmatshofen_v_NW.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Flodur63"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Landkreis Augsburg",
+     "url": "https://de.wikipedia.org/wiki/Landkreis_Augsburg",
+     "text": "Der Landkreis Augsburg im bayerischen Regierungsbezirk Schwaben ist mit mehr als 260.000 Einwohnern der bevölkerungsmäßig zweitgrößte Landkreis Bayerns."
+    }
+   },
+   {
     "id": "ac668ce2d387",
     "headline": "Polizei warnt in der Oberpfalz vor Betrug mit gefälschten QR-Codes",
     "teaser": "In der nördlichen Oberpfalz sind der Polizei mehrere Fälle des sogenannten Quishing bekannt geworden. Dabei werden Betrüger über manipulierte QR-Codes aktiv, auch Privatleute geraten inzwischen ins Visier.",
@@ -1046,45 +1084,6 @@
      "title": "Autobahn",
      "url": "https://de.wikipedia.org/wiki/Autobahn",
      "text": "Autobahnen sind große, kreuzungsfreie Kraftfahrstraßen für den Personen- und Güterfernverkehr mit Kraftfahrzeugen . Sie haben typischerweise zwei baulich getrennte Richtungsfahrbahnen mit jeweils zwei oder mehr Fahrstreifen und meistens zusätzlich einem Seitenstreifen . Die zulässige Höchstgeschwindigkeit ist auf Autobahnen meistens höher als auf anderen Straßen. In wenigen Ländern, darunter Deutschland, gibt es auf Autobahnen keine generelle Geschwindigkeitsbegrenzung für leichte Fahrzeuge."
-    }
-   },
-   {
-    "id": "b6ce7f0a832b",
-    "headline": "Vogelgrippe-Nachweis in Geflügelbetrieb im Landkreis Augsburg",
-    "teaser": "Im Landkreis Augsburg ist in einem Geflügelbetrieb das Vogelgrippevirus H5N1 nachgewiesen worden. Für rund 6.000 Legehennen ist die Tötung vorgesehen.",
-    "paragraphs": [
-     "Nach Angaben von BR24 ist derzeit noch offen, ob es sich bei dem Fund um die besonders leicht übertragbare Form der Geflügelpest handelt. Die Meldung des Senders stammt vom 29. Dezember 2026."
-    ],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-30T06:55:07.944Z",
-    "time": "2026-12-29T16:03:27.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BR24",
-      "url": "https://www.br.de/nachrichten/bayern/gefluegelpest-verdacht-in-betrieb-mit-6-000-hennen,VfCkVnu"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Influenza_A_-_late_passage.jpg/1280px-Influenza_A_-_late_passage.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Influenza_A_-_late_passage.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Photo Credit: Content Providers(s): CDC/ Dr. Erskine Palmer"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Geflügelpest",
-     "url": "https://de.wikipedia.org/wiki/Gefl%C3%BCgelpest",
-     "text": "Die Geflügelpest wird auch als aviäre Influenza (von lateinisch avis , Vogel), als Vogelgrippe und seit 1981 überwiegend als hochpathogene Influenza-Virus-Infektion ( HPAI , H ighly P athogenic A vian I nfluenza) bezeichnet. Sie ist eine durch Viren hervorgerufene anzeigepflichtige Tierseuche , von der Hühner , Puten , Gänse , Enten , wildlebende Wasservögel und andere Vögel im Freiland und in menschlicher Obhut betroffen sein können. Bei einer Infektion mit den aggressiveren Virusstämmen führt sie meist zum Tod der infizierten Vögel , sofern sie nicht zu den Reservoirwirten gehören. Einige Varianten der Geflügelpest-Viren, insbesondere die Variante A/H5N1 , sind in Einzelfällen auf …"
     }
    }
   ],
@@ -1253,16 +1252,16 @@
    },
    {
     "id": "d857ff495ddd",
-    "headline": "Digitaler Führerschein ist im Landkreis Berchtesgadener Land nutzbar",
-    "teaser": "Inhaber eines gültigen deutschen Kartenführerscheins können ab sofort den digitalen Führerschein auf dem Smartphone nutzen, wie das Landratsamt Berchtesgadener Land mitteilt. Zugleich werden zahlreiche Fahrerlaubnis-Anliegen online angeboten.",
+    "headline": "Digitaler Führerschein im Berchtesgadener Land nutzbar",
+    "teaser": "Seit dem 18. Dezember 2026 können Inhaber eines gültigen deutschen Kartenführerscheins ihre Fahrerlaubnis auf dem Smartphone mitführen. Das Landratsamt Berchtesgadener Land begrüßt den Schritt und weist auf weitere Online-Dienste hin.",
     "paragraphs": [
-     "Laut Landratsamt Berchtesgadener Land lässt sich die Fahrerlaubnis im Inland über die offizielle i-Kfz-App des Kraftfahrt-Bundesamtes auf dem Smartphone vorzeigen. Der klassische Kartenführerschein bleibt weiterhin gültig.",
-     "Über das Online-Portal der Behörde können laut Mitteilung zahlreiche Anträge rund um die Uhr gestellt werden, etwa Neuerteilungen, Erweiterungen, Umtausch oder Ersatz bei Verlust. Ein Behördengang sei dafür nicht mehr nötig, Antrag und Unterlagen würden digital übermittelt.",
-     "Für die Online-Antragstellung ist eine Identifikation per Online-Ausweis, Europäischer ID oder ELSTER-Portal erforderlich. Fragen beantwortet die Fahrerlaubnisbehörde nach Angaben des Landratsamts telefonisch oder per E-Mail."
+     "Der neue digitale Führerschein ist im Inland als Nachweis der Fahrerlaubnis auf dem Handy verfügbar. Die dafür vorgesehene App des Kraftfahrt-Bundesamtes erlaubt laut Landratsamt ein schnelles und fälschungssicheres Vorzeigen. Der klassische Kartenführerschein bleibt weiterhin gültig.",
+     "Auch zahlreiche Verwaltungsleistungen lassen sich nach Angaben des Landratsamts inzwischen online erledigen. Dazu zählen unter anderem Neuerteilungen, Erweiterungen, Umtauschanträge und Verlängerungen, für die kein Behördengang mehr nötig ist. Seit der Einführung der ersten Onlineverfahren im Jahr 2023 haben bereits viele Landkreisbürger davon Gebrauch gemacht.",
+     "Für die Online-Antragstellung ist eine Identifikation per Online-Ausweis, Europäischer ID oder ELSTER-Portal erforderlich. Eine Anleitung am Beispiel eines Umtauschantrags steht laut Behörde auf der Website bereit. Fragen beantwortet die Fahrerlaubnisbehörde telefonisch oder per E-Mail."
     ],
     "category": "Verkehr",
     "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
+    "aiAt": "2026-12-30T06:57:05.493Z",
     "time": "2026-12-18T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -1279,17 +1278,17 @@
     "importance": 4,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg/960px-Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Johann-Faistenauer_Karte_Berchtesgadener-Land_(1626).jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Karl_Benz_F%C3%BChrerschein.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Karl_Benz_F%C3%BChrerschein.jpg",
      "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": "w:de:Johann Faistenauer (1577/78–1643) / Simon Stangastager (Zeitgenosse Faisten"
+     "licenseUrl": "",
+     "author": "An official of the Großherzoglich Badisches Bezirksamt."
     },
     "paidSources": 0,
     "background": {
-     "title": "Landkreis Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Landkreis_Berchtesgadener_Land",
-     "text": "Der Landkreis Berchtesgadener Land ist eine Gebietskörperschaft mit 105.118 Einwohnern ( 31. Dezember 2025 ) im Freistaat Bayern . Der Landkreis liegt im Südosten Oberbayerns an der Grenze zum österreichischen Salzburg . Kreisstadt des Landkreises ist Bad Reichenhall . Der Landkreis wurde 1972 im Zuge der Gebietsreform in Bayern aus dem ehemaligen Landkreis Berchtesgaden , einem Teil des ehemaligen Landkreises Laufen und der vormals kreisfreien Stadt Bad Reichenhall gebildet. Wie sonst üblich, wurde der Landkreis erst nach seinem Verwaltungssitz in Bad Reichenhall benannt, 1973 erfolgte auf Beschluss der Bayerischen Staatsregierung eine bis heute gültige Umbenennung nach der …"
+     "title": "Führerschein",
+     "url": "https://de.wikipedia.org/wiki/F%C3%BChrerschein",
+     "text": "Ein Führerschein oder ein Führerausweis ist eine amtliche Bescheinigung , die ein Vorhandensein einer Fahrerlaubnis zum Führen bestimmter Fahrzeuge auf öffentlichem Verkehrsgrund belegt."
     }
    },
    {
@@ -1420,6 +1419,18 @@
  },
  "webcams": [
   {
+   "name": "Kehlsteinhaus, 1834 m",
+   "img": "https://wtvpict.feratel.com/picture/37/3003.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3003&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
+   "name": "Berchtesgaden – Lockstein",
+   "img": "https://wtvpict.feratel.com/picture/37/3007.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3007&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
    "name": "Ramsau – Malerwinkel mit Kirche",
    "img": "https://www.ramsau.de/webcam/ramsau-kirche.jpg",
    "page": "https://www.ramsau.de/de/webcam-malerwinkel.html",
@@ -1432,6 +1443,18 @@
    "credit": "Ramsau Tourismus (ramsau.de)"
   },
   {
+   "name": "Jennerbahn",
+   "img": "https://wtvpict.feratel.com/picture/37/3004.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3004&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
+   "name": "Jenneralm",
+   "img": "https://wtvpict.feratel.com/picture/37/3009.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3009&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
    "name": "Jenner Süd",
    "img": "https://www.foto-webcam.eu/webcam/jenner-sued/current/1200.jpg",
    "page": "https://www.foto-webcam.eu/webcam/jenner-sued/",
@@ -1441,6 +1464,12 @@
    "name": "Jenner Ost",
    "img": "https://www.foto-webcam.eu/webcam/jenner-ost/current/1200.jpg",
    "page": "https://www.foto-webcam.eu/webcam/jenner-ost/",
+   "credit": "foto-webcam.eu"
+  },
+  {
+   "name": "Jenner – Windbeutelbaron",
+   "img": "https://www.foto-webcam.eu/webcam/windbeutelbaron/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/windbeutelbaron/",
    "credit": "foto-webcam.eu"
   },
   {
@@ -1456,10 +1485,94 @@
    "credit": "foto-webcam.eu"
   },
   {
+   "name": "Hochschwarzeck, Ramsau",
+   "img": "https://wtvpict.feratel.com/picture/37/3006.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3006&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
+   "name": "Ramsau – Berggasthof Gerstreit",
+   "img": "https://www.berggasthof-gerstreit.de/MOBOTIX/test.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "Berggasthof Gerstreit"
+  },
+  {
+   "name": "Obersalzberg – Rossfeld Familienlift",
+   "img": "https://webcam.rossfeld.info/webcam/rossfeld1.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "rossfeld.info"
+  },
+  {
+   "name": "Obersalzberg – Rossfeld Großer Lift",
+   "img": "https://webcam.rossfeld.info/webcam/rossfeld2.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "rossfeld.info"
+  },
+  {
+   "name": "Berchtesgaden – Oberkälberstein",
+   "img": "https://oberkaelberstein.de/webcam/oberkaelberstein.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "oberkaelberstein.de"
+  },
+  {
+   "name": "Berchtesgaden – Loipe Scharitzkehl",
+   "img": "https://www.gemeinde.berchtesgaden.de/~wcam_scharitzkehl01/wcam_scharitzkehl01/scharitzkehl.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "Markt Berchtesgaden"
+  },
+  {
+   "name": "Berchtesgaden – Aschauerweiher",
+   "img": "https://it-aschauer.de/aschauerweiher.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "it-aschauer.de"
+  },
+  {
+   "name": "Bischofswiesen – Götschen Talstation",
+   "img": "https://wtvpict.feratel.com/picture/37/3345.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3345&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
+   "name": "Bischofswiesen – Götschen Bergstation (nur im Winter)",
+   "img": "https://it-aschauer.de/goetschen.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "it-aschauer.de"
+  },
+  {
    "name": "Bischofswiesen – Vorderloiplsau",
    "img": "https://www.foto-webcam.eu/webcam/vorderloiplsau/current/1200.jpg",
    "page": "https://www.foto-webcam.eu/webcam/vorderloiplsau/",
    "credit": "foto-webcam.eu"
+  },
+  {
+   "name": "Schönau a. Königssee – Gotzenalm",
+   "img": "https://gotzenalm.de/WebCam/Gotzenalm/gotzenalm.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "gotzenalm.de"
+  },
+  {
+   "name": "Untersberg – Stöhrhaus, 1894 m",
+   "img": "https://www.foto-webcam.eu/webcam/stoehrhaus/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/stoehrhaus/",
+   "credit": "foto-webcam.eu"
+  },
+  {
+   "name": "Untersberg – Toni-Lenz-Hütte",
+   "img": "https://www.rauter-it.at/webcam-upload/tonilenz/tonilenz.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "Toni-Lenz-Hütte"
+  },
+  {
+   "name": "Hoher Göll – Carl-von-Stahl-Haus, 1733 m",
+   "img": "https://www.foto-webcam.eu/webcam/stahlhaus/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/stahlhaus/",
+   "credit": "foto-webcam.eu"
+  },
+  {
+   "name": "Högl",
+   "img": "https://wtvpict.feratel.com/picture/37/3005.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3005&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
   },
   {
    "name": "Hochstaufen / Bad Reichenhall",
@@ -1468,7 +1581,7 @@
    "credit": "foto-webcam.eu"
   }
  ],
- "webcamLicense": "Bilder direkt von foto-webcam.eu und ramsau.de geladen; Rechte bei den jeweiligen Kamerabetreibern",
+ "webcamLicense": "Bilder direkt von den Kamerabetreibern geladen (feratel, foto-webcam.eu, ramsau.de, rossfeld.info u. a.); Rechte bei den jeweiligen Kamerabetreibern",
  "sources": [
   {
    "id": "bbc",
@@ -1476,7 +1589,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 229,
+   "ms": 451,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1485,7 +1598,7 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 324,
+   "ms": 279,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1494,7 +1607,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 19475,
+   "ms": 19653,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1503,7 +1616,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 830,
+   "ms": 650,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1512,7 +1625,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 7,
-   "ms": 3494,
+   "ms": 2554,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1521,7 +1634,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 8101,
+   "ms": 7080,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1530,7 +1643,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 16167,
+   "ms": 10121,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1539,7 +1652,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 3234,
+   "ms": 2885,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1548,7 +1661,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3526,
+   "ms": 3318,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1557,7 +1670,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 3188,
+   "ms": 2988,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1566,7 +1679,7 @@
    "tab": "top",
    "ok": true,
    "count": 33,
-   "ms": 906,
+   "ms": 937,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1575,7 +1688,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 1133,
+   "ms": 1672,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1584,7 +1697,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2593,
+   "ms": 2354,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1593,7 +1706,7 @@
    "tab": "top",
    "ok": true,
    "count": 25,
-   "ms": 2545,
+   "ms": 2357,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1602,7 +1715,7 @@
    "tab": "top",
    "ok": true,
    "count": 20,
-   "ms": 2805,
+   "ms": 2002,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1611,7 +1724,7 @@
    "tab": "top",
    "ok": true,
    "count": 40,
-   "ms": 1923,
+   "ms": 1697,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1620,7 +1733,7 @@
    "tab": "top",
    "ok": true,
    "count": 15,
-   "ms": 2181,
+   "ms": 2581,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1629,7 +1742,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 40,
-   "ms": 5290,
+   "ms": 3319,
    "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
   },
   {
@@ -1638,7 +1751,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 15,
-   "ms": 2590,
+   "ms": 2038,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   }
  ],
@@ -1685,9 +1798,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1388,
-  "input": 2832496,
-  "output": 776721,
-  "usd": 0.672
+  "calls": 1395,
+  "input": 2852783,
+  "output": 782084,
+  "usd": 0.676
  }
 }

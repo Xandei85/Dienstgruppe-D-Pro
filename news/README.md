@@ -84,7 +84,6 @@ Die Liste steht in `news/ticker-sources.json` (Name, Adresse, Lizenz). Geprüft 
 | BGL | Landratsamt Berchtesgadener Land | Pressemitteilungen mit Quellenangabe frei |
 | BGL | Nationalpark Berchtesgaden | amtliche Mitteilungen, mit Quellenangabe |
 | BGL | BGLand24 (RSS), Passauer Neue Presse, Berchtesgadener Anzeiger, BR24 | nur frei sichtbare Überschrift, Anreißer und Fakten; eigener Text mit Link zum Original, Bezahlschranken werden nicht umgangen |
-| BGL | Google News (Suche nach den fünf Gemeinden) | nur Überschrift und Medienname als zusätzliche Quelle |
 | BGL | Lawinenwarndienst Bayern (RSS) | Pressemitteilungen frei |
 | Polizei | Polizeipräsidium Oberbayern Süd (RSS) | offizieller Feed, robots.txt erlaubt /rss/; nur Meldungen mit den 5 Orten |
 | Schlagzeilen | BBC, Deutsche Welle, NPR (RSS) | frei zugänglich, Feeds zur nicht-kommerziellen Nutzung mit Quellenangabe; Bezahl-Artikel werden gefiltert |

@@ -111,16 +111,16 @@
     {
       "id": "bgland24",
       "tab": "bgl",
-      "type": "rss",
+      "type": "html",
       "name": "BGLand24",
       "urls": [
-        "https://www.bgland24.de/rssfeed.rdf",
-        "https://www.bgland24.de/bgland/rssfeed.rdf"
+        "https://www.bgland24.de/bgland/",
+        "https://www.bgland24.de/"
       ],
       "lang": "de",
       "placesOnly": true,
-      "readMeta": true,
-      "license": "Nur Überschrift, Anreißer und Fakten werden ausgewertet; der Bericht ist eigenständig formuliert, mit Quellenlink. Bezahlinhalte werden nicht umgangen."
+      "license": "Nur Überschrift, Anreißer und Fakten werden ausgewertet; der Bericht ist eigenständig formuliert, mit Quellenlink. Bezahlinhalte werden nicht umgangen.",
+      "linkPattern": "-9\\d{7}\\.html$"
     },
     {
       "id": "pnp",
@@ -131,7 +131,7 @@
         "https://www.pnp.de/lokales/landkreis-berchtesgadener-land/",
         "https://www.pnp.de/lokales/berchtesgadener-land/"
       ],
-      "linkPattern": "/lokales/[^\"'#?]*\\d{5,}",
+      "linkPattern": "-\\d{7,}$",
       "lang": "de",
       "placesOnly": true,
       "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
@@ -142,36 +142,26 @@
       "type": "html",
       "name": "Berchtesgadener Anzeiger",
       "urls": [
+        "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land.html",
         "https://www.berchtesgadener-anzeiger.de/"
       ],
       "lang": "de",
       "placesOnly": true,
-      "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
+      "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen.",
+      "linkPattern": "_arid,\\d+\\.html$"
     },
     {
       "id": "br24",
       "tab": "bgl",
-      "type": "rss",
+      "type": "html",
       "name": "BR24",
       "urls": [
-        "https://www.br.de/nachrichten/meldungen/rss",
-        "https://www.br.de/nachrichten/rss/regional/oberbayern",
-        "https://www.br.de/nachrichten/bayern/rss"
+        "https://www.br.de/nachrichten/bayern"
       ],
       "lang": "de",
       "placesOnly": true,
-      "readMeta": true,
-      "license": "Öffentlich-rechtlich, frei zugänglich; nur Fakten, eigener Text mit Quellenlink"
-    },
-    {
-      "id": "gnews-bgl",
-      "tab": "bgl",
-      "type": "gnews",
-      "name": "Google News (Regionalmedien)",
-      "url": "https://news.google.com/rss/search?q=%22Berchtesgaden%22+OR+%22Ramsau+bei+Berchtesgaden%22+OR+%22Marktschellenberg%22+OR+%22Bischofswiesen%22+OR+%22Sch%C3%B6nau+am+K%C3%B6nigssee%22+when:14d&hl=de&gl=DE&ceid=DE:de",
-      "lang": "de",
-      "placesOnly": true,
-      "license": "Nur Überschriften und Mediennamen als Hinweis auf weitere Berichte; Link führt zum Original"
+      "license": "Öffentlich-rechtlich, frei zugänglich; nur Fakten, eigener Text mit Quellenlink",
+      "linkPattern": "^/nachrichten/[^,]+,[A-Za-z0-9]{6,}$"
     },
     {
       "id": "polizei-bayern",
@@ -256,6 +246,10 @@
     {
       "name": "Deutscher Wetterdienst im Berchtesgaden-Reiter",
       "reason": "Auf Wunsch entfernt (Frost- und Unwetterwarnungen standen immer oben). Die Warnungen bleiben im Wetter-Reiter."
+    },
+    {
+      "name": "Google News, RSS-Feeds von BGLand24 und BR24",
+      "reason": "Die robots.txt sperrt diese Feeds für automatische Abrufe; BGLand24 und BR24 werden stattdessen über ihre Übersichtsseiten gelesen, soweit erlaubt."
     }
   ],
   "places": "(Berchtesgaden(?!er)|Sch(ö|oe)nau|K(ö|oe)nigs+ee|Ramsau|Marktschellenberg|Bischofswiesen|Jenner|Watzmann|Ro(ß|ss)feld|Obersalzberg|Kehlstein|Hintersee|Untersberg|Stangga(ß|ss)|Loipl|Wimbachklamm|Hochkalter|Scharitzkehl|Ettenberg)",

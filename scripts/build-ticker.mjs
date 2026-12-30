@@ -319,14 +319,21 @@ async function addMeta(src, i) {
 
 // Webseite ohne Feed: Artikel-Links der Übersicht, deren Linktext einen der Orte nennt (danach die neuesten übrigen)
 async function fetchHtmlList(src) {
-  const html = await getFirst(src);
-  const host = new URL(src.url).hostname;
   const re = src.linkPattern ? new RegExp(src.linkPattern) : /\/[^"'#?]*(\d{5,}|\.html?)(?:$|[?#])/;
-  const found = [...html.matchAll(/<a\b[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]{0,600}?)<\/a>/gi)]
-    .map((m) => { try { return { url: new URL(decode(m[1]), src.url).href, label: strip(m[2]) }; } catch { return null; } })
-    .filter((f) => f && new URL(f.url).hostname === host && re.test(new URL(f.url).pathname) && f.label.length >= 20);
+  const found = [];
+  let last;
+  for (const listUrl of src.urls || [src.url]) { // alle Übersichtsseiten zusammen auswerten
+    let html;
+    try { html = await get(listUrl); } catch (e) { last = e; log(`  ${src.id}: ${listUrl} → ${e.message}`); continue; }
+    const host = new URL(listUrl).hostname;
+    const links = [...html.matchAll(/<a\b[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]{0,600}?)<\/a>/gi)]
+      .map((m) => { try { return { url: new URL(decode(m[1]), listUrl).href, label: strip(m[2]) }; } catch { return null; } })
+      .filter((f) => f && new URL(f.url).hostname === host && re.test(new URL(f.url).pathname) && f.label.length >= 20);
+    log(`  ${src.id}: ${links.length} Artikel-Links auf ${listUrl}`);
+    found.push(...links);
+  }
+  if (!found.length && last) throw last;
   const uniq = [...new Map(found.map((f) => [f.url, f])).values()];
-  log(`  ${src.id}: ${uniq.length} Artikel-Links auf ${src.url}`);
   if (!uniq.length) throw new Error("keine Artikel-Links gefunden");
   const pick = [...uniq.filter((f) => PLACES.test(f.label)), ...uniq.filter((f) => !PLACES.test(f.label)).slice(0, 10)].slice(0, 20);
   const out = [];

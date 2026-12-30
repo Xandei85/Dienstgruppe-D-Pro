@@ -99,6 +99,7 @@ function parseRss(xml, src) {
       title: strip(tag(b, "title")), url,
       text: body.replace(/Der Beitrag .* erschien zuerst auf .*$/, "").slice(0, 2500),
       date: iso(strip(tag(b, "pubDate") || tag(b, "dc:date") || tag(b, "published") || tag(b, "updated"))),
+      image: decode((b.match(/<(?:enclosure|media:content|media:thumbnail)[^>]+url=["'](https:[^"']+\.(?:jpe?g|png|webp)[^"']*)["']/i) || [])[1] || ""),
     });
   }).filter((i) => i.title.length >= 15 && i.title !== i.domain && i.url && !(src.skip && new RegExp(src.skip, "i").test(i.title)));
 }
@@ -160,9 +161,10 @@ function findDate(text) {
   if (m) return new Date(Date.UTC(+m[3], MONTH_DE[m[2].toLowerCase()] - 1, +m[1], 9)).toISOString();
   return null;
 }
+const PAGE_V = 5;
 async function readPage(url) {
   const c = cache.pages[url];
-  if (c && c.v === 4 && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
+  if (c && c.v === PAGE_V && NOW - c.fetched < 7 * 24 * HOUR) { c.used = NOW; return c; }
   const html = await get(url);
   const { document } = parseHTML(html);
   const meta = (n) => document.querySelector(`meta[name="${n}"], meta[property="${n}"]`)?.getAttribute("content") || "";
@@ -178,7 +180,10 @@ async function readPage(url) {
   }
   const textDate = findDate(text);
   const date = textDate || iso(art.publishedTime) || iso(meta("article:published_time")) || iso((html.match(/datetime=["']([^"']+)["']/) || [])[1]);
-  const page = { v: 3, title, text, date, dateOnly: !!textDate, fetched: NOW, used: NOW };
+  // Titelbild und Anreißer, die die Seite selbst öffentlich angibt (auch bei Bezahlartikeln frei sichtbar)
+  const image = /^https:\/\//.test(meta("og:image")) ? meta("og:image") : "";
+  const description = strip(meta("og:description") || meta("description"));
+  const page = { v: PAGE_V, title, text, description, image, date, dateOnly: !!textDate, fetched: NOW, used: NOW };
   cache.pages[url] = page;
   return page;
 }
@@ -291,14 +296,79 @@ async function fetchPresseportal(src) {
   return out;
 }
 
+// Mehrere mögliche Adressen (urls): die erste, die antwortet, gewinnt
+async function getFirst(src) {
+  let last;
+  for (const url of src.urls || [src.url]) {
+    try { const body = await get(url); src.url = url; return body; } catch (e) { last = e; log(`  ${src.id}: ${url} → ${e.message}`); }
+  }
+  throw last || new Error("keine Adresse");
+}
+
+// Regionalzeitungen: Artikel-Detailseite nur nach dem frei sichtbaren Teil lesen (Überschrift, Anreißer,
+// Titelbild aus den Meta-Angaben, frei lesbarer Text). Eine Bezahlschranke wird nicht umgangen.
+async function addMeta(src, i) {
+  try {
+    const p = await readPage(i.url);
+    const free = [p.description, p.text].filter(Boolean).join(" ").slice(0, 3000);
+    if (free.length > (i.text || "").length) i.text = free;
+    if (!i.image && p.image) i.image = p.image;
+    if (p.date && !i.date) i.date = p.date;
+  } catch (e) { log(`  ${src.id}: ${i.url} → ${e.message}`); }
+}
+
+// Webseite ohne Feed: Artikel-Links der Übersicht, deren Linktext einen der Orte nennt (danach die neuesten übrigen)
+async function fetchHtmlList(src) {
+  const html = await getFirst(src);
+  const host = new URL(src.url).hostname;
+  const re = src.linkPattern ? new RegExp(src.linkPattern) : /\/[^"'#?]*(\d{5,}|\.html?)(?:$|[?#])/;
+  const found = [...html.matchAll(/<a\b[^>]*href=["']([^"'#]+)["'][^>]*>([\s\S]{0,600}?)<\/a>/gi)]
+    .map((m) => { try { return { url: new URL(decode(m[1]), src.url).href, label: strip(m[2]) }; } catch { return null; } })
+    .filter((f) => f && new URL(f.url).hostname === host && re.test(new URL(f.url).pathname) && f.label.length >= 20);
+  const uniq = [...new Map(found.map((f) => [f.url, f])).values()];
+  log(`  ${src.id}: ${uniq.length} Artikel-Links auf ${src.url}`);
+  if (!uniq.length) throw new Error("keine Artikel-Links gefunden");
+  const pick = [...uniq.filter((f) => PLACES.test(f.label)), ...uniq.filter((f) => !PLACES.test(f.label)).slice(0, 10)].slice(0, 20);
+  const out = [];
+  for (const f of pick) {
+    const fresh = !cache.pages[f.url];
+    const i = item(src, { title: f.label.slice(0, 200), url: f.url, text: "", date: null });
+    await addMeta(src, i);
+    const p = cache.pages[f.url];
+    if (p?.title && p.title.length >= 15) i.title = p.title;
+    if (p?.date) { i.date = p.date; i.dateOnly = p.dateOnly; }
+    i.id = hash(i.url);
+    if (PLACES.test(i.title + " " + i.text.slice(0, 1500))) out.push(i);
+    if (fresh) await sleep(400);
+  }
+  return out;
+}
+
+// Google News (Suche nach den fünf Gemeinden): nur Überschrift + Medienname. Zeigt, welche Zeitungen
+// sonst noch berichten, und zählt als zusätzliche unabhängige Quelle.
+async function fetchGnews(src) {
+  const xml = await get(src.url);
+  return (xml.match(/<item\b[\s\S]*?<\/item>/gi) || []).slice(0, 60).map((b) => {
+    const srcTag = b.match(/<source[^>]*url=["']([^"']+)["'][^>]*>([\s\S]*?)<\/source>/i);
+    const publisher = srcTag ? strip(srcTag[2]) : "";
+    const title = strip(tag(b, "title")).replace(/\s+[-–|]\s+[^-–|]{2,60}$/, ""); // „Überschrift - Zeitung“
+    const url = strip(tag(b, "link"));
+    return item(src, { title, url, publisher: publisher || src.name, domain: srcTag ? domainOf(srcTag[1]) : "news.google.com", text: "", date: iso(strip(tag(b, "pubDate"))), viaGnews: true });
+  }).filter((i) => i.title.length >= 15 && i.url && PLACES.test(i.title) && !/bgland24|pnp\.de|berchtesgadener-anzeiger|br\.de/.test(i.domain));
+}
+
 const fetchers = {
   presseportal: fetchPresseportal,
+  html: fetchHtmlList,
+  gnews: fetchGnews,
   rss: async (s) => {
-    const list = parseRss(await get(s.url), s);
+    const list = parseRss(await getFirst(s), s);
     const keep = s.placesOnly ? list.filter((i) => PLACES.test(i.title + " " + i.text)) : list;
     if (s.readDetails) for (const i of keep) {
       try { const p = await readPage(i.url); if (p.text.length > (i.text || "").length) i.text = p.text; } catch (e) { log(`  ${s.id}: ${i.url} → ${e.message}`); }
     }
+    if (s.readMeta) for (const i of keep.slice(0, 15)) { const fresh = !cache.pages[i.url]; await addMeta(s, i); if (fresh) await sleep(300); }
+    if (s.placesOnly && s.tab === "bgl") log(`  ${s.id}: ${list.length} Meldungen im Feed, ${keep.length} aus den fünf Gemeinden`);
     if (s.tab === "polizei") log(`  ${s.id}: ${list.length} Meldungen im Feed, ${keep.length} aus dem Raum Berchtesgaden`);
     return keep;
   },
@@ -341,7 +411,7 @@ const PAYWALL = new RegExp(cfg.paywallPattern || "(^|[/\\-_.])(plus|premium|abo|
 const welt = items.filter((i) => i.tab === "welt" && ageH(i) < 36 && ageH(i) > -2);
 // Schlagzeilen: frischeste Weltnachrichten (12 Std.), eigene Quellen + Welt-Quellen, ohne Bezahl-Artikel
 const top = items.filter((i) => (i.tab === "top" || (i.tab === "welt" && !i.viaGdelt)) && ageH(i) < 12 && ageH(i) > -2 && !PAYWALL.test(pathOf(i.url)) && !/\b(plus|premium|abo)\b\s*[:|]|\+\s*$|^\s*\+|BILDplus|SPIEGEL\+|F\+|Z\+|SZ Plus/i.test(i.title));
-const bgl = items.filter((i) => i.tab === "bgl" && (i.warning || (ageH(i) < 24 * 21 && ageH(i) > -2)));
+const bgl = items.filter((i) => i.tab === "bgl" && !i.warning && ageH(i) < 24 * 21 && ageH(i) > -2);
 for (const i of items.filter((i) => i.tab === "polizei")) { const { tok, ...rest } = i; cache.police[i.id] = rest; }
 for (const [k, v] of Object.entries(cache.police)) if (NOW - Date.parse(v.date) > 30 * 24 * HOUR) delete cache.police[k];
 const pol = Object.values(cache.police).filter((i) => ageH(i) < 24 * 30 && ageH(i) > -2);
@@ -392,7 +462,8 @@ async function ask(system, user, outSchema, maxTokens = 3000) {
   return JSON.parse(txt);
 }
 
-async function clusterWorld(groups, pool = welt, key = "cluster", focus = "weltweit bedeutendsten") {
+const WORLD_RUBRIC = "Menschenleben, Zahl der Betroffenen, internationale Politik, Sicherheit und Wirtschaft zählen viel; Sport, Unterhaltung, Prominente und Regionales wenig.";
+async function clusterWorld(groups, pool = welt, key = "cluster", focus = "weltweit bedeutendsten", rubric = WORLD_RUBRIC) {
   cache[key] ||= { at: 0, events: [] };
   const state = cache[key];
   const byId = new Map(pool.map((i) => [i.id, i]));
@@ -406,8 +477,8 @@ async function clusterWorld(groups, pool = welt, key = "cluster", focus = "weltw
       const r = await ask(
         "Du ordnest Nachrichtenmeldungen. Jede Zeile ist eine Gruppe: Kennung | Quellen | Überschrift (Deutsch oder Englisch). " +
         "Fasse Gruppen zusammen, die dasselbe konkrete Ereignis betreffen (auch über Sprachen hinweg). " +
-        `Wähle dann die bis zu 20 ${focus} Ereignisse aus und bewerte ihre Tragweite mit importance von 1 (gering) bis 10 (sehr groß): " +
-        "Menschenleben, Zahl der Betroffenen, internationale Politik, Sicherheit und Wirtschaft zählen viel; Sport, Unterhaltung, Prominente und Regionales wenig. Nutze nur die Zeilen, erfinde nichts.`,
+        `Wähle dann die bis zu 20 ${focus} Ereignisse aus und bewerte ihre Tragweite mit importance von 1 (gering) bis 10 (sehr groß): ` +
+        `${rubric} Nutze nur die Zeilen, erfinde nichts.`,
         lines,
         schema({ events: { type: "array", items: schema({ groups: { type: "array", items: { type: "string" } }, importance: { type: "integer" } }) } }),
         4000,
@@ -445,11 +516,13 @@ const score = (e, perHour) => {
 };
 
 const weltEvents = (await clusterWorld(pregroup(welt))).filter((e) => !e.items.every((i) => i.viaGdelt) || independent(e.items) >= 3);
-const bglEvents = pregroup(bgl).map((g) => ({ items: g.items, importance: Math.max(...g.items.map((i) => i.importance || 4)) }));
+const BGL_RUBRIC = "Es geht nur um die Gemeinden Berchtesgaden, Ramsau bei Berchtesgaden, Marktschellenberg, Bischofswiesen und Schönau am Königssee: Unglücke, Gemeindepolitik, Verkehr, Bauprojekte, Wirtschaft und Tourismus vor Ort zählen viel; Mitteilungen von Landratsamt und Nationalpark, die die Region betreffen, mittel; Termine, Vereinsnachrichten und Meldungen, die die fünf Orte nur am Rande nennen, wenig.";
+const bglEvents = (await clusterWorld(pregroup(bgl), bgl, "clusterBgl", "für die fünf Gemeinden wichtigsten", BGL_RUBRIC))
+  .filter((e) => !e.items.every((i) => i.viaGnews) || independent(e.items) >= 2); // nur Google-News-Überschrift allein reicht nicht
 const topEvents = await clusterWorld(pregroup(top), top, "clusterTop", "aktuell wichtigsten und meistbeachteten");
 const topTop = topEvents.map((e) => ({ ...e, score: score(e, 0.6) })).sort((a, b) => b.score - a.score).slice(0, 15);
 const topWelt = weltEvents.map((e) => ({ ...e, score: score(e, 0.15) })).sort((a, b) => b.score - a.score).slice(0, 10);
-const topBgl = bglEvents.map((e) => ({ ...e, score: score(e, 0.8 / 24) })).sort((a, b) => b.score - a.score).slice(0, 10);
+const topBgl = bglEvents.map((e) => ({ ...e, score: score(e, 0.8 / 24) })).sort((a, b) => b.score - a.score).slice(0, cfg.bglMax || 10);
 // Polizei: einfach die neuesten Meldungen
 const topPol = pregroup(pol).map((g) => ({ items: g.items, importance: 4 })).sort((a, b) => Date.parse(b.items[0].date) - Date.parse(a.items[0].date)).slice(0, 12);
 
@@ -538,6 +611,13 @@ async function topicInfo(topic) {
   return info;
 }
 
+// Titelbild der Zeitung selbst (nur im Berchtesgaden-Reiter und nur, wenn pressImages eingeschaltet ist)
+function pressImage(its, tab) {
+  if (tab !== "bgl" || !cfg.pressImages) return null;
+  const i = its.find((x) => x.image && /^https:\/\//.test(x.image));
+  return i ? { src: i.image, page: i.url, license: "© " + i.publisher, licenseUrl: i.url, author: i.publisher, press: true } : null;
+}
+
 let generations = 0;
 const usedKeys = new Set();
 async function writeStory(e, tab) {
@@ -559,7 +639,7 @@ async function writeStory(e, tab) {
   const sourceTexts = its.flatMap((i) => [i.title, i.text]);
   const story = {
     id: key, tab, factsKey, ids: e.items.map((i) => i.id), indep, headlineOnly, used: NOW,
-    headline: old?.headline || its.find((i) => i.lang === "de")?.title || its[0].title,
+    headline: old?.headline || its.find((i) => i.lang === "de" && !i.viaGnews)?.title || its.find((i) => i.lang === "de")?.title || its[0].title,
     sentences: old?.sentences || [], teaser: old?.teaser || "", paragraphs: old?.paragraphs || [], category: old?.category || "", imageTopic: old?.imageTopic || "",
     contradiction: old?.contradiction || false, ai: old?.ai || false, aiAt: old?.aiAt || 0, v: old?.v || 1,
   };
@@ -617,7 +697,7 @@ async function writeStory(e, tab) {
     warning: its.some((i) => i.warning), sources: links.slice(0, 8),
     importance: e.importance || 0,
     breaking: tab === "top" && (e.importance || 0) >= 7 && Math.min(...e.items.map(ageH)) < 1.5,
-    image: topic?.image || null,
+    image: pressImage(its, tab) || topic?.image || null,
     background: topic?.text ? { title: topic.title, url: topic.url, text: topic.text } : null,
   };
 }

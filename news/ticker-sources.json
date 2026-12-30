@@ -100,35 +100,6 @@
       "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
     },
     {
-      "id": "dwd",
-      "tab": "bgl",
-      "type": "dwd",
-      "name": "Deutscher Wetterdienst",
-      "url": "https://api.brightsky.dev/alerts",
-      "lang": "de",
-      "region": "Berchtesgadener Land",
-      "link": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden",
-      "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst",
-      "points": [
-        [
-          47.63,
-          13.003
-        ],
-        [
-          47.725,
-          12.877
-        ],
-        [
-          47.84,
-          12.977
-        ],
-        [
-          47.607,
-          12.895
-        ]
-      ]
-    },
-    {
       "id": "lawinen",
       "tab": "bgl",
       "type": "rss",
@@ -136,6 +107,71 @@
       "url": "https://lawinenwarndienst.bayern.de/feed/",
       "lang": "de",
       "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
+    },
+    {
+      "id": "bgland24",
+      "tab": "bgl",
+      "type": "rss",
+      "name": "BGLand24",
+      "urls": [
+        "https://www.bgland24.de/rssfeed.rdf",
+        "https://www.bgland24.de/bgland/rssfeed.rdf"
+      ],
+      "lang": "de",
+      "placesOnly": true,
+      "readMeta": true,
+      "license": "Nur Überschrift, Anreißer und Fakten werden ausgewertet; der Bericht ist eigenständig formuliert, mit Quellenlink. Bezahlinhalte werden nicht umgangen."
+    },
+    {
+      "id": "pnp",
+      "tab": "bgl",
+      "type": "html",
+      "name": "Passauer Neue Presse",
+      "urls": [
+        "https://www.pnp.de/lokales/landkreis-berchtesgadener-land/",
+        "https://www.pnp.de/lokales/berchtesgadener-land/"
+      ],
+      "linkPattern": "/lokales/[^\"'#?]*\\d{5,}",
+      "lang": "de",
+      "placesOnly": true,
+      "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
+    },
+    {
+      "id": "anzeiger",
+      "tab": "bgl",
+      "type": "html",
+      "name": "Berchtesgadener Anzeiger",
+      "urls": [
+        "https://www.berchtesgadener-anzeiger.de/"
+      ],
+      "lang": "de",
+      "placesOnly": true,
+      "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
+    },
+    {
+      "id": "br24",
+      "tab": "bgl",
+      "type": "rss",
+      "name": "BR24",
+      "urls": [
+        "https://www.br.de/nachrichten/meldungen/rss",
+        "https://www.br.de/nachrichten/rss/regional/oberbayern",
+        "https://www.br.de/nachrichten/bayern/rss"
+      ],
+      "lang": "de",
+      "placesOnly": true,
+      "readMeta": true,
+      "license": "Öffentlich-rechtlich, frei zugänglich; nur Fakten, eigener Text mit Quellenlink"
+    },
+    {
+      "id": "gnews-bgl",
+      "tab": "bgl",
+      "type": "gnews",
+      "name": "Google News (Regionalmedien)",
+      "url": "https://news.google.com/rss/search?q=%22Berchtesgaden%22+OR+%22Ramsau+bei+Berchtesgaden%22+OR+%22Marktschellenberg%22+OR+%22Bischofswiesen%22+OR+%22Sch%C3%B6nau+am+K%C3%B6nigssee%22+when:14d&hl=de&gl=DE&ceid=DE:de",
+      "lang": "de",
+      "placesOnly": true,
+      "license": "Nur Überschriften und Mediennamen als Hinweis auf weitere Berichte; Link führt zum Original"
     },
     {
       "id": "polizei-bayern",
@@ -212,6 +248,14 @@
     {
       "name": "The Guardian, Al Jazeera",
       "reason": "Die robots.txt sperrt den RSS-Feed für automatische Abrufe."
+    },
+    {
+      "name": "Bezahlschranken (alle Medien)",
+      "reason": "Es wird nichts umgangen: ausgewertet werden nur frei sichtbare Überschriften, Anreißer und Fakten, daraus entsteht ein eigener Text mit Link zum Original."
+    },
+    {
+      "name": "Deutscher Wetterdienst im Berchtesgaden-Reiter",
+      "reason": "Auf Wunsch entfernt (Frost- und Unwetterwarnungen standen immer oben). Die Warnungen bleiben im Wetter-Reiter."
     }
   ],
   "places": "(Berchtesgaden(?!er)|Sch(ö|oe)nau|K(ö|oe)nigs+ee|Ramsau|Marktschellenberg|Bischofswiesen|Jenner|Watzmann|Ro(ß|ss)feld|Obersalzberg|Kehlstein|Hintersee|Untersberg|Stangga(ß|ss)|Loipl|Wimbachklamm|Hochkalter|Scharitzkehl|Ettenberg)",
@@ -257,5 +301,8 @@
   "webcamLicense": "Bilder direkt von foto-webcam.eu und ramsau.de geladen; Rechte bei den jeweiligen Kamerabetreibern",
   "webcamExclude": [
     "hotel-lindenhof"
-  ]
+  ],
+  "bglMax": 15,
+  "pressImages": false,
+  "_pressImages": "true = Titelbild der Regionalzeitung (og:image) im Berchtesgaden-Reiter zeigen, mit Bildnachweis und Link. false = nur freie Wikimedia-Fotos."
 }

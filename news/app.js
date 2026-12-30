@@ -245,7 +245,7 @@ function openReader(t, i) {
   stopSpeaking();
   const paras = paragraphsOf(s);
   const img = s.image && safeUrl(s.image.src);
-  const credit = img ? `Foto: ${s.image.author && s.image.author !== "unbekannt" ? esc(s.image.author) + " · " : ""}<a href="${esc(safeUrl(s.image.licenseUrl) || safeUrl(s.image.page))}" target="_blank" rel="noopener">${esc(s.image.license)}</a> · <a href="${esc(safeUrl(s.image.page))}" target="_blank" rel="noopener">Wikimedia Commons</a>${s.background ? ` · Symbolbild: ${esc(s.background.title)}` : ""}` : "";
+  const credit = img && s.image.press ? `Foto: <a href="${esc(safeUrl(s.image.page))}" target="_blank" rel="noopener">${esc(s.image.license)}</a>` : img ? `Foto: ${s.image.author && s.image.author !== "unbekannt" ? esc(s.image.author) + " · " : ""}<a href="${esc(safeUrl(s.image.licenseUrl) || safeUrl(s.image.page))}" target="_blank" rel="noopener">${esc(s.image.license)}</a> · <a href="${esc(safeUrl(s.image.page))}" target="_blank" rel="noopener">Wikimedia Commons</a>${s.background ? ` · Symbolbild: ${esc(s.background.title)}` : ""}` : "";
   const others = list.map((o, k) => ({ o, k })).filter(({ k }) => k !== i).slice(0, 5);
   const canSpeak = "speechSynthesis" in window;
   $("#reader").innerHTML = `

@@ -1,7 +1,7 @@
 # Watzmann-Ticker
 
 Nachrichten-Ticker mit eigenen Kurzberichten, ohne Werbung und ohne Tracking.
-Sechs Reiter: **Schlagzeilen** (neueste Weltnachrichten im Boulevard-Stil, nur frei zugängliche Quellen ohne Abo, mit Eilmeldungen), **Welt** (10 wichtigste Ereignisse), **Berchtesgaden** (bis zu 10 Meldungen aus Ort und Landkreis),
+Sechs Reiter: **Schlagzeilen** (neueste Weltnachrichten im Boulevard-Stil, nur frei zugängliche Quellen ohne Abo, mit Eilmeldungen), **Welt** (10 wichtigste Ereignisse), **Berchtesgaden** (bis zu 15 Meldungen aus Berchtesgaden, Ramsau, Marktschellenberg, Bischofswiesen, Schönau a. Königssee und dem Landkreis, ohne Unwetterwarnungen; Titelbilder der Zeitungen schaltet `pressImages` in `ticker-sources.json` ein),
 **Polizei** (Meldungen aus Berchtesgaden, Schönau a. Königssee, Ramsau, Marktschellenberg, Bischofswiesen) und
 **Wetter** (Morgen-Wetterbericht mit Flugwetter für Gleitschirm, siehe unten) und **Webcams** (ramsau.de, foto-webcam.eu). Jede Meldung öffnet eine Artikelseite mit Vorspann, Absätzen,
 Foto und Hintergrund.
@@ -83,7 +83,8 @@ Die Liste steht in `news/ticker-sources.json` (Name, Adresse, Lizenz). Geprüft 
 | Welt | Bayerische Staatsregierung (RSS) | Pressemitteilungen mit Quellenangabe frei |
 | BGL | Landratsamt Berchtesgadener Land | Pressemitteilungen mit Quellenangabe frei |
 | BGL | Nationalpark Berchtesgaden | amtliche Mitteilungen, mit Quellenangabe |
-| BGL | Deutscher Wetterdienst (über Bright Sky) | offene DWD-Daten (GeoNutzV) |
+| BGL | BGLand24 (RSS), Passauer Neue Presse, Berchtesgadener Anzeiger, BR24 | nur frei sichtbare Überschrift, Anreißer und Fakten; eigener Text mit Link zum Original, Bezahlschranken werden nicht umgangen |
+| BGL | Google News (Suche nach den fünf Gemeinden) | nur Überschrift und Medienname als zusätzliche Quelle |
 | BGL | Lawinenwarndienst Bayern (RSS) | Pressemitteilungen frei |
 | Polizei | Polizeipräsidium Oberbayern Süd (RSS) | offizieller Feed, robots.txt erlaubt /rss/; nur Meldungen mit den 5 Orten |
 | Schlagzeilen | BBC, Deutsche Welle, NPR (RSS) | frei zugänglich, Feeds zur nicht-kommerziellen Nutzung mit Quellenangabe; Bezahl-Artikel werden gefiltert |

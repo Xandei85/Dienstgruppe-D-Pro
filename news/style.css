@@ -431,6 +431,26 @@ mark { background: #ffe58a; color: #000; padding: 0 2px; border-radius: 2px; }
 .bKick .lbl.breaking { animation: none; }
 
 /* ---------- Wetter ---------- */
+/* Regenradar */
+.wRadar { padding-bottom: 10px; }
+.rMap { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 10px; background: #e8e6e1; }
+@media (prefers-color-scheme: dark) { .rMap { background: #1d2024; } }
+.rMap img { position: absolute; max-width: none; }
+.rBase img, .rLabels img { pointer-events: none; }
+.rLabels { position: absolute; inset: 0; z-index: 3; }
+.rRain { position: absolute; inset: 0; z-index: 2; }
+.rRain img { inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity .25s; image-rendering: auto; }
+.rRain img.on { opacity: .85; }
+.rPin { position: absolute; z-index: 4; width: 7px; height: 7px; margin: -3.5px 0 0 -3.5px; border-radius: 50%; background: var(--ink2); border: 1.5px solid var(--surface); }
+.rPin.home { width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; background: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 30%, transparent); }
+.rFc { position: absolute; z-index: 5; top: 8px; left: 8px; background: rgba(0,0,0,.6); color: #fff; font-size: 11.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; }
+.rCtl { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+.rPlay { width: 34px; height: 34px; border-radius: 50%; background: var(--bg); border: 1px solid var(--line); font-size: 12px; flex-shrink: 0; }
+.rCtl input { flex: 1; min-width: 0; accent-color: var(--accent); }
+.rLeg { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.rLeg i { width: 46px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, #a6f6ff, #3cc8f0, #1ea05a, #f2e600, #ff7d00, #e1001e, #a0009b); }
+@media (max-width: 420px) { .rLeg { display: none; } }
+
 .wGrid { display: grid; gap: 14px; }
 .wCol { display: grid; gap: 14px; align-content: start; min-width: 0; }
 @media (min-width: 900px) { .wGrid { grid-template-columns: 1.1fr 1fr; align-items: start; } }

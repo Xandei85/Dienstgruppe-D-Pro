@@ -148,10 +148,112 @@
     }).join("")}</div></section>`;
   }
 
+
+  // ---------------------------------------------------------------- Regenradar Oberbayern
+  // Grundkarte von Esri (Light/Dark Gray Canvas), darüber das Niederschlagsradar des DWD (WMS, 5-Minuten-Takt, mit 2-Stunden-Vorhersage).
+  // Ausschnitt: Zoomstufe 8, Mitte zwischen München und Berchtesgaden, 640 × 360 Kartenpixel.
+  const RADAR = { lat: 47.93, lon: 12.25, z: 8, w: 640, h: 360, past: 60, ahead: 60, step: 10 };
+  const RM = 6378137, ORIGIN = Math.PI * RM;
+  const mx = (lon) => (lon * Math.PI / 180) * RM;
+  const my = (lat) => RM * Math.log(Math.tan(Math.PI / 4 + (lat * Math.PI / 180) / 2));
+  const radarGeo = (() => {
+    const res = (2 * ORIGIN) / 256 / 2 ** RADAR.z;
+    const cx = mx(RADAR.lon), cy = my(RADAR.lat);
+    const x0 = cx - (RADAR.w / 2) * res, x1 = cx + (RADAR.w / 2) * res, y0 = cy - (RADAR.h / 2) * res, y1 = cy + (RADAR.h / 2) * res;
+    const px = (x) => (x + ORIGIN) / res, py = (y) => (ORIGIN - y) / res; // Weltpixel
+    const left = px(x0), top = py(y1);
+    // Kacheln: Grundkarte eine Zoomstufe feiner (scharf auf Retina), Beschriftung in normaler Größe
+    const tiles = (dz) => {
+      const size = 256 / 2 ** dz, out = [];
+      for (let ty = Math.floor(top / size); ty * size < top + RADAR.h; ty++)
+        for (let tx = Math.floor(left / size); tx * size < left + RADAR.w; tx++)
+          out.push({ z: RADAR.z + dz, tx, ty, l: ((tx * size - left) / RADAR.w) * 100, t: ((ty * size - top) / RADAR.h) * 100, w: (size / RADAR.w) * 100, h: (size / RADAR.h) * 100 });
+      return out;
+    };
+    const pin = (lat, lon) => ({ l: ((px(mx(lon)) - left) / RADAR.w) * 100, t: ((py(my(lat)) - top) / RADAR.h) * 100 });
+    return { bbox: [x0, y0, x1, y1].map((v) => v.toFixed(0)).join(","), base: tiles(1), labels: tiles(0), pin };
+  })();
+  const PINS = [["Berchtesgaden", 47.6303, 13.0013]];
+  let radarFrames = [], radarAt = 0, radarIdx = -1, radarPlay = !matchMedia("(prefers-reduced-motion: reduce)").matches, radarTimer = null;
+
+  function radarTimes() {
+    const five = 5 * 60e3, now = Date.now();
+    if (radarFrames.length && now - radarAt < five) return radarFrames;
+    radarAt = now;
+    const t0 = Math.floor((now - 7 * 60e3) / five) * five; // letztes sicher fertiges Radarbild
+    const out = [];
+    for (let m = -RADAR.past; m <= RADAR.ahead; m += RADAR.step) out.push({ t: t0 + m * 60e3, fc: m > 0, now: m === 0 });
+    radarFrames = out;
+    if (radarIdx < 0 || radarIdx >= out.length) radarIdx = out.findIndex((f) => f.now);
+    return out;
+  }
+  const radarUrl = (t) => `https://maps.dwd.de/geoserver/dwd/wms?service=WMS&version=1.3.0&request=GetMap&layers=dwd:Niederschlagsradar&styles=&crs=EPSG:3857&bbox=${radarGeo.bbox}&width=${RADAR.w * 2}&height=${RADAR.h * 2}&format=image/png&transparent=true&time=${new Date(t).toISOString().slice(0, 19)}.000Z`;
+  const tile = (kind, g) => `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${kind}/MapServer/tile/${g.z}/${g.ty}/${g.tx}`;
+  const hhmm = (t) => new Date(t).toLocaleTimeString("de-DE", { timeZone: TZ, hour: "2-digit", minute: "2-digit" });
+  const radarLabel = (f) => (f ? `${f.fc ? "Vorhersage" : f.now ? "Jetzt" : "Radar"} · ${hhmm(f.t)} Uhr` : "");
+
+  function radarCard() {
+    const frames = radarTimes();
+    const dark = matchMedia("(prefers-color-scheme: dark)").matches;
+    const shade = dark ? "World_Dark_Gray" : "World_Light_Gray";
+    const grid = (kind, list, cls) => `<div class="${cls}">${list.map((g) => `<img src="${tile(kind, g)}" alt="" style="left:${g.l}%;top:${g.t}%;width:${g.w}%;height:${g.h}%" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" onerror="this.style.visibility='hidden'">`).join("")}</div>`;
+    const cur = frames[radarIdx];
+    return `<section class="wCard wRadar" id="wRadar">
+      <div class="wKick"><span>Regenradar Oberbayern</span><time id="rTime">${esc(radarLabel(cur))}</time></div>
+      <div class="rMap" role="img" aria-label="Regenradar-Karte Oberbayern">
+        ${grid(shade + "_Base", radarGeo.base, "rBase")}
+        <div class="rRain">${frames.map((f, k) => `<img src="${esc(radarUrl(f.t))}" alt="" class="${k === radarIdx ? "on" : ""}" onerror="this.remove()">`).join("")}</div>
+        ${grid(shade + "_Reference", radarGeo.labels, "rLabels")}
+        ${PINS.map(([n, la, lo], k) => { const p = radarGeo.pin(la, lo); return `<i class="rPin${k === 0 ? " home" : ""}" style="left:${p.l}%;top:${p.t}%" title="${esc(n)}"></i>`; }).join("")}
+        ${cur?.fc ? `<span class="rFc">Vorhersage</span>` : ""}
+      </div>
+      <div class="rCtl">
+        <button type="button" class="rPlay" id="rPlay" aria-label="${radarPlay ? "Anhalten" : "Abspielen"}">${radarPlay ? "❚❚" : "▶"}</button>
+        <input type="range" id="rSlide" min="0" max="${frames.length - 1}" value="${radarIdx}" aria-label="Zeitpunkt">
+        <span class="rLeg" aria-hidden="true"><i></i>leicht → stark</span>
+      </div>
+      <p class="wFine">Niederschlagsradar: <a href="https://www.dwd.de/DE/leistungen/radarbild_film/radarbild_film.html" target="_blank" rel="noopener">Deutscher Wetterdienst</a> (letzte Stunde und Vorhersage für die nächste Stunde) · Karte: Esri, HERE, Garmin, © OpenStreetMap</p>
+    </section>`;
+  }
+
+  function radarShow(k) {
+    const box = document.getElementById("wRadar");
+    if (!box || !radarFrames.length) return;
+    radarIdx = (k + radarFrames.length) % radarFrames.length;
+    const imgs = box.querySelectorAll(".rRain img");
+    imgs.forEach((im) => im.classList.toggle("on", im.src.includes(new Date(radarFrames[radarIdx].t).toISOString().slice(0, 19))));
+    const f = radarFrames[radarIdx];
+    box.querySelector("#rTime").textContent = radarLabel(f);
+    box.querySelector("#rSlide").value = radarIdx;
+    const fc = box.querySelector(".rFc");
+    if (f.fc && !fc) box.querySelector(".rMap").insertAdjacentHTML("beforeend", `<span class="rFc">Vorhersage</span>`);
+    if (!f.fc && fc) fc.remove();
+  }
+  function radarTick() {
+    clearTimeout(radarTimer);
+    if (!radarPlay || !document.getElementById("wRadar")) { radarTimer = null; return; }
+    const atNow = radarFrames[radarIdx]?.now, atEnd = radarIdx === radarFrames.length - 1;
+    radarTimer = setTimeout(() => { radarShow(radarIdx + 1); radarTick(); }, atEnd ? 1800 : atNow ? 1400 : 650);
+  }
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("#rPlay")) return;
+    radarPlay = !radarPlay;
+    e.target.closest("#rPlay").textContent = radarPlay ? "❚❚" : "▶";
+    e.target.closest("#rPlay").setAttribute("aria-label", radarPlay ? "Anhalten" : "Abspielen");
+    radarTick();
+  });
+  document.addEventListener("input", (e) => {
+    if (e.target.id !== "rSlide") return;
+    radarPlay = false; const b = document.getElementById("rPlay"); if (b) { b.textContent = "▶"; b.setAttribute("aria-label", "Abspielen"); }
+    radarShow(+e.target.value);
+  });
+  // nach jedem Neuzeichnen des Reiters die Animation wieder anwerfen
+  new MutationObserver(() => { if (document.getElementById("wRadar") && radarPlay && !radarTimer) radarTick(); }).observe(document.documentElement, { childList: true, subtree: true });
+
   function html() {
     const models = rep?.models?.length ? rep.models.join(", ") : "ICON-D2, ICON-EU, ECMWF IFS, ECMWF AIFS (KI)";
     return `<div class="wGrid">
-      <div class="wCol">${nowCard()}${reportCard()}${hoursCard()}</div>
+      <div class="wCol">${radarCard()}${nowCard()}${reportCard()}${hoursCard()}</div>
       <div class="wCol">${flyCard()}${daysCard()}${peaksCard()}</div>
     </div>
     <div class="links" style="margin-top:14px"><a class="sos" href="tel:112">Notruf Bergwacht 112</a><a href="https://www.lawinenwarndienst.bayern.de/" target="_blank" rel="noopener">Lawinenlagebericht</a><a href="https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden" target="_blank" rel="noopener">DWD-Warnungen</a></div>

@@ -1,36 +1,36 @@
 {
  "current": {
-  "key": "2026-12-29-abend",
-  "slot": "abend",
-  "label": "Abend-Lagebericht",
-  "generated": "2026-12-29T22:05:18.570Z",
-  "from": "2026-12-29T10:05:18.570Z",
-  "to": "2026-12-29T22:05:18.570Z",
+  "key": "2026-12-30-morgen",
+  "slot": "morgen",
+  "label": "Morgen-Lagebericht",
+  "generated": "2026-12-30T06:49:22.249Z",
+  "from": "2026-12-29T18:49:22.249Z",
+  "to": "2026-12-30T06:49:22.249Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Abend: Spannungen und Katastrophen",
+  "title": "Lage am Morgen: Spannungen und Unwetter",
   "overall": "angespannt",
-  "intro": "Guten Abend. Es ist Dienstag, der 29. Dezember, 23 Uhr 05, und wir blicken auf die vergangenen zwölf Stunden. Im Mittelpunkt stehen der US-Angriff in Havanna, Opfer durch Schnee in Kaschmir und Kämpfe im Sudan.",
-  "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+  "intro": "Internationale Kritik am US-Angriff auf Kuba wächst, und im Nordosten der USA sind bei Unwettern Menschen ums Leben gekommen.",
+  "outro": "Das war die Lage am Morgen des 30. Dezember. Einen guten Start in den Tag wünscht Ihnen das Lagezentrum.",
   "segments": [
    {
     "region": "Amerika",
-    "place": "Havanna, Kuba",
+    "place": "Havanna",
     "lat": 23.11,
     "lon": -82.37,
     "zoom": 4,
-    "headline": "USA greifen Hafen in Havanna an",
+    "headline": "USA greifen Marinegelände in Havanna an",
     "facts": [
-     "Laut Trump traf der Schlag eine militärische Anlage",
-     "Mindestens ein Gebäude nahezu vollständig zerstört",
-     "UN-Generalsekretär spricht von Bruch des Völkerrechts"
+     "Marinegelände in Havanna angegriffen",
+     "UN-Generalsekretär sieht Verstoß gegen Völkerrecht",
+     "Trump verweist auf mögliche Waffen aus Iran"
     ],
-    "narration": "Aus Havanna auf Kuba kommt die wichtigste Nachricht des Tages. Nach einem Angriff der USA auf eine Werft wächst die internationale Kritik, laut Trump traf der Schlag eine militärische Anlage. Generalsekretär Guterres sprach von einem Bruch des Völkerrechts, während China und Russland bei einer Dringlichkeitssitzung der Vereinten Nationen scharf widersprachen. Nach Angaben von Satellitenbildern wurde mindestens ein Gebäude nahezu vollständig zerstört. Auf Kuba herrscht Unsicherheit darüber, wie es weitergeht.",
+    "narration": "In Havanna haben die Vereinigten Staaten nach Angaben von Präsident Trump ein Marinegelände angegriffen. Der Generalsekretär der Vereinten Nationen sieht darin laut BBC einen Verstoß gegen das Völkerrecht. Trump begründete das Vorgehen unter anderem damit, dass der Iran Kuba Waffen geliefert haben könnte. Einen Beleg dafür nennen die vorliegenden Meldungen nicht. Auch in Nicosia auf Zypern protestierten Hunderte Menschen vor der US-Botschaft.",
     "level": "hoch",
-    "time": "2026-12-29T21:34:32.000Z",
-    "tab": "welt",
-    "storyId": "604e7b2b64a3",
+    "time": "2026-12-30T06:20:15.000Z",
+    "tab": "top",
+    "storyId": "b30f3992120a",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
      "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
@@ -38,229 +38,167 @@
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
      "author": "Daniel Frey"
     },
-    "sourceCount": 7,
+    "sourceCount": 3,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
      },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     {
+      "name": "Miami Herald",
+      "url": "https://www.miamiherald.com/news/business/article318773303.html"
      },
      {
       "name": "Cyprus Mail",
       "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
-     },
-     {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    },
    {
-    "region": "Asien",
-    "place": "Jammu und Kashmir, Indien",
-    "lat": 34.08,
-    "lon": 74.8,
+    "region": "Nordamerika",
+    "place": "Nordosten der USA",
+    "lat": 42.9,
+    "lon": -75.5,
     "zoom": 3,
-    "headline": "Schnee und Felssturz in Kaschmir: 23 Tote",
+    "headline": "Unwetter im Nordosten der USA fordert Tote",
     "facts": [
-     "Dauerschneefall über 75 Stunden",
-     "Mehrere Lawinen und ein Felssturz",
-     "Mindestens 23 Menschen ums Leben gekommen"
+     "Mindestens vier Tote nach Winterstürmen",
+     "Stromausfälle und überflutete Straßen",
+     "Westküste bereitet sich auf Unwetter vor"
     ],
-    "narration": "Weiter nach Asien, in den indischen Bundesstaat Jammu und Kashmir. Dort sind nach einem rekordverdächtigen Dauerschneefall von 75 Stunden mindestens 23 Menschen ums Leben gekommen. Mehrere Lawinen und ein Felssturz werden als Ursache genannt.",
+    "narration": "Im Nordosten der Vereinigten Staaten sind nach heftigen Winterstürmen mindestens vier Menschen ums Leben gekommen. Laut Wikipedia starben unter anderem Menschen in Virginia und im Bundesstaat New York durch umstürzende Bäume. Im Osten des Landes kämpfen Regionen mit Stromausfällen und überfluteten Straßen. Die Westküste bereitet sich nach Angaben der BBC auf schweres Wetter vor.",
     "level": "hoch",
-    "time": "2026-12-29T12:00:00.000Z",
+    "time": "2026-12-30T02:28:36.000Z",
     "tab": "welt",
-    "storyId": "6d96b3f66318",
+    "storyId": "65c1006b07c4",
     "image": null,
-    "sourceCount": 1,
+    "sourceCount": 2,
     "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+     },
      {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
      },
      {
-      "name": "India Today",
-      "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
+      "name": "AP",
+      "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
      }
     ]
    },
    {
-    "region": "Afrika",
-    "place": "Metemma, Region Amhara, Äthiopien",
-    "lat": 12.96,
-    "lon": 36.17,
+    "region": "Nordamerika",
+    "place": "Mountain View",
+    "lat": 37.42,
+    "lon": -122.08,
     "zoom": 4,
-    "headline": "Kämpfe im Sudan fordern Zivilopfer",
+    "headline": "Google meldet Diebstahl von KI-Code",
     "facts": [
-     "Laut Berichten mindestens 23 Zivilisten getötet",
-     "Nach Wikipedia mindestens 33 Verletzte",
-     "Tausende Menschen auf der Flucht"
+     "Hackerangriff zu Weihnachten",
+     "Teile hochentwickelten KI-Codes entwendet",
+     "Angaben laut BBC News"
     ],
-    "narration": "Nach Afrika, an die Grenze zwischen Sudan und Äthiopien. Bei Gefechten zwischen der sudanesischen Armee und den Rapid Support Forces in und um Metemma sind laut Berichten mindestens 23 Zivilisten getötet worden. Die Vereinten Nationen zeigen sich alarmiert, denn Tausende Menschen fliehen vor den Kämpfen. Die Befürchtung wächst, dass sich der Konflikt über die Grenze ausweiten könnte.",
-    "level": "hoch",
-    "time": "2026-12-29T11:22:35.000Z",
+    "narration": "Google meldet, dass bei einem Hackerangriff zur Weihnachtszeit Teile eines hochentwickelten KI-Codes entwendet wurden. Den Angaben der BBC News zufolge hat der Konzern den Vorfall selbst mitgeteilt.",
+    "level": "mittel",
+    "time": "2026-12-30T03:43:45.000Z",
     "tab": "welt",
-    "storyId": "f252e7613402",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "sourceCount": 2,
+    "storyId": "718f3abbde7d",
+    "image": null,
+    "sourceCount": 1,
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
-     },
-     {
-      "name": "Mereja",
-      "url": "https://mereja.com/index/840927"
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "region": "Europa",
-    "place": "Saporischschja, Ukraine",
-    "lat": 47.84,
-    "lon": 35.14,
-    "zoom": 4,
-    "headline": "Drei Tote bei Angriff auf Saporischschja",
+    "place": "Russland",
+    "lat": 55.75,
+    "lon": 37.62,
+    "zoom": 2,
+    "headline": "Geburtenrate in Russland so niedrig wie seit Jahrzehnten",
     "facts": [
-     "Russischer Angriff laut Deutsche Welle",
-     "Drei Menschen ums Leben gekommen",
-     "Angriffe gehen nach Ende einer Feuerpause weiter"
+     "Geburtenrate auf Tiefstand seit Jahrzehnten",
+     "Kreml investiert Millionen in Kampagnen",
+     "Wer dahintersteckt, bleibt offen"
     ],
-    "narration": "Auch in Europa bleibt die Lage in der Ukraine angespannt. In der Stadt Saporischschja sind laut Deutscher Welle bei einem russischen Angriff drei Menschen ums Leben gekommen. Die Angriffe gehen nach dem Ende einer Feuerpause weiter.",
+    "narration": "In Russland ist die Geburtenrate laut Deutsche Welle so stark gesunken wie seit Jahrzehnten nicht. Parallel dazu investiert der Kreml Millionen in Kampagnen gegen Schwangerschaftsabbrüche. Wer genau hinter diesen Maßnahmen steckt, bleibt laut Beitrag offen.",
     "level": "mittel",
-    "time": "2026-12-29T11:47:00.000Z",
+    "time": "2026-12-30T05:48:00.000Z",
     "tab": "top",
-    "storyId": "9397aeb8efd9",
+    "storyId": "fcb360419cfc",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
-     "license": "CC BY 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-     "author": "Валерий Дед"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Narva_j%C3%B5gi_1999.jpg/500px-Narva_j%C3%B5gi_1999.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Narva_j%C3%B5gi_1999.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "LHOON"
     },
     "sourceCount": 1,
     "sources": [
      {
       "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-top-1016-xml-mrss"
+      "url": "https://www.dw.com/de/wie-die-anti-abtreibungspolitik-in-russland-funktioniert/a-80066503?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    },
    {
-    "region": "Ostasien",
-    "place": "Ulaanbaatar, Mongolei",
-    "lat": 47.92,
-    "lon": 106.92,
-    "zoom": 4,
-    "headline": "Elfjähriger wird oberstes buddhistisches Oberhaupt",
+    "region": "Afrika",
+    "place": "Nigeria",
+    "lat": 9.08,
+    "lon": 7.49,
+    "zoom": 2,
+    "headline": "Kampagne gegen Wahlbetrug sorgt für Kritik",
     "facts": [
-     "Einführung im Gandantegchinlen-Kloster",
-     "Zehnte Wiedergeburt des Jebtsundamba Khutuktu",
-     "China fordert Zurückdrängen des Dalai Lama"
+     "Kampagne gegen Wahlfälschung umstritten",
+     "Slogan könnte als Drohung wirken",
+     "Berichtet von BBC News"
     ],
-    "narration": "Weiter nach Ostasien, in die Mongolei. In Ulaanbaatar ist ein Elfjähriger als zehnte Wiedergeburt des Jebtsundamba Khutuktu feierlich eingeführt worden. Die chinesische Regierung hat die mongolische Regierung nach Angaben aus den Quellen aufgefordert, den Einfluss des 14. Dalai Lama im Land zurückzudrängen.",
-    "level": "mittel",
-    "time": "2026-12-29T17:54:00.000Z",
+    "narration": "Aus Nigeria wird Kritik an einer Kampagne gegen Wahlfälschung gemeldet. Laut BBC News könnte ein Slogan, der vor Manipulation warnen soll, auch als Drohung verstanden werden.",
+    "level": "niedrig",
+    "time": "2026-12-30T03:31:51.000Z",
     "tab": "welt",
-    "storyId": "274c694aaf33",
+    "storyId": "9bc6f6e9ffea",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UB_downtown.jpg/960px-UB_downtown.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Zazaa Mongolia"
-    },
-    "sourceCount": 4,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "AFP",
-      "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
-     },
-     {
-      "name": "AP",
-      "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
-     },
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
-     }
-    ]
-   },
-   {
-    "region": "Asien",
-    "place": "Tamil Nadu, Indien",
-    "lat": 13.08,
-    "lon": 80.27,
-    "zoom": 3,
-    "headline": "Dürre: Notstand in allen 38 Distrikten",
-    "facts": [
-     "Notstand in allen 38 Distrikten ausgerufen",
-     "6.000 Crore Rupien für Hilfsmaßnahmen",
-     "Rund 640,7 Millionen US-Dollar"
-    ],
-    "narration": "Im indischen Bundesstaat Tamil Nadu hat die Regierung wegen einer großflächigen Dürre den Notstand in allen 38 Distrikten erklärt. Für Hilfsmaßnahmen sollen 6.000 Crore Rupien bereitgestellt werden, umgerechnet rund 640,7 Millionen US-Dollar. Der Bundesstaat mit rund 77,6 Millionen Einwohnern reagiert damit auf die weit verbreitete Trockenheit.",
-    "level": "mittel",
-    "time": "2026-12-29T12:00:00.000Z",
-    "tab": "welt",
-    "storyId": "16e81beaf348",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG/500px-N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
      "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Infocaster at English Wikipedia"
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Uwe Dedering"
     },
     "sourceCount": 1,
     "sources": [
      {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "India Today",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "region": "Heimat",
-    "place": "Berchtesgaden, Bad Reichenhall, Ramsau",
+    "place": "Berchtesgaden",
     "lat": 47.63,
     "lon": 13,
-    "zoom": 3,
-    "headline": "Frostwarnung für das Berchtesgadener Land",
+    "zoom": 4,
+    "headline": "Frostwarnung für Berchtesgaden und Bad Reichenhall",
     "facts": [
      "Leichter Frost bis minus drei Grad",
-     "Gilt am 30.12.2026 von 00:00 bis 09:00 Uhr",
-     "Mögliche Frostschäden laut Wetterdienst"
+     "Warnung von 00:00 bis 09:00 Uhr",
+     "Möglich sind Frostschäden"
     ],
-    "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt morgen früh von 00:00 bis 09:00 Uhr, mit möglichen Frostschäden muss gerechnet werden.",
+    "narration": "Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt heute von 00:00 bis 09:00 Uhr. Es wird empfohlen, gegebenenfalls Frostschutzmaßnahmen zu ergreifen.",
     "level": "niedrig",
     "time": "2026-12-29T23:00:00.000Z",
     "tab": "bgl",
@@ -282,55 +220,378 @@
    }
   ],
   "next": {
-   "label": "Morgen-Lagebericht",
-   "at": "2026-12-30T04:30:00.000Z"
+   "label": "Abend-Lagebericht",
+   "at": "2026-12-30T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-29-abend-my998i96.mp3",
-   "duration": 139.994,
+   "src": "data/audio/2026-12-30-morgen-my9rygcp.mp3",
+   "duration": 98.33,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 13.16
+     "end": 22.89
     },
     {
-     "start": 13.86,
-     "end": 38.77
+     "start": 23.59,
+     "end": 43.45
     },
     {
-     "start": 39.47,
-     "end": 53.15
+     "start": 44.15,
+     "end": 53.86
     },
     {
-     "start": 53.85,
-     "end": 72.8
+     "start": 54.56,
+     "end": 67.15
     },
     {
-     "start": 73.5,
-     "end": 84.1
+     "start": 67.85,
+     "end": 77.17
     },
     {
-     "start": 84.8,
-     "end": 100.22
+     "start": 77.87,
+     "end": 91.18
     },
     {
-     "start": 100.92,
-     "end": 121.28
-    },
-    {
-     "start": 121.98,
-     "end": 135.7
-    },
-    {
-     "start": 136.4,
-     "end": 139.29
+     "start": 91.88,
+     "end": 97.63
     }
    ]
   }
  },
  "archive": [
+  {
+   "key": "2026-12-29-abend",
+   "slot": "abend",
+   "label": "Abend-Lagebericht",
+   "generated": "2026-12-29T22:05:18.570Z",
+   "from": "2026-12-29T10:05:18.570Z",
+   "to": "2026-12-29T22:05:18.570Z",
+   "hours": 12,
+   "ai": true,
+   "model": "claude-haiku-5-5",
+   "title": "Lage am Abend: Spannungen und Katastrophen",
+   "overall": "angespannt",
+   "intro": "Guten Abend. Es ist Dienstag, der 29. Dezember, 23 Uhr 05, und wir blicken auf die vergangenen zwölf Stunden. Im Mittelpunkt stehen der US-Angriff in Havanna, Opfer durch Schnee in Kaschmir und Kämpfe im Sudan.",
+   "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
+   "segments": [
+    {
+     "region": "Amerika",
+     "place": "Havanna, Kuba",
+     "lat": 23.11,
+     "lon": -82.37,
+     "zoom": 4,
+     "headline": "USA greifen Hafen in Havanna an",
+     "facts": [
+      "Laut Trump traf der Schlag eine militärische Anlage",
+      "Mindestens ein Gebäude nahezu vollständig zerstört",
+      "UN-Generalsekretär spricht von Bruch des Völkerrechts"
+     ],
+     "narration": "Aus Havanna auf Kuba kommt die wichtigste Nachricht des Tages. Nach einem Angriff der USA auf eine Werft wächst die internationale Kritik, laut Trump traf der Schlag eine militärische Anlage. Generalsekretär Guterres sprach von einem Bruch des Völkerrechts, während China und Russland bei einer Dringlichkeitssitzung der Vereinten Nationen scharf widersprachen. Nach Angaben von Satellitenbildern wurde mindestens ein Gebäude nahezu vollständig zerstört. Auf Kuba herrscht Unsicherheit darüber, wie es weitergeht.",
+     "level": "hoch",
+     "time": "2026-12-29T21:34:32.000Z",
+     "tab": "welt",
+     "storyId": "604e7b2b64a3",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "author": "Daniel Frey"
+     },
+     "sourceCount": 7,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      {
+       "name": "Cyprus Mail",
+       "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
+      },
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-top-1016-xml-mrss"
+      }
+     ]
+    },
+    {
+     "region": "Asien",
+     "place": "Jammu und Kashmir, Indien",
+     "lat": 34.08,
+     "lon": 74.8,
+     "zoom": 3,
+     "headline": "Schnee und Felssturz in Kaschmir: 23 Tote",
+     "facts": [
+      "Dauerschneefall über 75 Stunden",
+      "Mehrere Lawinen und ein Felssturz",
+      "Mindestens 23 Menschen ums Leben gekommen"
+     ],
+     "narration": "Weiter nach Asien, in den indischen Bundesstaat Jammu und Kashmir. Dort sind nach einem rekordverdächtigen Dauerschneefall von 75 Stunden mindestens 23 Menschen ums Leben gekommen. Mehrere Lawinen und ein Felssturz werden als Ursache genannt.",
+     "level": "hoch",
+     "time": "2026-12-29T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "6d96b3f66318",
+     "image": null,
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      {
+       "name": "India Today",
+       "url": "https://www.indiatoday.in/india/jammu-and-kashmir/story/kashmir-snowfall-16-dead-avalanches-rockslide-sonamarg-evacuations-3070566-2026-12-29"
+      }
+     ]
+    },
+    {
+     "region": "Afrika",
+     "place": "Metemma, Region Amhara, Äthiopien",
+     "lat": 12.96,
+     "lon": 36.17,
+     "zoom": 4,
+     "headline": "Kämpfe im Sudan fordern Zivilopfer",
+     "facts": [
+      "Laut Berichten mindestens 23 Zivilisten getötet",
+      "Nach Wikipedia mindestens 33 Verletzte",
+      "Tausende Menschen auf der Flucht"
+     ],
+     "narration": "Nach Afrika, an die Grenze zwischen Sudan und Äthiopien. Bei Gefechten zwischen der sudanesischen Armee und den Rapid Support Forces in und um Metemma sind laut Berichten mindestens 23 Zivilisten getötet worden. Die Vereinten Nationen zeigen sich alarmiert, denn Tausende Menschen fliehen vor den Kämpfen. Die Befürchtung wächst, dass sich der Konflikt über die Grenze ausweiten könnte.",
+     "level": "hoch",
+     "time": "2026-12-29T11:22:35.000Z",
+     "tab": "welt",
+     "storyId": "f252e7613402",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sudan_sat.jpg/500px-Sudan_sat.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sudan_sat.jpg",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "author": "unbekannt"
+     },
+     "sourceCount": 2,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_28"
+      },
+      {
+       "name": "Mereja",
+       "url": "https://mereja.com/index/840927"
+      }
+     ]
+    },
+    {
+     "region": "Europa",
+     "place": "Saporischschja, Ukraine",
+     "lat": 47.84,
+     "lon": 35.14,
+     "zoom": 4,
+     "headline": "Drei Tote bei Angriff auf Saporischschja",
+     "facts": [
+      "Russischer Angriff laut Deutsche Welle",
+      "Drei Menschen ums Leben gekommen",
+      "Angriffe gehen nach Ende einer Feuerpause weiter"
+     ],
+     "narration": "Auch in Europa bleibt die Lage in der Ukraine angespannt. In der Stadt Saporischschja sind laut Deutscher Welle bei einem russischen Angriff drei Menschen ums Leben gekommen. Die Angriffe gehen nach dem Ende einer Feuerpause weiter.",
+     "level": "mittel",
+     "time": "2026-12-29T11:47:00.000Z",
+     "tab": "top",
+     "storyId": "9397aeb8efd9",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_%28%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BA%D0%B0%D1%84%D0%B5%D0%B4%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D1%81%D0%BE%D0%B1%D0%BE%D1%80_%D0%B2_%D0%97%D0%B0%D0%BF%D0%BE%D1%80%D0%BE%D0%B6%D1%8C%D0%B5%2C_2010_(%D0%92%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B9_%D0%94%D0%B5%D0%B4%2C_panoramio_Id_37609271).jpg",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "author": "Валерий Дед"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutsche Welle",
+       "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-top-1016-xml-mrss"
+      }
+     ]
+    },
+    {
+     "region": "Ostasien",
+     "place": "Ulaanbaatar, Mongolei",
+     "lat": 47.92,
+     "lon": 106.92,
+     "zoom": 4,
+     "headline": "Elfjähriger wird oberstes buddhistisches Oberhaupt",
+     "facts": [
+      "Einführung im Gandantegchinlen-Kloster",
+      "Zehnte Wiedergeburt des Jebtsundamba Khutuktu",
+      "China fordert Zurückdrängen des Dalai Lama"
+     ],
+     "narration": "Weiter nach Ostasien, in die Mongolei. In Ulaanbaatar ist ein Elfjähriger als zehnte Wiedergeburt des Jebtsundamba Khutuktu feierlich eingeführt worden. Die chinesische Regierung hat die mongolische Regierung nach Angaben aus den Quellen aufgefordert, den Einfluss des 14. Dalai Lama im Land zurückzudrängen.",
+     "level": "mittel",
+     "time": "2026-12-29T17:54:00.000Z",
+     "tab": "welt",
+     "storyId": "274c694aaf33",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UB_downtown.jpg/960px-UB_downtown.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Zazaa Mongolia"
+     },
+     "sourceCount": 4,
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      {
+       "name": "AFP",
+       "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
+      },
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+      }
+     ]
+    },
+    {
+     "region": "Asien",
+     "place": "Tamil Nadu, Indien",
+     "lat": 13.08,
+     "lon": 80.27,
+     "zoom": 3,
+     "headline": "Dürre: Notstand in allen 38 Distrikten",
+     "facts": [
+      "Notstand in allen 38 Distrikten ausgerufen",
+      "6.000 Crore Rupien für Hilfsmaßnahmen",
+      "Rund 640,7 Millionen US-Dollar"
+     ],
+     "narration": "Im indischen Bundesstaat Tamil Nadu hat die Regierung wegen einer großflächigen Dürre den Notstand in allen 38 Distrikten erklärt. Für Hilfsmaßnahmen sollen 6.000 Crore Rupien bereitgestellt werden, umgerechnet rund 640,7 Millionen US-Dollar. Der Bundesstaat mit rund 77,6 Millionen Einwohnern reagiert damit auf die weit verbreitete Trockenheit.",
+     "level": "mittel",
+     "time": "2026-12-29T12:00:00.000Z",
+     "tab": "welt",
+     "storyId": "16e81beaf348",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG/500px-N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "Infocaster at English Wikipedia"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Wikipedia (Current events)",
+       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+      },
+      {
+       "name": "India Today",
+       "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
+      }
+     ]
+    },
+    {
+     "region": "Heimat",
+     "place": "Berchtesgaden, Bad Reichenhall, Ramsau",
+     "lat": 47.63,
+     "lon": 13,
+     "zoom": 3,
+     "headline": "Frostwarnung für das Berchtesgadener Land",
+     "facts": [
+      "Leichter Frost bis minus drei Grad",
+      "Gilt am 30.12.2026 von 00:00 bis 09:00 Uhr",
+      "Mögliche Frostschäden laut Wetterdienst"
+     ],
+     "narration": "Zum Schluss in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt morgen früh von 00:00 bis 09:00 Uhr, mit möglichen Frostschäden muss gerechnet werden.",
+     "level": "niedrig",
+     "time": "2026-12-29T23:00:00.000Z",
+     "tab": "bgl",
+     "storyId": "5e765a78c0dc",
+     "image": {
+      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "author": "Wikiuser100"
+     },
+     "sourceCount": 1,
+     "sources": [
+      {
+       "name": "Deutscher Wetterdienst",
+       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      }
+     ]
+    }
+   ],
+   "next": {
+    "label": "Morgen-Lagebericht",
+    "at": "2026-12-30T04:30:00.000Z"
+   },
+   "audio": {
+    "src": "data/audio/2026-12-29-abend-my998i96.mp3",
+    "duration": 139.994,
+    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
+    "provider": "piper",
+    "scenes": [
+     {
+      "start": 0.4,
+      "end": 13.16
+     },
+     {
+      "start": 13.86,
+      "end": 38.77
+     },
+     {
+      "start": 39.47,
+      "end": 53.15
+     },
+     {
+      "start": 53.85,
+      "end": 72.8
+     },
+     {
+      "start": 73.5,
+      "end": 84.1
+     },
+     {
+      "start": 84.8,
+      "end": 100.22
+     },
+     {
+      "start": 100.92,
+      "end": 121.28
+     },
+     {
+      "start": 121.98,
+      "end": 135.7
+     },
+     {
+      "start": 136.4,
+      "end": 139.29
+     }
+    ]
+   }
+  },
   {
    "key": "2026-12-29-morgen",
    "slot": "morgen",
@@ -967,50 +1228,6 @@
    "next": {
     "label": "Morgen-Lagebericht",
     "at": "2026-12-29T04:30:00.000Z"
-   },
-   "audio": {
-    "src": "data/audio/2026-12-28-abend-my7y7loj.mp3",
-    "duration": 150.842,
-    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
-    "provider": "piper",
-    "scenes": [
-     {
-      "start": 0.4,
-      "end": 15.53
-     },
-     {
-      "start": 16.23,
-      "end": 40.13
-     },
-     {
-      "start": 40.83,
-      "end": 53.9
-     },
-     {
-      "start": 54.6,
-      "end": 74.67
-     },
-     {
-      "start": 75.37,
-      "end": 93.67
-     },
-     {
-      "start": 94.37,
-      "end": 114.14
-     },
-     {
-      "start": 114.84,
-      "end": 127.39
-     },
-     {
-      "start": 128.09,
-      "end": 146.31
-     },
-     {
-      "start": 147.01,
-      "end": 150.14
-     }
-    ]
    }
   },
   {
@@ -1849,295 +2066,20 @@
     "label": "Abend-Lagebericht",
     "at": "2026-12-27T20:00:00.000Z"
    }
-  },
-  {
-   "key": "2026-12-26-abend",
-   "slot": "abend",
-   "label": "Abend-Lagebericht",
-   "generated": "2026-12-26T22:29:24.669Z",
-   "from": "2026-12-26T10:29:24.669Z",
-   "to": "2026-12-26T22:29:24.669Z",
-   "hours": 12,
-   "ai": true,
-   "model": "claude-haiku-5-5",
-   "title": "Lage am Abend: Konflikte und Katastrophen weltweit",
-   "overall": "angespannt",
-   "intro": "Guten Abend. Hier ist die Lage für Samstag, den 26. Dezember, 23:29 Uhr, mit den Ereignissen der vergangenen zwölf Stunden. Im Mittelpunkt stehen Angriffe im Nahen Osten und in Afrika, die Spannungen um Kuba sowie ein tödlicher Brand in Brasilien.",
-   "outro": "Das war die Lage am Abend. Wir wünschen Ihnen eine ruhige Nacht.",
-   "segments": [
-    {
-     "region": "Naher Osten",
-     "place": "Beirut",
-     "lat": 33.89,
-     "lon": 35.5,
-     "zoom": 4,
-     "headline": "Israel greift Hisbollah-Kommandeur in Beirut an",
-     "facts": [
-      "Israel meldet Luftangriff auf Militärkommandeur",
-      "Wikipedia beruft sich auf Reuters: ein Todesopfer",
-      "BBC: Kommandeur nur ins Visier genommen"
-     ],
-     "narration": "Im Nahen Osten meldet Israel nach eigenen Angaben einen Luftangriff auf den obersten Militärkommandeur der Hisbollah in Beirut. Laut einer Chronik, die sich auf Reuters beruft, wurde dabei eine prominente Führungsfigur der Miliz getötet. Die BBC berichtet dagegen lediglich, der Kommandeur sei ins Visier genommen worden. Eine unabhängige Bestätigung liegt bislang nicht vor. Die BBC nennt den Angriff den bisher bedeutendsten israelischen Schlag gegen die Hisbollah, seit Gadi Eisenkot vor Kurzem Ministerpräsident wurde.",
-     "level": "hoch",
-     "time": "2026-12-26T21:38:10.000Z",
-     "tab": "welt",
-     "storyId": "ac9a716dd4eb",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/d/db/Beirutcity.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "author": "Yoniw"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-senior-hezbollah-member-2026-12-26/"
-      }
-     ]
-    },
-    {
-     "region": "Afrika",
-     "place": "Bauchi",
-     "lat": 10.31,
-     "lon": 9.84,
-     "zoom": 4,
-     "headline": "Gedränge bei Lebensmittelverteilung: 21 Tote",
-     "facts": [
-      "Mindestens 21 Menschen ums Leben gekommen",
-      "Weitere Menschen verletzt",
-      "Zweiter Vorfall innerhalb von zwei Tagen"
-     ],
-     "narration": "In Nigeria sind im Bundesstaat Bauchi bei einem Gedränge während einer Lebensmittelverteilung mindestens 21 Menschen ums Leben gekommen. Nach Angaben der BBC warteten die Menschen auf Essen und Weihnachtsgeschenke, als es zu dem Gedränge kam. Weitere Menschen wurden verletzt. Laut Wikipedia ist es bereits der zweite solche Vorfall im Land innerhalb von zwei Tagen. Die BBC meldet zudem mindestens 19 Tote bei ähnlichen Ereignissen im Süden des Landes am Vortag.",
-     "level": "hoch",
-     "time": "2026-12-26T20:45:16.000Z",
-     "tab": "welt",
-     "storyId": "6e93cebf7287",
-     "image": null,
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_26"
-      },
-      {
-       "name": "AP",
-       "url": "https://apnews.com/article/nigeria-second-stampede-christmas-687c1dbfe11a9c975ba1b5fa7f575d1b"
-      }
-     ]
-    },
-    {
-     "region": "Afrika",
-     "place": "Tschadsee",
-     "lat": 13.3,
-     "lon": 14,
-     "zoom": 3,
-     "headline": "Boko Haram soll 56 Soldaten im Tschad getötet haben",
-     "facts": [
-      "Laut tschadischer Armee 56 getötete Soldaten",
-      "Angriff nahe der Grenze zu Niger",
-      "Auch Dschihadisten sollen gefallen sein"
-     ],
-     "narration": "Im Tschad hat die Terrorgruppe Boko Haram nach Angaben der Armee bei einem Angriff 56 Soldaten getötet. Der Angriff ereignete sich in der Region um den Tschadsee, nahe der Grenze zum Niger. Laut Deutsche Welle sollen auch auf Seiten der Dschihadisten viele Kämpfer ums Leben gekommen sein. Die BBC ordnet die Attacke in eine Phase neu aufflammender jihadistischer Gewalt in mehreren westafrikanischen Staaten ein.",
-     "level": "hoch",
-     "time": "2026-12-26T15:19:58.000Z",
-     "tab": "welt",
-     "storyId": "3aed6b38de36",
-     "image": {
-      "src": "https://upload.wikimedia.org/wikipedia/commons/9/94/ShrinkingLakeChad-1973-1997-EO.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:ShrinkingLakeChad-1973-1997-EO.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "NASA"
-     },
-     "sourceCount": 3,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-top-1016-xml-mrss"
-      },
-      {
-       "name": "NPR",
-       "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
-      }
-     ]
-    },
-    {
-     "region": "Lateinamerika",
-     "place": "Havanna",
-     "lat": 23.11,
-     "lon": -82.37,
-     "zoom": 2,
-     "headline": "Spannungen um Kuba: US-Kriegsschiff gesichtet",
-     "facts": [
-      "US-Kriegsschiff vor Kubas Küste gesichtet",
-      "Sanktionen und Militärdrohungen verschärfen Lage",
-      "Trump will laut DW über Einsatz entscheiden"
-     ],
-     "narration": "Vor der Küste Kubas ist laut Deutscher Welle ein US-Kriegsschiff gesichtet worden. Die Spannungen zwischen Washington und Havanna haben nach Angaben der BBC einen neuen Höchststand erreicht. Wirtschaftliche Sanktionen und wiederholte Drohungen von Präsident Trump mit einem Militärschlag haben die Lage verschärft. Laut Deutscher Welle will Trump demnächst über einen möglichen Militäreinsatz entscheiden. China warnt die USA davor, die Situation weiter eskalieren zu lassen.",
-     "level": "hoch",
-     "time": "2026-12-26T21:21:45.000Z",
-     "tab": "top",
-     "storyId": "c68fe2646cbc",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-      "license": "Public domain",
-      "licenseUrl": "",
-      "author": "unbekannt"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Deutsche Welle",
-       "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-top-1016-xml-mrss"
-      }
-     ]
-    },
-    {
-     "region": "Südamerika",
-     "place": "Porto Belo, Santa Catarina",
-     "lat": -27.16,
-     "lon": -48.55,
-     "zoom": 4,
-     "headline": "Brand in Pflegeheim in Brasilien: 14 Senioren tot",
-     "facts": [
-      "Mindestens 14 ältere Menschen ums Leben gekommen",
-      "Sieben weitere Menschen verletzt",
-      "Mehrere Bewohner gerettet"
-     ],
-     "narration": "In Brasilien sind bei einem Brand in einem Altenheim im Bundesstaat Santa Catarina laut Berichten mindestens 14 ältere Menschen gestorben. Der Brand ereignete sich in Porto Belo. Nach einer Meldung, die unter anderem von Reuters übernommen wurde, wurden sieben weitere Menschen verletzt. Behörden berichten zudem, dass mehrere Bewohner aus dem Gebäude gerettet werden konnten.",
-     "level": "hoch",
-     "time": "2026-12-26T12:10:29.000Z",
-     "tab": "welt",
-     "storyId": "075afea2fe3f",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Av._Gov_Celso_Ramos_-_panoramio.jpg/1280px-Av._Gov_Celso_Ramos_-_panoramio.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Av._Gov_Celso_Ramos_-_panoramio.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "caetano051068"
-     },
-     "sourceCount": 2,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Wikipedia (Current events)",
-       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_25"
-      },
-      {
-       "name": "Reuters",
-       "url": "https://www.reuters.com/world/americas/least-13-killed-7-injured-brazil-retirement-home-fire-afp-reports-2026-12-26/"
-      }
-     ]
-    },
-    {
-     "region": "Europa",
-     "place": "Kiew",
-     "lat": 50.45,
-     "lon": 30.52,
-     "zoom": 4,
-     "headline": "Selenskyj warnt vor massiven russischen Angriffen",
-     "facts": [
-      "Warnung vor Angriffen vor neuer Waffenruhe",
-      "In Kiew eine Person getötet, 13 verletzt",
-      "Angriffe auch in Saporischschja und Odessa"
-     ],
-     "narration": "In der Ukraine warnt Präsident Selenskyj vor möglichen massiven russischen Angriffen vor der nächsten Waffenruhe. Laut BBC wurde bei einem Angriff in Kiew eine Person getötet und 13 weitere verletzt. Auch in Saporischschja und Odessa sollen Angriffe gemeldet worden sein. Die Warnung steht nach Angaben der BBC im Zusammenhang mit den Angriffen der vergangenen Tage.",
-     "level": "mittel",
-     "time": "2026-12-26T13:05:14.000Z",
-     "tab": "top",
-     "storyId": "5b29ebcff0a6",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg/960px-%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_%28cropped%29.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%96%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86_%D0%B2_%D0%9A%D0%B8%D1%94%D0%B2%D1%96_(cropped).jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": "Roman Naumov"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-      }
-     ]
-    },
-    {
-     "region": "Heimat",
-     "place": "Berchtesgaden",
-     "lat": 47.63,
-     "lon": 13,
-     "zoom": 3,
-     "headline": "Wetterwarnung: Schnee, Sturmböen und Frost",
-     "facts": [
-      "Warnung gilt am 27. Dezember, 10 bis 18 Uhr",
-      "Ein bis fünf Zentimeter Neuschnee, Staulagen zehn",
-      "Sturmböen über 1500 Metern, Frost im Tal"
-     ],
-     "narration": "Aus dem Berchtesgadener Land gibt es eine Wetterwarnung des Deutschen Wetterdienstes für Berchtesgaden, Bad Reichenhall und Ramsau. Laut Warnung gilt sie am 27. Dezember von 10 bis 18 Uhr. Oberhalb von 1000 Metern fallen ein bis fünf Zentimeter Neuschnee, in Staulagen bis zu zehn Zentimeter. Auf den Straßen ist mit Glätte zu rechnen, und in Tal- und Muldenlagen sinkt die Temperatur auf etwa minus vier Grad.",
-     "level": "mittel",
-     "time": "2026-12-27T09:00:00.000Z",
-     "tab": "bgl",
-     "storyId": "0687678d0983",
-     "image": {
-      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "author": "Wikiuser100"
-     },
-     "sourceCount": 1,
-     "sources": [
-      {
-       "name": "Deutscher Wetterdienst",
-       "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
-      }
-     ]
-    }
-   ],
-   "next": {
-    "label": "Morgen-Lagebericht",
-    "at": "2026-12-27T04:30:00.000Z"
-   }
   }
  ],
  "usage": {
   "2026-12": {
-   "calls": 28,
-   "input": 228794,
-   "output": 100453
+   "calls": 29,
+   "input": 235587,
+   "output": 103586
   }
  },
- "generated": "2026-12-29T22:05:18.570Z",
+ "generated": "2026-12-30T06:49:22.249Z",
  "costThisMonth": {
-  "calls": 28,
-  "input": 228794,
-  "output": 100453,
-  "usd": 0.073
+  "calls": 29,
+  "input": 235587,
+  "output": 103586,
+  "usd": 0.075
  }
 }

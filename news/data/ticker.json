@@ -1,10 +1,11 @@
 {
- "generated": "2026-12-30T07:00:36.581Z",
+ "generated": "2026-12-30T07:04:54.610Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
   "model": "claude-haiku-5-5"
  },
+ "sealed": false,
  "tabs": {
   "top": [
    {
@@ -172,17 +173,17 @@
     }
    },
    {
-    "id": "f8c8c0f92e24",
-    "headline": "Nato rüstet sich laut Rutte gegen mögliche russische Atomwaffen im All",
-    "teaser": "Die Nato stellt sich nach Angaben von Generalsekretär Mark Rutte auf mögliche Bedrohungen durch russische Atomwaffen im Weltraum ein. Westliche Geheimdienste warnen laut Quellen vor einer solchen Waffe im All.",
+    "id": "be6a67e65df1",
+    "headline": "Mehr als 220 Bergleute nach russischem Angriff unter Tage eingeschlossen",
+    "teaser": "Nach einem neuen russischen Angriff auf die Ukraine sitzen laut Berichten 223 Bergleute nahe der Frontlinie unter Tage fest. Kurz vor der geplanten Neujahrs-Waffenruhe sind in vielen Orten die Stromnetze ausgefallen.",
     "paragraphs": [
-     "Zentrale Fragen zu Art und Umfang der Bedrohung ließ Rutte nach Darstellung des SPIEGEL offen. Die FAZ berichtet zudem, Berichte über russische Pläne hätten für Unruhe gesorgt.",
-     "Die FAZ erinnert daran, dass Atomexplosionen im All bereits einmal einen Satelliten beschädigt haben."
+     "Nach Angaben des SPIEGEL hat Russland die Ukraine kurz vor der geplanten Waffenruhe zu Neujahr erneut angegriffen. Der Angriff führte demnach in zahlreichen Orten zu Stromausfällen.",
+     "Die FAZ berichtet im Zusammenhang mit einem Stromausfall in Krywyj Rih von rund 220 ukrainischen Bergleuten, die unter Tage eingeschlossen sind. Zugleich befürchtet die Ukraine laut dem Liveblog einen weiteren großen Angriff Russlands."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:34:00.000Z",
+    "aiAt": "2026-12-30T07:04:54.610Z",
+    "time": "2026-12-30T06:59:00.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -192,20 +193,30 @@
     "sources": [
      {
       "name": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all-a-0eed081a-3cc4-488e-b7c4-f049d8a6e5a5#ref=rss",
+      "url": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b#ref=rss",
       "paid": true
      },
      {
       "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/ausland/nato-ruestet-sich-gegen-moegliche-russische-atomwaffen-im-all-accg-201814192.html",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-mehr-als-220-ukrainische-bergleute-unter-tage-eingeschlossen-faz-110683325.html",
       "paid": true
      }
     ],
     "importance": 2,
     "breaking": false,
-    "image": null,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lodochnaya_stancia.jpg/960px-Lodochnaya_stancia.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lodochnaya_stancia.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Dogvillan"
+    },
     "paidSources": 2,
-    "background": null
+    "background": {
+     "title": "Krywyj Rih",
+     "url": "https://de.wikipedia.org/wiki/Krywyj_Rih",
+     "text": "Krywyj Rih ( ukrainisch Кривий Ріг \"}}\"> \\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Кривий Ріг ; russisch Кривой Рог .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Kriwoi Rog ) ist eine Großstadt in der südlichen Ukraine , in der Oblast Dnipropetrowsk , Verwaltungszentrum des Rajons Krywyi Rih und der …"
+    }
    },
    {
     "id": "95ea236df33b",
@@ -680,44 +691,6 @@
     "background": null
    },
    {
-    "id": "be6a67e65df1",
-    "headline": "Nach Stromausfall in Krywyj Rih sitzen über 220 Kumpel im Berg fest",
-    "teaser": "In der ukrainischen Stadt Krywyj Rih sind laut einem Liveblog der FAZ mehr als 220 Bergleute im Untergrund festgesetzt, nachdem ein Stromausfall die Förderung betroffen hat.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:28:19.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-mehr-als-220-ukrainische-bergleute-unter-tage-eingeschlossen-faz-110683325.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lodochnaya_stancia.jpg/960px-Lodochnaya_stancia.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Lodochnaya_stancia.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Dogvillan"
-    },
-    "paidSources": 1,
-    "background": {
-     "title": "Krywyj Rih",
-     "url": "https://de.wikipedia.org/wiki/Krywyj_Rih",
-     "text": "Krywyj Rih ( ukrainisch Кривий Ріг \"}}\"> \\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Кривий Ріг ; russisch Кривой Рог .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Kriwoi Rog ) ist eine Großstadt in der südlichen Ukraine , in der Oblast Dnipropetrowsk , Verwaltungszentrum des Rajons Krywyi Rih und der …"
-    }
-   },
-   {
     "id": "de19ebd69654",
     "headline": "Rubio: USA streben keine Vorherrschaft über Kuba an",
     "teaser": "US-Außenminister Rubio betont, dass die Vereinigten Staaten keine Kontrolle über Kuba anstreben. Zugleich hält US-Präsident Trump es für möglich, dass Kuba Waffentechnologie aus dem Iran bezogen hat.",
@@ -756,6 +729,44 @@
      "title": "Kuba",
      "url": "https://de.wikipedia.org/wiki/Kuba",
      "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "8c49ecfa8f05",
+    "headline": "Frankfurter Gastronomie zwischen Sternen und Schließungen",
+    "teaser": "Die Frankfurter Gastronomie verändert sich laut einem Bericht der FAZ: An der Spitze gibt es Zuwachs, zugleich entstehen mehr Konzepte, die Hochwertiges in lockerem Ambiente anbieten.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:23:15.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gastronomie-in-frankfurt-mehr-spitzenrestaurants-weniger-landgasthoefe-accg-201796324.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg/500px-Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "author": "Mylius"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Frankfurt am Main",
+     "url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
+     "text": "Frankfurt am Main ( anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"De-Frankfurt a. M..ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist mit 760.656 Einwohnern ( 31. Dezember 2025 ) die bevölkerungsreichste Stadt des Landes Hessen und die fünftgrößte Deutschlands . Sie ist kreisfrei und bildet das Zentrum der Region Frankfurt am Main mit mehr als 2,3 Millionen Einwohnern. In der Metropolregion Frankfurt/Rhein-Main (Rhein-Main-Gebiet) leben etwa 5,8 Millionen Menschen."
     }
    }
   ],
@@ -852,45 +863,6 @@
     }
    },
    {
-    "id": "ee1358d77399",
-    "headline": "Zwei 18-Jährige nach Tour auf die Zugspitze vermisst",
-    "teaser": "Zwei 18-jährige Wanderer werden nach einer geplanten Besteigung der Zugspitze vermisst, teilt die Polizei mit.",
-    "paragraphs": [
-     "Ursprünglich waren die jungen Männer zu dritt unterwegs gewesen. Ein Teilnehmer trat aufgrund ungünstiger Verhältnisse vorzeitig den Rückweg an. Bis zum Abend war von den beiden Verbliebenen niemand in der Unterkunft eingetroffen, wie die Behörde angibt."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T05:57:42.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BR24",
-      "url": "https://www.br.de/nachrichten/bayern/geplante-zugspitzbesteigung-zwei-18-jaehrige-wanderer-vermisst,VfGCvn0"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Zugspitzmassiv-von-Almkopf-2024.jpg/1280px-Zugspitzmassiv-von-Almkopf-2024.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Zugspitzmassiv-von-Almkopf-2024.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Tuxyso"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Zugspitze",
-     "url": "https://de.wikipedia.org/wiki/Zugspitze",
-     "text": "Die Zugspitze ist mit 2962 m ü. NHN der höchste Gipfel des Wettersteingebirges und gleichzeitig Deutschlands höchster Berg ."
-    }
-   },
-   {
     "id": "978d94ec2c03",
     "headline": "Bayern entlastet Pflegeeinrichtungen: Regelprüfungen künftig nur durch Medizinischen Dienst",
     "teaser": "Ab dem 1. Januar 2027 entfallen in Bayern die verpflichtenden Regelprüfungen stationärer Pflegeeinrichtungen durch die Fachstellen FQA, wie die Staatsregierung mitteilt. Die Änderung des Bayerischen Pflege- und Wohnqualitätsgesetzes soll den Bürokratieaufwand verringern.",
@@ -932,48 +904,41 @@
     }
    },
    {
-    "id": "ac668ce2d387",
-    "headline": "Polizei warnt in der Oberpfalz vor Betrug mit gefälschten QR-Codes",
-    "teaser": "In der nördlichen Oberpfalz sind der Polizei mehrere Fälle des sogenannten Quishing bekannt geworden. Dabei werden Betrüger über manipulierte QR-Codes aktiv, auch Privatleute geraten inzwischen ins Visier.",
-    "paragraphs": [
-     "Bei der Masche handelt es sich um eine Weiterentwicklung des Phishings, bei dem Kriminelle Daten im Internet abgreifen, um an das Geld ihrer Opfer zu gelangen. Beim Quishing werden dafür QR-Codes eingesetzt, etwa in gefälschten Bankbriefen.",
-     "Nach Angaben der Polizei waren zunächst vor allem Unternehmen betroffen. Inzwischen seien jedoch auch Privatpersonen von solchen Fällen betroffen, wie die Süddeutsche Zeitung berichtet, die sich dabei auf die Polizei in der Oberpfalz beruft."
-    ],
-    "category": "Polizei",
+    "id": "8a9eb95ec7d8",
+    "headline": "Vogelgrippe-Verdacht in Legehennenbetrieb im Landkreis Augsburg",
+    "teaser": "Im Landkreis Augsburg gibt es einen Verdacht auf Vogelgrippe in einem Legehennenbetrieb, eine Bestätigung steht noch aus.",
+    "paragraphs": [],
+    "category": "Gesundheit",
     "ai": true,
     "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-29T12:56:52.000Z",
+    "time": "2026-12-29T17:56:02.000Z",
     "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
+    "sourceCount": 1,
+    "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
-      "name": "BR24",
-      "url": "https://www.br.de/nachrichten/bayern/gefaelschte-bankbriefe-warum-die-qr-code-masche-so-perfide-ist,VfBkKGR"
-     },
-     {
       "name": "Süddeutsche Zeitung (Bayern)",
-      "url": "https://www.sueddeutsche.de/bayern/quishing-oberpfalz-qr-code-betrug-phishing-li.3602229",
+      "url": "https://www.sueddeutsche.de/bayern/vogelgrippe-landkreis-augsburg-legehennenbetrieb-h5n1-bayern-li.3602696",
       "paid": true
      }
     ],
-    "importance": 4,
+    "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG/500px-Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG",
-     "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": "Johannes Baptist Homann, Nürnberg"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fischach_-_Willmatshofen_v_NW.JPG/500px-Fischach_-_Willmatshofen_v_NW.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Fischach_-_Willmatshofen_v_NW.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Flodur63"
     },
     "paidSources": 1,
     "background": {
-     "title": "Oberpfalz",
-     "url": "https://de.wikipedia.org/wiki/Oberpfalz",
-     "text": "Die Oberpfalz ist ein Regierungsbezirk und flächengleich auch ein Bezirk (dritte kommunale Ebene) im Nordosten des Freistaates Bayern . Sie grenzt an Tschechien und an die bayerischen Regierungsbezirke Oberbayern , Niederbayern , Mittelfranken und Oberfranken ."
+     "title": "Landkreis Augsburg",
+     "url": "https://de.wikipedia.org/wiki/Landkreis_Augsburg",
+     "text": "Der Landkreis Augsburg im bayerischen Regierungsbezirk Schwaben ist mit mehr als 260.000 Einwohnern der bevölkerungsmäßig zweitgrößte Landkreis Bayerns."
     }
    },
    {
@@ -1091,6 +1056,46 @@
      "title": "Geflügelpest",
      "url": "https://de.wikipedia.org/wiki/Gefl%C3%BCgelpest",
      "text": "Die Geflügelpest wird auch als aviäre Influenza (von lateinisch avis , Vogel), als Vogelgrippe und seit 1981 überwiegend als hochpathogene Influenza-Virus-Infektion ( HPAI , H ighly P athogenic A vian I nfluenza) bezeichnet. Sie ist eine durch Viren hervorgerufene anzeigepflichtige Tierseuche , von der Hühner , Puten , Gänse , Enten , wildlebende Wasservögel und andere Vögel im Freiland und in menschlicher Obhut betroffen sein können. Bei einer Infektion mit den aggressiveren Virusstämmen führt sie meist zum Tod der infizierten Vögel , sofern sie nicht zu den Reservoirwirten gehören. Einige Varianten der Geflügelpest-Viren, insbesondere die Variante A/H5N1 , sind in Einzelfällen auf …"
+    }
+   },
+   {
+    "id": "ac668ce2d387",
+    "headline": "Polizei warnt in der Oberpfalz vor Betrug mit gefälschten QR-Codes",
+    "teaser": "In der nördlichen Oberpfalz sind der Polizei mehrere Fälle des sogenannten Quishing bekannt geworden. Dabei werden Betrüger über manipulierte QR-Codes aktiv, auch Privatleute geraten inzwischen ins Visier.",
+    "paragraphs": [
+     "Bei der Masche handelt es sich um eine Weiterentwicklung des Phishings, bei dem Kriminelle Daten im Internet abgreifen, um an das Geld ihrer Opfer zu gelangen. Beim Quishing werden dafür QR-Codes eingesetzt, etwa in gefälschten Bankbriefen.",
+     "Nach Angaben der Polizei waren zunächst vor allem Unternehmen betroffen. Inzwischen seien jedoch auch Privatpersonen von solchen Fällen betroffen, wie die Süddeutsche Zeitung berichtet, die sich dabei auf die Polizei in der Oberpfalz beruft."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-29T12:56:52.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/gefaelschte-bankbriefe-warum-die-qr-code-masche-so-perfide-ist,VfBkKGR"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG/500px-Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": "Johannes Baptist Homann, Nürnberg"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Oberpfalz",
+     "url": "https://de.wikipedia.org/wiki/Oberpfalz",
+     "text": "Die Oberpfalz ist ein Regierungsbezirk und flächengleich auch ein Bezirk (dritte kommunale Ebene) im Nordosten des Freistaates Bayern . Sie grenzt an Tschechien und an die bayerischen Regierungsbezirke Oberbayern , Niederbayern , Mittelfranken und Oberfranken ."
     }
    }
   ],
@@ -1744,7 +1749,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 227,
+   "ms": 1370,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1753,7 +1758,7 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 174,
+   "ms": 230,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1762,7 +1767,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18474,
+   "ms": 18482,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1771,7 +1776,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 516,
+   "ms": 536,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1780,7 +1785,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 7,
-   "ms": 2632,
+   "ms": 4785,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1789,7 +1794,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 6635,
+   "ms": 3997,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1798,7 +1803,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 10621,
+   "ms": 7464,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1807,7 +1812,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3351,
+   "ms": 5398,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1816,7 +1821,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 0,
-   "ms": 3534,
+   "ms": 20324,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1825,7 +1830,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 6,
-   "ms": 10444,
+   "ms": 2116,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1834,7 +1839,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 3067,
+   "ms": 5054,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1843,7 +1848,7 @@
    "tab": "top",
    "ok": true,
    "count": 33,
-   "ms": 1332,
+   "ms": 1457,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1852,7 +1857,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 1996,
+   "ms": 4259,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1861,7 +1866,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2664,
+   "ms": 4533,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1870,7 +1875,7 @@
    "tab": "top",
    "ok": true,
    "count": 25,
-   "ms": 2664,
+   "ms": 4530,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1878,8 +1883,8 @@
    "name": "DER SPIEGEL",
    "tab": "top",
    "ok": true,
-   "count": 20,
-   "ms": 2078,
+   "count": 18,
+   "ms": 2619,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1888,7 +1893,7 @@
    "tab": "top",
    "ok": true,
    "count": 40,
-   "ms": 1922,
+   "ms": 3140,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1897,7 +1902,7 @@
    "tab": "top",
    "ok": true,
    "count": 15,
-   "ms": 2234,
+   "ms": 4585,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1906,7 +1911,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 40,
-   "ms": 3523,
+   "ms": 5629,
    "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
   },
   {
@@ -1915,7 +1920,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 15,
-   "ms": 2750,
+   "ms": 4327,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   }
  ],
@@ -1970,9 +1975,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1406,
-  "input": 2880028,
-  "output": 789329,
-  "usd": 0.683
+  "calls": 1409,
+  "input": 2888562,
+  "output": 792484,
+  "usd": 0.685
  }
 }

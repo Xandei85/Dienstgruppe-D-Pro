@@ -255,16 +255,6 @@
       "lang": "de",
       "paid": true,
       "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
-    },
-    {
-      "id": "az-bayern",
-      "tab": "bayern",
-      "type": "rss",
-      "name": "Abendzeitung (Bayern)",
-      "url": "https://www.abendzeitung-muenchen.de/bayern/rss",
-      "lang": "de",
-      "paid": true,
-      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
     }
   ],
   "excluded": [

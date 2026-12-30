@@ -48,27 +48,39 @@ log(client ? `KI aktiv (${MODEL})` : "Kein ANTHROPIC_API_KEY gesetzt – Ticker 
 
 // ---------------------------------------------------------------- Abrufen
 const robotsCache = new Map();
+// robots.txt nach RFC 9309: Gruppen mit mehreren User-agent-Zeilen, Allow/Disallow, * und $ als Platzhalter,
+// die längste passende Regel gilt (bei Gleichstand Allow).
 async function allowedByRobots(url) {
   const u = new URL(url);
   if (!robotsCache.has(u.origin)) {
-    let rules = [];
+    const groups = [];
     try {
       const r = await fetch(u.origin + "/robots.txt", { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(8000) });
       if (r.ok) {
-        let applies = false;
+        let g = null, lastWasAgent = false;
         for (const raw of (await r.text()).split("\n")) {
           const line = raw.replace(/#.*/, "").trim();
-          const [k, ...rest] = line.split(":");
-          const v = rest.join(":").trim();
-          if (/^user-agent$/i.test(k)) applies = v === "*" || /watzmann/i.test(v);
-          else if (applies && /^disallow$/i.test(k) && v) rules.push(v);
+          const i = line.indexOf(":");
+          if (i < 0) continue;
+          const k = line.slice(0, i).trim().toLowerCase(), v = line.slice(i + 1).trim();
+          if (k === "user-agent") {
+            if (!lastWasAgent) groups.push((g = { agents: [], rules: [] }));
+            g.agents.push(v.toLowerCase());
+            lastWasAgent = true;
+            continue;
+          }
+          lastWasAgent = false;
+          if (g && (k === "allow" || k === "disallow") && v) g.rules.push({ allow: k === "allow", len: v.length, re: new RegExp("^" + v.replace(/[.+?^{}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*").replace(/\\\$$/, "$")) });
         }
       }
     } catch {}
-    robotsCache.set(u.origin, rules);
+    const own = groups.filter((g) => g.agents.some((a) => a.includes("watzmann")));
+    robotsCache.set(u.origin, (own.length ? own : groups.filter((g) => g.agents.includes("*"))).flatMap((g) => g.rules));
   }
   const path = u.pathname + u.search;
-  return !robotsCache.get(u.origin).some((p) => path.startsWith(p.replace(/\*.*$/, "")));
+  let best = null;
+  for (const r of robotsCache.get(u.origin)) if (r.re.test(path) && (!best || r.len > best.len || (r.len === best.len && r.allow))) best = r;
+  return !best || best.allow;
 }
 
 async function get(url, ms = 15000) {

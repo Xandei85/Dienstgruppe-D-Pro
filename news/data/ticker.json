@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:03:16.451Z",
+ "generated": "2026-12-30T07:34:33.537Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -9,26 +9,36 @@
   "top": [
    {
     "id": "b30f3992120a",
-    "headline": "Nach US-Angriff auf Kuba: scharfe Kritik bei den Vereinten Nationen",
-    "teaser": "Nach einem US-Angriff auf eine Werft in Havanna am Montag wächst die internationale Kritik an Washington. Im UN-Sicherheitsrat zeigte sich laut BBC eine Distanz zwischen den USA und ihren europäischen Verbündeten.",
+    "headline": "Trump verteidigt US-Schlag gegen Kuba als Kampf gegen Kommunismus",
+    "teaser": "US-Präsident Trump rechtfertigt den Militärschlag gegen Kuba vom Montag mit dem Kampf gegen den Kommunismus. Nach seinen Angaben könnte Kubas Waffentechnik teilweise aus dem Iran stammen, während die Vereinten Nationen den Angriff als Verstoß gegen das Völkerrecht bewerten.",
     "paragraphs": [
-     "US-Außenminister Rubio erklärte, die Vereinigten Staaten wollten keine Herrschaft über Kuba ausüben, und das kubanische Volk solle selbst über seine Führung entscheiden, so Süddeutsche Zeitung. Der UN-Generalsekretär hält den Angriff nach Angaben der BBC für einen Verstoß gegen das Völkerrecht. US-Präsident Trump deutete laut BBC an, der Iran könnte Kuba Waffen geliefert haben, und versuchte damit, den Schlag zu rechtfertigen.",
-     "In Miami fiel die Reaktion auf den Angriff laut NPR zustimmend aus, während in Havanna unterschiedliche Sichtweisen zu hören waren. Im Viertel Casablanca nahe der Werft, einer Fischergemeinde mit Mangel an Lebensmitteln, Strom und Wasser, geht das Leben laut NPR weiter. Kubanerinnen und Kubaner berichteten der BBC von Angst und Unsicherheit darüber, was nach den Angriffen folgen könnte."
+     "Nach Angaben von Trump soll der Angriff auch dazu gedient haben, den Kommunismus zu bekämpfen; er kündigte an, man werde weitermachen, bis Kuba frei sei. Laut Trump führt Außenminister Rubio zugleich sehr gute Gespräche mit der kubanischen Regierung. Außerdem deutete Trump an, Kubas Waffentechnologie könnte teilweise aus dem Iran stammen, ohne dafür Belege zu nennen.",
+     "Im UN-Sicherheitsrat gab es nach Berichten der Süddeutschen Zeitung scharfe Kritik an den USA. Rubio erklärte laut derselben Zeitung, die Vereinigten Staaten wollten keine Herrschaft über Kuba ausüben, das kubanische Volk solle selbst bestimmen, wer es führe. Der Spiegel berichtet, die Unterstützung für den Angriff in Lateinamerika sei brüchig."
     ],
-    "category": "Konflikte",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-30T06:58:13.898Z",
-    "time": "2026-12-30T06:20:15.000Z",
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T07:15:59.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
+    "sourceCount": 6,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
      {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-militaerschlag-gegen-kuba-diente-kampf-gegen-kommunismus-faz-19444916.html",
+      "paid": true
+     },
+     {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "WELT",
+      "url": "https://www.welt.de/politik/ausland/plus6b3369d85d6457bfe96408ce/us-angriff-das-naechste-venezuela-szenario-das-sind-die-entscheidenden-unterschiede-zu-kuba.html",
+      "paid": true
      },
      {
       "name": "Süddeutsche Zeitung",
@@ -36,25 +46,272 @@
       "paid": true
      },
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/ausland/donald-trump-wie-der-us-angriff-auf-kuba-lateinamerika-spaltet-a-42a9e351-920d-4d24-9f0f-fcc9ae193e22#ref=rss",
+      "paid": true
      }
     ],
     "importance": 9,
     "breaking": true,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "paidSources": 5,
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "be6a67e65df1",
+    "headline": "Mehr als 220 Bergleute nach russischem Angriff in der Ukraine eingeschlossen",
+    "teaser": "Nach einem erneuten russischen Angriff auf die Ukraine sitzen laut Berichten 223 Bergleute nahe der Frontlinie unter Tage fest. Kurz vor der geplanten Neujahrswaffenruhe sind in vielen Orten Stromausfälle gemeldet worden.",
+    "paragraphs": [
+     "Nach Angaben des SPIEGEL ist der Strom in vielen Orten der Ukraine ausgefallen, nachdem Russland die Ukraine erneut angegriffen hat. Die Attacke erfolgte kurz vor der geplanten Waffenruhe zu Neujahr.",
+     "Die FAZ berichtet im Liveblog über den Stromausfall in Krywyj Rih, wo Bergleute unter Tage eingeschlossen seien. Zudem fürchte die Ukraine einen neuen Großangriff Russlands und sorge sich, dass die Aufmerksamkeit wegen der Lage in Kuba nachlasse."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-30T07:03:16.451Z",
+    "time": "2026-12-30T06:59:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b#ref=rss",
+      "paid": true
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-mehr-als-220-ukrainische-bergleute-unter-tage-eingeschlossen-faz-110683325.html",
+      "paid": true
+     }
+    ],
+    "importance": 8,
+    "breaking": true,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lodochnaya_stancia.jpg/960px-Lodochnaya_stancia.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lodochnaya_stancia.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Dogvillan"
+    },
+    "paidSources": 2,
+    "background": {
+     "title": "Krywyj Rih",
+     "url": "https://de.wikipedia.org/wiki/Krywyj_Rih",
+     "text": "Krywyj Rih ( ukrainisch Кривий Ріг \"}}\"> \\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Кривий Ріг ; russisch Кривой Рог .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Kriwoi Rog ) ist eine Großstadt in der südlichen Ukraine , in der Oblast Dnipropetrowsk , Verwaltungszentrum des Rajons Krywyi Rih und der …"
+    }
+   },
+   {
+    "id": "13a7e336c000",
+    "headline": "Tankstellenverband erwartet Spritpreissprung zum Jahreswechsel",
+    "teaser": "Kurz vor dem Jahreswechsel rechnen Tankstellenverband und Mineralölverband mit deutlich steigenden Spritpreisen. Zugleich hat Reiche laut FAZ die Erwartungen an einen Spritpreisdeckel gedämpft.",
+    "paragraphs": [
+     "Nach Angaben des Tankstellen-Interessenverbands könnte Super E10 ab Neujahr um 20 bis 25 Cent pro Liter teurer werden, bei Diesel wird ein Literpreis von 2,30 Euro für möglich gehalten. Auch der Mineralölverband geht laut WELT von einem solchen Preissprung aus. Im Liveblog der FAZ heißt es, Reiche habe die Hoffnungen auf einen Spritpreisdeckel gebremst, weil dieser nach ihrer Einschätzung nicht geeignet sei, die Preise zu senken."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T05:21:31.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-reiche-daempft-erwartungen-an-spritpreisdeckel-faz-110093143.html",
+      "paid": true
+     },
+     {
+      "name": "WELT",
+      "url": "https://www.welt.de/wirtschaft/article6b344165a11b8fcd3184e45c/benzin-und-diesel-20-bis-25-cent-pro-liter-tankstellenverband-rechnet-mit-drastischem-preissprung-ab-neujahr.html",
+      "paid": true
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "paidSources": 2,
+    "background": {
+     "title": "Tankstelle",
+     "url": "https://de.wikipedia.org/wiki/Tankstelle",
+     "text": "Eine Tankstelle (auch Versorgungsanlage , Tankstation , Gasfüllanlage , umgangssprachlich Tanke , ursprünglich Zapfstelle ) ist eine Anlage, an der Kraftfahrzeuge mit den flüssigen Kraftstoffen Benzin und Diesel versorgt werden können. Teilweise werden zusätzlich auch Autogas (LPG, flüssig), Erdgas (CNG, 200 bar), Wasserstoff (H2, 700 bar) oder Ladestationen für Elektrofahrzeuge angeboten. Die Abgabe der Stoffe erfolgt an Zapfsäulen mit meist 5 Schläuchen über einen Zähler, Gaszapfsäulen sind meist separat. Die im Tagesverlauf fluktuierenden Preise für die Kraftstoffe werden meist an einem Preismast dargestellt. Außerhalb der Öffnungszeiten kann an manchen Tankstellen ein Tankautomat …"
+    }
+   },
+   {
+    "id": "43d6e9ccf97d",
+    "headline": "Leverkusen: Acht Tote nach Hauseinsturz, Ermittlungen gegen Hausbewohner",
+    "teaser": "Nach dem Einsturz eines Hauses in Leverkusen ist die letzte vermisste Person tot geborgen worden. Die Zahl der Todesopfer steigt damit auf acht.",
+    "paragraphs": [
+     "Die Rettungskräfte fanden in den Trümmern in der Nacht weitere Leichen, bis zum Mittwochmorgen kamen vier Tote hinzu. Laut Angaben in den Berichten wurde der letzte Vermisste anschließend ebenfalls tot geborgen.",
+     "Gegen einen 56-jährigen Hausbewohner richten sich nach Darstellung mehrerer Medien Ermittlungen von Polizei und Staatsanwaltschaft. Der Verdacht lautet, er könnte den Einsturz herbeigeführt haben, wobei in einer Quelle von einer Sprengstoffexplosion die Rede ist, die untersucht werde."
+    ],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T06:47:54.000Z",
+    "dateOnly": false,
+    "sourceCount": 4,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen-mutmasslich-letzte-vermisste-person-accg-201811803.html",
+      "paid": true
+     },
+     {
+      "name": "WELT",
+      "url": "https://www.welt.de/vermischtes/article6b33cf476f599241500ff1c8/leverkusen-letzte-vermisste-person-tot-in-truemmern-gefunden-bewohner-soll-hauseinsturz-verursacht-haben.html",
+      "paid": true
+     },
+     {
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/panorama/zwei-weitere-leichen-aus-eingestuerztem-haus-geborgen-a-925c7b60-d61e-4eed-b446-54e80ec83555#ref=rss",
+      "paid": true
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-explosion-tote-identifiziert-suche-ermittlungen-li.3602347",
+      "paid": true
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "DrTom"
+    },
+    "paidSources": 4,
+    "background": {
+     "title": "Leverkusen",
+     "url": "https://de.wikipedia.org/wiki/Leverkusen",
+     "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
+    }
+   },
+   {
+    "id": "f8c8c0f92e24",
+    "headline": "Nato rüstet sich laut Rutte gegen mögliche russische Atomwaffen im All",
+    "teaser": "Die Nato stellt sich nach Angaben von Generalsekretär Mark Rutte auf mögliche Bedrohungen durch russische Atomwaffen im Weltraum ein. Westliche Geheimdienste warnen laut Quellen vor einer solchen Waffe im All.",
+    "paragraphs": [
+     "Zentrale Fragen zu Art und Umfang der Bedrohung ließ Rutte nach Darstellung des SPIEGEL offen. Die FAZ berichtet zudem, Berichte über russische Pläne hätten für Unruhe gesorgt.",
+     "Die FAZ erinnert daran, dass Atomexplosionen im All bereits einmal einen Satelliten beschädigt haben."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T04:25:51.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/ausland/nato-ruestet-sich-gegen-moegliche-russische-atomwaffen-im-all-accg-201814192.html",
+      "paid": true
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": null,
+    "paidSources": 1,
+    "background": null
+   },
+   {
+    "id": "95ea236df33b",
+    "headline": "Ökonom Truger hält höhere Einkommen- oder Mehrwertsteuer für kaum vermeidbar",
+    "teaser": "Der Wirtschaftswissenschaftler Achim Truger, der die Bundesregierung berät, rechnet laut DER SPIEGEL und WELT mit höheren Einkommen- oder Mehrwertsteuern, um Haushaltslücken zu schließen.",
+    "paragraphs": [
+     "Nach Angaben des Spiegels fehlen im deutschen Staatshaushalt bis 2030 viele Milliarden Euro. Die Welt berichtet, dass ab 2028 mit Haushaltslöchern zu rechnen sei.",
+     "Truger befürchtet laut WELT, dass nur Steuererhöhungen kurzfristig und in ausreichendem Umfang Mittel bereitstellen können. Zugleich sei nicht jede mögliche Lösung als gerecht anzusehen."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T05:57:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/steuern-wirtschaftsweiser-haelt-hoehere-abgaben-fuer-kaum-vermeidbar-a-3a8d84c5-da7d-47db-87a9-5631ae8e8151#ref=rss",
+      "paid": true
+     },
+     {
+      "name": "WELT",
+      "url": "https://www.welt.de/wirtschaft/article6b3474ff5a25007e0a370b19/achim-truger-wirtschaftsweiser-haelt-erhoehung-von-einkommen-oder-mehrwertsteuer-fuer-kaum-vermeidbar.html",
+      "paid": true
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bundesarchiv_B_145_Bild-F081340-0008%2C_Vergleich_Hauhaltspl%C3%A4ne_1949_und_1989.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F081340-0008%2C_Vergleich_Hauhaltspl%C3%A4ne_1949_und_1989.jpg",
      "license": "CC BY-SA 3.0 de",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "author": "Daniel Frey"
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
     },
-    "paidSources": 1,
+    "paidSources": 2,
     "background": {
-     "title": "Havanna",
-     "url": "https://de.wikipedia.org/wiki/Havanna",
-     "text": "Havanna ( spanisch La Habana ), vollständige Bezeichnung Villa de San Cristóbal de la Habana , ist die Hauptstadt der Republik Kuba und zugleich eigenständige Provinz . Mit rund 2,10 Millionen Einwohnern und einer Fläche von 728,26 km² ist sie die zweitgrößte Metropole der Karibik nach Santo Domingo . Die Stadt grenzt im Norden an den Atlantischen Ozean bzw. die Straße von Florida und erstreckt sich südlich und westlich der Bucht von Havanna („ Bahía de La Habana “). Der Fluss Río Almendares durchquert die Stadt von Süden nach Norden und mündet schließlich westlich der Bucht in die Floridastraße. Die östlich des Zentrums gelegene Bucht beheimatet die drei großen Häfen der Stadt: Marimelena, …"
+     "title": "Bundeshaushaltsplan (Deutschland)",
+     "url": "https://de.wikipedia.org/wiki/Bundeshaushaltsplan_(Deutschland)",
+     "text": "Der Bundeshaushaltsplan in Deutschland wird gemäß Art. 110 Grundgesetz (GG) im Rahmen des Haushaltsgrundsätzegesetzes als Anlage zum Bundeshaushaltsgesetz jährlich oder zweijährlich (Doppel haushalt ) vom Deutschen Bundestag für das kommende Haushaltsjahr oder die kommenden zwei Haushaltsjahre beschlossen und gliedert die Einnahmen und Ausgaben der Träger der öffentlichen Bundes verwaltung nach Ressorts und Fallgruppen ( § 1 bis § 4 Bundeshaushaltsordnung – BHO). Gemäß Art. 109 Abs. 1 GG sind Bund und Länder in ihrer Haushaltswirtschaft selbständig und voneinander unabhängig. Entsprechend der bundesstaatlichen Trennung der Haushaltswirtschaften sind die Rechtsgrundlagen des Bundeshaushaltes …"
     }
+   },
+   {
+    "id": "dffa6a660cad",
+    "headline": "Ifo-Chef Fuest warnt vor Scheitern einer Reform für die Koalition",
+    "teaser": "Ifo-Präsident Clemens Fuest hat einem Regierungsvorhaben große Bedeutung beigemessen und vor einem Scheitern gewarnt. Nach seiner Einschätzung wäre dann die Koalition gefährdet.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:55:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "WELT",
+      "url": "https://www.welt.de/wirtschaft/article6b34a326a11b8fcd3184e71f/deutsche-konjunktur-koalition-hat-einmal-mehr-nicht-geliefert-wirtschaft-rechnet-mit-bundesregierung-ab.html",
+      "paid": true
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "paidSources": 2,
+    "background": null
    },
    {
     "id": "c99ee34bd575",
@@ -78,7 +335,7 @@
       "paid": true
      }
     ],
-    "importance": 8,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Spoilt.exile_24.11.2013_%2811189664925%29.jpg/500px-Spoilt.exile_24.11.2013_%2811189664925%29.jpg",
@@ -92,52 +349,6 @@
      "title": "Russisch-Ukrainischer Krieg",
      "url": "https://de.wikipedia.org/wiki/Russisch-Ukrainischer_Krieg",
      "text": "Der Russisch-Ukrainische Krieg (bis Februar 2022 hauptsächlich als Russisch-Ukrainischer Konflikt , allgemein als Ukrainekrise , Ukrainekrieg oder Russlands Krieg gegen die Ukraine bezeichnet) begann Ende Februar 2014 in Form eines regionalen bewaffneten Konflikts auf der ukrainischen Halbinsel Krim . Im Anschluss an die völkerrechtswidrige Annexion der Krim folgten weitere Eskalationen durch Russland insbesondere mit dem Aufbau prorussischer bewaffneter Milizen im ostukrainischen Donbass , die dort gemeinsam mit regulären russischen Truppen gegen die ukrainischen Streitkräfte und Freiwilligenmilizen kämpften. Die mit internationaler Hilfe zustande gekommenen Minsker Abkommen von September …"
-    }
-   },
-   {
-    "id": "43d6e9ccf97d",
-    "headline": "Leverkusen: Weitere Tote aus eingestürztem Haus geborgen",
-    "teaser": "In Leverkusen haben Rettungskräfte in der Nacht weitere Tote aus einem eingestürzten Haus geborgen. Eine Person gilt noch als vermisst.",
-    "paragraphs": [
-     "Die Retter arbeiten laut Berichten an die Grenze ihrer Kräfte, während sie den Schuttberg durchsuchen. Insgesamt werden sieben Tote genannt, eine weitere Person wird noch gesucht.",
-     "Gegen einen 56-jährigen Hausbewohner wird nach Angaben der Süddeutschen Zeitung wegen des Verdachts ermittelt, eine Sprengstoffexplosion herbeigeführt zu haben. Der Spiegel berichtete zudem über den Fund weiterer Leichen in der Nacht."
-    ],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T04:24:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/panorama/zwei-weitere-leichen-aus-eingestuerztem-haus-geborgen-a-925c7b60-d61e-4eed-b446-54e80ec83555#ref=rss",
-      "paid": true
-     },
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-explosion-tote-identifiziert-suche-ermittlungen-li.3602347",
-      "paid": true
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "DrTom"
-    },
-    "paidSources": 2,
-    "background": {
-     "title": "Leverkusen",
-     "url": "https://de.wikipedia.org/wiki/Leverkusen",
-     "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
     }
    },
    {
@@ -172,135 +383,6 @@
     }
    },
    {
-    "id": "be6a67e65df1",
-    "headline": "Mehr als 220 Bergleute nach russischem Angriff in der Ukraine eingeschlossen",
-    "teaser": "Nach einem erneuten russischen Angriff auf die Ukraine sitzen laut Berichten 223 Bergleute nahe der Frontlinie unter Tage fest. Kurz vor der geplanten Neujahrswaffenruhe sind in vielen Orten Stromausfälle gemeldet worden.",
-    "paragraphs": [
-     "Nach Angaben des SPIEGEL ist der Strom in vielen Orten der Ukraine ausgefallen, nachdem Russland die Ukraine erneut angegriffen hat. Die Attacke erfolgte kurz vor der geplanten Waffenruhe zu Neujahr.",
-     "Die FAZ berichtet im Liveblog über den Stromausfall in Krywyj Rih, wo Bergleute unter Tage eingeschlossen seien. Zudem fürchte die Ukraine einen neuen Großangriff Russlands und sorge sich, dass die Aufmerksamkeit wegen der Lage in Kuba nachlasse."
-    ],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-30T07:03:16.451Z",
-    "time": "2026-12-30T06:59:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/ausland/ukrainekrieg-mehr-als-220-eingeschlossene-bergleute-nach-russischem-angriff-gemeldet-a-84b1ff46-d807-41a2-b373-df8789e0b94b#ref=rss",
-      "paid": true
-     },
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-mehr-als-220-ukrainische-bergleute-unter-tage-eingeschlossen-faz-110683325.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lodochnaya_stancia.jpg/960px-Lodochnaya_stancia.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Lodochnaya_stancia.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Dogvillan"
-    },
-    "paidSources": 2,
-    "background": {
-     "title": "Krywyj Rih",
-     "url": "https://de.wikipedia.org/wiki/Krywyj_Rih",
-     "text": "Krywyj Rih ( ukrainisch Кривий Ріг \"}}\"> \\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Кривий Ріг ; russisch Кривой Рог .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Kriwoi Rog ) ist eine Großstadt in der südlichen Ukraine , in der Oblast Dnipropetrowsk , Verwaltungszentrum des Rajons Krywyi Rih und der …"
-    }
-   },
-   {
-    "id": "95ea236df33b",
-    "headline": "Ökonom Truger hält höhere Einkommen- oder Mehrwertsteuer für kaum vermeidbar",
-    "teaser": "Der Wirtschaftswissenschaftler Achim Truger, der die Bundesregierung berät, rechnet laut DER SPIEGEL und WELT mit höheren Einkommen- oder Mehrwertsteuern, um Haushaltslücken zu schließen.",
-    "paragraphs": [
-     "Nach Angaben des Spiegels fehlen im deutschen Staatshaushalt bis 2030 viele Milliarden Euro. Die Welt berichtet, dass ab 2028 mit Haushaltslöchern zu rechnen sei.",
-     "Truger befürchtet laut WELT, dass nur Steuererhöhungen kurzfristig und in ausreichendem Umfang Mittel bereitstellen können. Zugleich sei nicht jede mögliche Lösung als gerecht anzusehen."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T05:57:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 2,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "DER SPIEGEL",
-      "url": "https://www.spiegel.de/wirtschaft/soziales/steuern-wirtschaftsweiser-haelt-hoehere-abgaben-fuer-kaum-vermeidbar-a-3a8d84c5-da7d-47db-87a9-5631ae8e8151#ref=rss",
-      "paid": true
-     },
-     {
-      "name": "WELT",
-      "url": "https://www.welt.de/wirtschaft/article6b3474ff5a25007e0a370b19/achim-truger-wirtschaftsweiser-haelt-erhoehung-von-einkommen-oder-mehrwertsteuer-fuer-kaum-vermeidbar.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bundesarchiv_B_145_Bild-F081340-0008%2C_Vergleich_Hauhaltspl%C3%A4ne_1949_und_1989.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F081340-0008%2C_Vergleich_Hauhaltspl%C3%A4ne_1949_und_1989.jpg",
-     "license": "CC BY-SA 3.0 de",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
-    },
-    "paidSources": 2,
-    "background": {
-     "title": "Bundeshaushaltsplan (Deutschland)",
-     "url": "https://de.wikipedia.org/wiki/Bundeshaushaltsplan_(Deutschland)",
-     "text": "Der Bundeshaushaltsplan in Deutschland wird gemäß Art. 110 Grundgesetz (GG) im Rahmen des Haushaltsgrundsätzegesetzes als Anlage zum Bundeshaushaltsgesetz jährlich oder zweijährlich (Doppel haushalt ) vom Deutschen Bundestag für das kommende Haushaltsjahr oder die kommenden zwei Haushaltsjahre beschlossen und gliedert die Einnahmen und Ausgaben der Träger der öffentlichen Bundes verwaltung nach Ressorts und Fallgruppen ( § 1 bis § 4 Bundeshaushaltsordnung – BHO). Gemäß Art. 109 Abs. 1 GG sind Bund und Länder in ihrer Haushaltswirtschaft selbständig und voneinander unabhängig. Entsprechend der bundesstaatlichen Trennung der Haushaltswirtschaften sind die Rechtsgrundlagen des Bundeshaushaltes …"
-    }
-   },
-   {
-    "id": "be833f8f738a",
-    "headline": "Nigeria: Umstrittene Kampagne gegen Wahlbetrug sorgt für Kritik",
-    "teaser": "In Nigeria steht eine Kampagne gegen mögliche Wahlmanipulation in der Kritik, weil ihr Slogan auch als Drohung verstanden werden könnte. Darüber berichtet die BBC.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T03:31:51.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Nigeria",
-     "url": "https://de.wikipedia.org/wiki/Nigeria",
-     "text": "Nigeria [ .mw-parser-output .IPA a{text-decoration:none} niˈgeːʁi̯a ] (amtlich englisch Federal Republic of Nigeria [ naɪ̯ˈdʒɪ(ə)ɹɪ̯ə ], Bundesrepublik Nigeria , veraltet Nigerien ) ist ein Bundesstaat in Westafrika . Es ist mit etwa 230 Millionen Einwohnern (2024) mit Abstand das bevölkerungsreichste Land Afrikas und weltweit das Land mit der sechstgrößten Bevölkerung . Im Zeitraum von 1989 bis 2019 hat sich die Bevölkerungszahl des Landes verdoppelt; weiterhin steigt diese stark."
-    }
-   },
-   {
     "id": "12c50d0ff7d4",
     "headline": "Elfjähriger Junge in der Mongolei als oberster Buddhisten-Führer eingesetzt",
     "teaser": "In der Mongolei ist ein elfjähriger Junge als neues geistliches Oberhaupt des Buddhismus eingesetzt worden. Die Entscheidung stößt laut NPR auf Kritik aus China.",
@@ -328,7 +410,7 @@
       "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
      }
     ],
-    "importance": 3,
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jurte_in_der_Gobi.jpg/500px-Jurte_in_der_Gobi.jpg",
@@ -345,14 +427,14 @@
     }
    },
    {
-    "id": "fcb360419cfc",
-    "headline": "Russland: Geburtenrate auf Tiefstand seit Jahrzehnten",
-    "teaser": "Die Geburtenrate in Russland ist laut Deutsche Welle auf den niedrigsten Stand seit Jahrzehnten gesunken. Der Kreml setzt dabei auf millionenschwere Kampagnen gegen Schwangerschaftsabbrüche.",
+    "id": "6d5da7b93c1c",
+    "headline": "Mehrheit erwartet weiteren Aufstieg der AfD im neuen Jahr",
+    "teaser": "Fast zwei Drittel der Deutschen rechnen laut einer Umfrage damit, dass die AfD im kommenden Jahr weiter zulegt. Die Partei liegt demnach in Umfragen vor der Union.",
     "paragraphs": [],
-    "category": "Gesellschaft",
+    "category": "Politik",
     "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T05:48:00.000Z",
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T03:42:01.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -361,25 +443,56 @@
     "warning": false,
     "sources": [
      {
-      "name": "Deutsche Welle",
-      "url": "https://www.dw.com/de/wie-die-anti-abtreibungspolitik-in-russland-funktioniert/a-80066503?maca=de-rss-de-top-1016-xml-mrss"
+      "name": "WELT",
+      "url": "https://www.welt.de/politik/deutschland/article6b347bf3a11b8fcd3184e54e/umfrage-fast-zwei-drittel-der-deutschen-erwarten-weiteren-aufstieg-der-afd.html",
+      "paid": true
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Identit%C3%A4re_Bewegung_Banner_AfD_Demo.jpg/500px-Identit%C3%A4re_Bewegung_Banner_AfD_Demo.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Identit%C3%A4re_Bewegung_Banner_AfD_Demo.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "Metropolico.org"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Alternative für Deutschland",
+     "url": "https://de.wikipedia.org/wiki/Alternative_f%C3%BCr_Deutschland",
+     "text": "Die Alternative für Deutschland ( AfD ) ist eine rechtsextreme und rechtspopulistische , völkisch-nationalistisch ausgerichtete politische Partei in Deutschland . Sie wurde 2013 gegründet, zog bei der Europawahl 2014 in das Europäische Parlament , später in alle deutschen Landesparlamente und bei der Bundestagswahl 2017 mit der drittstärksten Fraktion in den 19. Deutschen Bundestag ein. Seit der Bundestagswahl 2025 stellt sie die zweitstärkste Fraktion. Zu einer Regierungsbeteiligung auf Bundesebene kam es bisher nicht. Auf Landesebene stellt die AfD seit Dezember 2026 in Sachsen-Anhalt den Ministerpräsidenten ."
+    }
+   },
+   {
+    "id": "3a753daef682",
+    "headline": "Anhänger der AfD bedrängen Journalistinnen am Wahlabend",
+    "teaser": "Nach einem Bericht des SPIEGEL sind AfD-Anhänger am Wahlabend in Sachsen-Anhalt gegen Journalistinnen vorgegangen. Auch die SPIEGEL-Redakteurin Ann-Katrin Müller sei dabei von einem Streamer bedrängt worden.",
+    "paragraphs": [
+     "Laut SPIEGEL werfen die Partei und ihr Umfeld der Presse vor, die Pressefreiheit anzugreifen, und setzen dies in der Berichterstattung in Zusammenhang mit den Vorgängen am Wahlabend. Der Beitrag geht außerdem auf die Strategie ein, die nach Darstellung der Redakteurin hinter solchen Übergriffen steht."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T06:18:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/politik/deutschland/rechtsextremismus-wie-afd-anhaenger-journalistinnen-am-wahlabend-attackieren-a-a2d31de2-6776-4fa8-ba5c-a35459fd61de#ref=rss",
+      "paid": true
      }
     ],
     "importance": 3,
     "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Narva_j%C3%B5gi_1999.jpg/500px-Narva_j%C3%B5gi_1999.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Narva_j%C3%B5gi_1999.jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "LHOON"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Russland",
-     "url": "https://de.wikipedia.org/wiki/Russland",
-     "text": "Russland ( russisch Россия \"}}\"> \\u0420\\u043e\\u0441\\u0441\\u0438\\u044f \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Ru-Rossiya.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Россия .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Rossija [ .mw-parser-output .IPA a{text-decoration:none} rɐˈsʲijə ] ), amtlich Russische Föderation (russisch Российская Федерация \"}}\"> \\u0420\\u043e\\u0441\\u0441\\u0438\\u0439\\u0441\\u043a\\u0430\\u044f …"
-    }
+    "image": null,
+    "paidSources": 1,
+    "background": null
    },
    {
     "id": "de72ab01a56a",
@@ -422,6 +535,52 @@
     }
    },
    {
+    "id": "f12aa57c906d",
+    "headline": "Debatte über geheime Kanzlerwahl: SPD-Vorstoß stößt auf Widerspruch der Union",
+    "teaser": "In der Bundespolitik wird die geheime Wahl des Bundeskanzlers infrage gestellt. Die SPD-Fraktion erwägt eine namentliche Abstimmung, die Union lehnt dies ab.",
+    "paragraphs": [
+     "Nach Angaben der Süddeutschen Zeitung hat ein Vorstoß aus der SPD-Fraktion, den Kanzler künftig in namentlicher Abstimmung im Bundestag zu wählen, Widerspruch aus der Unionsfraktion hervorgerufen. Deren stellvertretender Vorsitzender lehnt die Idee ab.",
+     "Die Frankfurter Allgemeine Zeitung argumentiert dagegen, dass ein knapper Wahlverlauf allein kein Anlass sei, das geheime Wahlverfahren aufzugeben. Dabei verweist das Blatt darauf, dass der Kanzler im zweiten Wahlgang die nötige Mehrheit erreichte."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-29T19:19:42.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/inland/wahl-des-bundeskanzlers-geheim-ist-besser-201812860.html",
+      "paid": true
+     },
+     {
+      "name": "Süddeutsche Zeitung",
+      "url": "https://www.sueddeutsche.de/politik/bundesregierung-spd-cdu-kanzlerwahl-geheime-abstimmung-li.3600890",
+      "paid": true
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Jörg Braukmann"
+    },
+    "paidSources": 2,
+    "background": {
+     "title": "Reichstagsgebäude",
+     "url": "https://de.wikipedia.org/wiki/Reichstagsgeb%C3%A4ude",
+     "text": "Das Reichstagsgebäude (umgangssprachlich kurz: Reichstag ; offiziell: Plenarbereich Reichstagsgebäude ; inoffiziell auch Bundestag oder Wallot-Bau ) am Platz der Republik in Berlin ist seit 1999 Sitz des Deutschen Bundestages . Seit 1994 tritt hier auch die Bundesversammlung zur Wahl des deutschen Bundespräsidenten zusammen."
+    }
+   },
+   {
     "id": "2a977f82ecea",
     "headline": "Adoptionsrechtlerin Philomena Lee gestorben",
     "teaser": "Die irische Aktivistin Philomena Lee ist im Alter von 93 Jahren gestorben. Ihre jahrzehntelange Suche nach dem Sohn, den sie zur Adoption abgeben musste, war Vorlage für den oscarnominierten Film „Philomena“.",
@@ -455,14 +614,14 @@
     }
    },
    {
-    "id": "d308d3e98724",
-    "headline": "Leverkusen: Mutmaßlich letzte vermisste Person geborgen",
-    "teaser": "In Leverkusen haben Retter bis Mittwochmorgen vier weitere Leichen geborgen, die Zahl der Todesopfer steigt damit auf acht. Die mutmaßlich letzte vermisste Person wurde gefunden.",
+    "id": "025e70ca6824",
+    "headline": "Erbrecht soll nach Ansicht der FAZ dringend modernisiert werden",
+    "teaser": "Laut einem Beitrag der FAZ hinkt Deutschland bei der Modernisierung des Erbrechts hinterher. Der Gesetzgeber sei gefordert.",
     "paragraphs": [],
-    "category": "Unglück",
+    "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-30T06:58:13.898Z",
-    "time": "2026-12-30T06:47:54.000Z",
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T07:23:17.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -472,154 +631,7 @@
     "sources": [
      {
       "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen-mutmasslich-letzte-vermisste-person-accg-201811803.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "DrTom"
-    },
-    "paidSources": 1,
-    "background": {
-     "title": "Leverkusen",
-     "url": "https://de.wikipedia.org/wiki/Leverkusen",
-     "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
-    }
-   },
-   {
-    "id": "27b1fe53b5a4",
-    "headline": "Aktienfavoriten der Deutschen und Chancen der Finanzprofis",
-    "teaser": "Laut einer Auswertung von Tradegate und Wikifolio haben die Deutschen zuletzt bestimmte Aktien bevorzugt. Die Erhebungen zeigen zudem, welche Gewinner Finanzprofis für die Zukunft sehen.",
-    "paragraphs": [
-     "Die Erhebungen der beiden Anbieter lassen laut WELT erkennen, welche Titel bei Privatanlegern zuletzt besonders gefragt waren. Zugleich verweist der Bericht darauf, dass Händler künftig vor allem bei bestimmten Papieren Chancen sehen.",
-     "Nach Einschätzung des Berichts wächst außerdem eine Zinsgefahr, die den großen Börsenlieblingen zusetzen dürfte."
-    ],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:47:12.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "WELT",
-      "url": "https://www.welt.de/wirtschaft/plus6b3231d7c4219ced89dc7700/ausblick-2027-die-aktienfavoriten-der-deutschen-und-auf-welche-gewinner-die-finanzprofis-jetzt-setzen.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg/1280px-Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg",
-     "license": "GFDL 1.2",
-     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-     "author": "Mylius"
-    },
-    "paidSources": 1,
-    "background": {
-     "title": "Deutsche Börse Frankfurt",
-     "url": "https://de.wikipedia.org/wiki/Deutsche_B%C3%B6rse_Frankfurt",
-     "text": "Die Deutsche Börse Frankfurt ( Marktidentifikationscode XFRA, bis 2025 nur Börse Frankfurt ) ist ein börslicher Handelsplatz der Frankfurter Wertpapierbörse (FWB) für Privatanleger. Die FWB betreibt außerdem den elektronischen Handelsplatz Deutsche Börse Xetra , Marktidentifikationscode XETR, der für den professionellen Handel konzipiert ist. Mit Deutsche Börse Xetra gehört sie zu den größten Wertpapierbörsen der Welt. Gemessen am Wert der Unternehmen, deren Aktien gehandelt werden, ist die Börse Frankfurt die drittgrößte Börse Europas (Stand 2022). Ihr Marktanteil am Wertpapierhandel in Deutschland wird mit 90 Prozent angegeben. Träger der Frankfurter Wertpapierbörse sind die Deutsche …"
-    }
-   },
-   {
-    "id": "466590c289b3",
-    "headline": "Achtes Todesopfer nach Hauseinsturz in Leverkusen geborgen",
-    "teaser": "Nach dem Einsturz eines Hauses in Leverkusen ist das achte Todesopfer gefunden worden. Laut WELT verdichten sich Hinweise, dass ein 56-jähriger Bewohner den Einsturz verursacht hat.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:38:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "WELT",
-      "url": "https://www.welt.de/vermischtes/article6b33cf476f599241500ff1c8/leverkusen-letzte-vermisste-person-tot-in-truemmern-gefunden-bewohner-soll-hauseinsturz-verursacht-haben.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "DrTom"
-    },
-    "paidSources": 1,
-    "background": {
-     "title": "Leverkusen",
-     "url": "https://de.wikipedia.org/wiki/Leverkusen",
-     "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
-    }
-   },
-   {
-    "id": "555caeee1ff0",
-    "headline": "Schlechte Ernährung mit fast 14 Prozent aller weltweiten Todesfälle verbunden",
-    "teaser": "Eine schlechte Ernährung steht laut WELT mit fast 14 Prozent aller weltweiten Todesfälle in Zusammenhang. Drei Essgewohnheiten fallen dabei besonders ins Gewicht.",
-    "paragraphs": [],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:33:08.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "WELT",
-      "url": "https://www.welt.de/gesundheit/article6b336cdba11b8fcd3184d0ba/falsche-ernaehrung-haengt-mit-millionen-todesfaellen-zusammen-das-sind-drei-risikofaktoren.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "paidSources": 1,
-    "background": null
-   },
-   {
-    "id": "81c750953595",
-    "headline": "Jeff Kinney spricht über Mobbing und die Zukunft des Lesens",
-    "teaser": "Der Autor der Kinderbuchreihe Gregs Tagebuch, Jeff Kinney, hat der WELT ein Gespräch gegeben. Darin geht es um die Zukunft des Lesens und um die Hoffnung auf ein besseres Jahr 2027.",
-    "paragraphs": [
-     "Die Reihe gehört nach Angaben der WELT zu den erfolgreichsten Kinderbuchreihen weltweit. Der neue Band behandelt das Thema Mobbing."
-    ],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:32:42.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "WELT",
-      "url": "https://www.welt.de/iconist/gesellschaft/article6b2ab5925a25007e0a368169/gregs-tagebuch-autor-jeff-kinney-man-darf-tyrannen-nicht-nachgeben.html",
+      "url": "https://www.faz.net/aktuell/wirtschaft/reinhard-zimmermann-unser-erbrecht-braucht-ein-update-accg-201793987.html",
       "paid": true
      }
     ],
@@ -628,117 +640,20 @@
     "image": null,
     "paidSources": 1,
     "background": {
-     "title": "Gregs Tagebuch",
-     "url": "https://de.wikipedia.org/wiki/Gregs_Tagebuch",
-     "text": "Gregs Tagebuch ( englisch Diary of a Wimpy Kid ) (dt.: Tagebuch eines erbärmlichen Kindes) ist eine Kinderbuch-Reihe von Jeff Kinney , die ehemals für Erwachsene gedacht war. Der Autor selbst bezeichnet sein Werk als Comic-Roman ; in den Büchern wird Text mit Zeichnungen gemischt. Die einzelnen Geschichten sind von Erlebnissen aus seiner Kindheit inspiriert . Die Bücher wurden von Collin McMahon und Dietmar Schmidt übersetzt. Bislang sind in Deutschland 21 Bände erschienen sowie Freundebücher und 3 Bände der Reihe Ruperts Tagebuch . Die Buchreihe wurde weltweit über 300 Millionen Mal verkauft und gilt damit als meistverkaufte nach Harry Potter und Gänsehaut ."
+     "title": "Erbrecht",
+     "url": "https://de.wikipedia.org/wiki/Erbrecht",
+     "text": "Das Erbrecht ist ein Teilgebiet des Privatrechts , das im objektiven Sinn die juristische Grundlage für den Übergang von Vermögenswerten einer Person ( Erblasser ) bei ihrem Tod auf eine oder mehrere andere Personen bildet. Es ist in Deutschland Grundrecht nach Artikel 14 Grundgesetz . Der Begriff Erbrecht bezeichnet in diesem Sinn auch die Rechtsnormen , die sich mit dem Übergang des Vermögens befassen. Das Erbrecht ist als subjektives Recht das Recht des Erben , die Verlassenschaft oder einen Teil davon zu erwerben, also in die (vererblichen) Rechtspositionen des Erblassers einzutreten. Wer Erbe wird, kann sich aus einem Testament oder einem Erbvertrag (gewillkürte Erbfolge) oder aus dem …"
     }
    },
    {
-    "id": "dffa6a660cad",
-    "headline": "Ifo-Chef Fuest warnt vor Scheitern einer Reform für die Koalition",
-    "teaser": "Ifo-Präsident Clemens Fuest hat einem Regierungsvorhaben große Bedeutung beigemessen und vor einem Scheitern gewarnt. Nach seiner Einschätzung wäre dann die Koalition gefährdet.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:31:49.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "WELT",
-      "url": "https://www.welt.de/politik/deutschland/article6b349ef3a11b8fcd3184e6d7/showdown-anfang-2027-wenn-diese-reform-scheitert-ist-die-koalition-erledigt-warnt-ifo-chef-fuest.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "paidSources": 1,
-    "background": null
-   },
-   {
-    "id": "d6f041e7979b",
-    "headline": "Warum der Philosoph René Girard heute wieder an Gewicht gewinnen könnte",
-    "teaser": "Laut WELT könnte der Philosoph René Girard heute eine ähnliche Bedeutung haben wie Sigmund Freud zu Beginn des 20. Jahrhunderts. Der Beitrag stellt zudem die These auf, dass das Christentum aus Girards Sicht Antworten auf Fragen der Gegenwart bereithält.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:29:56.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "WELT",
-      "url": "https://www.welt.de/kultur/literarischewelt/plus6b33a3a8a11b8fcd3184d85d/rene-girard-fuer-ihn-sind-abtreibung-und-sterbehilfe-nahe-bei-heidnischen-menschenopfern.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "paidSources": 1,
-    "background": null
-   },
-   {
-    "id": "de19ebd69654",
-    "headline": "Rubio: USA streben keine Vorherrschaft über Kuba an",
-    "teaser": "US-Außenminister Rubio betont, dass die Vereinigten Staaten keine Kontrolle über Kuba anstreben. Zugleich hält US-Präsident Trump es für möglich, dass Kuba Waffentechnologie aus dem Iran bezogen hat.",
-    "paragraphs": [
-     "Laut WELT äußerte sich Rubio zu dem Verhältnis beider Länder und sagte, die USA wollten keine Vorherrschaft über den Inselstaat erreichen. Trump sprach nach Angaben derselben Quelle von „äußerst guten Gesprächen“ Rubios mit der kubanischen Führung.",
-     "Trump äußerte zudem Geduld mit der kubanischen Regierung sei nur begrenzt. Nach seiner Einschätzung könnte Kuba einen Teil seiner Waffentechnik aus dem Iran bezogen haben. Die Quelle berichtet, dass es dazu hinter den Kulissen Entwicklungen gegeben habe."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:25:16.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "WELT",
-      "url": "https://www.welt.de/politik/ausland/video6b34a1d6a11b8fcd3184e710/nach-us-militaerschlag-rubio-betont-keine-vorherrschaft-ueber-kuba-anzustreben-da-ist-hinter-den-kulissen-was-passiert.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "paidSources": 2,
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "8c49ecfa8f05",
-    "headline": "Frankfurter Gastronomie zwischen Sternen und Schließungen",
-    "teaser": "Die Frankfurter Gastronomie verändert sich laut einem Bericht der FAZ: An der Spitze gibt es Zuwachs, zugleich entstehen mehr Konzepte, die Hochwertiges in lockerem Ambiente anbieten.",
+    "id": "081107081b6f",
+    "headline": "Hohe Wohnkosten machen kommunistische Ideen wieder populärer",
+    "teaser": "Die FAZ schreibt, dass die hohen Kosten fürs Wohnen kommunistische Ideen wieder salonfähig machen, und hält die bisherigen Lösungsversuche für falsch.",
     "paragraphs": [],
     "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:23:15.000Z",
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T07:19:59.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -748,28 +663,201 @@
     "sources": [
      {
       "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gastronomie-in-frankfurt-mehr-spitzenrestaurants-weniger-landgasthoefe-accg-201796324.html",
+      "url": "https://www.faz.net/aktuell/finanzen/teures-wohnen-warum-mietendeckel-und-vergesellschaftung-keine-loesung-sind-accg-201812820.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "paidSources": 1,
+    "background": {
+     "title": "Wohnungsmarkt",
+     "url": "https://de.wikipedia.org/wiki/Wohnungsmarkt",
+     "text": "Der Wohnungsmarkt ist in der Immobilienwirtschaft ein Markt , auf dem sich Angebot und Nachfrage für das Gut Wohnung begegnen. Er ist ein wichtiger Teilmarkt des Immobilienmarktes , auf dem Wohn- und Gewerbeimmobilien gehandelt werden. Immobilien weisen andere Eigenschaften auf als die (mobilen) Güter des Gütermarkts . Im Vergleich zu anderen Märkten weist der Wohnungsmarkt spezifische Eigenheiten auf, die vor allem auf folgende Aspekte zurückzuführen sind:"
+    }
+   },
+   {
+    "id": "078c5e3f4a50",
+    "headline": "Francesca Eastwood erinnert sich an ihren Vater Clint",
+    "teaser": "Francesca Eastwood hat ein letztes Foto ihres Vaters Clint Eastwood veröffentlicht und beschreibt ihn in einem Beitrag als einen Menschen von besonderer Reinheit.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T07:18:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/panorama/leute/clint-eastwood-wie-francesca-eastwood-sich-an-ihren-vater-erinnert-a-222a803a-490b-4c23-8da5-35c5e1e0fc7f#ref=rss",
       "paid": true
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg/500px-Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
-     "license": "GFDL 1.2",
-     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-     "author": "Mylius"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Clint_Eastwood_at_2010_New_York_Film_Festival.jpg",
+     "license": "CC BY 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+     "author": "Raffi Asdourian"
     },
     "paidSources": 1,
     "background": {
-     "title": "Frankfurt am Main",
-     "url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
-     "text": "Frankfurt am Main ( anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"De-Frankfurt a. M..ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist mit 760.656 Einwohnern ( 31. Dezember 2025 ) die bevölkerungsreichste Stadt des Landes Hessen und die fünftgrößte Deutschlands . Sie ist kreisfrei und bildet das Zentrum der Region Frankfurt am Main mit mehr als 2,3 Millionen Einwohnern. In der Metropolregion Frankfurt/Rhein-Main (Rhein-Main-Gebiet) leben etwa 5,8 Millionen Menschen."
+     "title": "Clint Eastwood",
+     "url": "https://de.wikipedia.org/wiki/Clint_Eastwood",
+     "text": "Clinton „Clint“ Eastwood Jr. (* 31. Mai 1930 in San Francisco , Kalifornien ; † 22. Dezember 2026 in Carmel-by-the-Sea , Kalifornien) war ein US-amerikanischer Schauspieler , Regisseur , Produzent , Filmkomponist und ehemaliger Politiker der Republikanischen Partei . Als wortkarger Western - und Actionheld avancierte er ab den 1960er-Jahren zu einem weltweit erfolgreichen Star; der fünffache Oscarpreisträger wurde darüber hinaus zu einem renommierten Filmregisseur und -produzenten und war gelegentlich als Sänger tätig."
+    }
+   },
+   {
+    "id": "6cb288a41d51",
+    "headline": "Magazin entfernt Texte eines australischen Autors nach KI-Vorwürfen",
+    "teaser": "Ein Magazin hat Geschichten des preisgekrönten australischen Schriftstellers Kailum Graves von seiner Website genommen, nachdem Vorwürfe laut wurden, die Texte seien KI-generiert.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-30T06:47:14.887Z",
+    "time": "2026-12-30T07:09:20.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "paidSources": 0,
+    "background": null
+   },
+   {
+    "id": "9bc1a8ac9e2b",
+    "headline": "Patti Smith wird 80 Jahre alt",
+    "teaser": "Die Musikerin Patti Smith feiert ihren 80. Geburtstag, wie die FAZ berichtet.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T07:07:42.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/konzert/der-saengerin-patti-smith-zum-achtzigsten-accg-201811150.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Patti_Smith_in_Berlin%2C_2022%2C_Bild_2.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Patti_Smith_in_Berlin%2C_2022%2C_Bild_2.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Patti Smith",
+     "url": "https://de.wikipedia.org/wiki/Patti_Smith",
+     "text": "Patricia Lee „Patti“ Smith (* 30. Dezember 1946 in Chicago , Illinois ) ist eine US-amerikanische Lyrikerin , Punk - und Rockmusikerin , Singer-Songwriterin , Fotografin und Malerin . Sie gilt als „ Godmother of Punk “ und wurde vor allem durch den gemeinsam mit Bruce Springsteen geschriebenen Song Because the Night bekannt."
     }
    }
   ],
   "bayern": [
+   {
+    "id": "1a5af3111025",
+    "headline": "Vermisste Wanderer an der Zugspitze erreicht",
+    "teaser": "Zwei seit Tagen vermisste Wanderer auf dem Weg zur Zugspitze sind weitgehend unverletzt. Nach Angaben der Polizei konnten sie telefonisch erreicht werden.",
+    "paragraphs": [
+     "Die beiden Wanderer waren am Vortag zur Zugspitze aufgebrochen und nicht von ihrer geplanten Besteigung zurückgekehrt. Laut Polizei kam nach ihrem Verschwinden der Kontakt nun telefonisch zustande."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T07:02:01.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/geplante-zugspitzbesteigung-zwei-18-jaehrige-wanderer-vermisst,VfGCvn0"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Zugspitzmassiv-von-Almkopf-2024.jpg/1280px-Zugspitzmassiv-von-Almkopf-2024.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Zugspitzmassiv-von-Almkopf-2024.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Tuxyso"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Zugspitze",
+     "url": "https://de.wikipedia.org/wiki/Zugspitze",
+     "text": "Die Zugspitze ist mit 2962 m ü. NHN der höchste Gipfel des Wettersteingebirges und gleichzeitig Deutschlands höchster Berg ."
+    }
+   },
+   {
+    "id": "d458ab876a56",
+    "headline": "Hamas-Verbindungen zwischen Erlangen, Gaza und Großbritannien",
+    "teaser": "Laut Recherchen von BR24 reichen Verbindungen der Terrororganisation Hamas bis nach Bayern zurück. Ein Funktionär und sein Sohn bewegten sich zwischen Erlangen, Gaza und Großbritannien, und nun befassen sich Ermittler mit dem Fall.",
+    "paragraphs": [],
+    "category": "Justiz",
+    "ai": true,
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T05:49:58.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/hamas-netzwerk-eine-familiengeschichte-mit-wurzeln-in-bayern,VfCYyd8"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Erlangen_von_Norden_um_1732_001.JPG/500px-Erlangen_von_Norden_um_1732_001.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Erlangen_von_Norden_um_1732_001.JPG",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": "Martin Simon Glaeser (1684-1746)"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Erlangen",
+     "url": "https://de.wikipedia.org/wiki/Erlangen",
+     "text": "Erlangen ist eine Großstadt im Regierungsbezirk Mittelfranken des Freistaates Bayern . Die kreisfreie Stadt ist Universitätsstadt , Sitz des Landratsamts des Landkreises Erlangen-Höchstadt und mit 116.450 Einwohnern (Stand 31. Dezember 2025 ) die viertgrößte Stadt Frankens , nach Nürnberg , Fürth und Würzburg , sowie die kleinste der insgesamt acht Großstädte Bayerns . Die Einwohnerzahl überschritt 1974 erstmals die Grenze von 100.000, wodurch Erlangen zur Großstadt wurde. Erlangen steht aktuell (Stand: Dezember 2025) auf Platz 69 der größten Städte Deutschlands ."
+    }
+   },
    {
     "id": "ddabb7a0018b",
     "headline": "Bayern schließt Zuweisung der Klinik-Leistungsgruppen ab",
@@ -800,7 +888,7 @@
       "url": "http://www.bayern.de/gerlach-alle-bayerischen-krankenhaeuser-haben-jetzt-klarheit-ueber-kuenftige-schwerpunkte-bayerns-gesundheitsministerium-hat-die-entscheidungen-ueber-die-rund-3-400-leistungsgruppen-antraege-von-25/"
      }
     ],
-    "importance": 6,
+    "importance": 5,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/BStMGP.jpg/500px-BStMGP.jpg",
@@ -845,7 +933,7 @@
       "url": "http://www.bayern.de/sicher-und-besonnen-ins-neue-jahr-innenminister-joachim-herrmann-warnt-vor-gefahren-an-silvester-kommunale-bller-und-feuerwerksverbotszonen-beachten-keine-illegalen-oder-selbstgebastelten/"
      }
     ],
-    "importance": 4,
+    "importance": 3,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
@@ -859,6 +947,89 @@
      "title": "Bayern",
      "url": "https://de.wikipedia.org/wiki/Bayern",
      "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
+    }
+   },
+   {
+    "id": "8a9eb95ec7d8",
+    "headline": "Geflügelpest-Verdacht in Legehennenbetrieb im Landkreis Augsburg",
+    "teaser": "Im Landkreis Augsburg soll in einem Geflügelbetrieb das Vogelgrippevirus H5N1 nachgewiesen worden sein, wie BR24 am 29. Dezember berichtete. Die Süddeutsche Zeitung sprach am selben Tag lediglich von einem Verdacht, dessen Bestätigung noch ausstehe.",
+    "paragraphs": [
+     "Laut BR24 müssen rund 6.000 Legehennen des Betriebs getötet werden. Die Süddeutsche Zeitung verwies auf mehrere Fälle bei Wildvögeln in der Region, die dem Verdacht in dem Legehennenbetrieb vorausgegangen seien. Ob es sich um die besonders ansteckende Variante der Geflügelpest handelt, ist den Berichten zufolge noch nicht geklärt."
+    ],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-29T17:56:02.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": true,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Süddeutsche Zeitung (Bayern)",
+      "url": "https://www.sueddeutsche.de/bayern/vogelgrippe-landkreis-augsburg-legehennenbetrieb-h5n1-bayern-li.3602696",
+      "paid": true
+     },
+     {
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/gefluegelpest-verdacht-in-betrieb-mit-6-000-hennen,VfCkVnu"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Influenza_A_-_late_passage.jpg/1280px-Influenza_A_-_late_passage.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Influenza_A_-_late_passage.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Photo Credit: Content Providers(s): CDC/ Dr. Erskine Palmer"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Geflügelpest",
+     "url": "https://de.wikipedia.org/wiki/Gefl%C3%BCgelpest",
+     "text": "Die Geflügelpest wird auch als aviäre Influenza (von lateinisch avis , Vogel), als Vogelgrippe und seit 1981 überwiegend als hochpathogene Influenza-Virus-Infektion ( HPAI , H ighly P athogenic A vian I nfluenza) bezeichnet. Sie ist eine durch Viren hervorgerufene anzeigepflichtige Tierseuche , von der Hühner , Puten , Gänse , Enten , wildlebende Wasservögel und andere Vögel im Freiland und in menschlicher Obhut betroffen sein können. Bei einer Infektion mit den aggressiveren Virusstämmen führt sie meist zum Tod der infizierten Vögel , sofern sie nicht zu den Reservoirwirten gehören. Einige Varianten der Geflügelpest-Viren, insbesondere die Variante A/H5N1 , sind in Einzelfällen auf …"
+    }
+   },
+   {
+    "id": "c91402e0fa80",
+    "headline": "Suche nach Jungen in der Naab bei Schwandorf eingestellt",
+    "teaser": "Die Suche nach einem Kind in der Naab bei Schwandorf wurde nicht wieder aufgenommen. Nach Angaben der Polizei könnte sich das Kind selbst ans Ufer gerettet haben.",
+    "paragraphs": [
+     "Nach einem nächtlichen Großeinsatz in Schwandorf hatten Polizei und Rettungskräfte zuvor nach dem Kind im Fluss gesucht. Laut BR24 wurde diese Suche nicht wieder aufgenommen. Die Polizei hält es demnach für möglich, dass das Kind das Ufer aus eigener Kraft erreicht hat und inzwischen zu Hause ist."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-30T07:00:36.581Z",
+    "time": "2026-12-29T10:47:31.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/suche-nach-jungen-in-der-naab-beendet-rettete-er-sich-selbst,VfBMDtk"
+     }
+    ],
+    "importance": 6,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fichtelnaabquelle.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fichtelnaabquelle.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "No machine-readable author provided. Schubbay assumed (based on copyright claims"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Naab",
+     "url": "https://de.wikipedia.org/wiki/Naab",
+     "text": "Die Naab ist ein in südlicher Richtung fließender orographisch linker Nebenfluss der Donau in der Oberpfalz in Ostbayern , Deutschland . Sie entsteht durch Vereinigung der aus Nordwesten kommenden Haidenaab und der von Norden zufließenden wasserreicheren Waldnaab . Zusammen mit diesem über 99 Kilometer langen linken Quellfluss ist die Naab etwa 197 km lang. Aus ihrem 5514 km² großen Einzugsgebiet führt sie der Donau 50,3 m³/s Wasser zu und ist damit der wasserreichste linke Nebenfluss der Donau oberhalb von Wien ."
     }
    },
    {
@@ -903,16 +1074,17 @@
     }
    },
    {
-    "id": "c91402e0fa80",
-    "headline": "Suche nach Jungen in der Naab bei Schwandorf eingestellt",
-    "teaser": "Die Suche nach einem Kind in der Naab bei Schwandorf wurde nicht wieder aufgenommen. Nach Angaben der Polizei könnte sich das Kind selbst ans Ufer gerettet haben.",
+    "id": "52a539bee016",
+    "headline": "Bayern: Mildes Wetter vor Silvester, zum Jahreswechsel wird es ungemütlich",
+    "teaser": "Nach einem noch milden und teils sonnigen Mittwoch verschlechtert sich das Wetter in Bayern zum Jahresende laut Süddeutscher Zeitung deutlich. Ob Silvester trocken bleibt, ist den Berichten zufolge noch offen.",
     "paragraphs": [
-     "Nach einem nächtlichen Großeinsatz in Schwandorf hatten Polizei und Rettungskräfte zuvor nach dem Kind im Fluss gesucht. Laut BR24 wurde diese Suche nicht wieder aufgenommen. Die Polizei hält es demnach für möglich, dass das Kind das Ufer aus eigener Kraft erreicht hat und inzwischen zu Hause ist."
+     "Ein Bericht der Süddeutschen Zeitung über das Wetter in Bayern zeigt, dass der Mittwoch im Freistaat zunächst mild und stellenweise sonnig ausfällt. Danach soll das Wetter unbeständig werden.",
+     "Bereits zuvor war in einem Beitrag vom Vortag von Regen und Wolken die Rede, die den Freistaat grau erscheinen lassen. Zudem wurde Schnee an Silvester als möglich bezeichnet, während nach Weihnachten eher herbstliche als winterliche Verhältnisse erwartet werden."
     ],
-    "category": "Polizei",
+    "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-30T07:00:36.581Z",
-    "time": "2026-12-29T10:47:31.000Z",
+    "aiAt": "2026-12-30T07:34:33.537Z",
+    "time": "2026-12-30T06:54:13.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -921,181 +1093,25 @@
     "warning": false,
     "sources": [
      {
-      "name": "BR24",
-      "url": "https://www.br.de/nachrichten/bayern/suche-nach-jungen-in-der-naab-beendet-rettete-er-sich-selbst,VfBMDtk"
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fichtelnaabquelle.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Fichtelnaabquelle.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "No machine-readable author provided. Schubbay assumed (based on copyright claims"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Naab",
-     "url": "https://de.wikipedia.org/wiki/Naab",
-     "text": "Die Naab ist ein in südlicher Richtung fließender orographisch linker Nebenfluss der Donau in der Oberpfalz in Ostbayern , Deutschland . Sie entsteht durch Vereinigung der aus Nordwesten kommenden Haidenaab und der von Norden zufließenden wasserreicheren Waldnaab . Zusammen mit diesem über 99 Kilometer langen linken Quellfluss ist die Naab etwa 197 km lang. Aus ihrem 5514 km² großen Einzugsgebiet führt sie der Donau 50,3 m³/s Wasser zu und ist damit der wasserreichste linke Nebenfluss der Donau oberhalb von Wien ."
-    }
-   },
-   {
-    "id": "d9d4d15870eb",
-    "headline": "Was sich 2027 im Verkehr in Bayern ändert",
-    "teaser": "Der Sanierungsbedarf an Straßen und Schienen bleibt hoch, und die Bahn sperrt dafür monatelang ganze Streckenabschnitte. Laut BR24 soll ein Überblick zeigen, wo es 2027 eng wird und welche Neuerungen anstehen.",
-    "paragraphs": [
-     "Nach Angaben von BR24 besteht auf Straßen und Schienen in Deutschland teilweise deutlicher Sanierungsbedarf. Die Bahn sperrt dafür Streckenabschnitte teils über Monate, auf Autobahnen dauern Baustellen häufig deutlich länger als geplant."
-    ],
-    "category": "Verkehr",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T04:07:31.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BR24",
-      "url": "https://www.br.de/nachrichten/deutschland-welt/maut-baustellen-pickerl-oesterreich-fuehrerschein-das-ist-neu-im-verkehr-in-2027,VceOnv6"
+      "name": "Süddeutsche Zeitung (Bayern)",
+      "url": "https://www.sueddeutsche.de/bayern/wetter-in-bayern-silvester-dwd-regen-schnee-li.3602827",
+      "paid": true
      }
     ],
     "importance": 3,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/A2ost.jpg/1280px-A2ost.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:A2ost.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
      "license": "GFDL",
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Kira Nerys at German Wikipedia"
+     "author": "Softeis"
     },
-    "paidSources": 0,
+    "paidSources": 2,
     "background": {
-     "title": "Autobahn",
-     "url": "https://de.wikipedia.org/wiki/Autobahn",
-     "text": "Autobahnen sind große, kreuzungsfreie Kraftfahrstraßen für den Personen- und Güterfernverkehr mit Kraftfahrzeugen . Sie haben typischerweise zwei baulich getrennte Richtungsfahrbahnen mit jeweils zwei oder mehr Fahrstreifen und meistens zusätzlich einem Seitenstreifen . Die zulässige Höchstgeschwindigkeit ist auf Autobahnen meistens höher als auf anderen Straßen. In wenigen Ländern, darunter Deutschland, gibt es auf Autobahnen keine generelle Geschwindigkeitsbegrenzung für leichte Fahrzeuge."
-    }
-   },
-   {
-    "id": "b6ce7f0a832b",
-    "headline": "Vogelgrippe-Nachweis in Geflügelbetrieb im Landkreis Augsburg",
-    "teaser": "Im Landkreis Augsburg ist in einem Geflügelbetrieb das Vogelgrippevirus H5N1 nachgewiesen worden. Für rund 6.000 Legehennen ist die Tötung vorgesehen.",
-    "paragraphs": [
-     "Nach Angaben von BR24 ist derzeit noch offen, ob es sich bei dem Fund um die besonders leicht übertragbare Form der Geflügelpest handelt. Die Meldung des Senders stammt vom 29. Dezember 2026."
-    ],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-30T06:55:07.944Z",
-    "time": "2026-12-29T16:03:27.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BR24",
-      "url": "https://www.br.de/nachrichten/bayern/gefluegelpest-verdacht-in-betrieb-mit-6-000-hennen,VfCkVnu"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Influenza_A_-_late_passage.jpg/1280px-Influenza_A_-_late_passage.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Influenza_A_-_late_passage.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Photo Credit: Content Providers(s): CDC/ Dr. Erskine Palmer"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Geflügelpest",
-     "url": "https://de.wikipedia.org/wiki/Gefl%C3%BCgelpest",
-     "text": "Die Geflügelpest wird auch als aviäre Influenza (von lateinisch avis , Vogel), als Vogelgrippe und seit 1981 überwiegend als hochpathogene Influenza-Virus-Infektion ( HPAI , H ighly P athogenic A vian I nfluenza) bezeichnet. Sie ist eine durch Viren hervorgerufene anzeigepflichtige Tierseuche , von der Hühner , Puten , Gänse , Enten , wildlebende Wasservögel und andere Vögel im Freiland und in menschlicher Obhut betroffen sein können. Bei einer Infektion mit den aggressiveren Virusstämmen führt sie meist zum Tod der infizierten Vögel , sofern sie nicht zu den Reservoirwirten gehören. Einige Varianten der Geflügelpest-Viren, insbesondere die Variante A/H5N1 , sind in Einzelfällen auf …"
-    }
-   },
-   {
-    "id": "ac668ce2d387",
-    "headline": "Polizei warnt in der Oberpfalz vor Betrug mit gefälschten QR-Codes",
-    "teaser": "In der nördlichen Oberpfalz sind der Polizei mehrere Fälle des sogenannten Quishing bekannt geworden. Dabei werden Betrüger über manipulierte QR-Codes aktiv, auch Privatleute geraten inzwischen ins Visier.",
-    "paragraphs": [
-     "Bei der Masche handelt es sich um eine Weiterentwicklung des Phishings, bei dem Kriminelle Daten im Internet abgreifen, um an das Geld ihrer Opfer zu gelangen. Beim Quishing werden dafür QR-Codes eingesetzt, etwa in gefälschten Bankbriefen.",
-     "Nach Angaben der Polizei waren zunächst vor allem Unternehmen betroffen. Inzwischen seien jedoch auch Privatpersonen von solchen Fällen betroffen, wie die Süddeutsche Zeitung berichtet, die sich dabei auf die Polizei in der Oberpfalz beruft."
-    ],
-    "category": "Polizei",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-29T12:56:52.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BR24",
-      "url": "https://www.br.de/nachrichten/bayern/gefaelschte-bankbriefe-warum-die-qr-code-masche-so-perfide-ist,VfBkKGR"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG/500px-Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Bairischer_Reichskreis%2C_n%C3%B6rdlicher_Teil_mit_Oberpfalz.JPG",
-     "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": "Johannes Baptist Homann, Nürnberg"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Oberpfalz",
-     "url": "https://de.wikipedia.org/wiki/Oberpfalz",
-     "text": "Die Oberpfalz ist ein Regierungsbezirk und flächengleich auch ein Bezirk (dritte kommunale Ebene) im Nordosten des Freistaates Bayern . Sie grenzt an Tschechien und an die bayerischen Regierungsbezirke Oberbayern , Niederbayern , Mittelfranken und Oberfranken ."
-    }
-   },
-   {
-    "id": "89440496015b",
-    "headline": "Radioaktiver Stoff vom Dachboden löst Feuerwehreinsatz in Hof aus",
-    "teaser": "In Hof hat ein Fläschchen mit radioaktivem Inhalt einen Feuerwehreinsatz ausgelöst. Ein Mann hatte es auf seinem Dachboden gefunden und bei der Polizei abgegeben.",
-    "paragraphs": [
-     "Der Mann konnte das Behältnis nach den Angaben in der Quelle nicht selbst entsorgen und übergab es deshalb der Polizei. Anschließend stellte die Feuerwehr fest, um welche Substanz es sich handelte."
-    ],
-    "category": "Polizei",
-    "ai": true,
-    "aiAt": "2026-12-30T07:03:16.451Z",
-    "time": "2026-12-29T11:07:40.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BR24",
-      "url": "https://www.br.de/nachrichten/bayern/radioaktiver-stoff-vom-speicher-loest-feuerwehreinsatz-in-hof-aus,VfBSE3X"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Hof%2C_HO_-_Theresienstein_-_Pavillon_-_Innenstadt_v_N_02.jpg/500px-Hof%2C_HO_-_Theresienstein_-_Pavillon_-_Innenstadt_v_N_02.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Hof%2C_HO_-_Theresienstein_-_Pavillon_-_Innenstadt_v_N_02.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Flodur63"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Hof (Saale)",
-     "url": "https://de.wikipedia.org/wiki/Hof_(Saale)",
-     "text": "Hof .mw-parser-output .IPA a{text-decoration:none} [hoːf] (im oberfränkischen Dialekt auch Huf [huːf] ) ist eine an der Saale gelegene kreisfreie Stadt im Nordosten von Bayern . Die fränkische Mittelstadt ist Oberzentrum , Hochschulstadt , Mittelpunkt des Hofer Landes und des Bayerischen Vogtlandes , Sitz der Kreisverwaltung des Landkreises Hof und hat rund 47.000 Einwohner."
+     "title": "Bayern",
+     "url": "https://de.wikipedia.org/wiki/Bayern",
+     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
     }
    }
   ],
@@ -1794,7 +1810,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 223,
+   "ms": 208,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1803,7 +1819,7 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 220,
+   "ms": 153,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1811,8 +1827,8 @@
    "name": "GDELT Project",
    "tab": "welt",
    "ok": false,
-   "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18487,
+   "error": "HTTP 429",
+   "ms": 20382,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1821,7 +1837,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 728,
+   "ms": 647,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1830,7 +1846,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 7,
-   "ms": 3790,
+   "ms": 3243,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1839,7 +1855,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4360,
+   "ms": 4184,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1848,7 +1864,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 5794,
+   "ms": 6447,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1857,7 +1873,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4039,
+   "ms": 3793,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1866,7 +1882,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 0,
-   "ms": 21520,
+   "ms": 4026,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1875,7 +1891,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 6,
-   "ms": 2355,
+   "ms": 2139,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1884,7 +1900,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 7098,
+   "ms": 3801,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1892,8 +1908,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 33,
-   "ms": 1244,
+   "count": 34,
+   "ms": 1192,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1902,7 +1918,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 1572,
+   "ms": 1357,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1911,7 +1927,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2642,
+   "ms": 2832,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1920,7 +1936,7 @@
    "tab": "top",
    "ok": true,
    "count": 25,
-   "ms": 2669,
+   "ms": 2676,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1928,8 +1944,8 @@
    "name": "DER SPIEGEL",
    "tab": "top",
    "ok": true,
-   "count": 18,
-   "ms": 2308,
+   "count": 19,
+   "ms": 1899,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1938,7 +1954,7 @@
    "tab": "top",
    "ok": true,
    "count": 40,
-   "ms": 1888,
+   "ms": 2627,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1947,7 +1963,7 @@
    "tab": "top",
    "ok": true,
    "count": 15,
-   "ms": 2243,
+   "ms": 2819,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1956,7 +1972,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 40,
-   "ms": 4213,
+   "ms": 4528,
    "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
   },
   {
@@ -1965,7 +1981,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 15,
-   "ms": 2795,
+   "ms": 2574,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   }
  ],
@@ -2020,9 +2036,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1412,
-  "input": 2895657,
-  "output": 796005,
-  "usd": 0.688
+  "calls": 1432,
+  "input": 2945054,
+  "output": 810221,
+  "usd": 0.7
  }
 }

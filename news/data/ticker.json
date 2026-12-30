@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:53:48.282Z",
+ "generated": "2026-12-30T06:55:48.748Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -520,6 +520,70 @@
   ],
   "welt": [
    {
+    "id": "70f4b81dab70",
+    "headline": "Trump empfängt Staatschefs der „Shield of the Americas“ in Florida",
+    "teaser": "US-Präsident Donald Trump hat laut mehreren Radiosendern Vertreter der sogenannten Shield-of-the-Americas-Initiative in Florida empfangen. Die Meldungen stammen vom 30.12.2026 und beschränken sich auf die Nachricht des Treffens.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T06:55:48.748Z",
+    "time": "2026-12-30T06:30:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 31,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": true,
+    "warning": false,
+    "sources": [
+     {
+      "name": "wlac.iheart.com",
+      "url": "https://wlac.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "700wlw.iheart.com",
+      "url": "https://700wlw.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "wccfradio.iheart.com",
+      "url": "https://wccfradio.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "newsradiori.iheart.com",
+      "url": "https://newsradiori.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "650keni.iheart.com",
+      "url": "https://650keni.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "wjdx.iheart.com",
+      "url": "https://wjdx.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "600wmtradio.iheart.com",
+      "url": "https://600wmtradio.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "55krc.iheart.com",
+      "url": "https://55krc.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Gator_and_Python_retouched.jpg/500px-Gator_and_Python_retouched.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gator_and_Python_retouched.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Lori Oberhofer, National Park Service"
+    },
+    "background": {
+     "title": "Florida",
+     "url": "https://de.wikipedia.org/wiki/Florida",
+     "text": "Florida (Aussprache amerikanisches Englisch .mw-parser-output .IPA a{text-decoration:none} [ ˈflɔːɹɪdə ] , auch [ ˈflɑːɹɪdə ], spanisch [ floˈɾiða ]) ist ein Bundesstaat im äußersten Südosten der Vereinigten Staaten von Amerika . Er ist bekannt als Sunshine State , der Sonnenscheinstaat . Er grenzt im Westen an den Golf von Mexiko , im Nordwesten an Alabama , im Norden an Georgia , im Osten an den Atlantischen Ozean und im Süden an die Meerenge von Florida und Kuba . Etwa zwei Drittel Floridas befinden sich auf einer Halbinsel zwischen dem Golf von Mexiko und dem Atlantischen Ozean, während der Festlandteil den Florida-Panhandle bildet."
+    }
+   },
+   {
     "id": "604e7b2b64a3",
     "headline": "USA-Angriffe auf Kuba: Kritik im UN-Sicherheitsrat und Proteste in Nikosia",
     "teaser": "Nach US-Luftschlägen auf eine Marinestätte in Havanna wächst international die Kritik am Vorgehen der USA. Bei einer Dringlichkeitssitzung der Vereinten Nationen zeigte sich laut BBC eine Distanz zwischen Washington und europäischen Verbündeten.",
@@ -644,6 +708,54 @@
      "title": "Straße von Hormus",
      "url": "https://de.wikipedia.org/wiki/Stra%C3%9Fe_von_Hormus",
      "text": "Die Straße von Hormus ( persisch تنگهٔ هرمز , DMG Tange-ye Hormoz , arabisch مضيق هرمز , DMG Maḍīq Hurmuz ) ist eine Meerenge , die den Persischen Golf im Westen mit dem Golf von Oman im Osten verbindet. Sie ist der weltweit wichtigste Engpass für die Erdöl - und Flüssigerdgas -Exporte. Rund ein Fünftel der weltweiten Erdöl- und Flüssigerdgas-Transporte passieren diese Meerenge – so die Zahlen aus dem Jahre 2024. Das verleiht ihr eine entscheidende Bedeutung für die globale Energieversorgung. Jede Störung kann erhebliche Ölpreisschwankungen und Auswirkungen auf die Weltwirtschaft zur Folge haben. Bandar Abbas am Nordufer der Straße von Hormus ist der größte iranische Hafen und einer der …"
+    }
+   },
+   {
+    "id": "d9689eb9476a",
+    "headline": "Druck auf Trump wegen Angriffs auf Kuba – USA kündigen Kampf gegen Kommunismus an",
+    "teaser": "Nach einem Angriff auf Kuba steht US-Präsident Trump unter Druck, sein Vorgehen zu begründen. Gleichzeitig kündigen die USA an, den Kommunismus aus der Region vertreiben zu wollen.",
+    "paragraphs": [],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-30T06:55:48.748Z",
+    "time": "2026-12-30T05:45:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 4,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": true,
+    "warning": false,
+    "sources": [
+     {
+      "name": "bworldonline.com",
+      "url": "https://bworldonline.com/world/2026/12/30/803977/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism/"
+     },
+     {
+      "name": "dailyliberal.com.au",
+      "url": "https://www.dailyliberal.com.au/story/9415110/trump-defiant-amid-pressure-to-justify-cuba-attack/"
+     },
+     {
+      "name": "rappler.com",
+      "url": "https://www.rappler.com/world/latin-america/trump-pressured-justify-cuba-attack-us-vows-drive-out-communism/"
+     },
+     {
+      "name": "internazionale.it",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/trump-faces-mounting-questions-over-cuba-strikes-as-us-weighs-next-steps"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
     }
    },
    {
@@ -840,86 +952,6 @@
     "breaking": false,
     "image": null,
     "background": null
-   },
-   {
-    "id": "2df08f5d1b4a",
-    "headline": "Tamil Nadu ruft Notstand in allen 38 Distrikten wegen Dürre aus",
-    "teaser": "Die Regierung des indischen Bundesstaats Tamil Nadu hat wegen einer weitverbreiteten Dürre den Notstand in allen 38 Distrikten erklärt. Zugleich sollen 6.000 Crore Rupien, umgerechnet rund 640,7 Millionen US-Dollar, für Hilfsmaßnahmen bereitgestellt werden.",
-    "paragraphs": [],
-    "category": "Umwelt",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:17.750Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "India Today",
-      "url": "https://www.indiatoday.in/india/tamil-nadu/story/tamil-nadu-drought-all-38-districts-rs-6000-crore-relief-ptag-3070606-2026-12-29"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG/500px-N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:N.H._47_-_Near_Chunkankadai%2C_Kanyakumari_District.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-     "author": "Infocaster at English Wikipedia"
-    },
-    "background": {
-     "title": "Tamil Nadu",
-     "url": "https://de.wikipedia.org/wiki/Tamil_Nadu",
-     "text": "Tamil Nadu ( Tamil தமிழ் நாடு Tamiḻ Nāṭu .mw-parser-output .IPA a{text-decoration:none} [ ˈt̪amɨɻˌnaːɖɯ ] ), bis 1969 Madras , ist ein Bundesstaat Indiens . Er liegt im südlichsten Teil des Subkontinents und hat rund 72 Millionen Einwohner (Volkszählung 2011) auf einer Fläche von 130.058 Quadratkilometern. Damit ist er gemessen an der Einwohnerzahl der siebtgrößte, der Fläche nach der zehntgrößte Bundesstaat Indiens. Die Hauptstadt Tamil Nadus ist Chennai (Madras)."
-    }
-   },
-   {
-    "id": "3db4028b64c3",
-    "headline": "Iraks Regierungschef ordnet Umstrukturierung der Miliz Nujaba an",
-    "teaser": "Der irakische Ministerpräsident Ali al-Zaidi hat laut Wikipedia angeordnet, Einheiten der Miliz Harakat Hezbollah al-Nujaba abzukoppeln und den Volksmobilisierungskräften zu unterstellen. Die Maßnahme ist Teil einer Kampagne gegen vom Iran unterstützte Gruppen.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:17.750Z",
-    "time": "2026-12-29T12:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Wikipedia (Current events)",
-      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
-     },
-     {
-      "name": "The National",
-      "url": "https://www.thenationalnews.com/news/mena/2026/12/29/iraq-pm-orders-pmfs-baghdad-belt-command-and-12th-brigade-to-split-from-iran-backed-nujaba-militia/"
-     }
-    ],
-    "importance": 6,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Nasa_sat_irak.jpg/500px-Nasa_sat_irak.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nasa_sat_irak.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "veröffentlicht von der NASA"
-    },
-    "background": {
-     "title": "Irak",
-     "url": "https://de.wikipedia.org/wiki/Irak",
-     "text": "Die Republik Irak (amtlich: arabisch جمهورية العراق , DMG Ǧumhūriyyat al-ʿIrāq , kurdisch كۆماری عێراق .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Komarî Êraq ), kurz (der) Irak (oder international auch Iraq ), ist ein Staat in Vorderasien . Der Irak grenzt an Kuwait , Saudi-Arabien , Jordanien , Syrien , die Türkei , Iran und den Persischen Golf und umfasst den größten Teil des zwischen Euphrat und Tigris gelegenen „Zweistromlandes“ Mesopotamien , in dem die frühesten Hochkulturen …"
-    }
    }
   ],
   "bgl": [
@@ -1121,12 +1153,16 @@
    },
    {
     "id": "3ee1f09b1246",
-    "headline": "Alle vier KSOB-Standorte auf Jahre hinaus gesichert – Krankenhausreform: Zuweisung der Leistungsgruppen läuft",
-    "teaser": "",
-    "paragraphs": [],
-    "category": "",
-    "ai": false,
-    "aiAt": null,
+    "headline": "Alle vier KSOB-Standorte bleiben auf Jahre hinaus erhalten",
+    "teaser": "Im Zuge der Krankenhausreform in Bayern werden die vier Standorte der Kliniken Südostbayern laut Berchtesgadener Anzeiger auf Jahre hinaus gesichert. Aktuell läuft die Zuweisung der Leistungsgruppen an die Plankrankenhäuser im Freistaat.",
+    "paragraphs": [
+     "Künftig soll eine Vergütung für Leistungen nur noch dann erfolgen, wenn Kliniken festgelegte Anforderungen an Technik, Fachpersonal und das Vorhalten angrenzender Fachbereiche erfüllen. Nahezu alle dazu nötigen Bescheide seien bereits verschickt worden, berichtet der Berchtesgadener Anzeiger.",
+     "Nach Angaben der KSOB wird die Kreisklinik Bad Reichenhall zu einer Zentralklinik ausgebaut. Auch die Fachklinik Berchtesgaden soll den Betrieb in den kommenden Jahren fortsetzen.",
+     "Die Leistungsgruppen fassen medizinische Behandlungsbereiche zusammen, darunter Innere Medizin, Chirurgie, Intensivmedizin, Geburtshilfe, Kinderheilkunde und Palliativmedizin."
+    ],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-30T06:55:48.748Z",
     "time": "2026-12-30T06:53:48.282Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1143,16 +1179,16 @@
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:The_Watzman_8-15-2010.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Lattengebirge.jpg/500px-Lattengebirge.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lattengebirge.jpg",
      "license": "CC BY-SA 3.0",
      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Wikiuser100"
+     "author": "Chrischei bgl"
     },
     "background": {
-     "title": "Berchtesgaden",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
-     "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+     "title": "Bad Reichenhall",
+     "url": "https://de.wikipedia.org/wiki/Bad_Reichenhall",
+     "text": "Bad Reichenhall ist eine Große Kreisstadt und die Kreisstadt des Landkreises Berchtesgadener Land im Regierungsbezirk Oberbayern . Die Stadt blickt auf eine viertausendjährige Siedlungsgeschichte zurück, die eng mit der Gewinnung von Salz aus Sole verknüpft ist. Das Bad Reichenhaller Alpensalz hat in Deutschland einen Marktanteil von über 50 %. Seit der Mitte des 19. Jahrhunderts ist die Stadt als Kur- und Urlaubsort bekannt, seit 1890 trägt sie das Bad im Namen und 1899 wurde der Stadt das Prädikat eines Königlich Bayerischen Staatsbads verliehen. Die Kurstadt liegt im Saalachtal , eingerahmt von den Ausläufern der Berchtesgadener und Chiemgauer Alpen . Bad Reichenhall bildet zusammen mit …"
     }
    },
    {
@@ -1455,7 +1491,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 315,
+   "ms": 331,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1464,16 +1500,16 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 523,
+   "ms": 303,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
    "id": "gdelt",
    "name": "GDELT Project",
    "tab": "welt",
-   "ok": false,
-   "error": "HTTP 429",
-   "ms": 19765,
+   "ok": true,
+   "count": 75,
+   "ms": 22236,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1482,7 +1518,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 717,
+   "ms": 837,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1491,7 +1527,7 @@
    "tab": "welt",
    "ok": true,
    "count": 7,
-   "ms": 4124,
+   "ms": 3344,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1500,7 +1536,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4242,
+   "ms": 4197,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1509,7 +1545,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 7252,
+   "ms": 6058,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1518,7 +1554,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 5216,
+   "ms": 4195,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1527,7 +1563,7 @@
    "tab": "bgl",
    "ok": false,
    "error": "robots.txt verbietet /",
-   "ms": 2219,
+   "ms": 2212,
    "license": "Nur Überschrift, Anreißer und Fakten werden ausgewertet; der Bericht ist eigenständig formuliert, mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1536,7 +1572,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 0,
-   "ms": 7202,
+   "ms": 3093,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1545,16 +1581,16 @@
    "tab": "bgl",
    "ok": true,
    "count": 6,
-   "ms": 8852,
+   "ms": 3194,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
    "id": "br24",
    "name": "BR24",
    "tab": "bgl",
-   "ok": false,
-   "error": "robots.txt verbietet /nachrichten/bayern",
-   "ms": 2813,
+   "ok": true,
+   "count": 0,
+   "ms": 4588,
    "license": "Öffentlich-rechtlich, frei zugänglich; nur Fakten, eigener Text mit Quellenlink"
   },
   {
@@ -1563,7 +1599,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 5028,
+   "ms": 3574,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1572,7 +1608,7 @@
    "tab": "top",
    "ok": true,
    "count": 33,
-   "ms": 2595,
+   "ms": 2567,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1581,7 +1617,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 6005,
+   "ms": 3243,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1590,7 +1626,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 4486,
+   "ms": 3693,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1645,9 +1681,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1343,
-  "input": 2707346,
-  "output": 749328,
-  "usd": 0.645
+  "calls": 1347,
+  "input": 2717108,
+  "output": 750934,
+  "usd": 0.647
  }
 }

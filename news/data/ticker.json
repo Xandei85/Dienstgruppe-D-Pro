@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:58:13.898Z",
+ "generated": "2026-12-30T07:00:36.581Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -20,7 +20,7 @@
     "aiAt": "2026-12-30T06:58:13.898Z",
     "time": "2026-12-30T06:20:15.000Z",
     "dateOnly": false,
-    "sourceCount": 4,
+    "sourceCount": 3,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -34,10 +34,6 @@
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-rubio-un-sicherheitsrat-li.3593852",
       "paid": true
-     },
-     {
-      "name": "hindustantimes.com",
-      "url": "https://www.hindustantimes.com/world-news/the-thorny-politics-of-america-s-strike-on-cuba-101798601183856.html"
      },
      {
       "name": "NPR",
@@ -58,71 +54,6 @@
      "title": "Havanna",
      "url": "https://de.wikipedia.org/wiki/Havanna",
      "text": "Havanna ( spanisch La Habana ), vollständige Bezeichnung Villa de San Cristóbal de la Habana , ist die Hauptstadt der Republik Kuba und zugleich eigenständige Provinz . Mit rund 2,10 Millionen Einwohnern und einer Fläche von 728,26 km² ist sie die zweitgrößte Metropole der Karibik nach Santo Domingo . Die Stadt grenzt im Norden an den Atlantischen Ozean bzw. die Straße von Florida und erstreckt sich südlich und westlich der Bucht von Havanna („ Bahía de La Habana “). Der Fluss Río Almendares durchquert die Stadt von Süden nach Norden und mündet schließlich westlich der Bucht in die Floridastraße. Die östlich des Zentrums gelegene Bucht beheimatet die drei großen Häfen der Stadt: Marimelena, …"
-    }
-   },
-   {
-    "id": "6e4a1953d264",
-    "headline": "Trump empfängt Staats- und Regierungschefs der „Shield of the Americas“ in Florida",
-    "teaser": "US-Präsident Trump hat in Florida Staats- und Regierungschefs zu einem Treffen unter dem Namen „Shield of the Americas“ empfangen. Das berichten mehrere Radiosender unter Berufung auf ihre Meldungen vom Mittwochmorgen.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-30T06:58:13.898Z",
-    "time": "2026-12-30T06:30:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 31,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": true,
-    "warning": false,
-    "sources": [
-     {
-      "name": "wlac.iheart.com",
-      "url": "https://wlac.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
-     },
-     {
-      "name": "700wlw.iheart.com",
-      "url": "https://700wlw.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
-     },
-     {
-      "name": "wccfradio.iheart.com",
-      "url": "https://wccfradio.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
-     },
-     {
-      "name": "newsradiori.iheart.com",
-      "url": "https://newsradiori.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
-     },
-     {
-      "name": "650keni.iheart.com",
-      "url": "https://650keni.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
-     },
-     {
-      "name": "wjdx.iheart.com",
-      "url": "https://wjdx.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
-     },
-     {
-      "name": "600wmtradio.iheart.com",
-      "url": "https://600wmtradio.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
-     },
-     {
-      "name": "55krc.iheart.com",
-      "url": "https://55krc.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1280px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Jud McCranie"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Mar-a-Lago",
-     "url": "https://de.wikipedia.org/wiki/Mar-a-Lago",
-     "text": "Mar-a-Lago [ .mw-parser-output .IPA a{text-decoration:none} mɑɹ.ə.'lɑ.goʊ ] ist ein Anwesen in Palm Beach im US-Bundesstaat Florida . Es wurde von Joseph Urban entworfen und 1927 im Auftrag von Marjorie Merriweather Post errichtet. Das Anwesen hat eine Nutzfläche von etwa 10.000 m² und steht auf einem ungefähr 35.000 m² großen Grundstück zwischen dem Atlantik im Osten und dem Lake Worth Lagoon (Teil des Atlantic Intracoastal Waterways ) im Westen. Das Gebäude wurde 1980 vom US-Innenministerium zum National Historic Landmark bestimmt. Seit 1985 ist es im Besitz von Donald Trump . Während seiner beiden US-Präsidentschaften hielt und hält er sich dort hauptsächlich auf und nutzt es auch für …"
     }
    },
    {
@@ -207,55 +138,6 @@
      "title": "Leverkusen",
      "url": "https://de.wikipedia.org/wiki/Leverkusen",
      "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
-    }
-   },
-   {
-    "id": "6e9a2b7984a4",
-    "headline": "Trump unter Druck wegen Angriff auf Kuba",
-    "teaser": "Nach Angaben mehrerer Medien steht US-Präsident Donald Trump unter Druck, einen Angriff auf Kuba zu rechtfertigen. Gleichzeitig erklärt die US-Regierung, den Kommunismus aus dem Land vertreiben zu wollen.",
-    "paragraphs": [],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-30T06:58:13.898Z",
-    "time": "2026-12-30T05:45:00.000Z",
-    "dateOnly": false,
-    "sourceCount": 4,
-    "singleSource": false,
-    "contradiction": false,
-    "headlineOnly": true,
-    "warning": false,
-    "sources": [
-     {
-      "name": "bworldonline.com",
-      "url": "https://bworldonline.com/world/2026/12/30/803977/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism/"
-     },
-     {
-      "name": "dailyliberal.com.au",
-      "url": "https://www.dailyliberal.com.au/story/9415110/trump-defiant-amid-pressure-to-justify-cuba-attack/"
-     },
-     {
-      "name": "rappler.com",
-      "url": "https://www.rappler.com/world/latin-america/trump-pressured-justify-cuba-attack-us-vows-drive-out-communism/"
-     },
-     {
-      "name": "internazionale.it",
-      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/trump-faces-mounting-questions-over-cuba-strikes-as-us-weighs-next-steps"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
     }
    },
    {
@@ -796,6 +678,85 @@
     "image": null,
     "paidSources": 1,
     "background": null
+   },
+   {
+    "id": "be6a67e65df1",
+    "headline": "Nach Stromausfall in Krywyj Rih sitzen über 220 Kumpel im Berg fest",
+    "teaser": "In der ukrainischen Stadt Krywyj Rih sind laut einem Liveblog der FAZ mehr als 220 Bergleute im Untergrund festgesetzt, nachdem ein Stromausfall die Förderung betroffen hat.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:28:19.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-mehr-als-220-ukrainische-bergleute-unter-tage-eingeschlossen-faz-110683325.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lodochnaya_stancia.jpg/960px-Lodochnaya_stancia.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lodochnaya_stancia.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Dogvillan"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Krywyj Rih",
+     "url": "https://de.wikipedia.org/wiki/Krywyj_Rih",
+     "text": "Krywyj Rih ( ukrainisch Кривий Ріг \"}}\"> \\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Кривий Ріг ; russisch Кривой Рог .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Kriwoi Rog ) ist eine Großstadt in der südlichen Ukraine , in der Oblast Dnipropetrowsk , Verwaltungszentrum des Rajons Krywyi Rih und der …"
+    }
+   },
+   {
+    "id": "de19ebd69654",
+    "headline": "Rubio: USA streben keine Vorherrschaft über Kuba an",
+    "teaser": "US-Außenminister Rubio betont, dass die Vereinigten Staaten keine Kontrolle über Kuba anstreben. Zugleich hält US-Präsident Trump es für möglich, dass Kuba Waffentechnologie aus dem Iran bezogen hat.",
+    "paragraphs": [
+     "Laut WELT äußerte sich Rubio zu dem Verhältnis beider Länder und sagte, die USA wollten keine Vorherrschaft über den Inselstaat erreichen. Trump sprach nach Angaben derselben Quelle von „äußerst guten Gesprächen“ Rubios mit der kubanischen Führung.",
+     "Trump äußerte zudem Geduld mit der kubanischen Regierung sei nur begrenzt. Nach seiner Einschätzung könnte Kuba einen Teil seiner Waffentechnik aus dem Iran bezogen haben. Die Quelle berichtet, dass es dazu hinter den Kulissen Entwicklungen gegeben habe."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:25:16.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "WELT",
+      "url": "https://www.welt.de/politik/ausland/video6b34a1d6a11b8fcd3184e710/nach-us-militaerschlag-rubio-betont-keine-vorherrschaft-ueber-kuba-anzustreben-da-ist-hinter-den-kulissen-was-passiert.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "paidSources": 2,
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
    }
   ],
   "bayern": [
@@ -971,44 +932,6 @@
     }
    },
    {
-    "id": "8a9eb95ec7d8",
-    "headline": "Vogelgrippe-Verdacht in Legehennenbetrieb im Landkreis Augsburg",
-    "teaser": "Im Landkreis Augsburg gibt es einen Verdacht auf Vogelgrippe in einem Legehennenbetrieb, eine Bestätigung steht noch aus.",
-    "paragraphs": [],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-29T17:56:02.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Süddeutsche Zeitung (Bayern)",
-      "url": "https://www.sueddeutsche.de/bayern/vogelgrippe-landkreis-augsburg-legehennenbetrieb-h5n1-bayern-li.3602696",
-      "paid": true
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fischach_-_Willmatshofen_v_NW.JPG/500px-Fischach_-_Willmatshofen_v_NW.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Fischach_-_Willmatshofen_v_NW.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Flodur63"
-    },
-    "paidSources": 1,
-    "background": {
-     "title": "Landkreis Augsburg",
-     "url": "https://de.wikipedia.org/wiki/Landkreis_Augsburg",
-     "text": "Der Landkreis Augsburg im bayerischen Regierungsbezirk Schwaben ist mit mehr als 260.000 Einwohnern der bevölkerungsmäßig zweitgrößte Landkreis Bayerns."
-    }
-   },
-   {
     "id": "ac668ce2d387",
     "headline": "Polizei warnt in der Oberpfalz vor Betrug mit gefälschten QR-Codes",
     "teaser": "In der nördlichen Oberpfalz sind der Polizei mehrere Fälle des sogenannten Quishing bekannt geworden. Dabei werden Betrüger über manipulierte QR-Codes aktiv, auch Privatleute geraten inzwischen ins Visier.",
@@ -1055,12 +978,14 @@
    },
    {
     "id": "c91402e0fa80",
-    "headline": "Suche nach Jungen in der Naab beendet: Rettete er sich selbst?",
-    "teaser": "",
-    "paragraphs": [],
-    "category": "",
-    "ai": false,
-    "aiAt": null,
+    "headline": "Suche nach Jungen in der Naab bei Schwandorf eingestellt",
+    "teaser": "Die Suche nach einem Kind in der Naab bei Schwandorf wurde nicht wieder aufgenommen. Nach Angaben der Polizei könnte sich das Kind selbst ans Ufer gerettet haben.",
+    "paragraphs": [
+     "Nach einem nächtlichen Großeinsatz in Schwandorf hatten Polizei und Rettungskräfte zuvor nach dem Kind im Fluss gesucht. Laut BR24 wurde diese Suche nicht wieder aufgenommen. Die Polizei hält es demnach für möglich, dass das Kind das Ufer aus eigener Kraft erreicht hat und inzwischen zu Hause ist."
+    ],
+    "category": "Polizei",
+    "ai": true,
+    "aiAt": "2026-12-30T07:00:36.581Z",
     "time": "2026-12-29T10:47:31.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1077,17 +1002,17 @@
     "importance": 5,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Fichtelnaabquelle.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Fichtelnaabquelle.jpg",
      "license": "GFDL",
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Softeis"
+     "author": "No machine-readable author provided. Schubbay assumed (based on copyright claims"
     },
     "paidSources": 0,
     "background": {
-     "title": "Bayern",
-     "url": "https://de.wikipedia.org/wiki/Bayern",
-     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
+     "title": "Naab",
+     "url": "https://de.wikipedia.org/wiki/Naab",
+     "text": "Die Naab ist ein in südlicher Richtung fließender orographisch linker Nebenfluss der Donau in der Oberpfalz in Ostbayern , Deutschland . Sie entsteht durch Vereinigung der aus Nordwesten kommenden Haidenaab und der von Norden zufließenden wasserreicheren Waldnaab . Zusammen mit diesem über 99 Kilometer langen linken Quellfluss ist die Naab etwa 197 km lang. Aus ihrem 5514 km² großen Einzugsgebiet führt sie der Donau 50,3 m³/s Wasser zu und ist damit der wasserreichste linke Nebenfluss der Donau oberhalb von Wien ."
     }
    },
    {
@@ -1128,34 +1053,143 @@
      "url": "https://de.wikipedia.org/wiki/Autobahn",
      "text": "Autobahnen sind große, kreuzungsfreie Kraftfahrstraßen für den Personen- und Güterfernverkehr mit Kraftfahrzeugen . Sie haben typischerweise zwei baulich getrennte Richtungsfahrbahnen mit jeweils zwei oder mehr Fahrstreifen und meistens zusätzlich einem Seitenstreifen . Die zulässige Höchstgeschwindigkeit ist auf Autobahnen meistens höher als auf anderen Straßen. In wenigen Ländern, darunter Deutschland, gibt es auf Autobahnen keine generelle Geschwindigkeitsbegrenzung für leichte Fahrzeuge."
     }
-   }
-  ],
-  "welt": [],
-  "bgl": [
+   },
    {
-    "id": "5e765a78c0dc",
-    "headline": "Frostwarnung für Berchtesgaden, Bad Reichenhall und Ramsau",
-    "teaser": "Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt am 30. Dezember 2026 von 00:00 bis 09:00 Uhr.",
+    "id": "b6ce7f0a832b",
+    "headline": "Vogelgrippe-Nachweis in Geflügelbetrieb im Landkreis Augsburg",
+    "teaser": "Im Landkreis Augsburg ist in einem Geflügelbetrieb das Vogelgrippevirus H5N1 nachgewiesen worden. Für rund 6.000 Legehennen ist die Tötung vorgesehen.",
     "paragraphs": [
-     "Laut Deutschem Wetterdienst muss mit möglichen Frostschäden gerechnet werden. Betroffene können Frostschutzmaßnahmen ergreifen."
+     "Nach Angaben von BR24 ist derzeit noch offen, ob es sich bei dem Fund um die besonders leicht übertragbare Form der Geflügelpest handelt. Die Meldung des Senders stammt vom 29. Dezember 2026."
     ],
-    "category": "Wetter",
+    "category": "Gesundheit",
     "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-29T23:00:00.000Z",
+    "aiAt": "2026-12-30T06:55:07.944Z",
+    "time": "2026-12-29T16:03:27.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
-    "warning": true,
+    "warning": false,
     "sources": [
      {
-      "name": "Deutscher Wetterdienst",
-      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/gefluegelpest-verdacht-in-betrieb-mit-6-000-hennen,VfCkVnu"
      }
     ],
-    "importance": 6,
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Influenza_A_-_late_passage.jpg/1280px-Influenza_A_-_late_passage.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Influenza_A_-_late_passage.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Photo Credit: Content Providers(s): CDC/ Dr. Erskine Palmer"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Geflügelpest",
+     "url": "https://de.wikipedia.org/wiki/Gefl%C3%BCgelpest",
+     "text": "Die Geflügelpest wird auch als aviäre Influenza (von lateinisch avis , Vogel), als Vogelgrippe und seit 1981 überwiegend als hochpathogene Influenza-Virus-Infektion ( HPAI , H ighly P athogenic A vian I nfluenza) bezeichnet. Sie ist eine durch Viren hervorgerufene anzeigepflichtige Tierseuche , von der Hühner , Puten , Gänse , Enten , wildlebende Wasservögel und andere Vögel im Freiland und in menschlicher Obhut betroffen sein können. Bei einer Infektion mit den aggressiveren Virusstämmen führt sie meist zum Tod der infizierten Vögel , sofern sie nicht zu den Reservoirwirten gehören. Einige Varianten der Geflügelpest-Viren, insbesondere die Variante A/H5N1 , sind in Einzelfällen auf …"
+    }
+   }
+  ],
+  "welt": [],
+  "bgl": [
+   {
+    "id": "6b747dd5d6f2",
+    "headline": "Schönhäusl-Versteigerung vorerst gestoppt – Haus ist Firmensitz der Projektgesellschaft des gescheiterten Kurklinik-Hotels",
+    "teaser": "",
+    "paragraphs": [],
+    "category": "",
+    "ai": false,
+    "aiAt": null,
+    "time": "2026-12-30T07:00:36.581Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Berchtesgadener Anzeiger",
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-schoenhaeuslversteigerung-vorerst-gestoppt-haus-ist-firmensitz-der-projektgesellschaft-des-gescheiter-_arid,1033800.html"
+     }
+    ],
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Stanggass.JPG/500px-Stanggass.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Stanggass.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Papa1234"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Bischofswiesen",
+     "url": "https://de.wikipedia.org/wiki/Bischofswiesen",
+     "text": "Bischofswiesen ist eine Gemeinde im Landkreis Berchtesgadener Land im äußersten Südosten des bayerischen Regierungsbezirks Oberbayern . Kreisstadt und nächste größere Stadt ist Bad Reichenhall , die nächste Großstadt innerhalb Deutschlands ist München ."
+    }
+   },
+   {
+    "id": "3ee1f09b1246",
+    "headline": "Kliniken Südostbayern: Alle vier Standorte auf Jahre hinaus gesichert",
+    "teaser": "Im Berchtesgadener Land wird im Zuge der Krankenhausreform in Bayern derzeit die Zuweisung von Leistungsgruppen an die Plankrankenhäuser umgesetzt. Nach Angaben des Berchtesgadener Anzeigers sind die vier Standorte der Kliniken Südostbayern (KSOB) damit auf Jahre hinaus gesichert.",
+    "paragraphs": [
+     "Fast alle entsprechenden Bescheide wurden bereits verschickt. Künftig soll eine Vergütung für Leistungen nur noch dann erfolgen, wenn Kliniken bestimmte Anforderungen bei Ausstattung, Personal und dem Vorhalten angrenzender Fachbereiche erfüllen.",
+     "Leistungsgruppen fassen medizinische Behandlungsbereiche zusammen, darunter Innere Medizin, Chirurgie, Intensivmedizin, Geburtshilfe, Kinderheilkunde, Urologie und Palliativmedizin. Laut dem Bericht wird sich die künftige medizinische Ausrichtung bei den KSOB zunehmend deutlich abzeichnen.",
+     "Die Kreisklinik Bad Reichenhall wird demnach zur Zentralklinik ausgebaut, während die Fachklinik Berchtesgaden nach Angaben der KSOB in den kommenden Jahren weiterhin in Betrieb bleibt."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T07:00:36.581Z",
+    "time": "2026-12-30T07:00:36.581Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Berchtesgadener Anzeiger",
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-alle-vier-ksobstandorte-auf-jahre-hinaus-gesichert-krankenhausreform-zuweisung-der-leistungsgruppen-_arid,1033798.html"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "paidSources": 0,
+    "background": null
+   },
+   {
+    "id": "ce398ceeae9e",
+    "headline": "Handwerkskunst aus Berchtesgaden: Holzfiguren der „Berchtesgadener War“ werden zu Sammlerstücken",
+    "teaser": "Im Berchtesgadener Land erinnert ein Bericht des Berchtesgadener Anzeigers an die früher gefertigten Holzwaren der Region, die heute kaum noch hergestellt werden und als Sammlerstücke gelten. Die Stücke sind unter anderem im Museum Schloss Adelsheim in Berchtesgaden zu sehen.",
+    "paragraphs": [
+     "Laut Berchtesgadener Anzeiger wurden die über Jahrhunderte in Heimarbeit gefertigten Grobschnitzereien und Holzprodukte einst in der Fürstpropstei als Exportware verkauft. Einige dieser Erzeugnisse, etwa kleine Schmuckstücke für den Christbaum, sind bis heute bekannt, doch viele andere werden nicht mehr hergestellt.",
+     "Der Zeitung zufolge ist der Aufwand für die Fertigung so hoch, dass er sich über den Verkaufspreis kaum noch decken lässt; ob es dafür noch ausreichend Nachfrage gibt, bleibt offen. Im Museum Schloss Adelsheim sind unter anderem eine Arche Noah mit Tieren, Krippenfiguren, eine Spieldosen-Karussell und historische Hoheitskutschen zu sehen.",
+     "Besucher können dort laut Bericht kostenlos einen farbig bebilderten Verkaufskatalog aus vermutlich den 1970er- oder 1980er-Jahren mitnehmen, um eine Spende an den Förderverein Freunde des Heimatmuseums wird gebeten. Das Museum ist in der Adventszeit und über Weihnachten geöffnet."
+    ],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-30T07:00:36.581Z",
+    "time": "2026-12-30T07:00:36.581Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Berchtesgadener Anzeiger",
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-schaetze-aus-frueherer-zeit-produkte-der-berchtesgadener-handwerkskunst-erlangen-sammlerwert-_arid,1033315.html"
+     }
+    ],
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
@@ -1169,6 +1203,43 @@
      "title": "Berchtesgaden",
      "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
      "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+    }
+   },
+   {
+    "id": "4cd106297099",
+    "headline": "Ehrendiplom für langjährigen Busfahrer aus Schönau am Königssee",
+    "teaser": "In Schönau am Königssee hat der Weltstraßentransportverband IRU den Busfahrer Gottfried Moderegger mit einem Ehrendiplom gewürdigt.",
+    "paragraphs": [],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T07:00:36.581Z",
+    "time": "2026-12-30T07:00:36.581Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Berchtesgadener Anzeiger",
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/schoenau-am-koenigssee_artikel,-ein-ganzes-berufsleben-auf-raedern-iruehrendiplom-fuer-busfahrer-gottfried-moderegger-_arid,1033312.html"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Panorama_sch%C3%B6nau_am_k%C3%B6nigssee.jpg/1280px-Panorama_sch%C3%B6nau_am_k%C3%B6nigssee.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_sch%C3%B6nau_am_k%C3%B6nigssee.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Geolina163"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Schönau am Königssee",
+     "url": "https://de.wikipedia.org/wiki/Sch%C3%B6nau_am_K%C3%B6nigssee",
+     "text": "Schönau am Königssee (amtlich Schönau a.Königssee , bis 1978 Schönau ) ist eine Gemeinde im oberbayerischen Landkreis Berchtesgadener Land . Der Sitz der Gemeindeverwaltung ist im Gemeindeteil Unterschönau . Zum Gemeindegebiet gehört der fjordartig eingebettete, bis zu 190 m tiefe Königssee mit der Kirche St. Bartholomä ."
     }
    },
    {
@@ -1213,19 +1284,19 @@
     }
    },
    {
-    "id": "23cf90cf716e",
-    "headline": "Wunschbaumaktion im Landratsamt für Pflegekinder erneut erfolgreich",
-    "teaser": "Im Landratsamt Berchtesgadener Land haben alle Wunschsterne der zweiten Wunschbaumaktion für Pflegekinder einen Paten gefunden. Der Pflegekinderdienst hatte die Aktion laut eigener Mitteilung organisiert.",
+    "id": "0c540db6d56e",
+    "headline": "149 Soldaten spenden in Bischofswiesen über 75 Liter Blut",
+    "teaser": "In der Sporthalle der Bundeswehr in Bischofswiesen haben 149 Soldaten Blut gespendet, insgesamt knapp über 75 Liter. Die Aktion wurde vom Österreichischen Roten Kreuz durchgeführt, die Konserven gehen nach Salzburg.",
     "paragraphs": [
-     "Laut Landratsamt beteiligten sich in diesem Jahr auch Kinder und Jugendliche, die stationär in einer Einrichtung untergebracht sind. Sie schrieben ihre Herzenswünsche auf Sterne, die an einen Weihnachtsbaum im Eingangsbereich gehängt wurden. Schon nach wenigen Tagen waren alle Sterne vergeben, und inzwischen liegt für jeden Wunsch ein passendes Geschenk bereit, das am Heiligen Abend übergeben werden soll.",
-     "Nach Angaben des Landratsamts leben derzeit rund 65 Pflegekinder im Landkreis, die vorübergehend oder dauerhaft nicht bei ihren Eltern wohnen können. Landrat Michael Koller lobte den Zusammenhalt und die Hilfsbereitschaft im Landkreis, das Team des Pflegekinderdienst betonte zudem, wie wichtig mehr Anerkennung für Pflegeeltern und ein stärkeres Bewusstsein für Pflegefamilien in der Gesellschaft seien.",
-     "Interessierte, die Pflegeeltern werden möchten, können sich laut Landratsamt direkt an den Pflegekinderdienst wenden, dessen Kontaktdaten auf der Website des Landratsamts zu finden sind."
+     "Die Blutspende fand in der Sporthalle der Kaserne statt, die vom Bataillon hergerichtet wurde. Das Rote Kreuz brachte die nötige medizinische Ausrüstung mit und war mit zahlreichen Kräften samt einer Ärztin vor Ort. Die Soldaten wurden nacheinander empfangen, registriert und ihre Daten abgeglichen.",
+     "Die gesammelten Konserven werden in Salzburg eingelagert, da die Blutreserven für den Talkessel nach Angaben der Quelle fast ausschließlich aus der Landeshauptstadt stammen. Deshalb bestehe die Zusammenarbeit mit den Blaulichtorganisationen aus dem Nachbarland. Die Verantwortlichen betonen, wie dringend das Blut benötigt werde.",
+     "Eine Blutkonserve ist laut Bericht nur 42 Tage haltbar, weshalb regelmäßige Spenden wichtig sind. Das Einfrieren sei zwar technisch möglich, aber sehr aufwendig und werde nur bei seltenen Blutgruppen angewendet. Für die Struber Jager sind im Laufe des Jahres noch mehrere Termine zur Blutspende vorgesehen."
     ],
-    "category": "Gesellschaft",
+    "category": "Gesundheit",
     "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-23T09:00:00.000Z",
-    "dateOnly": true,
+    "aiAt": "2026-12-30T07:00:36.581Z",
+    "time": "2026-12-30T07:00:36.581Z",
+    "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -1233,24 +1304,24 @@
     "warning": false,
     "sources": [
      {
-      "name": "Landratsamt Berchtesgadener Land",
-      "url": "https://www.lra-bgl.de/aktuelles1/details/news/zweite-wunschbaumaktion-fuer-pflegekinder/"
+      "name": "Berchtesgadener Anzeiger",
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-letzte-blutspendeaktion-der-struber-jager-im-jahr-2026-75-liter-blut-fuer-das-oesterreichische-rote-kr-_arid,1033802.html"
      }
     ],
-    "importance": 4,
+    "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Günter Seggebäing, Coesfeld"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Krwiodawstwo3.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Krwiodawstwo3.JPG",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Reytan"
     },
     "paidSources": 0,
     "background": {
-     "title": "Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
-     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
+     "title": "Blutspende",
+     "url": "https://de.wikipedia.org/wiki/Blutspende",
+     "text": "Als Blutspende bezeichnet man die freiwillige Abgabe einer gewissen Menge Blutes . Das Blut wird anschließend untersucht, aufbereitet und für medizinische , wissenschaftliche und pharmazeutische Zwecke verwendet. Die entnommene Menge liegt in der Regel bei einem halben Liter."
     }
    },
    {
@@ -1277,7 +1348,7 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/hohlweg-am-jenner-wegen-akuter-lawinengefahr-gesperrt/"
      }
     ],
-    "importance": 4,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Jenner_von_K%C3%B6nigssee.jpg/1280px-Jenner_von_K%C3%B6nigssee.jpg",
@@ -1291,6 +1362,47 @@
      "title": "Jenner (Berg)",
      "url": "https://de.wikipedia.org/wiki/Jenner_(Berg)",
      "text": "Der Jenner ist ein 1874 m ü. NHN hoher Berg, der zum Göllstock in den Berchtesgadener Alpen gehört. Er ist einer der wenigen Berge in der Region, der mit einer Seilbahn erschlossen wurde und mit ihr über alle Jahreszeiten hinweg besucht wird. Wiewohl Ende der Skisaison 2024 der Betrieb der alpinen Skipisten auf dem Jenner endgültig eingestellt wurde, stiegen die Besucherzahlen in der Wintersaison 2025 dank alternativer Angebote sogar wieder etwas an."
+    }
+   },
+   {
+    "id": "23cf90cf716e",
+    "headline": "Wunschbaumaktion im Landratsamt für Pflegekinder erneut erfolgreich",
+    "teaser": "Im Landratsamt Berchtesgadener Land haben alle Wunschsterne der zweiten Wunschbaumaktion für Pflegekinder einen Paten gefunden. Der Pflegekinderdienst hatte die Aktion laut eigener Mitteilung organisiert.",
+    "paragraphs": [
+     "Laut Landratsamt beteiligten sich in diesem Jahr auch Kinder und Jugendliche, die stationär in einer Einrichtung untergebracht sind. Sie schrieben ihre Herzenswünsche auf Sterne, die an einen Weihnachtsbaum im Eingangsbereich gehängt wurden. Schon nach wenigen Tagen waren alle Sterne vergeben, und inzwischen liegt für jeden Wunsch ein passendes Geschenk bereit, das am Heiligen Abend übergeben werden soll.",
+     "Nach Angaben des Landratsamts leben derzeit rund 65 Pflegekinder im Landkreis, die vorübergehend oder dauerhaft nicht bei ihren Eltern wohnen können. Landrat Michael Koller lobte den Zusammenhalt und die Hilfsbereitschaft im Landkreis, das Team des Pflegekinderdienst betonte zudem, wie wichtig mehr Anerkennung für Pflegeeltern und ein stärkeres Bewusstsein für Pflegefamilien in der Gesellschaft seien.",
+     "Interessierte, die Pflegeeltern werden möchten, können sich laut Landratsamt direkt an den Pflegekinderdienst wenden, dessen Kontaktdaten auf der Website des Landratsamts zu finden sind."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-23T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/zweite-wunschbaumaktion-fuer-pflegekinder/"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Günter Seggebäing, Coesfeld"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
+     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
     }
    },
    {
@@ -1318,7 +1430,7 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/digitaler-fuehrerschein-und-mehr-online-services/"
      }
     ],
-    "importance": 4,
+    "importance": 2,
     "breaking": false,
     "image": {
      "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Karl_Benz_F%C3%BChrerschein.jpg",
@@ -1332,6 +1444,47 @@
      "title": "Führerschein",
      "url": "https://de.wikipedia.org/wiki/F%C3%BChrerschein",
      "text": "Ein Führerschein oder ein Führerausweis ist eine amtliche Bescheinigung , die ein Vorhandensein einer Fahrerlaubnis zum Führen bestimmter Fahrzeuge auf öffentlichem Verkehrsgrund belegt."
+    }
+   },
+   {
+    "id": "8d75fb0387b8",
+    "headline": "Neue Doppelspitze im Trägerverein der Biosphärenregion Berchtesgadener Land",
+    "teaser": "Der Trägerverein der Biosphärenregion Berchtesgadener Land hat eine neue Führungsspitze: Landrat Michael Koller leitet den Verein als Erster Vorsitzender, Dr. Anja Friedrich-Hussong ist seine Stellvertreterin. Das teilte das Landratsamt Berchtesgadener Land mit.",
+    "paragraphs": [
+     "Koller hatte den Vereinsvorsitz bereits zum 1. Mai von seinem Vorgänger Bernhard Kern übernommen, weil die Vereinssatzung vorsieht, dass der amtierende Landrat automatisch den Vorsitz innehat. In der jüngsten Mitgliederversammlung wurde nun das Amt der stellvertretenden Vorsitzenden neu besetzt.",
+     "Anton Kern, der bisherige Stellvertreter, hatte im Vorfeld erklärt, nach 16 Jahren nicht erneut zu kandidieren. Koller würdigte in der Sitzung seine langjährige Arbeit und hob hervor, dass Kern seit 2010 ununterbrochen in diesem Amt tätig gewesen sei. Friedrich-Hussong, Geschäftsführerin der Berchtesgadener Land Wirtschaftsservice GmbH, war die einzige Kandidatin und wurde ohne Gegenstimme gewählt.",
+     "Der Trägerverein setzt sich aus Vertretern des Landkreises, der 15 Kommunen, Verbänden sowie Land- und Forstwirtschaft und Wirtschaft zusammen und widmet sich nach Angaben des Landratsamts den Handlungsfeldern Natur und Landschaft, nachhaltiges Wirtschaften und Bewusstseinsbildung."
+    ],
+    "category": "Gemeinde",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-16T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/neues-fuehrungsduo-fuer-den-traegerverein-biosphaerenregion/"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Herbst_in_den_Berchtesgadener_Alpen.jpg/500px-Herbst_in_den_Berchtesgadener_Alpen.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Herbst_in_den_Berchtesgadener_Alpen.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Jörg Braukmann"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Biosphärenreservat Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Berchtesgadener_Land",
+     "text": "Das Biosphärenreservat Berchtesgadener Land mit der Selbstbezeichnung Biosphärenregion Berchtesgadener Land umschließt mit seinen 840 km² das gesamte Gebiet des Landkreises Berchtesgadener Land in Bayern ( Deutschland ). Es stellt eine Erweiterung des Biosphärenreservats Berchtesgaden (auch: Alpenpark Berchtesgaden ) mit seinerzeit 467 km² Gebietsfläche dar, dem am 20. November 1990 von der UNESCO das Prädikat „UNESCO Biosphärenreservat “ verliehen wurde."
     }
    },
    {
@@ -1359,7 +1512,7 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/oeffnungszeiten-waehrend-der-feiertage/"
      }
     ],
-    "importance": 4,
+    "importance": 1,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg/960px-Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg",
@@ -1400,7 +1553,7 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/"
      }
     ],
-    "importance": 4,
+    "importance": 1,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Biotonne_lub_2023-04-11.jpg/960px-Berlin_Biotonne_lub_2023-04-11.jpg",
@@ -1414,47 +1567,6 @@
      "title": "Biotonne",
      "url": "https://de.wikipedia.org/wiki/Biotonne",
      "text": "Die Biotonne ist ein Behälter aus Kunststoff mit Deckel, in dem die im Haushalt anfallenden biologisch verwertbaren Abfallstoffe entsorgt werden können. In Deutschland und Österreich ist die Biotonne braun oder grün gefärbt, in der Schweiz stehen grüne Behälter im Einsatz. Im Gegensatz zur übrigen Abfallentsorgung ist die dort Grünabfuhr genannte Entsorgung je nach Gemeinde extrem unterschiedlich oder sogar gar nicht organisiert. Zürich z. B. bot seine Grünabfuhr erst im Jahr 2013 an."
-    }
-   },
-   {
-    "id": "8d75fb0387b8",
-    "headline": "Neue Doppelspitze im Trägerverein der Biosphärenregion Berchtesgadener Land",
-    "teaser": "Der Trägerverein der Biosphärenregion Berchtesgadener Land hat eine neue Führungsspitze: Landrat Michael Koller leitet den Verein als Erster Vorsitzender, Dr. Anja Friedrich-Hussong ist seine Stellvertreterin. Das teilte das Landratsamt Berchtesgadener Land mit.",
-    "paragraphs": [
-     "Koller hatte den Vereinsvorsitz bereits zum 1. Mai von seinem Vorgänger Bernhard Kern übernommen, weil die Vereinssatzung vorsieht, dass der amtierende Landrat automatisch den Vorsitz innehat. In der jüngsten Mitgliederversammlung wurde nun das Amt der stellvertretenden Vorsitzenden neu besetzt.",
-     "Anton Kern, der bisherige Stellvertreter, hatte im Vorfeld erklärt, nach 16 Jahren nicht erneut zu kandidieren. Koller würdigte in der Sitzung seine langjährige Arbeit und hob hervor, dass Kern seit 2010 ununterbrochen in diesem Amt tätig gewesen sei. Friedrich-Hussong, Geschäftsführerin der Berchtesgadener Land Wirtschaftsservice GmbH, war die einzige Kandidatin und wurde ohne Gegenstimme gewählt.",
-     "Der Trägerverein setzt sich aus Vertretern des Landkreises, der 15 Kommunen, Verbänden sowie Land- und Forstwirtschaft und Wirtschaft zusammen und widmet sich nach Angaben des Landratsamts den Handlungsfeldern Natur und Landschaft, nachhaltiges Wirtschaften und Bewusstseinsbildung."
-    ],
-    "category": "Gemeinde",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-16T09:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Landratsamt Berchtesgadener Land",
-      "url": "https://www.lra-bgl.de/aktuelles1/details/news/neues-fuehrungsduo-fuer-den-traegerverein-biosphaerenregion/"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Herbst_in_den_Berchtesgadener_Alpen.jpg/500px-Herbst_in_den_Berchtesgadener_Alpen.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Herbst_in_den_Berchtesgadener_Alpen.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Jörg Braukmann"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Biosphärenreservat Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Berchtesgadener_Land",
-     "text": "Das Biosphärenreservat Berchtesgadener Land mit der Selbstbezeichnung Biosphärenregion Berchtesgadener Land umschließt mit seinen 840 km² das gesamte Gebiet des Landkreises Berchtesgadener Land in Bayern ( Deutschland ). Es stellt eine Erweiterung des Biosphärenreservats Berchtesgaden (auch: Alpenpark Berchtesgaden ) mit seinerzeit 467 km² Gebietsfläche dar, dem am 20. November 1990 von der UNESCO das Prädikat „UNESCO Biosphärenreservat “ verliehen wurde."
     }
    }
   ],
@@ -1632,7 +1744,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 198,
+   "ms": 227,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1641,16 +1753,16 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 245,
+   "ms": 174,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
    "id": "gdelt",
    "name": "GDELT Project",
    "tab": "welt",
-   "ok": true,
-   "count": 75,
-   "ms": 22962,
+   "ok": false,
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 18474,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1659,7 +1771,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 603,
+   "ms": 516,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1668,7 +1780,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 7,
-   "ms": 2504,
+   "ms": 2632,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1677,7 +1789,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 7534,
+   "ms": 6635,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1686,17 +1798,8 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 11456,
+   "ms": 10621,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
-  },
-  {
-   "id": "dwd",
-   "name": "Deutscher Wetterdienst",
-   "tab": "bgl",
-   "ok": true,
-   "count": 1,
-   "ms": 2915,
-   "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
    "id": "lawinen",
@@ -1704,8 +1807,26 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3205,
+   "ms": 3351,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
+  },
+  {
+   "id": "pnp",
+   "name": "Passauer Neue Presse",
+   "tab": "bgl",
+   "ok": true,
+   "count": 0,
+   "ms": 3534,
+   "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
+  },
+  {
+   "id": "anzeiger",
+   "name": "Berchtesgadener Anzeiger",
+   "tab": "bgl",
+   "ok": true,
+   "count": 6,
+   "ms": 10444,
+   "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
    "id": "polizei-bayern",
@@ -1713,7 +1834,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 3094,
+   "ms": 3067,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1722,7 +1843,7 @@
    "tab": "top",
    "ok": true,
    "count": 33,
-   "ms": 891,
+   "ms": 1332,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1731,7 +1852,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 1463,
+   "ms": 1996,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1740,7 +1861,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2618,
+   "ms": 2664,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1749,7 +1870,7 @@
    "tab": "top",
    "ok": true,
    "count": 25,
-   "ms": 2655,
+   "ms": 2664,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1758,7 +1879,7 @@
    "tab": "top",
    "ok": true,
    "count": 20,
-   "ms": 1960,
+   "ms": 2078,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1767,7 +1888,7 @@
    "tab": "top",
    "ok": true,
    "count": 40,
-   "ms": 1888,
+   "ms": 1922,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1776,7 +1897,7 @@
    "tab": "top",
    "ok": true,
    "count": 15,
-   "ms": 2567,
+   "ms": 2234,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1785,7 +1906,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 40,
-   "ms": 3394,
+   "ms": 3523,
    "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
   },
   {
@@ -1794,7 +1915,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 15,
-   "ms": 2191,
+   "ms": 2750,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   }
  ],
@@ -1838,12 +1959,20 @@
   {
    "name": "ZEIT ONLINE, Münchner Merkur",
    "reason": "Die robots.txt sperrt die RSS-Feeds für automatische Abrufe."
+  },
+  {
+   "name": "BGLand24",
+   "reason": "Die robots.txt sperrt die ganze Seite für automatische Abrufe (Disallow: /)."
+  },
+  {
+   "name": "Deutscher Wetterdienst im Berchtesgaden-Reiter",
+   "reason": "Auf Wunsch entfernt (Frost- und Unwetterwarnungen standen immer oben). Die Warnungen bleiben im Wetter-Reiter."
   }
  ],
  "costThisMonth": {
-  "calls": 1396,
-  "input": 2853111,
-  "output": 780635,
-  "usd": 0.676
+  "calls": 1406,
+  "input": 2880028,
+  "output": 789329,
+  "usd": 0.683
  }
 }

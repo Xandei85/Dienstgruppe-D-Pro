@@ -96,7 +96,14 @@ async function piper(text, out, o, dir) {
   await run(bin, ["-m", model, "-i", txt, "-f", out, "--length-scale", String(o.lengthScale), "--sentence-silence", String(o.sentenceSilence)], { timeout: 180e3, maxBuffer: 1 << 24 });
 }
 
+// Fertige Sprecherdateien (z. B. von Creative Claw vertont): eine Datei je Szene, in o.files
+async function files(text, out, o, dir, i) {
+  if (!o.files?.[i]) throw new Error(`Sprecherdatei für Szene ${i + 1} fehlt`);
+  await run("ffmpeg", ["-y", "-v", "error", "-i", o.files[i], out]);
+}
+
 const PROVIDERS = {
+  files: { name: "Fertige Dateien", ok: (o) => !!o?.files?.length, fn: files, label: (o) => o.filesLabel || "Fertige Sprecherdateien" },
   openai: { name: "OpenAI gpt-4o-mini-tts", ok: () => !!process.env.OPENAI_API_KEY?.trim(), fn: openai, label: (o) => `OpenAI ${o.openaiModel} (${o.openaiVoice})` },
   elevenlabs: { name: "ElevenLabs", ok: () => !!process.env.ELEVENLABS_API_KEY?.trim(), fn: eleven, label: (o) => `ElevenLabs ${o.elevenModel}, Profistimme` },
   piper: { name: "Piper", ok: () => true, fn: piper, label: (o) => `Piper (${o.piperVoice}), freie neuronale Stimme` },
@@ -122,17 +129,17 @@ export async function synthesize(scenes, outFile, opts = {}) {
   await mkdir(dir, { recursive: true });
   try {
 
-  const order = o.provider && o.provider !== "auto" ? [o.provider, "piper"] : ["elevenlabs", "openai", "piper"];
+  const order = o.provider === "files" ? ["files"] : o.provider && o.provider !== "auto" ? [o.provider, "piper"] : ["elevenlabs", "openai", "piper"];
   for (const id of [...new Set(order)]) {
     const p = PROVIDERS[id];
-    if (!p || !p.ok()) continue;
+    if (!p || !p.ok(o)) continue;
     try {
       const parts = [];
       for (let i = 0; i < scenes.length; i++) {
         const text = speakable(scenes[i].text);
         const raw = join(dir, `s${i}.wav`), norm = join(dir, `n${i}.wav`);
         if (!text) { await run("ffmpeg", ["-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.5", norm]); parts.push(norm); continue; }
-        await p.fn(text, raw, o, dir);
+        await p.fn(text, raw, o, dir, i);
         // einheitliches Format, Stille am Rand abschneiden
         await run("ffmpeg", ["-y", "-v", "error", "-i", raw, "-af", "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse", "-ar", "24000", "-ac", "1", norm]);
         parts.push(norm);

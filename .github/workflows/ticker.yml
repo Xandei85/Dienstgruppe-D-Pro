@@ -73,7 +73,7 @@ jobs:
         continue-on-error: true
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          # optional für die beste Stimme (Settings → Secrets → Actions); ohne Schlüssel spricht die freie Piper-Stimme
+          # Profistimme: ElevenLabs-Schlüssel als Secret ELEVENLABS_API_KEY (Settings → Secrets → Actions); ohne Schlüssel spricht die freie Piper-Stimme
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           BRIEFING_FORCE: ${{ inputs.lagebericht && '1' || '' }}

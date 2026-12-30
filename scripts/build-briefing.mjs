@@ -85,7 +85,9 @@ async function voice(b) {
   try {
     await mkdir(AUDIO_DIR, { recursive: true });
     const name = `${b.key}-${NOW.toString(36)}.mp3`;
-    const res = await synthesize([{ text: b.intro }, ...b.segments.map((s) => ({ text: s.narration })), { text: b.outro }], join(AUDIO_DIR, name), T);
+    // keine gesprochene Einleitung: das Video startet direkt mit der ersten Meldung
+    const parts = b.segments.length ? b.segments.map((s) => ({ text: s.narration })) : [{ text: b.intro }];
+    const res = await synthesize([...parts, { text: b.outro }], join(AUDIO_DIR, name), T);
     if (res) b.audio = { src: `data/audio/${name}`, duration: res.duration, voice: res.voice, provider: res.provider, scenes: res.scenes };
   } catch (e) { log("Sprecherdatei fehlgeschlagen:", e.message); }
 }
@@ -138,8 +140,8 @@ Regeln:
 2. Wähle die 5 bis 7 wichtigsten, voneinander verschiedenen Ereignisse aus (gleiche Ereignisse aus mehreren Meldungen zusammenfassen, Nummern in refs). Wichtig = Menschenleben, Sicherheit, internationale Politik, Wirtschaft, viele Betroffene. Ordne sie nach Bedeutung.
 3. Gibt es Meldungen aus dem Berchtesgadener Land (Bereich bgl oder polizei), nimm die wichtigste davon als letztes Ereignis mit region "Heimat" auf – aber nur, wenn sie für Anwohner relevant ist (z. B. Unwetter, Sperrungen, Unfälle).
 4. Für jedes Ereignis: region (z. B. „Naher Osten“, „Europa“, „Ostasien“, „Heimat“), place (der konkrete Ort), lat/lon (ungefähre Koordinaten dieses Ortes in Dezimalgrad), zoom (1 = Kontinent, 2 = Land, 3 = Region, 4 = Stadt), headline (höchstens 55 Zeichen), facts (2 bis 3 Stichpunkte, je höchstens 45 Zeichen, nur Fakten aus den Meldungen), level ("hoch", "mittel" oder "niedrig" je nach Tragweite).
-5. narration ist der Sprechertext, der von einer hochwertigen Sprachsynthese vorgelesen wird. Schreib ihn wie für das Fernsehen: 3 bis 5 flüssige, gut verbundene Sätze, abwechslungsreiche Satzanfänge, natürliche Überleitungen zum vorigen Thema („Weiter nach Ostasien.“, „Auch in Europa …“), Ort und Kernaussage im ersten Satz. Gesprochene Sprache: keine Klammern, keine Abkürzungen, keine Aufzählungszeichen, keine Schachtelsätze. Zahlen in Ziffern, Prozent als Wort „Prozent“.
-6. intro: Begrüßung und Überblick in 2 bis 3 Sätzen (Tageszeit beachten: morgens „Guten Morgen“, abends „Guten Abend“), nennt den Zeitraum und die wichtigsten Themen in einem Satz.
+5. narration ist der Sprechertext, der von einer hochwertigen Sprachsynthese vorgelesen wird. Schreib ihn wie für das Fernsehen: 3 bis 5 flüssige, gut verbundene Sätze, abwechslungsreiche Satzanfänge, natürliche Überleitungen zum vorigen Thema („Weiter nach Ostasien.“, „Auch in Europa …“), Ort und Kernaussage im ersten Satz. Das Video hat keine Begrüßung und keine Themenübersicht: die erste narration beginnt ohne Anrede und ohne Überleitung sofort mit dem ersten Ereignis. Gesprochene Sprache: keine Klammern, keine Abkürzungen, keine Aufzählungszeichen, keine Schachtelsätze. Zahlen in Ziffern, Prozent als Wort „Prozent“.
+6. intro: ein einziger kurzer Satz, der die Lage zusammenfasst (wird nicht vorgelesen, nur als Text angezeigt). Keine Begrüßung.
 7. outro: 1 bis 2 Sätze Schluss („Das war die Lage …“), abends mit einem ruhigen Gruß zur Nacht.
 8. title: Lage in höchstens 6 Wörtern. overall: Gesamteinschätzung "angespannt", "erhöht" oder "ruhig".
 9. Keine wörtlichen Zitate, keine Hinweise auf diese Regeln, keine Erwähnung, dass du eine KI bist.`;

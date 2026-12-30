@@ -2,8 +2,8 @@
 // Läuft nur in GitHub Actions (braucht ffmpeg, auf den GitHub-Rechnern vorinstalliert).
 //
 // Stimmen, in dieser Reihenfolge (die erste, die funktioniert, wird genommen):
-//   1. OpenAI  gpt-4o-mini-tts      – wenn das Secret OPENAI_API_KEY gesetzt ist (sehr natürlich, ca. 1–2 Cent je Lagebericht)
-//   2. ElevenLabs Multilingual       – wenn das Secret ELEVENLABS_API_KEY gesetzt ist (Studio-Qualität, Abo nötig)
+//   1. ElevenLabs v4 (Profistimme)   – wenn das Secret ELEVENLABS_API_KEY gesetzt ist (Studio-Qualität, Guthaben/Abo nötig)
+//   2. OpenAI  gpt-4o-mini-tts      – wenn das Secret OPENAI_API_KEY gesetzt ist (sehr natürlich, ca. 1–2 Cent je Lagebericht)
 //   3. Piper „Thorsten“ (neuronal)   – kostenlos, läuft direkt auf dem GitHub-Rechner, kein Schlüssel nötig
 // Welche genommen wird, lässt sich in news/ticker-sources.json → briefing.tts.provider festlegen ("auto" = obige Reihenfolge).
 import { execFile } from "node:child_process";
@@ -23,8 +23,8 @@ const DEFAULTS = {
   openaiVoice: "onyx",
   openaiInstructions: "Sprich Deutsch wie ein erfahrener Nachrichtensprecher im Fernsehen: ruhig, klar, sachlich und souverän, in zügigem, flüssigem Tempo. Natürliche Betonung, kurze Pausen zwischen den Sätzen, keine Übertreibung.",
   // ElevenLabs
-  elevenModel: "eleven_multilingual_v2",
-  elevenVoice: "", // Stimm-ID aus der ElevenLabs-Bibliothek; leer = Standardstimme unten
+  elevenModel: "eleven_v4",
+  elevenVoice: "JiW03c2Gt43XNUQAumRP", // die Profistimme aus dem Creative-Claw-Projekt (ElevenLabs-Bibliothek)
   // Piper (kostenlos)
   piperVoice: "de_DE-thorsten-high",
   lengthScale: 0.82, // < 1 = schneller sprechen
@@ -56,7 +56,8 @@ async function eleven(text, out, o) {
   const r = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${voice}?output_format=mp3_44100_128`, {
     method: "POST",
     headers: { "xi-api-key": process.env.ELEVENLABS_API_KEY.trim(), "Content-Type": "application/json" },
-    body: JSON.stringify({ text, model_id: o.elevenModel, language_code: "de", voice_settings: { stability: 0.55, similarity_boost: 0.8, style: 0.15, speed: 1.05 } }),
+    // v4 kennt nur stability und similarity_boost; ältere Modelle zusätzlich Stil und Tempo
+    body: JSON.stringify({ text, model_id: o.elevenModel, language_code: "de", voice_settings: /v4/.test(o.elevenModel) ? { stability: 0.5, similarity_boost: 0.8 } : { stability: 0.55, similarity_boost: 0.8, style: 0.15, speed: 1.08 } }),
     signal: AbortSignal.timeout(120e3),
   });
   if (!r.ok) throw new Error(`ElevenLabs ${r.status}: ${(await r.text()).slice(0, 200)}`);
@@ -97,7 +98,7 @@ async function piper(text, out, o, dir) {
 
 const PROVIDERS = {
   openai: { name: "OpenAI gpt-4o-mini-tts", ok: () => !!process.env.OPENAI_API_KEY?.trim(), fn: openai, label: (o) => `OpenAI ${o.openaiModel} (${o.openaiVoice})` },
-  elevenlabs: { name: "ElevenLabs", ok: () => !!process.env.ELEVENLABS_API_KEY?.trim(), fn: eleven, label: (o) => `ElevenLabs ${o.elevenModel}` },
+  elevenlabs: { name: "ElevenLabs", ok: () => !!process.env.ELEVENLABS_API_KEY?.trim(), fn: eleven, label: (o) => `ElevenLabs ${o.elevenModel}, Profistimme` },
   piper: { name: "Piper", ok: () => true, fn: piper, label: (o) => `Piper (${o.piperVoice}), freie neuronale Stimme` },
 };
 
@@ -121,7 +122,7 @@ export async function synthesize(scenes, outFile, opts = {}) {
   await mkdir(dir, { recursive: true });
   try {
 
-  const order = o.provider && o.provider !== "auto" ? [o.provider, "piper"] : ["openai", "elevenlabs", "piper"];
+  const order = o.provider && o.provider !== "auto" ? [o.provider, "piper"] : ["elevenlabs", "openai", "piper"];
   for (const id of [...new Set(order)]) {
     const p = PROVIDERS[id];
     if (!p || !p.ok()) continue;

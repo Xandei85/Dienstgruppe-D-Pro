@@ -1,8 +1,8 @@
 # Watzmann-Ticker
 
 Nachrichten-Ticker mit eigenen Kurzberichten, ohne Werbung und ohne Tracking.
-Sechs Reiter: **Schlagzeilen** (neueste Weltnachrichten im Boulevard-Stil, nur frei zugängliche Quellen ohne Abo, mit Eilmeldungen), **Welt** (10 wichtigste Ereignisse), **Berchtesgaden** (bis zu 10 Meldungen aus Ort und Landkreis),
-**Polizei** (Meldungen aus Berchtesgaden, Schönau a. Königssee, Ramsau, Marktschellenberg, Bischofswiesen) und
+Fünf Reiter im Stil einer großen Nachrichtenseite: **Schlagzeilen** (Startseite mit Aufmacher, Top-Themen, Rubrik **Bayern**, Ressorts Politik / Wirtschaft & Wissen / Panorama und „Meistbeachtet“; Schlagzeilen und Weltnachrichten sind hier zusammengeführt), **Berchtesgaden** (Meldungen aus Ort und Landkreis),
+**Polizei** (Meldungen aus Berchtesgaden, Schönau a. Königssee, Ramsau, Marktschellenberg, Bischofswiesen),
 **Wetter** (Morgen-Wetterbericht mit Flugwetter für Gleitschirm, siehe unten) und **Webcams** (ramsau.de, foto-webcam.eu). Jede Meldung öffnet eine Artikelseite mit Vorspann, Absätzen,
 Foto und Hintergrund.
 
@@ -62,7 +62,21 @@ Föhn, Thermik, Wolkenbasis, Gewitter). Ergebnis: `news/data/wetter.json`. Aktue
 lädt die App live von Open-Meteo. Austro Control und DHV sind verlinkt (deren Texte dürfen nicht übernommen werden).
 Sofort neu erstellen: „Run workflow“ → Haken bei „Wetterbericht jetzt neu erstellen“.
 
+## Bezahlartikel: eigene Berichte statt Paywall-Umgehung
+
+WELT, SPIEGEL, FAZ und Süddeutsche (auch deren Bayern-Teil) sind als Quellen mit `"paid": true`
+eingetragen. Von ihnen wird **nichts hinter der Bezahlschranke abgerufen**: genutzt werden nur Überschrift und Anreißer aus dem
+öffentlichen RSS-Feed als Faktenquelle. Die KI führt diese Fakten mit frei zugänglichen Berichten zum selben Ereignis
+(BBC, DW, NPR, BR24 …) zu einem eigenständig formulierten Bericht zusammen. In der Artikelansicht steht die Quelle mit dem
+Zusatz „Abo“ und Link zum Original.
+
 ## Fotos und Hintergrund
+
+**Zeitungsfotos:** `ticker-sources.json` → `pressImages` (Standard `false`). Mit `true` (oder einer Liste von Quellen-IDs)
+nimmt der Ticker das Titelbild aus dem RSS-Feed der Zeitung, lädt es direkt von deren Server, nennt die Zeitung und verlinkt
+den Originalartikel. Ohne Zeitungsfoto gilt:
+
+
 
 Die KI nennt zu jeder Meldung ein passendes Thema (meist den Ort). Dazu holt der Server den Artikel der deutschen
 Wikipedia (Hintergrund-Kasten, CC BY-SA 4.0) und dessen Titelbild – aber nur, wenn das Bild auf Wikimedia Commons

@@ -3,34 +3,34 @@
   "key": "2026-12-30-morgen",
   "slot": "morgen",
   "label": "Morgen-Lagebericht",
-  "generated": "2026-12-30T06:49:22.249Z",
-  "from": "2026-12-29T18:49:22.249Z",
-  "to": "2026-12-30T06:49:22.249Z",
+  "generated": "2026-12-30T06:51:38.347Z",
+  "from": "2026-12-29T18:51:38.347Z",
+  "to": "2026-12-30T06:51:38.347Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Morgen: Spannungen und Unwetter",
-  "overall": "angespannt",
-  "intro": "Internationale Kritik am US-Angriff auf Kuba wächst, und im Nordosten der USA sind bei Unwettern Menschen ums Leben gekommen.",
-  "outro": "Das war die Lage am Morgen des 30. Dezember. Einen guten Start in den Tag wünscht Ihnen das Lagezentrum.",
+  "title": "Lage am Morgen: Kuba, Unwetter, Cyberangriff",
+  "overall": "erhöht",
+  "intro": "Guten Morgen. Es ist Mittwoch, der 30. Dezember, 07:51 Uhr. Ich berichte über die Lage der letzten zwölf Stunden, mit dem Angriff auf Kuba, Unwettern in den Vereinigten Staaten, einem Hackerangriff bei Google und Meldungen aus dem Berchtesgadener Land.",
+  "outro": "Das war die Lage am Morgen. Ich wünsche Ihnen einen guten Start in den Tag.",
   "segments": [
    {
-    "region": "Amerika",
-    "place": "Havanna",
+    "region": "Naher Osten",
+    "place": "Havanna, Kuba",
     "lat": 23.11,
-    "lon": -82.37,
+    "lon": -82.38,
     "zoom": 4,
-    "headline": "USA greifen Marinegelände in Havanna an",
+    "headline": "US-Angriff auf Kuba sorgt für internationale Kritik",
     "facts": [
-     "Marinegelände in Havanna angegriffen",
+     "Militärschlag gegen eine Marineanlage in Havanna",
      "UN-Generalsekretär sieht Verstoß gegen Völkerrecht",
-     "Trump verweist auf mögliche Waffen aus Iran"
+     "Trump verteidigt den Angriff"
     ],
-    "narration": "In Havanna haben die Vereinigten Staaten nach Angaben von Präsident Trump ein Marinegelände angegriffen. Der Generalsekretär der Vereinten Nationen sieht darin laut BBC einen Verstoß gegen das Völkerrecht. Trump begründete das Vorgehen unter anderem damit, dass der Iran Kuba Waffen geliefert haben könnte. Einen Beleg dafür nennen die vorliegenden Meldungen nicht. Auch in Nicosia auf Zypern protestierten Hunderte Menschen vor der US-Botschaft.",
+    "narration": "Wir beginnen mit Kuba. Nach einem US-Militärschlag gegen eine Marineanlage in Havanna wächst die internationale Kritik. Laut BBC News verteidigt Präsident Trump den Angriff, während der UN-Generalsekretär darin einen Verstoß gegen das Völkerrecht sieht. Bei einer Dringlichkeitssitzung der Vereinten Nationen wirkten die Vereinigten Staaten nach Angaben der BBC isoliert, weil sich einige europäische Verbündete deutlich distanzierten.",
     "level": "hoch",
     "time": "2026-12-30T06:20:15.000Z",
-    "tab": "top",
-    "storyId": "b30f3992120a",
+    "tab": "welt",
+    "storyId": "604e7b2b64a3",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
      "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
@@ -45,10 +45,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
-     },
-     {
       "name": "Wikipedia (Current events)",
       "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
      },
@@ -59,22 +55,26 @@
      {
       "name": "Cyprus Mail",
       "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
+     },
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
      }
     ]
    },
    {
     "region": "Nordamerika",
-    "place": "Nordosten der USA",
-    "lat": 42.9,
-    "lon": -75.5,
+    "place": "Nordosten der Vereinigten Staaten",
+    "lat": 42.5,
+    "lon": -75,
     "zoom": 3,
-    "headline": "Unwetter im Nordosten der USA fordert Tote",
+    "headline": "Mindestens vier Tote nach Winterstürmen in den USA",
     "facts": [
-     "Mindestens vier Tote nach Winterstürmen",
-     "Stromausfälle und überflutete Straßen",
-     "Westküste bereitet sich auf Unwetter vor"
+     "Mindestens vier Tote im Nordosten",
+     "Umstürzende Bäume töteten mehrere Menschen",
+     "Stromausfälle und überflutete Straßen im Osten"
     ],
-    "narration": "Im Nordosten der Vereinigten Staaten sind nach heftigen Winterstürmen mindestens vier Menschen ums Leben gekommen. Laut Wikipedia starben unter anderem Menschen in Virginia und im Bundesstaat New York durch umstürzende Bäume. Im Osten des Landes kämpfen Regionen mit Stromausfällen und überfluteten Straßen. Die Westküste bereitet sich nach Angaben der BBC auf schweres Wetter vor.",
+    "narration": "Weiter in die Vereinigten Staaten. Im Nordosten sind nach heftigen Winterstürmen laut BBC News mindestens vier Menschen ums Leben gekommen. Nach Angaben von Wikipedia starben mindestens drei Menschen durch umstürzende Bäume in Virginia und im Bundesstaat New York. Im Osten des Landes kämpfen Regionen mit Stromausfällen und überfluteten Straßen, und auch die Westküste bereitet sich auf schweres Wetter vor.",
     "level": "hoch",
     "time": "2026-12-30T02:28:36.000Z",
     "tab": "welt",
@@ -97,18 +97,18 @@
     ]
    },
    {
-    "region": "Nordamerika",
-    "place": "Mountain View",
-    "lat": 37.42,
-    "lon": -122.08,
-    "zoom": 4,
-    "headline": "Google meldet Diebstahl von KI-Code",
+    "region": "Welt",
+    "place": "Nicht genannt",
+    "lat": 20,
+    "lon": 0,
+    "zoom": 1,
+    "headline": "Google meldet Diebstahl von KI-Code bei Hackerangriff",
     "facts": [
-     "Hackerangriff zu Weihnachten",
-     "Teile hochentwickelten KI-Codes entwendet",
-     "Angaben laut BBC News"
+     "Angriff zur Weihnachtszeit",
+     "Hochentwickelter KI-Code wurde entwendet",
+     "Meldung laut BBC News"
     ],
-    "narration": "Google meldet, dass bei einem Hackerangriff zur Weihnachtszeit Teile eines hochentwickelten KI-Codes entwendet wurden. Den Angaben der BBC News zufolge hat der Konzern den Vorfall selbst mitgeteilt.",
+    "narration": "Im Bereich der Technik meldet Google einen Diebstahl. Laut BBC News wurden bei einem Hackerangriff zur Weihnachtszeit Teile eines hochentwickelten KI-Codes entwendet. Weitere Angaben zum Ausmaß des Angriffs liegen bislang nicht vor.",
     "level": "mittel",
     "time": "2026-12-30T03:43:45.000Z",
     "tab": "welt",
@@ -123,19 +123,63 @@
     ]
    },
    {
+    "region": "Ostasien",
+    "place": "Ulaanbaatar, Mongolei",
+    "lat": 47.92,
+    "lon": 106.92,
+    "zoom": 4,
+    "headline": "Elfjähriger wird oberster buddhistischer Geistlicher",
+    "facts": [
+     "Feierliche Einführung im Gandantegchinlen-Kloster",
+     "Dalai Lama erkannte das Kind bereits 2023 an",
+     "China fordert Zurückdrängen des Dalai Lama"
+    ],
+    "narration": "Nach Ostasien. In der Mongolei wurde ein Elfjähriger in der Hauptstadt Ulaanbaatar feierlich als oberster buddhistischer Geistlicher eingeführt. Nach Angaben der BBC hatte der Dalai Lama das Kind bereits im Jahr 2023 anerkannt. Die chinesische Regierung hat die mongolische Regierung daraufhin aufgefordert, den Einfluss des Dalai Lama im Land zurückzudrängen.",
+    "level": "niedrig",
+    "time": "2026-12-30T02:07:07.000Z",
+    "tab": "welt",
+    "storyId": "274c694aaf33",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UB_downtown.jpg/960px-UB_downtown.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Zazaa Mongolia"
+    },
+    "sourceCount": 3,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     {
+      "name": "AFP",
+      "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
+     },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
+     }
+    ]
+   },
+   {
     "region": "Europa",
     "place": "Russland",
     "lat": 55.75,
     "lon": 37.62,
     "zoom": 2,
-    "headline": "Geburtenrate in Russland so niedrig wie seit Jahrzehnten",
+    "headline": "Russlands Geburtenrate auf Tiefstand seit Jahrzehnten",
     "facts": [
-     "Geburtenrate auf Tiefstand seit Jahrzehnten",
-     "Kreml investiert Millionen in Kampagnen",
-     "Wer dahintersteckt, bleibt offen"
+     "Geburtenrate so niedrig wie seit Jahrzehnten",
+     "Millionen für Kampagnen gegen Abtreibungen",
+     "Meldung laut Deutscher Welle"
     ],
-    "narration": "In Russland ist die Geburtenrate laut Deutsche Welle so stark gesunken wie seit Jahrzehnten nicht. Parallel dazu investiert der Kreml Millionen in Kampagnen gegen Schwangerschaftsabbrüche. Wer genau hinter diesen Maßnahmen steckt, bleibt laut Beitrag offen.",
-    "level": "mittel",
+    "narration": "Auch in Europa gibt es Neuigkeiten aus Russland. Die Deutsche Welle berichtet, dass die Geburtenrate so niedrig ist wie seit Jahrzehnten nicht mehr. Nach ihren Angaben fließen zugleich Millionen in Kampagnen gegen Schwangerschaftsabbrüche, wobei die Meldung offenlässt, wer dahintersteckt.",
+    "level": "niedrig",
     "time": "2026-12-30T05:48:00.000Z",
     "tab": "top",
     "storyId": "fcb360419cfc",
@@ -155,51 +199,19 @@
     ]
    },
    {
-    "region": "Afrika",
-    "place": "Nigeria",
-    "lat": 9.08,
-    "lon": 7.49,
-    "zoom": 2,
-    "headline": "Kampagne gegen Wahlbetrug sorgt für Kritik",
-    "facts": [
-     "Kampagne gegen Wahlfälschung umstritten",
-     "Slogan könnte als Drohung wirken",
-     "Berichtet von BBC News"
-    ],
-    "narration": "Aus Nigeria wird Kritik an einer Kampagne gegen Wahlfälschung gemeldet. Laut BBC News könnte ein Slogan, der vor Manipulation warnen soll, auch als Drohung verstanden werden.",
-    "level": "niedrig",
-    "time": "2026-12-30T03:31:51.000Z",
-    "tab": "welt",
-    "storyId": "9bc6f6e9ffea",
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nigeria_relief_location_map.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nigeria_relief_location_map.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Uwe Dedering"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
     "region": "Heimat",
-    "place": "Berchtesgaden",
+    "place": "Berchtesgaden, Bad Reichenhall und …",
     "lat": 47.63,
     "lon": 13,
-    "zoom": 4,
-    "headline": "Frostwarnung für Berchtesgaden und Bad Reichenhall",
+    "zoom": 3,
+    "headline": "Frostwarnung für Berchtesgaden und Umgebung",
     "facts": [
      "Leichter Frost bis minus drei Grad",
-     "Warnung von 00:00 bis 09:00 Uhr",
-     "Möglich sind Frostschäden"
+     "Warnung gilt von 00:00 bis 09:00 Uhr",
+     "Mögliche Frostschäden laut Wetterdienst"
     ],
-    "narration": "Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt heute von 00:00 bis 09:00 Uhr. Es wird empfohlen, gegebenenfalls Frostschutzmaßnahmen zu ergreifen.",
-    "level": "niedrig",
+    "narration": "Zum Schluss ein Blick in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt heute von 00:00 bis 09:00 Uhr. Es muss mit möglichen Frostschäden gerechnet werden, daher wird empfohlen, gegebenenfalls Frostschutzmaßnahmen zu ergreifen.",
+    "level": "mittel",
     "time": "2026-12-29T23:00:00.000Z",
     "tab": "bgl",
     "storyId": "5e765a78c0dc",
@@ -224,38 +236,42 @@
    "at": "2026-12-30T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-30-morgen-my9rygcp.mp3",
-   "duration": 98.33,
+   "src": "data/audio/2026-12-30-morgen-my9s1dd7.mp3",
+   "duration": 127.03,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 22.89
+     "end": 14.08
     },
     {
-     "start": 23.59,
-     "end": 43.45
+     "start": 14.78,
+     "end": 36.11
     },
     {
-     "start": 44.15,
-     "end": 53.86
+     "start": 36.8,
+     "end": 57.65
     },
     {
-     "start": 54.56,
-     "end": 67.15
+     "start": 58.35,
+     "end": 70.51
     },
     {
-     "start": 67.85,
-     "end": 77.17
+     "start": 71.21,
+     "end": 90.07
     },
     {
-     "start": 77.87,
-     "end": 91.18
+     "start": 90.77,
+     "end": 104.33
     },
     {
-     "start": 91.88,
-     "end": 97.63
+     "start": 105.03,
+     "end": 122.25
+    },
+    {
+     "start": 122.95,
+     "end": 126.33
     }
    ]
   }
@@ -2071,15 +2087,15 @@
  "usage": {
   "2026-12": {
    "calls": 29,
-   "input": 235587,
-   "output": 103586
+   "input": 235843,
+   "output": 104077
   }
  },
- "generated": "2026-12-30T06:49:22.249Z",
+ "generated": "2026-12-30T06:51:38.347Z",
  "costThisMonth": {
   "calls": 29,
-  "input": 235587,
-  "output": 103586,
-  "usd": 0.075
+  "input": 235843,
+  "output": 104077,
+  "usd": 0.076
  }
 }

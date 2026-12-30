@@ -16,7 +16,9 @@
     ],
     "tts": {
       "provider": "auto",
-      "_provider": "auto = OpenAI (Secret OPENAI_API_KEY), sonst ElevenLabs (Secret ELEVENLABS_API_KEY), sonst kostenlose Piper-Stimme. Fest wählen: openai | elevenlabs | piper",
+      "_provider": "auto = ElevenLabs-Profistimme (Secret ELEVENLABS_API_KEY), sonst OpenAI (Secret OPENAI_API_KEY), sonst kostenlose Piper-Stimme. Fest wählen: elevenlabs | openai | piper",
+      "elevenModel": "eleven_v4",
+      "elevenVoice": "JiW03c2Gt43XNUQAumRP",
       "openaiVoice": "onyx",
       "piperVoice": "de_DE-thorsten-high",
       "lengthScale": 0.82,
@@ -33,6 +35,8 @@
       "elev": 572
     }
   },
+  "pressImages": false,
+  "_pressImages": "false = nur freie Fotos (Wikimedia Commons). true = Titelbilder der Zeitungen aus deren RSS-Feeds (Bild wird direkt von der Zeitung geladen und mit Namen gekennzeichnet). Oder Liste von Quellen-IDs, z. B. [\"bbc-top\", \"dw\"].",
   "sources": [
     {
       "id": "bbc",
@@ -73,7 +77,7 @@
     },
     {
       "id": "bayern",
-      "tab": "welt",
+      "tab": "bayern",
       "type": "rss",
       "name": "Bayerische Staatsregierung",
       "url": "https://www.bayern.de/feed/",
@@ -109,20 +113,6 @@
       "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
     },
     {
-      "id": "bgland24",
-      "tab": "bgl",
-      "type": "html",
-      "name": "BGLand24",
-      "urls": [
-        "https://www.bgland24.de/bgland/",
-        "https://www.bgland24.de/"
-      ],
-      "lang": "de",
-      "placesOnly": true,
-      "license": "Nur Überschrift, Anreißer und Fakten werden ausgewertet; der Bericht ist eigenständig formuliert, mit Quellenlink. Bezahlinhalte werden nicht umgangen.",
-      "linkPattern": "-9\\d{7}\\.html$"
-    },
-    {
       "id": "pnp",
       "tab": "bgl",
       "type": "html",
@@ -149,19 +139,6 @@
       "placesOnly": true,
       "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen.",
       "linkPattern": "_arid,\\d+\\.html$"
-    },
-    {
-      "id": "br24",
-      "tab": "bgl",
-      "type": "html",
-      "name": "BR24",
-      "urls": [
-        "https://www.br.de/nachrichten/bayern"
-      ],
-      "lang": "de",
-      "placesOnly": true,
-      "license": "Öffentlich-rechtlich, frei zugänglich; nur Fakten, eigener Text mit Quellenlink",
-      "linkPattern": "^/nachrichten/[^,]+,[A-Za-z0-9]{6,}$"
     },
     {
       "id": "polizei-bayern",
@@ -200,6 +177,65 @@
       "url": "https://feeds.npr.org/1004/rss.xml",
       "lang": "en",
       "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
+    },
+    {
+      "id": "welt-de",
+      "tab": "top",
+      "type": "rss",
+      "name": "WELT",
+      "url": "https://www.welt.de/feeds/topnews.rss",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "spiegel",
+      "tab": "top",
+      "type": "rss",
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/schlagzeilen/tops/index.rss",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "faz",
+      "tab": "top",
+      "type": "rss",
+      "name": "FAZ",
+      "url": "https://www.faz.net/rss/aktuell/",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "sz",
+      "tab": "top",
+      "type": "rss",
+      "name": "Süddeutsche Zeitung",
+      "url": "https://rss.sueddeutsche.de/rss/Topthemen",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
+    },
+    {
+      "id": "br24",
+      "tab": "bayern",
+      "type": "rss",
+      "name": "BR24",
+      "url": "https://feeds.br24.de/rss/nachrichten",
+      "lang": "de",
+      "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
+    },
+    {
+      "id": "sz-bayern",
+      "tab": "bayern",
+      "type": "rss",
+      "name": "Süddeutsche Zeitung (Bayern)",
+      "url": "https://rss.sueddeutsche.de/rss/Bayern",
+      "lang": "de",
+      "paid": true,
+      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
     }
   ],
   "excluded": [
@@ -232,29 +268,41 @@
       "reason": "Die robots.txt sperrt Übersichtsseiten und RSS-Feeds für automatische Abrufe."
     },
     {
-      "name": "BILD, SPIEGEL, FAZ, Welt, SZ, Zeit",
-      "reason": "Teile hinter Bezahlschranke (BILDplus, SPIEGEL+ usw.) und Nutzungsbedingungen erlauben keine Weiterverwendung. Stattdessen frei zugängliche Quellen; Bezahl-Artikel werden zusätzlich herausgefiltert."
-    },
-    {
       "name": "The Guardian, Al Jazeera",
       "reason": "Die robots.txt sperrt den RSS-Feed für automatische Abrufe."
     },
     {
-      "name": "Bezahlschranken (alle Medien)",
-      "reason": "Es wird nichts umgangen: ausgewertet werden nur frei sichtbare Überschriften, Anreißer und Fakten, daraus entsteht ein eigener Text mit Link zum Original."
+      "name": "BILD",
+      "reason": "Laut Nutzungsbedingungen keine Weiterverwendung; boulevardesk, passt nicht zum Stil."
+    },
+    {
+      "name": "ZEIT ONLINE, Münchner Merkur",
+      "reason": "Die robots.txt sperrt die RSS-Feeds für automatische Abrufe."
+    },
+    {
+      "name": "BGLand24",
+      "reason": "Die robots.txt sperrt die ganze Seite für automatische Abrufe (Disallow: /)."
     },
     {
       "name": "Deutscher Wetterdienst im Berchtesgaden-Reiter",
       "reason": "Auf Wunsch entfernt (Frost- und Unwetterwarnungen standen immer oben). Die Warnungen bleiben im Wetter-Reiter."
-    },
-    {
-      "name": "Google News, RSS-Feeds von BGLand24 und BR24",
-      "reason": "Die robots.txt sperrt diese Feeds für automatische Abrufe; BGLand24 und BR24 werden stattdessen über ihre Übersichtsseiten gelesen, soweit erlaubt."
     }
   ],
   "places": "(Berchtesgaden(?!er)|Sch(ö|oe)nau|K(ö|oe)nigs+ee|Ramsau|Marktschellenberg|Bischofswiesen|Jenner|Watzmann|Ro(ß|ss)feld|Obersalzberg|Kehlstein|Hintersee|Untersberg|Stangga(ß|ss)|Loipl|Wimbachklamm|Hochkalter|Scharitzkehl|Ettenberg)",
   "webcamSearch": "berchtesgaden|jenner|k(ö|oe)nigs+ee|watzmann|untersberg|kehlstein|obersalzberg|predigtstuhl|hintersee|rossfeld|ro(ß|ss)feld|funtensee|hochkalter|reichenhall|bischofswiesen|loipl|sch(ö|oe)nau|marktschellenberg|lattengebirge|hochstaufen",
   "webcams": [
+    {
+      "name": "Kehlsteinhaus, 1834 m",
+      "img": "https://wtvpict.feratel.com/picture/37/3003.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3003&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
+      "name": "Berchtesgaden – Lockstein",
+      "img": "https://wtvpict.feratel.com/picture/37/3007.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3007&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
     {
       "name": "Ramsau – Malerwinkel mit Kirche",
       "img": "https://www.ramsau.de/webcam/ramsau-kirche.jpg",
@@ -268,12 +316,28 @@
       "credit": "Ramsau Tourismus (ramsau.de)"
     },
     {
+      "name": "Jennerbahn",
+      "img": "https://wtvpict.feratel.com/picture/37/3004.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3004&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
+      "name": "Jenneralm",
+      "img": "https://wtvpict.feratel.com/picture/37/3009.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3009&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
       "name": "Jenner Süd",
       "id": "jenner-sued"
     },
     {
       "name": "Jenner Ost",
       "id": "jenner-ost"
+    },
+    {
+      "name": "Jenner – Windbeutelbaron",
+      "id": "windbeutelbaron"
     },
     {
       "name": "Funtensee",
@@ -284,19 +348,98 @@
       "id": "funtenseetauern"
     },
     {
+      "name": "Hochschwarzeck, Ramsau",
+      "img": "https://wtvpict.feratel.com/picture/37/3006.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3006&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
+      "name": "Ramsau – Berggasthof Gerstreit",
+      "img": "https://www.berggasthof-gerstreit.de/MOBOTIX/test.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "Berggasthof Gerstreit"
+    },
+    {
+      "name": "Obersalzberg – Rossfeld Familienlift",
+      "img": "https://webcam.rossfeld.info/webcam/rossfeld1.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "rossfeld.info"
+    },
+    {
+      "name": "Obersalzberg – Rossfeld Großer Lift",
+      "img": "https://webcam.rossfeld.info/webcam/rossfeld2.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "rossfeld.info"
+    },
+    {
+      "name": "Berchtesgaden – Oberkälberstein",
+      "img": "https://oberkaelberstein.de/webcam/oberkaelberstein.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "oberkaelberstein.de"
+    },
+    {
+      "name": "Berchtesgaden – Loipe Scharitzkehl",
+      "img": "https://www.gemeinde.berchtesgaden.de/~wcam_scharitzkehl01/wcam_scharitzkehl01/scharitzkehl.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "Markt Berchtesgaden"
+    },
+    {
+      "name": "Berchtesgaden – Aschauerweiher",
+      "img": "https://it-aschauer.de/aschauerweiher.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "it-aschauer.de"
+    },
+    {
+      "name": "Bischofswiesen – Götschen Talstation",
+      "img": "https://wtvpict.feratel.com/picture/37/3345.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3345&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
+      "name": "Bischofswiesen – Götschen Bergstation (nur im Winter)",
+      "img": "https://it-aschauer.de/goetschen.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "it-aschauer.de"
+    },
+    {
       "name": "Bischofswiesen – Vorderloiplsau",
       "id": "vorderloiplsau"
+    },
+    {
+      "name": "Schönau a. Königssee – Gotzenalm",
+      "img": "https://gotzenalm.de/WebCam/Gotzenalm/gotzenalm.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "gotzenalm.de"
+    },
+    {
+      "name": "Untersberg – Stöhrhaus, 1894 m",
+      "id": "stoehrhaus"
+    },
+    {
+      "name": "Untersberg – Toni-Lenz-Hütte",
+      "img": "https://www.rauter-it.at/webcam-upload/tonilenz/tonilenz.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "Toni-Lenz-Hütte"
+    },
+    {
+      "name": "Hoher Göll – Carl-von-Stahl-Haus, 1733 m",
+      "id": "stahlhaus"
+    },
+    {
+      "name": "Högl",
+      "img": "https://wtvpict.feratel.com/picture/37/3005.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3005&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
     },
     {
       "name": "Hochstaufen / Bad Reichenhall",
       "id": "hochstaufen"
     }
   ],
-  "webcamLicense": "Bilder direkt von foto-webcam.eu und ramsau.de geladen; Rechte bei den jeweiligen Kamerabetreibern",
+  "webcamLicense": "Bilder direkt von den Kamerabetreibern geladen (feratel, foto-webcam.eu, ramsau.de, rossfeld.info u. a.); Rechte bei den jeweiligen Kamerabetreibern",
   "webcamExclude": [
     "hotel-lindenhof"
   ],
-  "bglMax": 15,
-  "pressImages": false,
-  "_pressImages": "true = Titelbild der Regionalzeitung (og:image) im Berchtesgaden-Reiter zeigen, mit Bildnachweis und Link. false = nur freie Wikimedia-Fotos."
+  "paywallPattern": "(^|[/\\-_.])(plus|premium|abo|paid|paywall|subscriber)([/\\-_.]|$)",
+  "bglMax": 15
 }

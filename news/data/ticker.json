@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:57:05.493Z",
+ "generated": "2026-12-30T06:58:13.898Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -9,18 +9,18 @@
   "top": [
    {
     "id": "b30f3992120a",
-    "headline": "Nach US-Angriff auf Havanna: scharfe Kritik im UN-Sicherheitsrat",
-    "teaser": "Die USA haben einen Marinestützpunkt in Havanna angegriffen, was international auf scharfe Kritik stößt. Der UN-Generalsekretär sieht darin einen Verstoß gegen das Völkerrecht.",
+    "headline": "Nach US-Angriff auf Kuba: scharfe Kritik bei den Vereinten Nationen",
+    "teaser": "Nach einem US-Angriff auf eine Werft in Havanna am Montag wächst die internationale Kritik an Washington. Im UN-Sicherheitsrat zeigte sich laut BBC eine Distanz zwischen den USA und ihren europäischen Verbündeten.",
     "paragraphs": [
-     "Nach Angaben der BBC rechtfertigte US-Präsident Trump den Angriff auf Kuba, der am Montag erfolgte, und brachte dabei den Iran ins Spiel: Dieser könnte Kuba mit Waffen versorgt haben. Laut Süddeutscher Zeitung betonte US-Außenminister Rubio, Washington strebe keine Herrschaft über Kuba an, und die kubanische Bevölkerung solle selbst über ihre Führung entscheiden. Bei einer Dringlichkeitssitzung des UN-Sicherheitsrats gab es jedoch deutliche Kritik an den USA.",
-     "Laut BBC wirkte die Sitzung wie ein Keil zwischen die USA und ihre europäischen Verbündeten. Während in Miami Berichten zufolge Jubel über den Angriff herrschte, fielen die Reaktionen in Havanna nach NPR deutlich anders aus. Kubanische Bewohner beschrieben laut BBC Unsicherheit und Sorge darüber, was nach den Angriffen folgen könnte."
+     "US-Außenminister Rubio erklärte, die Vereinigten Staaten wollten keine Herrschaft über Kuba ausüben, und das kubanische Volk solle selbst über seine Führung entscheiden, so Süddeutsche Zeitung. Der UN-Generalsekretär hält den Angriff nach Angaben der BBC für einen Verstoß gegen das Völkerrecht. US-Präsident Trump deutete laut BBC an, der Iran könnte Kuba Waffen geliefert haben, und versuchte damit, den Schlag zu rechtfertigen.",
+     "In Miami fiel die Reaktion auf den Angriff laut NPR zustimmend aus, während in Havanna unterschiedliche Sichtweisen zu hören waren. Im Viertel Casablanca nahe der Werft, einer Fischergemeinde mit Mangel an Lebensmitteln, Strom und Wasser, geht das Leben laut NPR weiter. Kubanerinnen und Kubaner berichteten der BBC von Angst und Unsicherheit darüber, was nach den Angriffen folgen könnte."
     ],
     "category": "Konflikte",
     "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
+    "aiAt": "2026-12-30T06:58:13.898Z",
     "time": "2026-12-30T06:20:15.000Z",
     "dateOnly": false,
-    "sourceCount": 3,
+    "sourceCount": 4,
     "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
@@ -34,6 +34,10 @@
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-rubio-un-sicherheitsrat-li.3593852",
       "paid": true
+     },
+     {
+      "name": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/world-news/the-thorny-politics-of-america-s-strike-on-cuba-101798601183856.html"
      },
      {
       "name": "NPR",
@@ -54,6 +58,71 @@
      "title": "Havanna",
      "url": "https://de.wikipedia.org/wiki/Havanna",
      "text": "Havanna ( spanisch La Habana ), vollständige Bezeichnung Villa de San Cristóbal de la Habana , ist die Hauptstadt der Republik Kuba und zugleich eigenständige Provinz . Mit rund 2,10 Millionen Einwohnern und einer Fläche von 728,26 km² ist sie die zweitgrößte Metropole der Karibik nach Santo Domingo . Die Stadt grenzt im Norden an den Atlantischen Ozean bzw. die Straße von Florida und erstreckt sich südlich und westlich der Bucht von Havanna („ Bahía de La Habana “). Der Fluss Río Almendares durchquert die Stadt von Süden nach Norden und mündet schließlich westlich der Bucht in die Floridastraße. Die östlich des Zentrums gelegene Bucht beheimatet die drei großen Häfen der Stadt: Marimelena, …"
+    }
+   },
+   {
+    "id": "6e4a1953d264",
+    "headline": "Trump empfängt Staats- und Regierungschefs der „Shield of the Americas“ in Florida",
+    "teaser": "US-Präsident Trump hat in Florida Staats- und Regierungschefs zu einem Treffen unter dem Namen „Shield of the Americas“ empfangen. Das berichten mehrere Radiosender unter Berufung auf ihre Meldungen vom Mittwochmorgen.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T06:58:13.898Z",
+    "time": "2026-12-30T06:30:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 31,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": true,
+    "warning": false,
+    "sources": [
+     {
+      "name": "wlac.iheart.com",
+      "url": "https://wlac.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "700wlw.iheart.com",
+      "url": "https://700wlw.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "wccfradio.iheart.com",
+      "url": "https://wccfradio.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "newsradiori.iheart.com",
+      "url": "https://newsradiori.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "650keni.iheart.com",
+      "url": "https://650keni.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "wjdx.iheart.com",
+      "url": "https://wjdx.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "600wmtradio.iheart.com",
+      "url": "https://600wmtradio.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     },
+     {
+      "name": "55krc.iheart.com",
+      "url": "https://55krc.iheart.com/content/2026-12-29-trump-hosts-shield-of-the-americas-leaders-in-florida/"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg/1280px-Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mar-a-Lago%2C_Palm_Beach._FL%2C_US.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Jud McCranie"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Mar-a-Lago",
+     "url": "https://de.wikipedia.org/wiki/Mar-a-Lago",
+     "text": "Mar-a-Lago [ .mw-parser-output .IPA a{text-decoration:none} mɑɹ.ə.'lɑ.goʊ ] ist ein Anwesen in Palm Beach im US-Bundesstaat Florida . Es wurde von Joseph Urban entworfen und 1927 im Auftrag von Marjorie Merriweather Post errichtet. Das Anwesen hat eine Nutzfläche von etwa 10.000 m² und steht auf einem ungefähr 35.000 m² großen Grundstück zwischen dem Atlantik im Osten und dem Lake Worth Lagoon (Teil des Atlantic Intracoastal Waterways ) im Westen. Das Gebäude wurde 1980 vom US-Innenministerium zum National Historic Landmark bestimmt. Seit 1985 ist es im Besitz von Donald Trump . Während seiner beiden US-Präsidentschaften hielt und hält er sich dort hauptsächlich auf und nutzt es auch für …"
     }
    },
    {
@@ -138,6 +207,55 @@
      "title": "Leverkusen",
      "url": "https://de.wikipedia.org/wiki/Leverkusen",
      "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
+    }
+   },
+   {
+    "id": "6e9a2b7984a4",
+    "headline": "Trump unter Druck wegen Angriff auf Kuba",
+    "teaser": "Nach Angaben mehrerer Medien steht US-Präsident Donald Trump unter Druck, einen Angriff auf Kuba zu rechtfertigen. Gleichzeitig erklärt die US-Regierung, den Kommunismus aus dem Land vertreiben zu wollen.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T06:58:13.898Z",
+    "time": "2026-12-30T05:45:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 4,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": true,
+    "warning": false,
+    "sources": [
+     {
+      "name": "bworldonline.com",
+      "url": "https://bworldonline.com/world/2026/12/30/803977/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism/"
+     },
+     {
+      "name": "dailyliberal.com.au",
+      "url": "https://www.dailyliberal.com.au/story/9415110/trump-defiant-amid-pressure-to-justify-cuba-attack/"
+     },
+     {
+      "name": "rappler.com",
+      "url": "https://www.rappler.com/world/latin-america/trump-pressured-justify-cuba-attack-us-vows-drive-out-communism/"
+     },
+     {
+      "name": "internazionale.it",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/trump-faces-mounting-questions-over-cuba-strikes-as-us-weighs-next-steps"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "unbekannt"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
     }
    },
    {
@@ -445,13 +563,13 @@
     }
    },
    {
-    "id": "281177ddf9d3",
+    "id": "d308d3e98724",
     "headline": "Leverkusen: Mutmaßlich letzte vermisste Person geborgen",
-    "teaser": "In Leverkusen haben Retter bis zum Mittwochmorgen vier weitere Leichen geborgen, die Zahl der Todesopfer steigt damit auf acht. Die Quelle berichtet zudem, dass Polizei und Staatsanwaltschaft Ermittlungen gegen einen Hausbewohner eingeleitet haben.",
+    "teaser": "In Leverkusen haben Retter bis Mittwochmorgen vier weitere Leichen geborgen, die Zahl der Todesopfer steigt damit auf acht. Die mutmaßlich letzte vermisste Person wurde gefunden.",
     "paragraphs": [],
     "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-30T06:57:05.493Z",
+    "aiAt": "2026-12-30T06:58:13.898Z",
     "time": "2026-12-30T06:47:54.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -462,7 +580,7 @@
     "sources": [
      {
       "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen-mutmassliche-letzte-vermisste-person-accg-201811803.html",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen-mutmasslich-letzte-vermisste-person-accg-201811803.html",
       "paid": true
      }
     ],
@@ -678,96 +796,21 @@
     "image": null,
     "paidSources": 1,
     "background": null
-   },
-   {
-    "id": "be6a67e65df1",
-    "headline": "Nach Stromausfall in Krywyj Rih sitzen über 220 Kumpel im Berg fest",
-    "teaser": "In der ukrainischen Stadt Krywyj Rih sind laut einem Liveblog der FAZ mehr als 220 Bergleute im Untergrund festgesetzt, nachdem ein Stromausfall die Förderung betroffen hat.",
-    "paragraphs": [],
-    "category": "Unglück",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:28:19.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-mehr-als-220-ukrainische-bergleute-unter-tage-eingeschlossen-faz-110683325.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lodochnaya_stancia.jpg/960px-Lodochnaya_stancia.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Lodochnaya_stancia.jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Dogvillan"
-    },
-    "paidSources": 1,
-    "background": {
-     "title": "Krywyj Rih",
-     "url": "https://de.wikipedia.org/wiki/Krywyj_Rih",
-     "text": "Krywyj Rih ( ukrainisch Кривий Ріг \"}}\"> \\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Кривий Ріг ; russisch Кривой Рог .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Kriwoi Rog ) ist eine Großstadt in der südlichen Ukraine , in der Oblast Dnipropetrowsk , Verwaltungszentrum des Rajons Krywyi Rih und der …"
-    }
-   },
-   {
-    "id": "de19ebd69654",
-    "headline": "Rubio: USA streben keine Vorherrschaft über Kuba an",
-    "teaser": "US-Außenminister Rubio betont, dass die Vereinigten Staaten keine Kontrolle über Kuba anstreben. Zugleich hält US-Präsident Trump es für möglich, dass Kuba Waffentechnologie aus dem Iran bezogen hat.",
-    "paragraphs": [
-     "Laut WELT äußerte sich Rubio zu dem Verhältnis beider Länder und sagte, die USA wollten keine Vorherrschaft über den Inselstaat erreichen. Trump sprach nach Angaben derselben Quelle von „äußerst guten Gesprächen“ Rubios mit der kubanischen Führung.",
-     "Trump äußerte zudem Geduld mit der kubanischen Regierung sei nur begrenzt. Nach seiner Einschätzung könnte Kuba einen Teil seiner Waffentechnik aus dem Iran bezogen haben. Die Quelle berichtet, dass es dazu hinter den Kulissen Entwicklungen gegeben habe."
-    ],
-    "category": "Politik",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:25:16.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "WELT",
-      "url": "https://www.welt.de/politik/ausland/video6b34a1d6a11b8fcd3184e710/nach-us-militaerschlag-rubio-betont-keine-vorherrschaft-ueber-kuba-anzustreben-da-ist-hinter-den-kulissen-was-passiert.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "paidSources": 2,
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
    }
   ],
   "bayern": [
    {
     "id": "ddabb7a0018b",
-    "headline": "Krankenhausreform in Bayern: Zehn Klinikträger klagen gegen Bescheide des Ministeriums",
-    "teaser": "",
-    "paragraphs": [],
-    "category": "",
-    "ai": false,
-    "aiAt": null,
+    "headline": "Bayern schließt Zuweisung der Klinik-Leistungsgruppen ab",
+    "teaser": "Das bayerische Gesundheitsministerium hat die Entscheidungen über alle Anträge der Krankenhausreform abgeschlossen. Laut Ministerium stehen nun die Leistungsgruppen fest, die ab 2028 von den Krankenkassen finanziert werden.",
+    "paragraphs": [
+     "Nach Angaben des Ministeriums wurden rund 3.400 Anträge von 259 Klinikstandorten bearbeitet, davon mehr als 2.900 mit positivem Bescheid. Die Ergebnisse sind auf der Webseite des Ministeriums veröffentlicht, zudem stehen drei Karten zur Versorgung online.",
+     "Laut Gesundheitsministerin Judith Gerlach bleiben Notfallversorgung, Geburtshilfe sowie Kinder- und Jugendmedizin einschließlich der Kinderchirurgie flächendeckend erhalten. Alle Anträge in diesen Bereichen seien bewilligt worden, teilweise mit gesetzlich möglichen Ausnahmeregelungen.",
+     "Bei planbaren Eingriffen wie Endoprothetik, Wirbelsäulen- und bariatrischer Chirurgie wurden laut Ministerium deutlich mehr Anträge gestellt, als der Bedarf erfordert. Die Süddeutsche Zeitung berichtet dagegen, dass zehn Klinikträger gegen Bescheide des Ministeriums klagen, was im Anreißer zu einem Widerspruch aufgerufen wird."
+    ],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-30T06:58:13.898Z",
     "time": "2026-12-29T12:21:18.000Z",
     "dateOnly": false,
     "sourceCount": 2,
@@ -789,17 +832,17 @@
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Softeis"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/BStMGP.jpg/500px-BStMGP.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:BStMGP.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Partynia"
     },
     "paidSources": 1,
     "background": {
-     "title": "Bayern",
-     "url": "https://de.wikipedia.org/wiki/Bayern",
-     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
+     "title": "Bayerisches Staatsministerium für Gesundheit, Pflege und Prävention",
+     "url": "https://de.wikipedia.org/wiki/Bayerisches_Staatsministerium_f%C3%BCr_Gesundheit%2C_Pflege_und_Pr%C3%A4vention",
+     "text": "Das Bayerische Staatsministerium für Gesundheit, Pflege und Prävention (StMGP) wurde in Bayern erstmals im Oktober 2013 als eigenständiges Ministerium geschaffen. Das Ministerium hat Dienstsitze in Nürnberg sowie in München . Es wurde herausgelöst aus dem damaligen Bayerischen Staatsministerium für Umwelt und Gesundheit . Die Bezeichnung war bis November 2023 Bayerisches Staatsministerium für Gesundheit und Pflege (StMGP), seither ist zusätzlich die Prävention als weiterer Schwerpunkt im Namen verankert."
     }
    },
    {
@@ -1252,16 +1295,16 @@
    },
    {
     "id": "d857ff495ddd",
-    "headline": "Digitaler Führerschein im Berchtesgadener Land nutzbar",
-    "teaser": "Seit dem 18. Dezember 2026 können Inhaber eines gültigen deutschen Kartenführerscheins ihre Fahrerlaubnis auf dem Smartphone mitführen. Das Landratsamt Berchtesgadener Land begrüßt den Schritt und weist auf weitere Online-Dienste hin.",
+    "headline": "Digitaler Führerschein im Landkreis Berchtesgadener Land nutzbar",
+    "teaser": "Inhaber eines gültigen deutschen Kartenführerscheins können ihre Fahrerlaubnis seit Kurzem digital auf dem Smartphone mitführen. Das Landratsamt Berchtesgadener Land weist zugleich auf erweiterte Online-Services der Fahrerlaubnisbehörde hin.",
     "paragraphs": [
-     "Der neue digitale Führerschein ist im Inland als Nachweis der Fahrerlaubnis auf dem Handy verfügbar. Die dafür vorgesehene App des Kraftfahrt-Bundesamtes erlaubt laut Landratsamt ein schnelles und fälschungssicheres Vorzeigen. Der klassische Kartenführerschein bleibt weiterhin gültig.",
-     "Auch zahlreiche Verwaltungsleistungen lassen sich nach Angaben des Landratsamts inzwischen online erledigen. Dazu zählen unter anderem Neuerteilungen, Erweiterungen, Umtauschanträge und Verlängerungen, für die kein Behördengang mehr nötig ist. Seit der Einführung der ersten Onlineverfahren im Jahr 2023 haben bereits viele Landkreisbürger davon Gebrauch gemacht.",
-     "Für die Online-Antragstellung ist eine Identifikation per Online-Ausweis, Europäischer ID oder ELSTER-Portal erforderlich. Eine Anleitung am Beispiel eines Umtauschantrags steht laut Behörde auf der Website bereit. Fragen beantwortet die Fahrerlaubnisbehörde telefonisch oder per E-Mail."
+     "Laut Landratsamt Berchtesgadener Land steht der neue digitale Führerschein allen Inhabern eines gültigen deutschen Kartenführerscheins zur Verfügung. Vorgezeigt werden kann er über die offizielle App i-Kfz des Kraftfahrt-Bundesamtes. Der klassische Kartenführerschein bleibt weiterhin gültig.",
+     "Zusätzlich bietet die Fahrerlaubnisbehörde über das Online-Portal des Landratsamts zahlreiche Antragsverfahren an, die ohne Behördengang erledigt werden können. Dazu gehören unter anderem Ersterteilung, Erweiterung und Umtausch von Führerscheinen sowie der Antrag auf einen Internationalen Führerschein. Für die Online-Antragstellung ist eine Identifikation per Online-Ausweis, Europäischer ID oder ELSTER-Portal nötig.",
+     "Seit der Einführung erster Onlineverfahren im Jahr 2023 haben nach Angaben des Landratsamts bereits zahlreiche Bürger davon Gebrauch gemacht. Wer den persönlichen Kontakt bevorzugt, kann weiterhin die bisherigen Wege nutzen. Fragen beantwortet die Behörde telefonisch oder per E-Mail."
     ],
     "category": "Verkehr",
     "ai": true,
-    "aiAt": "2026-12-30T06:57:05.493Z",
+    "aiAt": "2026-12-30T06:58:13.898Z",
     "time": "2026-12-18T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -1589,7 +1632,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 451,
+   "ms": 198,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1598,16 +1641,16 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 279,
+   "ms": 245,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
    "id": "gdelt",
    "name": "GDELT Project",
    "tab": "welt",
-   "ok": false,
-   "error": "HTTP 429",
-   "ms": 19653,
+   "ok": true,
+   "count": 75,
+   "ms": 22962,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1616,7 +1659,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 650,
+   "ms": 603,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1625,7 +1668,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 7,
-   "ms": 2554,
+   "ms": 2504,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1634,7 +1677,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 7080,
+   "ms": 7534,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1643,7 +1686,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 10121,
+   "ms": 11456,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1652,7 +1695,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 2885,
+   "ms": 2915,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1661,7 +1704,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3318,
+   "ms": 3205,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1670,7 +1713,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 2988,
+   "ms": 3094,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1679,7 +1722,7 @@
    "tab": "top",
    "ok": true,
    "count": 33,
-   "ms": 937,
+   "ms": 891,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1688,7 +1731,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 1672,
+   "ms": 1463,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1697,7 +1740,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2354,
+   "ms": 2618,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1706,7 +1749,7 @@
    "tab": "top",
    "ok": true,
    "count": 25,
-   "ms": 2357,
+   "ms": 2655,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1715,7 +1758,7 @@
    "tab": "top",
    "ok": true,
    "count": 20,
-   "ms": 2002,
+   "ms": 1960,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1724,7 +1767,7 @@
    "tab": "top",
    "ok": true,
    "count": 40,
-   "ms": 1697,
+   "ms": 1888,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1733,7 +1776,7 @@
    "tab": "top",
    "ok": true,
    "count": 15,
-   "ms": 2581,
+   "ms": 2567,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1742,7 +1785,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 40,
-   "ms": 3319,
+   "ms": 3394,
    "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
   },
   {
@@ -1751,7 +1794,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 15,
-   "ms": 2038,
+   "ms": 2191,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   }
  ],
@@ -1798,9 +1841,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1395,
-  "input": 2852783,
-  "output": 782084,
+  "calls": 1396,
+  "input": 2853111,
+  "output": 780635,
   "usd": 0.676
  }
 }

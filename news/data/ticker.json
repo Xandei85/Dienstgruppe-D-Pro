@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T07:01:03.952Z",
+ "generated": "2026-12-30T07:01:58.793Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -1121,16 +1121,16 @@
    },
    {
     "id": "3ee1f09b1246",
-    "headline": "Krankenhausreform: Vier Standorte der KSOB sollen langfristig erhalten bleiben",
-    "teaser": "Im Berchtesgadener Land läuft in Bayern die Zuweisung von Leistungsgruppen an Krankenhäuser im Rahmen der Krankenhausreform. Nach Angaben des Berichts zeichnet sich ab, dass alle vier Standorte der Kliniken Südostbayern (KSOB) auf Jahre hinaus bestehen bleiben.",
+    "headline": "KSOB-Standorte im Berchtesgadener Land bleiben laut Bericht langfristig erhalten",
+    "teaser": "Bei den Kliniken Südostbayern (KSOB) zeichnet sich ab, dass alle vier Standorte auf Jahre hinaus bestehen bleiben. Hintergrund ist die laufende Zuweisung von Leistungsgruppen im Rahmen der bayerischen Krankenhausreform.",
     "paragraphs": [
-     "Fast alle Bescheide zur Zuweisung der Leistungsgruppen an Plankrankenhäuser im Freistaat sind bereits verschickt worden. Künftig sollen Kliniken Vergütungen für ihre Leistungen nur noch erhalten, wenn sie festgelegte Anforderungen an Technik, Fachkräfte und das Vorhalten verwandter Fachbereiche erfüllen.",
-     "Leistungsgruppen fassen medizinische Behandlungen zusammen, darunter Innere Medizin, Chirurgie, Intensivmedizin, Gelenkersatz bei Hüfte und Knie, Wirbelsäulenoperationen, Kardiologie, Geburtshilfe, Kinderheilkunde, Urologie und Palliativmedizin. Laut KSOB wird die Kreisklinik Bad Reichenhall zu einer Zentralklinik ausgebaut.",
-     "Auch die Fachklinik Berchtesgaden soll nach Angaben der KSOB noch für einige Jahre in Betrieb bleiben. Der Bericht stützt sich auf die Informationen der Klinikgesellschaft; weitere Quellen liegen nicht vor."
+     "In Bayern läuft derzeit die Zuweisung von Leistungsgruppen an Plankrankenhäuser. Vergütet werden Leistungen künftig nur noch, wenn die Kliniken festgelegte Anforderungen bei Ausstattung, Personal und den Angeboten angrenzender Fachbereiche erfüllen. Fast alle entsprechenden Bescheide wurden bereits verschickt, wie der Berchtesgadener Anzeiger berichtet.",
+     "Dem Bericht zufolge wird sich die künftige medizinische Ausrichtung bei den Kliniken Südostbayern immer klarer abzeichnen. Die Leistungsgruppen fassen Behandlungsbereiche wie Innere Medizin, Chirurgie, Intensivmedizin, Gelenkersatz, Kardiologie, Geburtshilfe, Kinderheilkunde, Urologie und Palliativmedizin zusammen.",
+     "Nach Angaben der KSOB bleibt auch die Fachklinik Berchtesgaden in den kommenden Jahren in Betrieb. Zur Kreisklinik Bad Reichenhall heißt es, sie werde zu einer Zentralklinik ausgebaut."
     ],
     "category": "Gesundheit",
     "ai": true,
-    "aiAt": "2026-12-30T07:01:03.952Z",
+    "aiAt": "2026-12-30T07:01:58.793Z",
     "time": "2026-12-30T06:53:48.282Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1402,15 +1402,15 @@
   "polizei": [
    {
     "id": "d930558a1dc8",
-    "headline": "Hohlweg am Jenner nach Lawinengefahr wieder freigegeben",
-    "teaser": "Die Gemeinde Schönau am Königssee hat die Sperrung des Hohlwegs im Jennergebiet aufgehoben, weil sich die Lawinensituation entspannt hat. Laut Landratsamt Berchtesgadener Land besteht dort keine konkrete Gefahr mehr.",
+    "headline": "Hohlweg am Jenner nach Entspannung der Lawinenlage wieder frei",
+    "teaser": "Die Gemeinde Schönau am Königssee hat die Sperrung des Hohlwegs im Jennergebiet aufgehoben, nachdem sich die Lawinensituation entspannt hat. Das teilte das Landratsamt Berchtesgadener Land mit.",
     "paragraphs": [
-     "Die Sperrung betraf den Wegabschnitt zwischen der Bergstation an der Krautkaser und der Mitterkaseralm. Sie war am Freitag, 18. Dezember, um 12 Uhr per Allgemeinverfügung angeordnet worden, um Menschen vor möglichen Lawinenabgängen zu schützen.",
-     "Die Aufhebung erfolgte am Montag, 21. Dezember, am Mittag. Laut Landratsamt Berchtesgadener Land ist die Gefährdung nicht mehr gegeben, der Weg ist somit wieder begehbar und befahrbar."
+     "Der Weg zwischen der Krautkaser-Bergstation und der Mitterkaseralm war seit Freitag, 18. Dezember, 12:00 Uhr, per Allgemeinverfügung gesperrt. Grund war eine konkrete Gefährdung durch mögliche Lawinenabgänge, weshalb das Betreten und Befahren untersagt war.",
+     "Die Aufhebung der Anordnung erfolgte am Montagmittag, 21. Dezember. Laut Landratsamt besteht keine konkrete Gefahr mehr. Die Sperrung war zur Gefahrenabwehr erlassen worden."
     ],
     "category": "Verkehr",
     "ai": true,
-    "aiAt": "2026-12-30T07:01:03.952Z",
+    "aiAt": "2026-12-30T07:01:58.793Z",
     "time": "2026-12-21T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -1499,7 +1499,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 91,
+   "ms": 193,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1508,7 +1508,7 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 110,
+   "ms": 271,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1517,7 +1517,7 @@
    "tab": "welt",
    "ok": false,
    "error": "UND_ERR_CONNECT_TIMEOUT",
-   "ms": 18484,
+   "ms": 18480,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1526,7 +1526,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 456,
+   "ms": 808,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1535,7 +1535,7 @@
    "tab": "welt",
    "ok": true,
    "count": 7,
-   "ms": 1701,
+   "ms": 2652,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1544,7 +1544,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3897,
+   "ms": 4310,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1553,7 +1553,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 3726,
+   "ms": 5552,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1562,7 +1562,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 1654,
+   "ms": 3313,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1571,7 +1571,7 @@
    "tab": "bgl",
    "ok": false,
    "error": "robots.txt verbietet /",
-   "ms": 872,
+   "ms": 1607,
    "license": "Nur Überschrift, Anreißer und Fakten werden ausgewertet; der Bericht ist eigenständig formuliert, mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1580,7 +1580,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 0,
-   "ms": 799,
+   "ms": 2160,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1589,7 +1589,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 6,
-   "ms": 1498,
+   "ms": 2640,
    "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
@@ -1598,7 +1598,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 0,
-   "ms": 2168,
+   "ms": 3598,
    "license": "Öffentlich-rechtlich, frei zugänglich; nur Fakten, eigener Text mit Quellenlink"
   },
   {
@@ -1607,7 +1607,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 3237,
+   "ms": 6735,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1616,7 +1616,7 @@
    "tab": "top",
    "ok": true,
    "count": 33,
-   "ms": 739,
+   "ms": 1745,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1625,7 +1625,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 982,
+   "ms": 2107,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1634,7 +1634,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 799,
+   "ms": 2756,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   }
  ],
@@ -1691,7 +1691,7 @@
  "costThisMonth": {
   "calls": 1346,
   "input": 2715386,
-  "output": 751414,
+  "output": 750931,
   "usd": 0.647
  }
 }

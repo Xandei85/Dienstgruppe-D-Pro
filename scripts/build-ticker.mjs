@@ -61,14 +61,18 @@ async function allowedByRobots(url) {
           const [k, ...rest] = line.split(":");
           const v = rest.join(":").trim();
           if (/^user-agent$/i.test(k)) applies = v === "*" || /watzmann/i.test(v);
-          else if (applies && /^disallow$/i.test(k) && v) rules.push(v);
+          else if (applies && /^(dis)?allow$/i.test(k) && v) rules.push({ allow: /^allow$/i.test(k), p: v });
         }
       }
     } catch {}
     robotsCache.set(u.origin, rules);
   }
+  // RFC 9309: die längste passende Regel gewinnt, bei Gleichstand „Allow“
   const path = u.pathname + u.search;
-  return !robotsCache.get(u.origin).some((p) => path.startsWith(p.replace(/\*.*$/, "")));
+  const match = (p) => new RegExp("^" + p.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*").replace(/\\\$$/, "$")).test(path);
+  const best = robotsCache.get(u.origin).filter((r) => match(r.p)).sort((a, b) => b.p.length - a.p.length || b.allow - a.allow)[0];
+  if (best && !best.allow) log(`  robots.txt ${u.hostname}: „Disallow: ${best.p}“ trifft ${path}`);
+  return !best || best.allow;
 }
 
 async function get(url, ms = 15000) {

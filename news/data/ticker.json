@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:55:07.944Z",
+ "generated": "2026-12-30T06:59:11.163Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -445,6 +445,44 @@
     }
    },
    {
+    "id": "281177ddf9d3",
+    "headline": "Leverkusen: Mutmaßlich letzte vermisste Person geborgen",
+    "teaser": "In Leverkusen sind bei einem Einsatz der Retter bis Mittwochmorgen vier weitere Leichen gefunden worden, die Zahl der Todesopfer steigt damit auf acht.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-30T06:59:11.163Z",
+    "time": "2026-12-30T06:47:54.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-achtes-todesopfer-geborgen-mutmassliche-letzte-vermisste-person-accg-201811803.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "DrTom"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Leverkusen",
+     "url": "https://de.wikipedia.org/wiki/Leverkusen",
+     "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
+    }
+   },
+   {
     "id": "27b1fe53b5a4",
     "headline": "Aktienfavoriten der Deutschen und Chancen der Finanzprofis",
     "teaser": "Laut einer Auswertung von Tradegate und Wikifolio haben die Deutschen zuletzt bestimmte Aktien bevorzugt. Die Erhebungen zeigen zudem, welche Gewinner Finanzprofis für die Zukunft sehen.",
@@ -719,60 +757,26 @@
      "url": "https://de.wikipedia.org/wiki/Kuba",
      "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
     }
-   },
-   {
-    "id": "8c49ecfa8f05",
-    "headline": "Frankfurter Gastronomie zwischen Sternen und Schließungen",
-    "teaser": "Die Frankfurter Gastronomie verändert sich laut einem Bericht der FAZ: An der Spitze gibt es Zuwachs, zugleich entstehen mehr Konzepte, die Hochwertiges in lockerem Ambiente anbieten.",
-    "paragraphs": [],
-    "category": "Wirtschaft",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-30T06:23:15.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "FAZ",
-      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gastronomie-in-frankfurt-mehr-spitzenrestaurants-weniger-landgasthoefe-accg-201796324.html",
-      "paid": true
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg/500px-Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
-     "license": "GFDL 1.2",
-     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-     "author": "Mylius"
-    },
-    "paidSources": 1,
-    "background": {
-     "title": "Frankfurt am Main",
-     "url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
-     "text": "Frankfurt am Main ( anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"De-Frankfurt a. M..ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist mit 760.656 Einwohnern ( 31. Dezember 2025 ) die bevölkerungsreichste Stadt des Landes Hessen und die fünftgrößte Deutschlands . Sie ist kreisfrei und bildet das Zentrum der Region Frankfurt am Main mit mehr als 2,3 Millionen Einwohnern. In der Metropolregion Frankfurt/Rhein-Main (Rhein-Main-Gebiet) leben etwa 5,8 Millionen Menschen."
-    }
    }
   ],
   "bayern": [
    {
     "id": "ddabb7a0018b",
-    "headline": "Krankenhausreform in Bayern: Zehn Klinikträger klagen gegen Bescheide des Ministeriums",
-    "teaser": "",
-    "paragraphs": [],
-    "category": "",
-    "ai": false,
-    "aiAt": null,
+    "headline": "Bayern schließt Zuweisung der Krankenhaus-Leistungsgruppen ab",
+    "teaser": "Das bayerische Gesundheitsministerium hat die Entscheidungen über alle Anträge auf Leistungsgruppen der Krankenhäuser abgeschlossen. Nach Angaben der Staatsregierung stehen damit die künftigen Schwerpunkte der 259 Klinikstandorte fest.",
+    "paragraphs": [
+     "Laut Gesundheitsministerin Judith Gerlach wurden rund 3.400 Anträge von 259 Klinikstandorten bearbeitet, mehr als 2.900 davon erhielten einen positiven Bescheid. Die Angaben sind in einer Pressemitteilung der Staatsregierung enthalten.",
+     "Die Zuweisungen gelten nach derzeitigem Stand ab 2028. Das Ministerium betont, dass Notfallversorgung, Geburtshilfe sowie Kinder- und Jugendmedizin einschließlich der Kinderchirurgie flächendeckend erhalten bleiben sollen; alle Anträge in diesen Bereichen wurden bewilligt, teils mit gesetzlich möglichen Ausnahmen.",
+     "Die positiven Bescheide sind laut Ministerium auf dessen Webseite veröffentlicht, ergänzt durch drei Bayern-Karten. Bereits im Dezember hatte das Ministerium über Endoprothetik informiert; dort sowie bei Wirbelsäuleneingriffen und der bariatrischen Chirurgie waren laut Mitteilung deutlich mehr Anträge gestellt worden, als der Bedarf erfordere. Die Süddeutsche Zeitung berichtet hingegen, dass zehn Klinikträger gegen Bescheide des Ministeriums klagen."
+    ],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-30T06:59:11.163Z",
     "time": "2026-12-29T12:21:18.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
-    "contradiction": false,
+    "contradiction": true,
     "headlineOnly": false,
     "warning": false,
     "sources": [
@@ -789,17 +793,17 @@
     "importance": 6,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/KlinikumAachen.jpg/1280px-KlinikumAachen.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:KlinikumAachen.jpg",
      "license": "GFDL",
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Softeis"
+     "author": "Mali"
     },
     "paidSources": 1,
     "background": {
-     "title": "Bayern",
-     "url": "https://de.wikipedia.org/wiki/Bayern",
-     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
+     "title": "Krankenhaus",
+     "url": "https://de.wikipedia.org/wiki/Krankenhaus",
+     "text": "Ein Krankenhaus oder Spital ist eine medizinische Einrichtung. Dort werden durch ärztliche und pflegerische Hilfeleistung Krankheiten , Leiden oder körperliche Schäden festgestellt und durch eine Behandlung geheilt oder gelindert. Auch die Geburtshilfe und die Sterbebegleitung gehören zu den Aufgaben eines Krankenhauses."
     }
    },
    {
@@ -1091,29 +1095,103 @@
   "welt": [],
   "bgl": [
    {
-    "id": "5e765a78c0dc",
-    "headline": "Frostwarnung für Berchtesgaden, Bad Reichenhall und Ramsau",
-    "teaser": "Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt am 30. Dezember 2026 von 00:00 bis 09:00 Uhr.",
+    "id": "6b747dd5d6f2",
+    "headline": "Versteigerung des Schönhäusls in Bischofswiesen vorerst abgesagt",
+    "teaser": "Die für 15. Januar angesetzte Zwangsversteigerung des denkmalgeschützten Schönhäusls in Bischofswiesen ist aufgehoben, das Verfahren beim Amtsgericht Traunstein läuft aber weiter. Das Anwesen beherbergt zudem die Projektgesellschaft eines gescheiterten Hotelprojekts.",
     "paragraphs": [
-     "Laut Deutschem Wetterdienst muss mit möglichen Frostschäden gerechnet werden. Betroffene können Frostschutzmaßnahmen ergreifen."
+     "Das Schönhäusl in der Stanggaß hat eine bewegte Geschichte: Ein kaiserlicher Diplomat ließ es als Altersruhesitz herrichten, in der NS-Zeit erwarb Martin Bormann das Gebäude. Danach diente es knapp drei Jahrzehnte als Heilstätte für kranke Kinder, zunächst vor allem für Tuberkulosepatienten.",
+     "Mit dem Nachbarhaus sollte das Anwesen am 15. Januar beim Amtsgericht Traunstein für gut 7 Millionen Euro versteigert werden. Der Termin wurde aufgehoben, das Verfahren ist laut Berichterstattung jedoch nicht abgeschlossen. Das Haus verfügt über rund 920 Quadratmeter Wohnfläche.",
+     "Unter derselben Adresse hat die Projektgesellschaft des gescheiterten Luxushotels auf dem früheren Kurklinikgelände ihren Sitz. Der Artikel des Berchtesgadener Anzeigers stützt sich auf ein Gutachten, aus dem Angaben zu möglichen Interessenten hervorgehen sollen."
     ],
-    "category": "Wetter",
+    "category": "Justiz",
     "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-29T23:00:00.000Z",
+    "aiAt": "2026-12-30T06:59:11.163Z",
+    "time": "2026-12-30T06:59:11.163Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
     "headlineOnly": false,
-    "warning": true,
+    "warning": false,
     "sources": [
      {
-      "name": "Deutscher Wetterdienst",
-      "url": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden"
+      "name": "Berchtesgadener Anzeiger",
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-schoenhaeuslversteigerung-vorerst-gestoppt-haus-ist-firmensitz-der-projektgesellschaft-des-gescheiter-_arid,1033800.html"
      }
     ],
-    "importance": 6,
+    "importance": 7,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Stanggass.JPG/500px-Stanggass.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Stanggass.JPG",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Papa1234"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Bischofswiesen",
+     "url": "https://de.wikipedia.org/wiki/Bischofswiesen",
+     "text": "Bischofswiesen ist eine Gemeinde im Landkreis Berchtesgadener Land im äußersten Südosten des bayerischen Regierungsbezirks Oberbayern . Kreisstadt und nächste größere Stadt ist Bad Reichenhall , die nächste Großstadt innerhalb Deutschlands ist München ."
+    }
+   },
+   {
+    "id": "3ee1f09b1246",
+    "headline": "Alle vier KSOB-Standorte auf Jahre hinaus gesichert",
+    "teaser": "Im Zuge der Krankenhausreform in Bayern laufen die Zuweisungen von Leistungsgruppen an die Plankrankenhäuser. Nach Angaben aus dem Bericht sollen die vier Häuser der Kliniken Südostbayern im Berchtesgadener Land auf Jahre hinaus erhalten bleiben.",
+    "paragraphs": [
+     "Die Zuweisung der Leistungsgruppen erfolgt künftig als Voraussetzung für Vergütung: Leistungen werden nur bezahlt, wenn Ausstattung, Personal und Vorhaltung verwandter Fachdisziplinen stimmen. Fast alle entsprechenden Bescheide seien bereits verschickt worden.",
+     "Laut Berichterstattung wird die Kreisklinik Bad Reichenhall zu einer Zentralklinik ausgebaut. Auch die Fachklinik Berchtesgaden bleibt nach Angaben der KSOB in den kommenden Jahren in Betrieb.",
+     "Die Leistungsgruppen bündeln medizinische Behandlungen wie allgemeine Innere Medizin, Chirurgie, Intensivmedizin, Geburtshilfe, Kinderheilkunde und Palliativmedizin."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:59:11.163Z",
+    "time": "2026-12-30T06:59:11.163Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Berchtesgadener Anzeiger",
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land_artikel,-alle-vier-ksobstandorte-auf-jahre-hinaus-gesichert-krankenhausreform-zuweisung-der-leistungsgruppen-_arid,1033798.html"
+     }
+    ],
+    "importance": 5,
+    "breaking": false,
+    "image": null,
+    "paidSources": 0,
+    "background": null
+   },
+   {
+    "id": "ce398ceeae9e",
+    "headline": "Holzkunst aus Berchtesgaden: Frühere Erzeugnisse gelten heute als Sammlerstücke",
+    "teaser": "In Berchtesgaden erinnern Produkte der traditionellen Holzhandwerkskunst, die früher als Berchtesgadener Ware bekannt waren, heute an eine vergangene Zeit. Laut Berchtesgadener Anzeiger sind viele davon nicht mehr im Handel und lassen sich im Museum Schloss Adelsheim besichtigen.",
+    "paragraphs": [
+     "Nach Angaben des Berchtesgadener Anzeigers werden auf dem Christkindlmarkt vergrößerte Holzprodukte angeboten, die über Jahrhunderte in Heimarbeit entstanden. Kleinformatige Stücke schmücken sogar den Christbaum, und in der Fürstpropstei waren die Erzeugnisse einst gefragte Exportartikel. Viele Produkte werden heute nicht mehr hergestellt.",
+     "Laut dem Bericht lässt sich der hohe Herstellungsaufwand über den Verkaufspreis kaum noch decken, und es sei fraglich, ob genug Nachfrage bestehe. Im Museum Schloss Adelsheim sind unter anderem eine Arche Noah mit vielen Tieren, Krippenfiguren, eine Karussell-Spieldose und Hoheitskutschen ausgestellt.",
+     "Im Museum sind noch Restexemplare eines farbig bebilderten Verkaufskatalogs erhältlich, vermutlich aus den 70er- oder 80er-Jahren. Eine Spende an den Förderverein Freunde des Heimatmuseums wird gern angenommen. Die Öffnungszeiten gelten im Advent und zu Weihnachten, zudem gibt es einen Text-Vorspann zur Geschichte der Produkte."
+    ],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-30T06:59:11.163Z",
+    "time": "2026-12-30T06:59:11.163Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Berchtesgadener Anzeiger",
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/berchtesgaden_artikel,-schaetze-aus-frueherer-zeit-produkte-der-berchtesgadener-handwerkskunst-erlangen-sammlerwert-_arid,1033315.html"
+     }
+    ],
+    "importance": 4,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/The_Watzman_8-15-2010.jpg/500px-The_Watzman_8-15-2010.jpg",
@@ -1127,6 +1205,46 @@
      "title": "Berchtesgaden",
      "url": "https://de.wikipedia.org/wiki/Berchtesgaden",
      "text": "Berchtesgaden ist ein Markt im Landkreis Berchtesgadener Land im äußersten Südosten Oberbayerns . Als Mittelzentrum für den südlichen Teil des Landkreises Berchtesgadener Land gehört es regionalplanerisch zur Planungsregion Südostoberbayern , in der die Kreisstadt Bad Reichenhall und Freilassing gemeinsam das nächste Oberzentrum bilden. Die grenznahe österreichische Landeshauptstadt Salzburg strahlt als Ober- und Wirtschaftszentrum ebenfalls auf die Gemeinde und den Landkreis aus. Die nächste Groß- und Weltstadt in Deutschland ist München ."
+    }
+   },
+   {
+    "id": "4cd106297099",
+    "headline": "Busfahrer Gottfried Moderegger aus Schönau mit IRU-Ehrendiplom ausgezeichnet",
+    "teaser": "In Schönau am Königssee ist der Busfahrer Gottfried Moderegger vom Busunternehmen Schwaiger mit einem IRU-Ehrendiplom geehrt worden.",
+    "paragraphs": [
+     "Die Auszeichnung stammt vom Weltstraßentransportverband IRU, der Moderegger für seine berufliche Laufbahn als Busfahrer würdigt. Die Quelle nennt dabei den Berufsweg des Fahrers als Kern der Ehrung.",
+     "Die Firmenchefs Rudi und Dr. Marcela Schwaiger nutzten den Anlass, um sich bei ihrem langjährigen Fahrer für dessen Treue zu bedanken. Ein Foto der Ehrung stammt laut Quelle von privat."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:59:11.163Z",
+    "time": "2026-12-30T06:59:11.163Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Berchtesgadener Anzeiger",
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/schoenau-am-koenigssee_artikel,-ein-ganzes-berufsleben-auf-raedern-iruehrendiplom-fuer-busfahrer-gottfried-moderegger-_arid,1033312.html"
+     }
+    ],
+    "importance": 3,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Panorama_sch%C3%B6nau_am_k%C3%B6nigssee.jpg/1280px-Panorama_sch%C3%B6nau_am_k%C3%B6nigssee.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_sch%C3%B6nau_am_k%C3%B6nigssee.jpg",
+     "license": "GFDL",
+     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
+     "author": "Geolina163"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Schönau am Königssee",
+     "url": "https://de.wikipedia.org/wiki/Sch%C3%B6nau_am_K%C3%B6nigssee",
+     "text": "Schönau am Königssee (amtlich Schönau a.Königssee , bis 1978 Schönau ) ist eine Gemeinde im oberbayerischen Landkreis Berchtesgadener Land . Der Sitz der Gemeindeverwaltung ist im Gemeindeteil Unterschönau . Zum Gemeindegebiet gehört der fjordartig eingebettete, bis zu 190 m tiefe Königssee mit der Kirche St. Bartholomä ."
     }
    },
    {
@@ -1171,19 +1289,19 @@
     }
    },
    {
-    "id": "23cf90cf716e",
-    "headline": "Wunschbaumaktion im Landratsamt für Pflegekinder erneut erfolgreich",
-    "teaser": "Im Landratsamt Berchtesgadener Land haben alle Wunschsterne der zweiten Wunschbaumaktion für Pflegekinder einen Paten gefunden. Der Pflegekinderdienst hatte die Aktion laut eigener Mitteilung organisiert.",
+    "id": "0c540db6d56e",
+    "headline": "149 Soldaten spenden in Bischofswiesen über 75 Liter Blut",
+    "teaser": "In der Sporthalle der Bundeswehr in Bischofswiesen haben 149 Soldaten der Struber Jager Blut gespendet. Nach Angaben des Berchtesgadener Anzeigers kamen insgesamt knapp über 75 Liter zusammen, die nach Salzburg gebracht werden.",
     "paragraphs": [
-     "Laut Landratsamt beteiligten sich in diesem Jahr auch Kinder und Jugendliche, die stationär in einer Einrichtung untergebracht sind. Sie schrieben ihre Herzenswünsche auf Sterne, die an einen Weihnachtsbaum im Eingangsbereich gehängt wurden. Schon nach wenigen Tagen waren alle Sterne vergeben, und inzwischen liegt für jeden Wunsch ein passendes Geschenk bereit, das am Heiligen Abend übergeben werden soll.",
-     "Nach Angaben des Landratsamts leben derzeit rund 65 Pflegekinder im Landkreis, die vorübergehend oder dauerhaft nicht bei ihren Eltern wohnen können. Landrat Michael Koller lobte den Zusammenhalt und die Hilfsbereitschaft im Landkreis, das Team des Pflegekinderdienst betonte zudem, wie wichtig mehr Anerkennung für Pflegeeltern und ein stärkeres Bewusstsein für Pflegefamilien in der Gesellschaft seien.",
-     "Interessierte, die Pflegeeltern werden möchten, können sich laut Landratsamt direkt an den Pflegekinderdienst wenden, dessen Kontaktdaten auf der Website des Landratsamts zu finden sind."
+     "Das Österreichische Rote Kreuz war mit zahlreichen Helfern und einer Ärztin vor Ort, die medizinische Ausstattung stellte die Organisation. Das Bataillon übernahm die restliche Ausrüstung. Vor der Spende wurden die Soldaten registriert und ihre Daten abgeglichen, um mögliche Probleme auszuschließen.",
+     "Laut Verena Hofstätter aus Salzburg läuft die Zusammenarbeit mit der verantwortlichen Stabsunteroffizierin sehr gut. Das gesammelte Blut wird in Salzburg eingelagert, weil die Reserven für den Talkessel fast ausschließlich aus der Landeshauptstadt stammen.",
+     "Eine Blutkonserve ist laut Bericht nur 42 Tage haltbar, deshalb sind regelmäßige Spenden wichtig. Einfrieren sei zwar möglich, aber sehr aufwendig und werde nur bei seltenen Blutgruppen angewandt. Für die Struber Jager sind im Laufe des Jahres noch mehrere weitere Spendetermine vorgesehen."
     ],
-    "category": "Gesellschaft",
+    "category": "Gesundheit",
     "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-23T09:00:00.000Z",
-    "dateOnly": true,
+    "aiAt": "2026-12-30T06:59:11.163Z",
+    "time": "2026-12-30T06:59:11.163Z",
+    "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
     "contradiction": false,
@@ -1191,24 +1309,24 @@
     "warning": false,
     "sources": [
      {
-      "name": "Landratsamt Berchtesgadener Land",
-      "url": "https://www.lra-bgl.de/aktuelles1/details/news/zweite-wunschbaumaktion-fuer-pflegekinder/"
+      "name": "Berchtesgadener Anzeiger",
+      "url": "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land/bischofswiesen_artikel,-letzte-blutspendeaktion-der-struber-jager-im-jahr-2026-75-liter-blut-fuer-das-oesterreichische-rote-kr-_arid,1033802.html"
      }
     ],
-    "importance": 4,
+    "importance": 1,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Günter Seggebäing, Coesfeld"
+     "src": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Krwiodawstwo3.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Krwiodawstwo3.JPG",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Reytan"
     },
     "paidSources": 0,
     "background": {
-     "title": "Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
-     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
+     "title": "Blutspende",
+     "url": "https://de.wikipedia.org/wiki/Blutspende",
+     "text": "Als Blutspende bezeichnet man die freiwillige Abgabe einer gewissen Menge Blutes . Das Blut wird anschließend untersucht, aufbereitet und für medizinische , wissenschaftliche und pharmazeutische Zwecke verwendet. Die entnommene Menge liegt in der Regel bei einem halben Liter."
     }
    },
    {
@@ -1235,7 +1353,7 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/hohlweg-am-jenner-wegen-akuter-lawinengefahr-gesperrt/"
      }
     ],
-    "importance": 4,
+    "importance": 6,
     "breaking": false,
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Jenner_von_K%C3%B6nigssee.jpg/1280px-Jenner_von_K%C3%B6nigssee.jpg",
@@ -1252,17 +1370,58 @@
     }
    },
    {
-    "id": "d857ff495ddd",
-    "headline": "Digitaler Führerschein ist im Landkreis Berchtesgadener Land nutzbar",
-    "teaser": "Inhaber eines gültigen deutschen Kartenführerscheins können ab sofort den digitalen Führerschein auf dem Smartphone nutzen, wie das Landratsamt Berchtesgadener Land mitteilt. Zugleich werden zahlreiche Fahrerlaubnis-Anliegen online angeboten.",
+    "id": "23cf90cf716e",
+    "headline": "Wunschbaumaktion im Landratsamt für Pflegekinder erneut erfolgreich",
+    "teaser": "Im Landratsamt Berchtesgadener Land haben alle Wunschsterne der zweiten Wunschbaumaktion für Pflegekinder einen Paten gefunden. Der Pflegekinderdienst hatte die Aktion laut eigener Mitteilung organisiert.",
     "paragraphs": [
-     "Laut Landratsamt Berchtesgadener Land lässt sich die Fahrerlaubnis im Inland über die offizielle i-Kfz-App des Kraftfahrt-Bundesamtes auf dem Smartphone vorzeigen. Der klassische Kartenführerschein bleibt weiterhin gültig.",
-     "Über das Online-Portal der Behörde können laut Mitteilung zahlreiche Anträge rund um die Uhr gestellt werden, etwa Neuerteilungen, Erweiterungen, Umtausch oder Ersatz bei Verlust. Ein Behördengang sei dafür nicht mehr nötig, Antrag und Unterlagen würden digital übermittelt.",
-     "Für die Online-Antragstellung ist eine Identifikation per Online-Ausweis, Europäischer ID oder ELSTER-Portal erforderlich. Fragen beantwortet die Fahrerlaubnisbehörde nach Angaben des Landratsamts telefonisch oder per E-Mail."
+     "Laut Landratsamt beteiligten sich in diesem Jahr auch Kinder und Jugendliche, die stationär in einer Einrichtung untergebracht sind. Sie schrieben ihre Herzenswünsche auf Sterne, die an einen Weihnachtsbaum im Eingangsbereich gehängt wurden. Schon nach wenigen Tagen waren alle Sterne vergeben, und inzwischen liegt für jeden Wunsch ein passendes Geschenk bereit, das am Heiligen Abend übergeben werden soll.",
+     "Nach Angaben des Landratsamts leben derzeit rund 65 Pflegekinder im Landkreis, die vorübergehend oder dauerhaft nicht bei ihren Eltern wohnen können. Landrat Michael Koller lobte den Zusammenhalt und die Hilfsbereitschaft im Landkreis, das Team des Pflegekinderdienst betonte zudem, wie wichtig mehr Anerkennung für Pflegeeltern und ein stärkeres Bewusstsein für Pflegefamilien in der Gesellschaft seien.",
+     "Interessierte, die Pflegeeltern werden möchten, können sich laut Landratsamt direkt an den Pflegekinderdienst wenden, dessen Kontaktdaten auf der Website des Landratsamts zu finden sind."
+    ],
+    "category": "Gesellschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-23T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/zweite-wunschbaumaktion-fuer-pflegekinder/"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/500px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_(01982).jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Günter Seggebäing, Coesfeld"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Berchtesgadener_Land",
+     "text": "Das Berchtesgadener Land ist eine Region im äußersten Südosten Bayerns , die von den Berchtesgadener Alpen umrahmt wird und wie eine Halbinsel vom österreichischen Bundesland Salzburg eingefasst ist. Seine Gebietsfläche entsprach bereits ab 1155 dem „geschlossenen Waldbezirk“ bzw. dem Kernland des Klosterstifts Berchtesgaden , das 1380 zur Reichsprälatur und 1559 zur reichsunmittelbaren Fürstpropstei Berchtesgaden erhoben wurde. Auch nach der Säkularisation von 1803 und der damit verbundenen Auflösung der Fürstpropstei hat sich das Berchtesgadener Land bis heute eine kulturgeschichtliche und soziokulturelle Eigenständigkeit bewahrt. Dazu gehören u. a. Bräuche wie das Weihnachtsschießen , …"
+    }
+   },
+   {
+    "id": "d857ff495ddd",
+    "headline": "Landratsamt führt digitalen Führerschein ein und baut Online-Services aus",
+    "teaser": "Das Landratsamt Berchtesgadener Land teilt mit, dass der digitale Führerschein seit dem 18. Dezember 2026 allen Inhabern eines gültigen deutschen Kartenführerscheins zur Verfügung steht. Zugleich erweitert die Behörde ihr Online-Angebot für Anliegen der Fahrerlaubnisbehörde.",
+    "paragraphs": [
+     "Laut Landratsamt lässt sich die Fahrerlaubnis im Inland künftig über die Smartphone-App i-Kfz des Kraftfahrt-Bundesamts vorzeigen. Die Behörde betont, dass der klassische Kartenführerschein seine Gültigkeit behält und die digitale Variante vor allem im Alltag mehr Komfort bietet.",
+     "Nach Angaben des Landratsamts können zahlreiche Anträge der Fahrerlaubnisbehörde inzwischen über das Online-Portal gestellt werden, rund um die Uhr und ohne persönliches Erscheinen. Dazu zählen unter anderem Neuerteilungen, Erweiterungen, Umtausch- und Ersatzanträge sowie Verlängerungen. Seit Einführung der ersten Verfahren im Jahr 2023 hätten bereits viele Bürgerinnen und Bürger diesen Weg genutzt.",
+     "Für die Online-Antragstellung ist eine Identifizierung per Online-Ausweis, Europäischer ID oder ELSTER-Portal erforderlich. Eine Anleitung am Beispiel eines Umtauschs steht auf der Website der Behörde bereit. Wer lieber persönlich vorspricht, kann dies weiterhin tun, und Rückfragen beantwortet die Fahrerlaubnisbehörde telefonisch oder per E-Mail."
     ],
     "category": "Verkehr",
     "ai": true,
-    "aiAt": "2026-12-18T14:45:56.295Z",
+    "aiAt": "2026-12-30T06:59:11.163Z",
     "time": "2026-12-18T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -1276,102 +1435,20 @@
       "url": "https://www.lra-bgl.de/aktuelles1/details/news/digitaler-fuehrerschein-und-mehr-online-services/"
      }
     ],
-    "importance": 4,
+    "importance": 3,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg/960px-Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Johann-Faistenauer_Karte_Berchtesgadener-Land_(1626).jpg",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Karl_Benz_F%C3%BChrerschein.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Karl_Benz_F%C3%BChrerschein.jpg",
      "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": "w:de:Johann Faistenauer (1577/78–1643) / Simon Stangastager (Zeitgenosse Faisten"
+     "licenseUrl": "",
+     "author": "An official of the Großherzoglich Badisches Bezirksamt."
     },
     "paidSources": 0,
     "background": {
-     "title": "Landkreis Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Landkreis_Berchtesgadener_Land",
-     "text": "Der Landkreis Berchtesgadener Land ist eine Gebietskörperschaft mit 105.118 Einwohnern ( 31. Dezember 2025 ) im Freistaat Bayern . Der Landkreis liegt im Südosten Oberbayerns an der Grenze zum österreichischen Salzburg . Kreisstadt des Landkreises ist Bad Reichenhall . Der Landkreis wurde 1972 im Zuge der Gebietsreform in Bayern aus dem ehemaligen Landkreis Berchtesgaden , einem Teil des ehemaligen Landkreises Laufen und der vormals kreisfreien Stadt Bad Reichenhall gebildet. Wie sonst üblich, wurde der Landkreis erst nach seinem Verwaltungssitz in Bad Reichenhall benannt, 1973 erfolgte auf Beschluss der Bayerischen Staatsregierung eine bis heute gültige Umbenennung nach der …"
-    }
-   },
-   {
-    "id": "9e24185d089d",
-    "headline": "Landratsamt Berchtesgadener Land: Geänderte Öffnungszeiten über die Feiertage",
-    "teaser": "Das Landratsamt Berchtesgadener Land bittet um Beachtung der geänderten Öffnungszeiten rund um die Feiertage, auch an den Wertstoffhöfen im Landkreis.",
-    "paragraphs": [
-     "Laut Mitteilung des Landratsamts sind das Landratsamt und seine Außenstelle in der Bahnhofstraße 21a an Heiligabend und Silvester ganztägig geschlossen. Zwischen den Feiertagen ist die Behörde an den Tagen vom 28. bis 30. Dezember sowie vom 4. bis 5. Januar geöffnet, ab 7. Januar gelten wieder die üblichen Zeiten.",
-     "Auch die Wertstoffhöfe im Landkreis, darunter Bad Reichenhall, Bischofswiesen mit Deponie, Anger und Piding, haben eingeschränkte Öffnungszeiten. Mehrere Standorte bleiben vom 24. bis 27. Dezember sowie vom 31. Dezember bis 3. Januar geschlossen.",
-     "Das Landratsamt verweist zudem auf die kostenlose BGL-Abfall-App mit Standorten, Leerungsterminen und einem Abfall-ABC sowie auf den regionalen Verschenkmarkt unter lra-bgl.de."
-    ],
-    "category": "Gemeinde",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-17T09:00:00.000Z",
-    "dateOnly": true,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Landratsamt Berchtesgadener Land",
-      "url": "https://www.lra-bgl.de/aktuelles1/details/news/oeffnungszeiten-waehrend-der-feiertage/"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg/960px-Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Johann-Faistenauer_Karte_Berchtesgadener-Land_(1626).jpg",
-     "license": "Public domain",
-     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "author": "w:de:Johann Faistenauer (1577/78–1643) / Simon Stangastager (Zeitgenosse Faisten"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Landkreis Berchtesgadener Land",
-     "url": "https://de.wikipedia.org/wiki/Landkreis_Berchtesgadener_Land",
-     "text": "Der Landkreis Berchtesgadener Land ist eine Gebietskörperschaft mit 105.118 Einwohnern ( 31. Dezember 2025 ) im Freistaat Bayern . Der Landkreis liegt im Südosten Oberbayerns an der Grenze zum österreichischen Salzburg . Kreisstadt des Landkreises ist Bad Reichenhall . Der Landkreis wurde 1972 im Zuge der Gebietsreform in Bayern aus dem ehemaligen Landkreis Berchtesgaden , einem Teil des ehemaligen Landkreises Laufen und der vormals kreisfreien Stadt Bad Reichenhall gebildet. Wie sonst üblich, wurde der Landkreis erst nach seinem Verwaltungssitz in Bad Reichenhall benannt, 1973 erfolgte auf Beschluss der Bayerischen Staatsregierung eine bis heute gültige Umbenennung nach der …"
-    }
-   },
-   {
-    "id": "c7cceb4e96a1",
-    "headline": "Biotonne im Winter: Tipps gegen festgefrorene Bioabfälle",
-    "teaser": "Das Landratsamt Berchtesgadener Land gibt Hinweise, wie sich die Biotonne auch bei Frost zuverlässig leeren lässt. Die Kommunale Abfallwirtschaft nennt dazu praktische Maßnahmen für den Winter.",
-    "paragraphs": [
-     "Laut Landratsamt sorgen nächtliche Minusgrade bereits jetzt für erste Probleme bei der Müllabfuhr, da feuchte Abfälle schon bei leichtem Dauerfrost an Tonnenwänden und Deckeln anfrieren können. Thomas Hartenberger, Leiter der Kommunalen Abfallwirtschaft, bittet die Haushalte deshalb um Unterstützung und verweist darauf, dass auf Plastiktüten und angeblich kompostierbare Beutel verzichtet werden sollte, da diese den Kompost verunreinigen.",
-     "Als Hilfsmittel empfiehlt die Abfallwirtschaft, feuchte Küchenabfälle abtropfen zu lassen oder in Zeitungspapier einzuwickeln, den Tonnenboden mit etwas zerknülltem Papier oder kleinen Zweigen abzudecken und Küchenabfälle abwechselnd mit trockenem Strukturmaterial zu schichten. Der Inhalt sollte im Winter nicht zusammengedrückt werden, da er sonst zu einem festen Block gefriert.",
-     "Der Deckel sollte am Rand trocken gehalten werden, gegebenenfalls hilft ein kleines Stück Pappe. Ein frostgeschützter Standplatz ist vorteilhaft, dauerhafte Aufstellung in geschlossenen Räumen wird wegen möglicher Pilzsporen jedoch abgeraten. Wird die Tonne trotz aller Vorkehrungen nicht geleert, besteht laut Landratsamt kein Anspruch auf eine Nachleerung; die nächste Leerung erfolgt im regulären Turnus."
-    ],
-    "category": "Umwelt",
-    "ai": true,
-    "aiAt": "2026-12-30T06:52:13.800Z",
-    "time": "2026-12-16T11:23:19.848Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Landratsamt Berchtesgadener Land",
-      "url": "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/"
-     }
-    ],
-    "importance": 4,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Biotonne_lub_2023-04-11.jpg/960px-Berlin_Biotonne_lub_2023-04-11.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Berlin_Biotonne_lub_2023-04-11.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Lukas Beck"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Biotonne",
-     "url": "https://de.wikipedia.org/wiki/Biotonne",
-     "text": "Die Biotonne ist ein Behälter aus Kunststoff mit Deckel, in dem die im Haushalt anfallenden biologisch verwertbaren Abfallstoffe entsorgt werden können. In Deutschland und Österreich ist die Biotonne braun oder grün gefärbt, in der Schweiz stehen grüne Behälter im Einsatz. Im Gegensatz zur übrigen Abfallentsorgung ist die dort Grünabfuhr genannte Entsorgung je nach Gemeinde extrem unterschiedlich oder sogar gar nicht organisiert. Zürich z. B. bot seine Grünabfuhr erst im Jahr 2013 an."
+     "title": "Führerschein",
+     "url": "https://de.wikipedia.org/wiki/F%C3%BChrerschein",
+     "text": "Ein Führerschein oder ein Führerausweis ist eine amtliche Bescheinigung , die ein Vorhandensein einer Fahrerlaubnis zum Führen bestimmter Fahrzeuge auf öffentlichem Verkehrsgrund belegt."
     }
    },
    {
@@ -1414,11 +1491,105 @@
      "url": "https://de.wikipedia.org/wiki/Biosph%C3%A4renreservat_Berchtesgadener_Land",
      "text": "Das Biosphärenreservat Berchtesgadener Land mit der Selbstbezeichnung Biosphärenregion Berchtesgadener Land umschließt mit seinen 840 km² das gesamte Gebiet des Landkreises Berchtesgadener Land in Bayern ( Deutschland ). Es stellt eine Erweiterung des Biosphärenreservats Berchtesgaden (auch: Alpenpark Berchtesgaden ) mit seinerzeit 467 km² Gebietsfläche dar, dem am 20. November 1990 von der UNESCO das Prädikat „UNESCO Biosphärenreservat “ verliehen wurde."
     }
+   },
+   {
+    "id": "9e24185d089d",
+    "headline": "Landratsamt Berchtesgadener Land: Geänderte Öffnungszeiten über die Feiertage",
+    "teaser": "Das Landratsamt Berchtesgadener Land bittet um Beachtung der geänderten Öffnungszeiten rund um die Feiertage, auch an den Wertstoffhöfen im Landkreis.",
+    "paragraphs": [
+     "Laut Mitteilung des Landratsamts sind das Landratsamt und seine Außenstelle in der Bahnhofstraße 21a an Heiligabend und Silvester ganztägig geschlossen. Zwischen den Feiertagen ist die Behörde an den Tagen vom 28. bis 30. Dezember sowie vom 4. bis 5. Januar geöffnet, ab 7. Januar gelten wieder die üblichen Zeiten.",
+     "Auch die Wertstoffhöfe im Landkreis, darunter Bad Reichenhall, Bischofswiesen mit Deponie, Anger und Piding, haben eingeschränkte Öffnungszeiten. Mehrere Standorte bleiben vom 24. bis 27. Dezember sowie vom 31. Dezember bis 3. Januar geschlossen.",
+     "Das Landratsamt verweist zudem auf die kostenlose BGL-Abfall-App mit Standorten, Leerungsterminen und einem Abfall-ABC sowie auf den regionalen Verschenkmarkt unter lra-bgl.de."
+    ],
+    "category": "Gemeinde",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-17T09:00:00.000Z",
+    "dateOnly": true,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/oeffnungszeiten-waehrend-der-feiertage/"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg/960px-Johann-Faistenauer_Karte_Berchtesgadener-Land_%281626%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Johann-Faistenauer_Karte_Berchtesgadener-Land_(1626).jpg",
+     "license": "Public domain",
+     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "author": "w:de:Johann Faistenauer (1577/78–1643) / Simon Stangastager (Zeitgenosse Faisten"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Landkreis Berchtesgadener Land",
+     "url": "https://de.wikipedia.org/wiki/Landkreis_Berchtesgadener_Land",
+     "text": "Der Landkreis Berchtesgadener Land ist eine Gebietskörperschaft mit 105.118 Einwohnern ( 31. Dezember 2025 ) im Freistaat Bayern . Der Landkreis liegt im Südosten Oberbayerns an der Grenze zum österreichischen Salzburg . Kreisstadt des Landkreises ist Bad Reichenhall . Der Landkreis wurde 1972 im Zuge der Gebietsreform in Bayern aus dem ehemaligen Landkreis Berchtesgaden , einem Teil des ehemaligen Landkreises Laufen und der vormals kreisfreien Stadt Bad Reichenhall gebildet. Wie sonst üblich, wurde der Landkreis erst nach seinem Verwaltungssitz in Bad Reichenhall benannt, 1973 erfolgte auf Beschluss der Bayerischen Staatsregierung eine bis heute gültige Umbenennung nach der …"
+    }
+   },
+   {
+    "id": "c7cceb4e96a1",
+    "headline": "Biotonne im Winter: Tipps gegen festgefrorene Bioabfälle",
+    "teaser": "Das Landratsamt Berchtesgadener Land gibt Hinweise, wie sich die Biotonne auch bei Frost zuverlässig leeren lässt. Die Kommunale Abfallwirtschaft nennt dazu praktische Maßnahmen für den Winter.",
+    "paragraphs": [
+     "Laut Landratsamt sorgen nächtliche Minusgrade bereits jetzt für erste Probleme bei der Müllabfuhr, da feuchte Abfälle schon bei leichtem Dauerfrost an Tonnenwänden und Deckeln anfrieren können. Thomas Hartenberger, Leiter der Kommunalen Abfallwirtschaft, bittet die Haushalte deshalb um Unterstützung und verweist darauf, dass auf Plastiktüten und angeblich kompostierbare Beutel verzichtet werden sollte, da diese den Kompost verunreinigen.",
+     "Als Hilfsmittel empfiehlt die Abfallwirtschaft, feuchte Küchenabfälle abtropfen zu lassen oder in Zeitungspapier einzuwickeln, den Tonnenboden mit etwas zerknülltem Papier oder kleinen Zweigen abzudecken und Küchenabfälle abwechselnd mit trockenem Strukturmaterial zu schichten. Der Inhalt sollte im Winter nicht zusammengedrückt werden, da er sonst zu einem festen Block gefriert.",
+     "Der Deckel sollte am Rand trocken gehalten werden, gegebenenfalls hilft ein kleines Stück Pappe. Ein frostgeschützter Standplatz ist vorteilhaft, dauerhafte Aufstellung in geschlossenen Räumen wird wegen möglicher Pilzsporen jedoch abgeraten. Wird die Tonne trotz aller Vorkehrungen nicht geleert, besteht laut Landratsamt kein Anspruch auf eine Nachleerung; die nächste Leerung erfolgt im regulären Turnus."
+    ],
+    "category": "Umwelt",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-16T11:23:19.848Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "Landratsamt Berchtesgadener Land",
+      "url": "https://www.lra-bgl.de/aktuelles1/details/news/so-bleibt-die-biotonne-im-winter-leerungsbereit/"
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Berlin_Biotonne_lub_2023-04-11.jpg/960px-Berlin_Biotonne_lub_2023-04-11.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Berlin_Biotonne_lub_2023-04-11.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Lukas Beck"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Biotonne",
+     "url": "https://de.wikipedia.org/wiki/Biotonne",
+     "text": "Die Biotonne ist ein Behälter aus Kunststoff mit Deckel, in dem die im Haushalt anfallenden biologisch verwertbaren Abfallstoffe entsorgt werden können. In Deutschland und Österreich ist die Biotonne braun oder grün gefärbt, in der Schweiz stehen grüne Behälter im Einsatz. Im Gegensatz zur übrigen Abfallentsorgung ist die dort Grünabfuhr genannte Entsorgung je nach Gemeinde extrem unterschiedlich oder sogar gar nicht organisiert. Zürich z. B. bot seine Grünabfuhr erst im Jahr 2013 an."
+    }
    }
   ],
   "polizei": []
  },
  "webcams": [
+  {
+   "name": "Kehlsteinhaus, 1834 m",
+   "img": "https://wtvpict.feratel.com/picture/37/3003.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3003&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
+   "name": "Berchtesgaden – Lockstein",
+   "img": "https://wtvpict.feratel.com/picture/37/3007.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3007&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
   {
    "name": "Ramsau – Malerwinkel mit Kirche",
    "img": "https://www.ramsau.de/webcam/ramsau-kirche.jpg",
@@ -1432,6 +1603,18 @@
    "credit": "Ramsau Tourismus (ramsau.de)"
   },
   {
+   "name": "Jennerbahn",
+   "img": "https://wtvpict.feratel.com/picture/37/3004.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3004&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
+   "name": "Jenneralm",
+   "img": "https://wtvpict.feratel.com/picture/37/3009.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3009&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
    "name": "Jenner Süd",
    "img": "https://www.foto-webcam.eu/webcam/jenner-sued/current/1200.jpg",
    "page": "https://www.foto-webcam.eu/webcam/jenner-sued/",
@@ -1441,6 +1624,12 @@
    "name": "Jenner Ost",
    "img": "https://www.foto-webcam.eu/webcam/jenner-ost/current/1200.jpg",
    "page": "https://www.foto-webcam.eu/webcam/jenner-ost/",
+   "credit": "foto-webcam.eu"
+  },
+  {
+   "name": "Jenner – Windbeutelbaron",
+   "img": "https://www.foto-webcam.eu/webcam/windbeutelbaron/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/windbeutelbaron/",
    "credit": "foto-webcam.eu"
   },
   {
@@ -1456,10 +1645,94 @@
    "credit": "foto-webcam.eu"
   },
   {
+   "name": "Hochschwarzeck, Ramsau",
+   "img": "https://wtvpict.feratel.com/picture/37/3006.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3006&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
+   "name": "Ramsau – Berggasthof Gerstreit",
+   "img": "https://www.berggasthof-gerstreit.de/MOBOTIX/test.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "Berggasthof Gerstreit"
+  },
+  {
+   "name": "Obersalzberg – Rossfeld Familienlift",
+   "img": "https://webcam.rossfeld.info/webcam/rossfeld1.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "rossfeld.info"
+  },
+  {
+   "name": "Obersalzberg – Rossfeld Großer Lift",
+   "img": "https://webcam.rossfeld.info/webcam/rossfeld2.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "rossfeld.info"
+  },
+  {
+   "name": "Berchtesgaden – Oberkälberstein",
+   "img": "https://oberkaelberstein.de/webcam/oberkaelberstein.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "oberkaelberstein.de"
+  },
+  {
+   "name": "Berchtesgaden – Loipe Scharitzkehl",
+   "img": "https://www.gemeinde.berchtesgaden.de/~wcam_scharitzkehl01/wcam_scharitzkehl01/scharitzkehl.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "Markt Berchtesgaden"
+  },
+  {
+   "name": "Berchtesgaden – Aschauerweiher",
+   "img": "https://it-aschauer.de/aschauerweiher.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "it-aschauer.de"
+  },
+  {
+   "name": "Bischofswiesen – Götschen Talstation",
+   "img": "https://wtvpict.feratel.com/picture/37/3345.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3345&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
+  },
+  {
+   "name": "Bischofswiesen – Götschen Bergstation (nur im Winter)",
+   "img": "https://it-aschauer.de/goetschen.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "it-aschauer.de"
+  },
+  {
    "name": "Bischofswiesen – Vorderloiplsau",
    "img": "https://www.foto-webcam.eu/webcam/vorderloiplsau/current/1200.jpg",
    "page": "https://www.foto-webcam.eu/webcam/vorderloiplsau/",
    "credit": "foto-webcam.eu"
+  },
+  {
+   "name": "Schönau a. Königssee – Gotzenalm",
+   "img": "https://gotzenalm.de/WebCam/Gotzenalm/gotzenalm.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "gotzenalm.de"
+  },
+  {
+   "name": "Untersberg – Stöhrhaus, 1894 m",
+   "img": "https://www.foto-webcam.eu/webcam/stoehrhaus/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/stoehrhaus/",
+   "credit": "foto-webcam.eu"
+  },
+  {
+   "name": "Untersberg – Toni-Lenz-Hütte",
+   "img": "https://www.rauter-it.at/webcam-upload/tonilenz/tonilenz.jpg",
+   "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+   "credit": "Toni-Lenz-Hütte"
+  },
+  {
+   "name": "Hoher Göll – Carl-von-Stahl-Haus, 1733 m",
+   "img": "https://www.foto-webcam.eu/webcam/stahlhaus/current/1200.jpg",
+   "page": "https://www.foto-webcam.eu/webcam/stahlhaus/",
+   "credit": "foto-webcam.eu"
+  },
+  {
+   "name": "Högl",
+   "img": "https://wtvpict.feratel.com/picture/37/3005.jpeg?design=noxdesign",
+   "page": "https://webtv.feratel.com/webtv/?cam=3005&design=v5",
+   "credit": "feratel / Berchtesgadener Land Tourismus"
   },
   {
    "name": "Hochstaufen / Bad Reichenhall",
@@ -1468,7 +1741,7 @@
    "credit": "foto-webcam.eu"
   }
  ],
- "webcamLicense": "Bilder direkt von foto-webcam.eu und ramsau.de geladen; Rechte bei den jeweiligen Kamerabetreibern",
+ "webcamLicense": "Bilder direkt von den Kamerabetreibern geladen (feratel, foto-webcam.eu, ramsau.de, rossfeld.info u. a.); Rechte bei den jeweiligen Kamerabetreibern",
  "sources": [
   {
    "id": "bbc",
@@ -1476,7 +1749,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 229,
+   "ms": 415,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1485,7 +1758,7 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 324,
+   "ms": 556,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1494,7 +1767,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 19475,
+   "ms": 18660,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1503,7 +1776,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 830,
+   "ms": 749,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1512,7 +1785,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 7,
-   "ms": 3494,
+   "ms": 2609,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1521,7 +1794,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 8101,
+   "ms": 8209,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1530,17 +1803,8 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 16167,
+   "ms": 11362,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
-  },
-  {
-   "id": "dwd",
-   "name": "Deutscher Wetterdienst",
-   "tab": "bgl",
-   "ok": true,
-   "count": 1,
-   "ms": 3234,
-   "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
    "id": "lawinen",
@@ -1548,8 +1812,26 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 3526,
+   "ms": 3305,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
+  },
+  {
+   "id": "pnp",
+   "name": "Passauer Neue Presse",
+   "tab": "bgl",
+   "ok": true,
+   "count": 0,
+   "ms": 3421,
+   "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
+  },
+  {
+   "id": "anzeiger",
+   "name": "Berchtesgadener Anzeiger",
+   "tab": "bgl",
+   "ok": true,
+   "count": 6,
+   "ms": 11287,
+   "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
   },
   {
    "id": "polizei-bayern",
@@ -1557,7 +1839,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 3188,
+   "ms": 2944,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1566,7 +1848,7 @@
    "tab": "top",
    "ok": true,
    "count": 33,
-   "ms": 906,
+   "ms": 1408,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1575,7 +1857,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 1133,
+   "ms": 2140,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1584,7 +1866,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 2593,
+   "ms": 2428,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1593,7 +1875,7 @@
    "tab": "top",
    "ok": true,
    "count": 25,
-   "ms": 2545,
+   "ms": 2841,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1602,7 +1884,7 @@
    "tab": "top",
    "ok": true,
    "count": 20,
-   "ms": 2805,
+   "ms": 2892,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1611,7 +1893,7 @@
    "tab": "top",
    "ok": true,
    "count": 40,
-   "ms": 1923,
+   "ms": 1912,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1620,7 +1902,7 @@
    "tab": "top",
    "ok": true,
    "count": 15,
-   "ms": 2181,
+   "ms": 2112,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1629,7 +1911,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 40,
-   "ms": 5290,
+   "ms": 3635,
    "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
   },
   {
@@ -1638,7 +1920,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 15,
-   "ms": 2590,
+   "ms": 2415,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   }
  ],
@@ -1682,12 +1964,20 @@
   {
    "name": "ZEIT ONLINE, Münchner Merkur",
    "reason": "Die robots.txt sperrt die RSS-Feeds für automatische Abrufe."
+  },
+  {
+   "name": "BGLand24",
+   "reason": "Die robots.txt sperrt die ganze Seite für automatische Abrufe (Disallow: /)."
+  },
+  {
+   "name": "Deutscher Wetterdienst im Berchtesgaden-Reiter",
+   "reason": "Auf Wunsch entfernt (Frost- und Unwetterwarnungen standen immer oben). Die Warnungen bleiben im Wetter-Reiter."
   }
  ],
  "costThisMonth": {
-  "calls": 1388,
-  "input": 2832496,
-  "output": 776721,
-  "usd": 0.672
+  "calls": 1402,
+  "input": 2870099,
+  "output": 789959,
+  "usd": 0.682
  }
 }

@@ -430,7 +430,7 @@ const POLICE_RE = new RegExp(cfg.policeKeywords || "Polizei|Unfall|unfall|Einbru
 const POLICE_SKIP = new RegExp(cfg.policeSkip || "Versammlung|Ehrung|geehrt|Jubiläum|Übung|Spende|Neujahrsempfang|Fest\\b|Ausbildung|Nachwuchs|Kinderfeuerwehr|Jugendfeuerwehr", "i");
 const policeLike = (i) => i.tab === "bgl" && !POLICE_SKIP.test(i.title) && !i.warning && !i.viaGnews && PLACES.test(i.title + " " + (i.text || "").slice(0, 1500)) && POLICE_RE.test(i.title + " " + (i.text || "").slice(0, 600));
 for (const i of items.filter((i) => i.tab === "polizei" || policeLike(i))) {
-  const { tok, ...rest } = i;
+  const { tok, image, ...rest } = i; // keine Zeitungsfotos, nur freie Bilder (Wikimedia)
   cache.police[i.id] = { ...rest, tab: "polizei", ...(i.tab === "polizei" ? {} : { viaMedia: true }) };
 }
 log(`Polizei-Reiter: ${items.filter((i) => i.tab === "polizei").length} amtliche Meldungen, ${items.filter(policeLike).length} passende Regionalberichte in diesem Lauf, ${Object.keys(cache.police).length} im 30-Tage-Speicher`);

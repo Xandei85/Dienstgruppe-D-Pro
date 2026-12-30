@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:52:13.800Z",
+ "generated": "2026-12-30T06:55:07.944Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -814,7 +814,7 @@
     "category": "Polizei",
     "ai": true,
     "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-29T18:51:23.000Z",
+    "time": "2026-12-30T06:53:33.000Z",
     "dateOnly": false,
     "sourceCount": 2,
     "singleSource": false,
@@ -925,44 +925,6 @@
      "title": "Bayern",
      "url": "https://de.wikipedia.org/wiki/Bayern",
      "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
-    }
-   },
-   {
-    "id": "8a9eb95ec7d8",
-    "headline": "Vogelgrippe-Verdacht in Legehennenbetrieb im Landkreis Augsburg",
-    "teaser": "Im Landkreis Augsburg gibt es einen Verdacht auf Vogelgrippe in einem Legehennenbetrieb, eine Bestätigung steht noch aus.",
-    "paragraphs": [],
-    "category": "Gesundheit",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-29T17:56:02.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "Süddeutsche Zeitung (Bayern)",
-      "url": "https://www.sueddeutsche.de/bayern/vogelgrippe-landkreis-augsburg-legehennenbetrieb-h5n1-bayern-li.3602696",
-      "paid": true
-     }
-    ],
-    "importance": 5,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Fischach_-_Willmatshofen_v_NW.JPG/500px-Fischach_-_Willmatshofen_v_NW.JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:Fischach_-_Willmatshofen_v_NW.JPG",
-     "license": "CC BY-SA 3.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-     "author": "Flodur63"
-    },
-    "paidSources": 1,
-    "background": {
-     "title": "Landkreis Augsburg",
-     "url": "https://de.wikipedia.org/wiki/Landkreis_Augsburg",
-     "text": "Der Landkreis Augsburg im bayerischen Regierungsbezirk Schwaben ist mit mehr als 260.000 Einwohnern der bevölkerungsmäßig zweitgrößte Landkreis Bayerns."
     }
    },
    {
@@ -1085,6 +1047,45 @@
      "url": "https://de.wikipedia.org/wiki/Autobahn",
      "text": "Autobahnen sind große, kreuzungsfreie Kraftfahrstraßen für den Personen- und Güterfernverkehr mit Kraftfahrzeugen . Sie haben typischerweise zwei baulich getrennte Richtungsfahrbahnen mit jeweils zwei oder mehr Fahrstreifen und meistens zusätzlich einem Seitenstreifen . Die zulässige Höchstgeschwindigkeit ist auf Autobahnen meistens höher als auf anderen Straßen. In wenigen Ländern, darunter Deutschland, gibt es auf Autobahnen keine generelle Geschwindigkeitsbegrenzung für leichte Fahrzeuge."
     }
+   },
+   {
+    "id": "b6ce7f0a832b",
+    "headline": "Vogelgrippe-Nachweis in Geflügelbetrieb im Landkreis Augsburg",
+    "teaser": "Im Landkreis Augsburg ist in einem Geflügelbetrieb das Vogelgrippevirus H5N1 nachgewiesen worden. Für rund 6.000 Legehennen ist die Tötung vorgesehen.",
+    "paragraphs": [
+     "Nach Angaben von BR24 ist derzeit noch offen, ob es sich bei dem Fund um die besonders leicht übertragbare Form der Geflügelpest handelt. Die Meldung des Senders stammt vom 29. Dezember 2026."
+    ],
+    "category": "Gesundheit",
+    "ai": true,
+    "aiAt": "2026-12-30T06:55:07.944Z",
+    "time": "2026-12-29T16:03:27.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "BR24",
+      "url": "https://www.br.de/nachrichten/bayern/gefluegelpest-verdacht-in-betrieb-mit-6-000-hennen,VfCkVnu"
+     }
+    ],
+    "importance": 4,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Influenza_A_-_late_passage.jpg/1280px-Influenza_A_-_late_passage.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Influenza_A_-_late_passage.jpg",
+     "license": "Public domain",
+     "licenseUrl": "",
+     "author": "Photo Credit: Content Providers(s): CDC/ Dr. Erskine Palmer"
+    },
+    "paidSources": 0,
+    "background": {
+     "title": "Geflügelpest",
+     "url": "https://de.wikipedia.org/wiki/Gefl%C3%BCgelpest",
+     "text": "Die Geflügelpest wird auch als aviäre Influenza (von lateinisch avis , Vogel), als Vogelgrippe und seit 1981 überwiegend als hochpathogene Influenza-Virus-Infektion ( HPAI , H ighly P athogenic A vian I nfluenza) bezeichnet. Sie ist eine durch Viren hervorgerufene anzeigepflichtige Tierseuche , von der Hühner , Puten , Gänse , Enten , wildlebende Wasservögel und andere Vögel im Freiland und in menschlicher Obhut betroffen sein können. Bei einer Infektion mit den aggressiveren Virusstämmen führt sie meist zum Tod der infizierten Vögel , sofern sie nicht zu den Reservoirwirten gehören. Einige Varianten der Geflügelpest-Viren, insbesondere die Variante A/H5N1 , sind in Einzelfällen auf …"
+    }
    }
   ],
   "welt": [],
@@ -1130,16 +1131,16 @@
    },
    {
     "id": "31842d87607c",
-    "headline": "WatzMobil fährt ab Januar 2027 in allen 15 Gemeinden des Landkreises",
-    "teaser": "Das Rufbusangebot WatzMobil im Berchtesgadener Land wird ab dem 1. Januar 2027 landkreisweit ausgebaut und löst den bisherigen Rufbus Ainring ab. Laut Landratsamt gelten dann in allen 15 Gemeinden einheitliche Betriebszeiten bis 22 Uhr.",
+    "headline": "WatzMobil fährt ab 2027 im gesamten Landkreis Berchtesgadener Land",
+    "teaser": "Das Rufbusangebot WatzMobil wird ab dem 1. Januar 2027 in allen 15 Gemeinden des Berchtesgadener Landes unterwegs sein und löst den Rufbus Ainring ab. Laut Landratsamt gelten dann einheitliche Betriebszeiten bis 22 Uhr.",
     "paragraphs": [
-     "Nach Angaben des Landratsamts Berchtesgadener Land werden die elektrischen Kleinbusse künftig die Gebiete Nord, Mitte und Süd bedienen, wobei mehr als 1.000 Haltestellen angefahren werden. Alle Haltestellen des bisherigen Rufbusses Ainring wurden übernommen.",
-     "Die Fahrzeiten sind werktags von 6 bis 22 Uhr geplant, an Wochenenden und Feiertagen von 8 bis 22 Uhr. Buchungen sind bis zu sieben Tage im Voraus über die App, die Webseite oder eine Telefonzentrale möglich, die täglich von 8 bis 17 Uhr erreichbar ist.",
-     "Landrat Michael Koller verweist laut Landratsamt auf mehr als 55.000 Fahrgäste seit dem Betriebsstart im März 2026. Der Zweckverband Bergerlebnis Berchtesgaden betreibt das Angebot im Auftrag der Berchtesgadener Land Mobilitätsgesellschaft."
+     "Nach Angaben des Landratsamts umfasst das Angebot künftig über tausend Haltestellen, die in drei Beförderungsgebieten im Norden, in der Mitte und im Süden des Landkreises liegen. Werktags sind die elektrischen Kleinbusse von 6 bis 22 Uhr im Einsatz, an Wochenenden und Feiertagen von 8 bis 22 Uhr.",
+     "Die Fahrten können laut Landratsamt bis zu sieben Tage im Voraus über die App, die Webseite oder eine Telefonzentrale gebucht werden. Die Telefonzentrale ist täglich von 8 bis 17 Uhr erreichbar. Nach Angaben des Zweckverbands Bergerlebnis Berchtesgaden, der den Betrieb im Auftrag der Berchtesgadener Land Mobilitätsgesellschaft übernimmt, hat sich das Angebot seit dem Start im März 2026 bewährt, mehr als 55.000 Fahrgäste wurden bislang gezählt.",
+     "Landrat Michael Koller spricht von einer konsequenten Weiterentwicklung des Angebots. Bürgermeister Martin Öttl sieht in der landkreisweiten Ausweitung eine Erweiterung der Erfahrungen aus Ainring, mit mehr Fahrten über Gemeindegrenzen hinaus."
     ],
     "category": "Verkehr",
     "ai": true,
-    "aiAt": "2026-12-28T14:52:39.327Z",
+    "aiAt": "2026-12-30T06:55:07.944Z",
     "time": "2026-12-28T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -1212,15 +1213,15 @@
    },
    {
     "id": "0a6e88bdaf69",
-    "headline": "Hohlweg am Jenner nach Lawinensperrung wieder freigegeben",
-    "teaser": "Die Gemeinde Schönau am Königssee hat die Sperrung des Hohlwegs im Jennergebiet aufgehoben, weil sich die Lawinensituation entspannt hat. Die Allgemeinverfügung endete am Montag, 21. Dezember, um die Mittagszeit.",
+    "headline": "Hohlweg am Jenner nach Lawinengefahr wieder freigegeben",
+    "teaser": "Die Gemeinde Schönau am Königssee hat die Sperrung des Hohlwegs zwischen Krautkaser-Bergstation und Mitterkaseralm im Jennergebiet aufgehoben. Die Lawinensituation hat sich laut Landratsamt Berchtesgadener Land entspannt.",
     "paragraphs": [
-     "Der Abschnitt zwischen der Krautkaser-Bergstation und der Mitterkaseralm war seit Freitag, 18. Dezember, um 12 Uhr wegen akuter Lawinengefahr gesperrt. Betreten und Befahren waren untersagt, die Anordnung diente dem Schutz von Leib und Leben.",
-     "Nach Angaben des Landratsamts Berchtesgadener Land besteht laut der Gemeinde Schönau am Königssee keine konkrete Gefahr mehr. Der Weg ist somit wieder frei; die Gemeinde hatte zuvor darum gebeten, bei Sperrungen Absperrungen und Hinweisen zu folgen."
+     "Die Allgemeinverfügung, mit der der Weg wegen akuter Lawinengefahr gesperrt worden war, wurde am Montag, 21. Dezember, mittags aufgehoben. Nach Angaben des Landratsamts besteht keine konkrete Gefahr mehr.",
+     "Zuvor war das Betreten und Befahren des Abschnitts seit Freitag, 18. Dezember, 12 Uhr, bis auf Widerruf untersagt. Die Maßnahme diente dem Schutz von Personen vor möglichen Lawinenabgängen."
     ],
     "category": "Verkehr",
     "ai": true,
-    "aiAt": "2026-12-21T18:45:34.028Z",
+    "aiAt": "2026-12-30T06:55:07.944Z",
     "time": "2026-12-21T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -1475,7 +1476,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 145,
+   "ms": 229,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1484,7 +1485,7 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 398,
+   "ms": 324,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1493,7 +1494,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 19655,
+   "ms": 19475,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1502,7 +1503,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 798,
+   "ms": 830,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1511,7 +1512,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 7,
-   "ms": 2230,
+   "ms": 3494,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1520,7 +1521,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 7500,
+   "ms": 8101,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1529,7 +1530,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 9870,
+   "ms": 16167,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1538,7 +1539,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 2225,
+   "ms": 3234,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1547,7 +1548,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 2429,
+   "ms": 3526,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1556,7 +1557,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 1966,
+   "ms": 3188,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1564,8 +1565,8 @@
    "name": "BBC News",
    "tab": "top",
    "ok": true,
-   "count": 34,
-   "ms": 781,
+   "count": 33,
+   "ms": 906,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1574,7 +1575,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 1180,
+   "ms": 1133,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1583,7 +1584,7 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 1545,
+   "ms": 2593,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1592,7 +1593,7 @@
    "tab": "top",
    "ok": true,
    "count": 25,
-   "ms": 1468,
+   "ms": 2545,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1601,7 +1602,7 @@
    "tab": "top",
    "ok": true,
    "count": 20,
-   "ms": 1683,
+   "ms": 2805,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1610,7 +1611,7 @@
    "tab": "top",
    "ok": true,
    "count": 40,
-   "ms": 1241,
+   "ms": 1923,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1619,16 +1620,7 @@
    "tab": "top",
    "ok": true,
    "count": 15,
-   "ms": 1307,
-   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
-  },
-  {
-   "id": "zeit",
-   "name": "ZEIT ONLINE",
-   "tab": "top",
-   "ok": false,
-   "error": "robots.txt verbietet /index",
-   "ms": 1083,
+   "ms": 2181,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1637,7 +1629,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 40,
-   "ms": 2552,
+   "ms": 5290,
    "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
   },
   {
@@ -1646,16 +1638,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 15,
-   "ms": 1304,
-   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
-  },
-  {
-   "id": "merkur-bayern",
-   "name": "Münchner Merkur (Bayern)",
-   "tab": "bayern",
-   "ok": false,
-   "error": "robots.txt verbietet /bayern/rssfeed.rdf",
-   "ms": 1501,
+   "ms": 2590,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   }
  ],
@@ -1695,12 +1678,16 @@
   {
    "name": "BILD",
    "reason": "Laut Nutzungsbedingungen keine Weiterverwendung; boulevardesk, passt nicht zum Stil."
+  },
+  {
+   "name": "ZEIT ONLINE, Münchner Merkur",
+   "reason": "Die robots.txt sperrt die RSS-Feeds für automatische Abrufe."
   }
  ],
  "costThisMonth": {
-  "calls": 1377,
-  "input": 2800498,
-  "output": 768357,
-  "usd": 0.664
+  "calls": 1388,
+  "input": 2832496,
+  "output": 776721,
+  "usd": 0.672
  }
 }

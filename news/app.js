@@ -357,13 +357,13 @@ const DEFAULT_CAMS = [
     .map(([name, id]) => ({ name, img: `https://www.foto-webcam.eu/webcam/${id}/current/1200.jpg`, page: `https://www.foto-webcam.eu/webcam/${id}/`, credit: "foto-webcam.eu" })),
 ];
 
-const camSrc = (c) => c.img + (c.img.includes("?") ? "&" : "?") + "t=" + Math.floor(Date.now() / 600000);
+const camSrc = (c) => c.img + (c.img.includes("?") ? "&" : "?") + "_=" + Math.floor(Date.now() / 600000); // eigener Parameter, damit vorhandene Parameter der Kamera-Adresse unberührt bleiben
 function renderCams() {
   // alte Daten vom Server enthalten noch die Kamera „Ramsau“ am Dachstein (Österreich) – die gehört nicht hierher
   const fromServer = (data?.webcams || []).filter((c) => !/hotel-lindenhof/.test(c.img));
   const cams = (fromServer.some((c) => /ramsau\.de/.test(c.img)) ? fromServer : [...DEFAULT_CAMS.slice(0, 2), ...fromServer]).filter((c) => safeUrl(c.img));
   return `<div class="cams">${cams.map((c) => `<figure class="cam" data-img="${esc(c.img)}" data-name="${esc(c.name)}"><img src="${esc(camSrc(c))}" alt="Webcam ${esc(c.name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').classList.add('broken')"><figcaption><span>${esc(c.name)}</span><span class="live">Live</span></figcaption></figure>`).join("")}</div>
-    <p class="hint">Bilder von <a href="https://www.ramsau.de/" target="_blank" rel="noopener">ramsau.de</a> und <a href="https://www.foto-webcam.eu/" target="_blank" rel="noopener">foto-webcam.eu</a>, Rechte bei den Kamerabetreibern. Tippen für Vollbild. Bergwetter und Flugwetter stehen im Reiter <a href="#wetter">Wetter</a>.</p>`;
+    <p class="hint">Bilder direkt von den Kamerabetreibern (u. a. <a href="https://www.berchtesgaden.de/webcams" target="_blank" rel="noopener">feratel / berchtesgaden.de</a>, <a href="https://www.foto-webcam.eu/" target="_blank" rel="noopener">foto-webcam.eu</a>, <a href="https://www.ramsau.de/" target="_blank" rel="noopener">ramsau.de</a>), Rechte bei den Kamerabetreibern. Tippen für Vollbild. Bergwetter und Flugwetter stehen im Reiter <a href="#wetter">Wetter</a>.</p>`;
 }
 
 function renderFoot() {
@@ -480,7 +480,7 @@ document.addEventListener("keydown", (e) => {
 $("#main").addEventListener("click", (e) => {
   const cam = e.target.closest(".cam");
   if (!cam) return;
-  $("#lbImg").src = cam.dataset.img.replace(/\/current\/\d+\.jpg/, "/current/1600.jpg") + "?t=" + Math.floor(Date.now() / 600000);
+  $("#lbImg").src = camSrc({ img: cam.dataset.img.replace(/\/current\/\d+\.jpg/, "/current/1600.jpg").replace(/feratel\.com\/picture\/37\//, "feratel.com/picture/36/") });
   $("#lbImg").onerror = () => { $("#lbImg").onerror = null; $("#lbImg").src = cam.dataset.img; };
   $("#lbCap").textContent = cam.dataset.name;
   $("#lightbox").hidden = false;

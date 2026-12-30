@@ -3,34 +3,34 @@
   "key": "2026-12-30-morgen",
   "slot": "morgen",
   "label": "Morgen-Lagebericht",
-  "generated": "2026-12-30T06:49:53.213Z",
-  "from": "2026-12-29T18:49:53.213Z",
-  "to": "2026-12-30T06:49:53.213Z",
+  "generated": "2026-12-30T06:51:38.347Z",
+  "from": "2026-12-29T18:51:38.347Z",
+  "to": "2026-12-30T06:51:38.347Z",
   "hours": 12,
   "ai": true,
   "model": "claude-haiku-5-5",
-  "title": "Lage am Morgen: Kuba im Fokus",
-  "overall": "angespannt",
-  "intro": "Guten Morgen, willkommen zum Lagebericht am Mittwoch, dem 30. Dezember, für die Zeit von 19:49 bis 07:49 Uhr. Die wichtigsten Themen sind der US-Angriff auf Havanna, ein Hauseinsturz in Leverkusen, Opfer in der Ukraine und Unwetter in den USA.",
-  "outro": "Das war die Lage am Morgen des 30. Dezember. Wir wünschen Ihnen einen guten Start in den Tag.",
+  "title": "Lage am Morgen: Kuba, Unwetter, Cyberangriff",
+  "overall": "erhöht",
+  "intro": "Guten Morgen. Es ist Mittwoch, der 30. Dezember, 07:51 Uhr. Ich berichte über die Lage der letzten zwölf Stunden, mit dem Angriff auf Kuba, Unwettern in den Vereinigten Staaten, einem Hackerangriff bei Google und Meldungen aus dem Berchtesgadener Land.",
+  "outro": "Das war die Lage am Morgen. Ich wünsche Ihnen einen guten Start in den Tag.",
   "segments": [
    {
-    "region": "Karibik",
+    "region": "Naher Osten",
     "place": "Havanna, Kuba",
     "lat": 23.11,
-    "lon": -82.37,
+    "lon": -82.38,
     "zoom": 4,
-    "headline": "US-Angriff auf Havanna stößt auf scharfe Kritik",
+    "headline": "US-Angriff auf Kuba sorgt für internationale Kritik",
     "facts": [
-     "USA griffen Marinestützpunkt in Havanna an",
+     "Militärschlag gegen eine Marineanlage in Havanna",
      "UN-Generalsekretär sieht Verstoß gegen Völkerrecht",
-     "Dringlichkeitssitzung des UN-Sicherheitsrats"
+     "Trump verteidigt den Angriff"
     ],
-    "narration": "Im Mittelpunkt steht Kuba. Die USA haben einen Marinestützpunkt in Havanna angegriffen, was international auf scharfe Kritik stößt. Der UN-Generalsekretär sieht darin einen Verstoß gegen das Völkerrecht. Laut BBC brachte US-Präsident Trump den Iran ins Spiel, während US-Außenminister Rubio nach Angaben der Süddeutschen Zeitung erklärte, Washington strebe keine Herrschaft über Kuba an. In Havanna beschreiben Bewohner laut BBC Unsicherheit und Sorge.",
+    "narration": "Wir beginnen mit Kuba. Nach einem US-Militärschlag gegen eine Marineanlage in Havanna wächst die internationale Kritik. Laut BBC News verteidigt Präsident Trump den Angriff, während der UN-Generalsekretär darin einen Verstoß gegen das Völkerrecht sieht. Bei einer Dringlichkeitssitzung der Vereinten Nationen wirkten die Vereinigten Staaten nach Angaben der BBC isoliert, weil sich einige europäische Verbündete deutlich distanzierten.",
     "level": "hoch",
     "time": "2026-12-30T06:20:15.000Z",
-    "tab": "top",
-    "storyId": "b30f3992120a",
+    "tab": "welt",
+    "storyId": "604e7b2b64a3",
     "image": {
      "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Capitolio_in_Havanna1.JPG/960px-Capitolio_in_Havanna1.JPG",
      "page": "https://commons.wikimedia.org/wiki/File:Capitolio_in_Havanna1.JPG",
@@ -45,169 +45,173 @@
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-rubio-un-sicherheitsrat-li.3593852"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     {
+      "name": "Miami Herald",
+      "url": "https://www.miamiherald.com/news/business/article318773303.html"
+     },
+     {
+      "name": "Cyprus Mail",
+      "url": "https://cyprus-mail.com/2026/12/29/protest-outside-us-embassy-against-strikes-on-cuba"
      },
      {
       "name": "NPR",
       "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo?at_medium=RSS&at_campaign=rss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
-     }
-    ]
-   },
-   {
-    "region": "Europa",
-    "place": "Leverkusen",
-    "lat": 51.03,
-    "lon": 6.99,
-    "zoom": 4,
-    "headline": "Leverkusen: Sieben Tote nach Hauseinsturz",
-    "facts": [
-     "Sieben Menschen ums Leben gekommen",
-     "Rettungseinsatz für einen weiteren Vermissten",
-     "Ermittlungen gegen einen 56-jährigen Bewohner"
-    ],
-    "narration": "Aus Deutschland kommt eine traurige Nachricht. In Leverkusen sind nach dem Einsturz eines Hauses sieben Menschen ums Leben gekommen. Für einen weiteren Vermissten dauert der Rettungseinsatz an. Ermittelt wird laut Süddeutscher Zeitung gegen einen 56-jährigen Bewohner wegen des Verdachts einer herbeigeführten Sprengstoffexplosion. Weitere Angaben zur Ursache liegen bislang nicht vor.",
-    "level": "hoch",
-    "time": "2026-12-30T04:19:44.000Z",
-    "tab": "top",
-    "storyId": "43d6e9ccf97d",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "DrTom"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-explosion-tote-identifiziert-suche-ermittlungen-li.3602347"
-     }
-    ]
-   },
-   {
-    "region": "Europa",
-    "place": "Ukraine",
-    "lat": 48.38,
-    "lon": 31.17,
-    "zoom": 2,
-    "headline": "Tote und Verletzte vor Silvester-Waffenruhe",
-    "facts": [
-     "Russland griff die Ukraine erneut an",
-     "Es gab Tote und Verletzte",
-     "Kurze Waffenruhe zum Jahreswechsel geplant"
-    ],
-    "narration": "Weiter nach Europa, in die Ukraine. Vor einer kurzen Waffenruhe zum Jahreswechsel hat Russland das Land erneut angegriffen. Dabei gab es nach Angaben der Süddeutschen Zeitung Tote und Verletzte.",
-    "level": "hoch",
-    "time": "2026-12-30T03:58:28.000Z",
-    "tab": "top",
-    "storyId": "c99ee34bd575",
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Spoilt.exile_24.11.2013_%2811189664925%29.jpg/500px-Spoilt.exile_24.11.2013_%2811189664925%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Spoilt.exile_24.11.2013_(11189664925).jpg",
-     "license": "CC BY-SA 2.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-     "author": "spoilt.exile from Kiev, Ukraine"
-    },
-    "sourceCount": 1,
-    "sources": [
-     {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-russland-angriffe-tote-kiew-li.3597521"
      }
     ]
    },
    {
     "region": "Nordamerika",
-    "place": "Nordosten der USA",
-    "lat": 42,
+    "place": "Nordosten der Vereinigten Staaten",
+    "lat": 42.5,
     "lon": -75,
     "zoom": 3,
-    "headline": "Vier Tote nach Unwettern im Nordosten der USA",
+    "headline": "Mindestens vier Tote nach Winterstürmen in den USA",
     "facts": [
-     "Vier Menschen bei Unwettern gestorben",
-     "Stromausfälle und überflutete Straßen",
-     "Westküste bereitet sich auf schweres Wetter vor"
+     "Mindestens vier Tote im Nordosten",
+     "Umstürzende Bäume töteten mehrere Menschen",
+     "Stromausfälle und überflutete Straßen im Osten"
     ],
-    "narration": "Auch in Nordamerika fordert das Wetter Menschenleben. Im Nordosten der USA sind laut BBC bei Unwettern vier Menschen ums Leben gekommen. Nach Angaben der BBC gibt es dort Stromausfälle und überflutete Straßen. Die Westküste rechnet der Quelle zufolge ebenfalls mit starkem Unwetter.",
-    "level": "mittel",
+    "narration": "Weiter in die Vereinigten Staaten. Im Nordosten sind nach heftigen Winterstürmen laut BBC News mindestens vier Menschen ums Leben gekommen. Nach Angaben von Wikipedia starben mindestens drei Menschen durch umstürzende Bäume in Virginia und im Bundesstaat New York. Im Osten des Landes kämpfen Regionen mit Stromausfällen und überfluteten Straßen, und auch die Westküste bereitet sich auf schweres Wetter vor.",
+    "level": "hoch",
     "time": "2026-12-30T02:28:36.000Z",
-    "tab": "top",
-    "storyId": "de72ab01a56a",
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Sturmfront_auf_Doppler-Radar-Schirm.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Sturmfront_auf_Doppler-Radar-Schirm.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "sourceCount": 1,
+    "tab": "welt",
+    "storyId": "65c1006b07c4",
+    "image": null,
+    "sourceCount": 2,
     "sources": [
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/severe-weather-rain-snow-3c6b66334a3cbdc896a82e4e8771250b"
+     }
+    ]
+   },
+   {
+    "region": "Welt",
+    "place": "Nicht genannt",
+    "lat": 20,
+    "lon": 0,
+    "zoom": 1,
+    "headline": "Google meldet Diebstahl von KI-Code bei Hackerangriff",
+    "facts": [
+     "Angriff zur Weihnachtszeit",
+     "Hochentwickelter KI-Code wurde entwendet",
+     "Meldung laut BBC News"
+    ],
+    "narration": "Im Bereich der Technik meldet Google einen Diebstahl. Laut BBC News wurden bei einem Hackerangriff zur Weihnachtszeit Teile eines hochentwickelten KI-Codes entwendet. Weitere Angaben zum Ausmaß des Angriffs liegen bislang nicht vor.",
+    "level": "mittel",
+    "time": "2026-12-30T03:43:45.000Z",
+    "tab": "welt",
+    "storyId": "718f3abbde7d",
+    "image": null,
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
    {
     "region": "Ostasien",
-    "place": "Mongolei",
+    "place": "Ulaanbaatar, Mongolei",
     "lat": 47.92,
     "lon": 106.92,
-    "zoom": 2,
-    "headline": "Elfjähriger in der Mongolei als Buddhisten-Führer",
+    "zoom": 4,
+    "headline": "Elfjähriger wird oberster buddhistischer Geistlicher",
     "facts": [
-     "Elfjähriger als geistliches Oberhaupt eingesetzt",
-     "China übt laut NPR Kritik",
-     "Dalai Lama erkannte Kind 2023 an"
+     "Feierliche Einführung im Gandantegchinlen-Kloster",
+     "Dalai Lama erkannte das Kind bereits 2023 an",
+     "China fordert Zurückdrängen des Dalai Lama"
     ],
-    "narration": "Nach Ostasien. In der Mongolei ist ein elfjähriger Junge als neues geistliches Oberhaupt des Buddhismus eingesetzt worden. Laut NPR stößt die Entscheidung auf Kritik aus China. Nach Angaben der BBC hatte der Dalai Lama das Kind bereits 2023 öffentlich als neuen Nachfolger anerkannt.",
+    "narration": "Nach Ostasien. In der Mongolei wurde ein Elfjähriger in der Hauptstadt Ulaanbaatar feierlich als oberster buddhistischer Geistlicher eingeführt. Nach Angaben der BBC hatte der Dalai Lama das Kind bereits im Jahr 2023 anerkannt. Die chinesische Regierung hat die mongolische Regierung daraufhin aufgefordert, den Einfluss des Dalai Lama im Land zurückzudrängen.",
     "level": "niedrig",
     "time": "2026-12-30T02:07:07.000Z",
-    "tab": "top",
-    "storyId": "12c50d0ff7d4",
+    "tab": "welt",
+    "storyId": "274c694aaf33",
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Jurte_in_der_Gobi.jpg/500px-Jurte_in_der_Gobi.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Jurte_in_der_Gobi.jpg",
-     "license": "GFDL",
-     "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Aineias at German Wikipedia"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/UB_downtown.jpg/960px-UB_downtown.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
+     "license": "CC BY-SA 4.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+     "author": "Zazaa Mongolia"
     },
-    "sourceCount": 2,
+    "sourceCount": 3,
     "sources": [
      {
       "name": "BBC News",
       "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
      },
      {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+      "name": "Wikipedia (Current events)",
+      "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_29"
+     },
+     {
+      "name": "AFP",
+      "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire"
+     },
+     {
+      "name": "AP",
+      "url": "https://apnews.com/article/mongolia-buddhist-tibetan-spiritual-leader-bogd-4fc12cee3e64941ac0de39ee17a47a57"
+     }
+    ]
+   },
+   {
+    "region": "Europa",
+    "place": "Russland",
+    "lat": 55.75,
+    "lon": 37.62,
+    "zoom": 2,
+    "headline": "Russlands Geburtenrate auf Tiefstand seit Jahrzehnten",
+    "facts": [
+     "Geburtenrate so niedrig wie seit Jahrzehnten",
+     "Millionen für Kampagnen gegen Abtreibungen",
+     "Meldung laut Deutscher Welle"
+    ],
+    "narration": "Auch in Europa gibt es Neuigkeiten aus Russland. Die Deutsche Welle berichtet, dass die Geburtenrate so niedrig ist wie seit Jahrzehnten nicht mehr. Nach ihren Angaben fließen zugleich Millionen in Kampagnen gegen Schwangerschaftsabbrüche, wobei die Meldung offenlässt, wer dahintersteckt.",
+    "level": "niedrig",
+    "time": "2026-12-30T05:48:00.000Z",
+    "tab": "top",
+    "storyId": "fcb360419cfc",
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Narva_j%C3%B5gi_1999.jpg/500px-Narva_j%C3%B5gi_1999.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Narva_j%C3%B5gi_1999.jpg",
+     "license": "CC BY-SA 2.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+     "author": "LHOON"
+    },
+    "sourceCount": 1,
+    "sources": [
+     {
+      "name": "Deutsche Welle",
+      "url": "https://www.dw.com/de/wie-die-anti-abtreibungspolitik-in-russland-funktioniert/a-80066503?maca=de-rss-de-top-1016-xml-mrss"
      }
     ]
    },
    {
     "region": "Heimat",
-    "place": "Berchtesgaden, Bad Reichenhall, Ramsau",
+    "place": "Berchtesgaden, Bad Reichenhall und …",
     "lat": 47.63,
     "lon": 13,
-    "zoom": 4,
-    "headline": "Frostwarnung für Berchtesgadener Land",
+    "zoom": 3,
+    "headline": "Frostwarnung für Berchtesgaden und Umgebung",
     "facts": [
      "Leichter Frost bis minus drei Grad",
-     "Warnung von 00:00 bis 09:00 Uhr",
-     "Mögliche Frostschäden, Schutzmaßnahmen empfohlen"
+     "Warnung gilt von 00:00 bis 09:00 Uhr",
+     "Mögliche Frostschäden laut Wetterdienst"
     ],
-    "narration": "Zum Schluss nach Hause, ins Berchtesgadener Land. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt bis 09:00 Uhr. Laut Wetterdienst muss mit möglichen Frostschäden gerechnet werden, Frostschutzmaßnahmen werden empfohlen.",
-    "level": "niedrig",
+    "narration": "Zum Schluss ein Blick in die Heimat. Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt heute von 00:00 bis 09:00 Uhr. Es muss mit möglichen Frostschäden gerechnet werden, daher wird empfohlen, gegebenenfalls Frostschutzmaßnahmen zu ergreifen.",
+    "level": "mittel",
     "time": "2026-12-29T23:00:00.000Z",
     "tab": "bgl",
     "storyId": "5e765a78c0dc",
@@ -232,42 +236,42 @@
    "at": "2026-12-30T20:00:00.000Z"
   },
   "audio": {
-   "src": "data/audio/2026-12-30-morgen-my9rz48t.mp3",
-   "duration": 126.773,
+   "src": "data/audio/2026-12-30-morgen-my9s1dd7.mp3",
+   "duration": 127.03,
    "voice": "Piper (de_DE-thorsten-high), freie neuronale Stimme",
    "provider": "piper",
    "scenes": [
     {
      "start": 0.4,
-     "end": 15.47
+     "end": 14.08
     },
     {
-     "start": 16.17,
-     "end": 40.71
+     "start": 14.78,
+     "end": 36.11
     },
     {
-     "start": 41.41,
-     "end": 60.64
+     "start": 36.8,
+     "end": 57.65
     },
     {
-     "start": 61.34,
-     "end": 70.77
+     "start": 58.35,
+     "end": 70.51
     },
     {
-     "start": 71.47,
-     "end": 86.57
+     "start": 71.21,
+     "end": 90.07
     },
     {
-     "start": 87.27,
-     "end": 103.83
+     "start": 90.77,
+     "end": 104.33
     },
     {
-     "start": 104.53,
-     "end": 120.38
+     "start": 105.03,
+     "end": 122.25
     },
     {
-     "start": 121.08,
-     "end": 126.07
+     "start": 122.95,
+     "end": 126.33
     }
    ]
   }
@@ -2083,15 +2087,15 @@
  "usage": {
   "2026-12": {
    "calls": 29,
-   "input": 235335,
-   "output": 103922
+   "input": 235843,
+   "output": 104077
   }
  },
- "generated": "2026-12-30T06:49:53.213Z",
+ "generated": "2026-12-30T06:51:38.347Z",
  "costThisMonth": {
   "calls": 29,
-  "input": 235335,
-  "output": 103922,
-  "usd": 0.075
+  "input": 235843,
+  "output": 104077,
+  "usd": 0.076
  }
 }

@@ -283,6 +283,18 @@
   "webcamSearch": "berchtesgaden|jenner|k(ö|oe)nigs+ee|watzmann|untersberg|kehlstein|obersalzberg|predigtstuhl|hintersee|rossfeld|ro(ß|ss)feld|funtensee|hochkalter|reichenhall|bischofswiesen|loipl|sch(ö|oe)nau|marktschellenberg|lattengebirge|hochstaufen",
   "webcams": [
     {
+      "name": "Kehlsteinhaus, 1834 m",
+      "img": "https://wtvpict.feratel.com/picture/37/3003.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3003&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
+      "name": "Berchtesgaden – Lockstein",
+      "img": "https://wtvpict.feratel.com/picture/37/3007.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3007&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
       "name": "Ramsau – Malerwinkel mit Kirche",
       "img": "https://www.ramsau.de/webcam/ramsau-kirche.jpg",
       "page": "https://www.ramsau.de/de/webcam-malerwinkel.html",
@@ -295,12 +307,28 @@
       "credit": "Ramsau Tourismus (ramsau.de)"
     },
     {
+      "name": "Jennerbahn",
+      "img": "https://wtvpict.feratel.com/picture/37/3004.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3004&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
+      "name": "Jenneralm",
+      "img": "https://wtvpict.feratel.com/picture/37/3009.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3009&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
       "name": "Jenner Süd",
       "id": "jenner-sued"
     },
     {
       "name": "Jenner Ost",
       "id": "jenner-ost"
+    },
+    {
+      "name": "Jenner – Windbeutelbaron",
+      "id": "windbeutelbaron"
     },
     {
       "name": "Funtensee",
@@ -311,15 +339,95 @@
       "id": "funtenseetauern"
     },
     {
+      "name": "Hochschwarzeck, Ramsau",
+      "img": "https://wtvpict.feratel.com/picture/37/3006.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3006&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
+      "name": "Ramsau – Berggasthof Gerstreit",
+      "img": "https://www.berggasthof-gerstreit.de/MOBOTIX/test.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "Berggasthof Gerstreit"
+    },
+    {
+      "name": "Obersalzberg – Rossfeld Familienlift",
+      "img": "https://webcam.rossfeld.info/webcam/rossfeld1.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "rossfeld.info"
+    },
+    {
+      "name": "Obersalzberg – Rossfeld Großer Lift",
+      "img": "https://webcam.rossfeld.info/webcam/rossfeld2.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "rossfeld.info"
+    },
+    {
+      "name": "Berchtesgaden – Oberkälberstein",
+      "img": "https://oberkaelberstein.de/webcam/oberkaelberstein.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "oberkaelberstein.de"
+    },
+    {
+      "name": "Berchtesgaden – Loipe Scharitzkehl",
+      "img": "https://www.gemeinde.berchtesgaden.de/~wcam_scharitzkehl01/wcam_scharitzkehl01/scharitzkehl.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "Markt Berchtesgaden"
+    },
+    {
+      "name": "Berchtesgaden – Aschauerweiher",
+      "img": "https://it-aschauer.de/aschauerweiher.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "it-aschauer.de"
+    },
+    {
+      "name": "Bischofswiesen – Götschen Talstation",
+      "img": "https://wtvpict.feratel.com/picture/37/3345.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3345&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
+    },
+    {
+      "name": "Bischofswiesen – Götschen Bergstation (nur im Winter)",
+      "img": "https://it-aschauer.de/goetschen.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "it-aschauer.de"
+    },
+    {
       "name": "Bischofswiesen – Vorderloiplsau",
       "id": "vorderloiplsau"
+    },
+    {
+      "name": "Schönau a. Königssee – Gotzenalm",
+      "img": "https://gotzenalm.de/WebCam/Gotzenalm/gotzenalm.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "gotzenalm.de"
+    },
+    {
+      "name": "Untersberg – Stöhrhaus, 1894 m",
+      "id": "stoehrhaus"
+    },
+    {
+      "name": "Untersberg – Toni-Lenz-Hütte",
+      "img": "https://www.rauter-it.at/webcam-upload/tonilenz/tonilenz.jpg",
+      "page": "https://www.berchtesgaden.de/webcams/weitere-webcams",
+      "credit": "Toni-Lenz-Hütte"
+    },
+    {
+      "name": "Hoher Göll – Carl-von-Stahl-Haus, 1733 m",
+      "id": "stahlhaus"
+    },
+    {
+      "name": "Högl",
+      "img": "https://wtvpict.feratel.com/picture/37/3005.jpeg?design=noxdesign",
+      "page": "https://webtv.feratel.com/webtv/?cam=3005&design=v5",
+      "credit": "feratel / Berchtesgadener Land Tourismus"
     },
     {
       "name": "Hochstaufen / Bad Reichenhall",
       "id": "hochstaufen"
     }
   ],
-  "webcamLicense": "Bilder direkt von foto-webcam.eu und ramsau.de geladen; Rechte bei den jeweiligen Kamerabetreibern",
+  "webcamLicense": "Bilder direkt von den Kamerabetreibern geladen (feratel, foto-webcam.eu, ramsau.de, rossfeld.info u. a.); Rechte bei den jeweiligen Kamerabetreibern",
   "webcamExclude": [
     "hotel-lindenhof"
   ],

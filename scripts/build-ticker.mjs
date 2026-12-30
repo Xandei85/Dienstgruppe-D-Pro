@@ -288,7 +288,7 @@ async function findWebcams() {
       if (!cams.has(id) && !exclude.has(id) && (re.test(id) || re.test(name))) cams.set(id, { name, ...fw(id), credit: "foto-webcam.eu" });
     }
   } catch (e) { log("foto-webcam.eu nicht erreichbar:", e.message); }
-  return [...cams.values()].filter((c) => /^https:\/\//.test(c.img)).slice(0, 24);
+  return [...cams.values()].filter((c) => /^https:\/\//.test(c.img)).slice(0, 40);
 }
 
 // presseportal.de: Übersichtsseite einer Dienststelle (der RSS-Feed ist per robots.txt gesperrt)

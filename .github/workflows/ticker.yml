@@ -18,7 +18,7 @@ on:
   # sofort laufen, wenn Quellen oder Skript geändert werden
   push:
     branches: [main, "claude/**"]
-    paths: ["news/ticker-sources.json", "scripts/build-ticker.mjs", "scripts/build-briefing.mjs", "scripts/build-wetter.mjs", "scripts/tts.mjs", "scripts/package*.json", ".github/workflows/ticker.yml"]
+    paths: ["news/ticker-sources.json", "scripts/build-ticker.mjs", "scripts/build-briefing.mjs", "scripts/build-wetter.mjs", "scripts/tts.mjs", "scripts/sealed.mjs", "scripts/package*.json", ".github/workflows/ticker.yml"]
 
 permissions:
   contents: write
@@ -30,6 +30,10 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # Zugangsschutz: ist dieses Secret gesetzt, werden Ticker- und Lagebericht-Daten verschlüsselt gespeichert
+      # und die App fragt einmal je Gerät nach dem Passwort (siehe scripts/sealed.mjs)
+      TICKER_PASSWORD: ${{ secrets.TICKER_PASSWORD }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4

@@ -8,6 +8,7 @@
 //
 // Ergebnis: news/data/briefing.json  (aktueller Lagebericht + die letzten davor)
 // Sofort neu erzeugen (zum Testen): BRIEFING_FORCE=1 node scripts/build-briefing.mjs
+import { readData, writeData, sealing } from "./sealed.mjs";
 import { readFile, writeFile, mkdir, readdir, unlink, appendFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -64,7 +65,7 @@ const fmtDay = (t) => new Date(t).toLocaleDateString("de-DE", { timeZone: TZ, we
 
 // ---------------------------------------------------------------- Bestand
 let state = { current: null, archive: [], usage: {} };
-try { state = Object.assign(state, JSON.parse(await readFile(OUT, "utf8"))); } catch {}
+try { state = Object.assign(state, await readData(OUT)); } catch {}
 const slot = currentSlot();
 if (!slot) { log("Lagebericht: keine Uhrzeit eingestellt."); if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, "due=0\n"); process.exit(0); }
 const T = Object.assign({ enabled: true, keep: 3 }, B.tts || {});
@@ -103,13 +104,13 @@ if (needsAudio) {
   await voice(state.current);
   if (!state.current.audio) state.current.audioTried = new Date(NOW).toISOString();
   await cleanupAudio();
-  await writeFile(OUT, JSON.stringify(state, null, 1));
+  await writeData(OUT, state, 1);
   log(`Lagebericht ${slot.key}: Stimme nachgeliefert – ${state.current.audio?.voice || "fehlgeschlagen"}.`);
   process.exit(0);
 }
 
 let ticker;
-try { ticker = JSON.parse(await readFile(TICKER, "utf8")); } catch { log("Lagebericht: news/data/ticker.json fehlt – übersprungen."); process.exit(0); }
+try { ticker = await readData(TICKER); } catch { log("Lagebericht: news/data/ticker.json fehlt – übersprungen."); process.exit(0); }
 
 // ---------------------------------------------------------------- Meldungen der letzten 12 Stunden
 const FROM = NOW - B.hours * HOUR;
@@ -240,5 +241,5 @@ for (const k of Object.keys(state.usage)) if (k < new Date(NOW - 90 * 24 * HOUR)
 const u = state.usage[month] || { calls: 0, input: 0, output: 0 };
 state.costThisMonth = { ...u, usd: +(u.input / 1e6 * 0.10 + u.output / 1e6 * 0.50).toFixed(3) };
 await cleanupAudio(); // alte Sprecherdateien: nur die neuesten behalten, ältere Berichte liest das Gerät vor
-await writeFile(OUT, JSON.stringify(state, null, 1));
+await writeData(OUT, state, 1);
 log(`Lagebericht ${briefing.key} geschrieben: ${segments.length} Ereignisse, ${ai ? "mit KI (" + MODEL + ")" : "ohne KI"}, Stimme: ${briefing.audio?.voice || "Gerät"}.`);

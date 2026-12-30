@@ -1,5 +1,6 @@
 // Testlauf ohne echten Schlüssel: simuliert die Claude-API lokal und prüft den Lagebericht.
 // node scripts/test-mock-briefing.mjs   (überschreibt news/data/briefing.json – danach nicht committen)
+import { readData, writeData, sealing } from "./sealed.mjs";
 import { createServer } from "node:http";
 import { spawn } from "node:child_process";
 import { readFile } from "node:fs/promises";
@@ -28,7 +29,7 @@ server.listen(8788, () => {
   const p = spawn("node", ["scripts/build-briefing.mjs"], { stdio: "inherit", env: { ...process.env, BRIEFING_FORCE: "1", ANTHROPIC_API_KEY: "test", ANTHROPIC_BASE_URL: "http://127.0.0.1:8788" } });
   p.on("exit", async (code) => {
     server.close();
-    const b = JSON.parse(await readFile(new URL("../news/data/briefing.json", import.meta.url), "utf8")).current;
+    const b = (await readData(new URL("../news/data/briefing.json", import.meta.url))).current;
     const ok = code === 0 && b.ai && b.segments.length >= 5 && b.segments.every((s) => s.lat != null && s.sources.length) && b.next;
     console.log(ok ? `OK: ${b.segments.length} Ereignisse mit Koordinaten und Quellen` : "FEHLER", code);
     process.exit(ok ? 0 : 1);

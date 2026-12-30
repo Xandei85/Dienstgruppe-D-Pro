@@ -11,6 +11,7 @@
 // Claude vergleicht die Modelle, schreibt den Bericht und bewertet die Flugbedingungen.
 // Ergebnis: news/data/wetter.json
 // Sofort neu erzeugen: WETTER_FORCE=1 node scripts/build-wetter.mjs
+import { readData, writeData, sealing } from "./sealed.mjs";
 import { readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -124,7 +125,7 @@ const chart = main ? main.hourly.time.map((t, i) => [t, i]).filter(([t]) => t.st
 
 // DWD-Warnungen aus dem Ticker (Reiter Berchtesgaden)
 let warnings = [];
-try { warnings = (JSON.parse(await readFile(TICKER, "utf8")).tabs?.bgl || []).filter((s) => s.warning).map((s) => s.headline).slice(0, 5); } catch {}
+try { warnings = ((await readData(TICKER)).tabs?.bgl || []).filter((s) => s.warning).map((s) => s.headline).slice(0, 5); } catch {}
 
 // ---------------------------------------------------------------- KI-Meteorologe
 const API_KEY = (process.env.ANTHROPIC_API_KEY || "").replace(/[^\x21-\x7E]/g, "");

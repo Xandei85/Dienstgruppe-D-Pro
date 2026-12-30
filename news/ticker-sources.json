@@ -35,8 +35,8 @@
       "elev": 572
     }
   },
-  "pressImages": false,
-  "_pressImages": "false = nur freie Fotos (Wikimedia Commons). true = Titelbilder der Zeitungen aus deren RSS-Feeds (Bild wird direkt von der Zeitung geladen und mit Namen gekennzeichnet). Oder Liste von Quellen-IDs, z. B. [\"bbc-top\", \"dw\"].",
+  "pressImages": true,
+  "_pressImages": "true = Titelbilder der Zeitungen aus deren RSS-Feeds bzw. Artikelseiten. Wirkt nur, wenn das Actions-Secret TICKER_PASSWORD gesetzt ist und die Daten damit verschlüsselt gespeichert werden; sonst nur freie Fotos (Wikimedia Commons).",
   "sources": [
     {
       "id": "bbc",

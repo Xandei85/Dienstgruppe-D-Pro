@@ -218,16 +218,6 @@
       "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
     },
     {
-      "id": "zeit",
-      "tab": "top",
-      "type": "rss",
-      "name": "ZEIT ONLINE",
-      "url": "https://newsfeed.zeit.de/index",
-      "lang": "de",
-      "paid": true,
-      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
-    },
-    {
       "id": "br24",
       "tab": "bayern",
       "type": "rss",
@@ -242,16 +232,6 @@
       "type": "rss",
       "name": "Süddeutsche Zeitung (Bayern)",
       "url": "https://rss.sueddeutsche.de/rss/Bayern",
-      "lang": "de",
-      "paid": true,
-      "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
-    },
-    {
-      "id": "merkur-bayern",
-      "tab": "bayern",
-      "type": "rss",
-      "name": "Münchner Merkur (Bayern)",
-      "url": "https://www.merkur.de/bayern/rssfeed.rdf",
       "lang": "de",
       "paid": true,
       "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
@@ -293,6 +273,10 @@
     {
       "name": "BILD",
       "reason": "Laut Nutzungsbedingungen keine Weiterverwendung; boulevardesk, passt nicht zum Stil."
+    },
+    {
+      "name": "ZEIT ONLINE, Münchner Merkur",
+      "reason": "Die robots.txt sperrt die RSS-Feeds für automatische Abrufe."
     }
   ],
   "places": "(Berchtesgaden(?!er)|Sch(ö|oe)nau|K(ö|oe)nigs+ee|Ramsau|Marktschellenberg|Bischofswiesen|Jenner|Watzmann|Ro(ß|ss)feld|Obersalzberg|Kehlstein|Hintersee|Untersberg|Stangga(ß|ss)|Loipl|Wimbachklamm|Hochkalter|Scharitzkehl|Ettenberg)",

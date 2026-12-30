@@ -64,7 +64,7 @@ Sofort neu erstellen: „Run workflow“ → Haken bei „Wetterbericht jetzt ne
 
 ## Bezahlartikel: eigene Berichte statt Paywall-Umgehung
 
-WELT, SPIEGEL, FAZ, Süddeutsche, ZEIT sowie Süddeutsche/Merkur (Bayern) sind als Quellen mit `"paid": true`
+WELT, SPIEGEL, FAZ und Süddeutsche (auch deren Bayern-Teil) sind als Quellen mit `"paid": true`
 eingetragen. Von ihnen wird **nichts hinter der Bezahlschranke abgerufen**: genutzt werden nur Überschrift und Anreißer aus dem
 öffentlichen RSS-Feed als Faktenquelle. Die KI führt diese Fakten mit frei zugänglichen Berichten zum selben Ereignis
 (BBC, DW, NPR, BR24 …) zu einem eigenständig formulierten Bericht zusammen. In der Artikelansicht steht die Quelle mit dem

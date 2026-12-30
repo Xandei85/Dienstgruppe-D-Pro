@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T06:47:14.887Z",
+ "generated": "2026-12-30T06:52:13.800Z",
  "intervalMinutes": 15,
  "ai": {
   "enabled": true,
@@ -96,22 +96,28 @@
    },
    {
     "id": "43d6e9ccf97d",
-    "headline": "Leverkusen: Sieben Tote nach Einsturz eines Hauses",
-    "teaser": "In Leverkusen sind nach dem Einsturz eines Hauses sieben Menschen ums Leben gekommen. Für einen weiteren Vermissten dauert der Rettungseinsatz an.",
+    "headline": "Leverkusen: Weitere Tote aus eingestürztem Haus geborgen",
+    "teaser": "In Leverkusen haben Rettungskräfte in der Nacht weitere Tote aus einem eingestürzten Haus geborgen. Eine Person gilt noch als vermisst.",
     "paragraphs": [
-     "Ermittelt wird gegen einen 56-jährigen Bewohner des Hauses wegen des Verdachts, eine Sprengstoffexplosion herbeigeführt zu haben. Weitere Angaben zur Ursache liegen in der vorliegenden Meldung nicht vor."
+     "Die Retter arbeiten laut Berichten an die Grenze ihrer Kräfte, während sie den Schuttberg durchsuchen. Insgesamt werden sieben Tote genannt, eine weitere Person wird noch gesucht.",
+     "Gegen einen 56-jährigen Hausbewohner wird nach Angaben der Süddeutschen Zeitung wegen des Verdachts ermittelt, eine Sprengstoffexplosion herbeigeführt zu haben. Der Spiegel berichtete zudem über den Fund weiterer Leichen in der Nacht."
     ],
     "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T04:19:44.000Z",
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T04:24:00.000Z",
     "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
+    "sourceCount": 2,
+    "singleSource": false,
     "contradiction": false,
     "headlineOnly": false,
     "warning": false,
     "sources": [
+     {
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/panorama/zwei-weitere-leichen-aus-eingestuerztem-haus-geborgen-a-925c7b60-d61e-4eed-b446-54e80ec83555#ref=rss",
+      "paid": true
+     },
      {
       "name": "Süddeutsche Zeitung",
       "url": "https://www.sueddeutsche.de/panorama/leverkusen-hauseinsturz-explosion-tote-identifiziert-suche-ermittlungen-li.3602347",
@@ -127,7 +133,7 @@
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
      "author": "DrTom"
     },
-    "paidSources": 1,
+    "paidSources": 2,
     "background": {
      "title": "Leverkusen",
      "url": "https://de.wikipedia.org/wiki/Leverkusen",
@@ -163,6 +169,88 @@
      "title": "Google",
      "url": "https://de.wikipedia.org/wiki/Google",
      "text": "Die Suchmaschine ist in viele Webbrowser standardmäßig integriert, so z. B. in Googles eigenem Webbrowser Google Chrome . Es existieren Google- Apps für iOS , Android und Windows , in denen unter anderem auch mit Sprache gesucht werden kann. Zudem gab es bis 2021 die Google Toolbar ."
+    }
+   },
+   {
+    "id": "f8c8c0f92e24",
+    "headline": "Nato rüstet sich laut Rutte gegen mögliche russische Atomwaffen im All",
+    "teaser": "Die Nato stellt sich nach Angaben von Generalsekretär Mark Rutte auf mögliche Bedrohungen durch russische Atomwaffen im Weltraum ein. Westliche Geheimdienste warnen laut Quellen vor einer solchen Waffe im All.",
+    "paragraphs": [
+     "Zentrale Fragen zu Art und Umfang der Bedrohung ließ Rutte nach Darstellung des SPIEGEL offen. Die FAZ berichtet zudem, Berichte über russische Pläne hätten für Unruhe gesorgt.",
+     "Die FAZ erinnert daran, dass Atomexplosionen im All bereits einmal einen Satelliten beschädigt haben."
+    ],
+    "category": "Konflikte",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:34:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/ausland/nato-buendnis-ruestet-sich-laut-mark-rutte-gegen-moegliche-russische-atomwaffen-im-all-a-0eed081a-3cc4-488e-b7c4-f049d8a6e5a5#ref=rss",
+      "paid": true
+     },
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/ausland/nato-ruestet-sich-gegen-moegliche-russische-atomwaffen-im-all-accg-201814192.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "paidSources": 2,
+    "background": null
+   },
+   {
+    "id": "95ea236df33b",
+    "headline": "Ökonom Truger hält höhere Einkommen- oder Mehrwertsteuer für kaum vermeidbar",
+    "teaser": "Der Wirtschaftswissenschaftler Achim Truger, der die Bundesregierung berät, rechnet laut DER SPIEGEL und WELT mit höheren Einkommen- oder Mehrwertsteuern, um Haushaltslücken zu schließen.",
+    "paragraphs": [
+     "Nach Angaben des Spiegels fehlen im deutschen Staatshaushalt bis 2030 viele Milliarden Euro. Die Welt berichtet, dass ab 2028 mit Haushaltslöchern zu rechnen sei.",
+     "Truger befürchtet laut WELT, dass nur Steuererhöhungen kurzfristig und in ausreichendem Umfang Mittel bereitstellen können. Zugleich sei nicht jede mögliche Lösung als gerecht anzusehen."
+    ],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T05:57:00.000Z",
+    "dateOnly": false,
+    "sourceCount": 2,
+    "singleSource": false,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "DER SPIEGEL",
+      "url": "https://www.spiegel.de/wirtschaft/soziales/steuern-wirtschaftsweiser-haelt-hoehere-abgaben-fuer-kaum-vermeidbar-a-3a8d84c5-da7d-47db-87a9-5631ae8e8151#ref=rss",
+      "paid": true
+     },
+     {
+      "name": "WELT",
+      "url": "https://www.welt.de/wirtschaft/article6b3474ff5a25007e0a370b19/achim-truger-wirtschaftsweiser-haelt-erhoehung-von-einkommen-oder-mehrwertsteuer-fuer-kaum-vermeidbar.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Bundesarchiv_B_145_Bild-F081340-0008%2C_Vergleich_Hauhaltspl%C3%A4ne_1949_und_1989.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F081340-0008%2C_Vergleich_Hauhaltspl%C3%A4ne_1949_und_1989.jpg",
+     "license": "CC BY-SA 3.0 de",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+     "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:bor"
+    },
+    "paidSources": 2,
+    "background": {
+     "title": "Bundeshaushaltsplan (Deutschland)",
+     "url": "https://de.wikipedia.org/wiki/Bundeshaushaltsplan_(Deutschland)",
+     "text": "Der Bundeshaushaltsplan in Deutschland wird gemäß Art. 110 Grundgesetz (GG) im Rahmen des Haushaltsgrundsätzegesetzes als Anlage zum Bundeshaushaltsgesetz jährlich oder zweijährlich (Doppel haushalt ) vom Deutschen Bundestag für das kommende Haushaltsjahr oder die kommenden zwei Haushaltsjahre beschlossen und gliedert die Einnahmen und Ausgaben der Träger der öffentlichen Bundes verwaltung nach Ressorts und Fallgruppen ( § 1 bis § 4 Bundeshaushaltsordnung – BHO). Gemäß Art. 109 Abs. 1 GG sind Bund und Länder in ihrer Haushaltswirtschaft selbständig und voneinander unabhängig. Entsprechend der bundesstaatlichen Trennung der Haushaltswirtschaften sind die Rechtsgrundlagen des Bundeshaushaltes …"
     }
    },
    {
@@ -357,14 +445,17 @@
     }
    },
    {
-    "id": "e6fc2478bb59",
-    "headline": "Castro-Tochter Alina Fernández fordert Demokratie für Kuba",
-    "teaser": "Alina Fernández, die im Exil in den USA lebt und eine Tochter von Fidel Castro ist, sagt laut BBC, sie hoffe, dass ein militärisches Vorgehen gegen Kuba politischen Wandel in ihrer Heimat bringt. Die BBC berichtete am Dienstagmorgen darüber.",
-    "paragraphs": [],
-    "category": "Politik",
+    "id": "27b1fe53b5a4",
+    "headline": "Aktienfavoriten der Deutschen und Chancen der Finanzprofis",
+    "teaser": "Laut einer Auswertung von Tradegate und Wikifolio haben die Deutschen zuletzt bestimmte Aktien bevorzugt. Die Erhebungen zeigen zudem, welche Gewinner Finanzprofis für die Zukunft sehen.",
+    "paragraphs": [
+     "Die Erhebungen der beiden Anbieter lassen laut WELT erkennen, welche Titel bei Privatanlegern zuletzt besonders gefragt waren. Zugleich verweist der Bericht darauf, dass Händler künftig vor allem bei bestimmten Papieren Chancen sehen.",
+     "Nach Einschätzung des Berichts wächst außerdem eine Zinsgefahr, die den großen Börsenlieblingen zusetzen dürfte."
+    ],
+    "category": "Wirtschaft",
     "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T06:10:02.000Z",
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:47:12.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -373,35 +464,36 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss"
+      "name": "WELT",
+      "url": "https://www.welt.de/wirtschaft/plus6b3231d7c4219ced89dc7700/ausblick-2027-die-aktienfavoriten-der-deutschen-und-auf-welche-gewinner-die-finanzprofis-jetzt-setzen.html",
+      "paid": true
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg/1280px-Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Neue_Boerse_von_Suedosten-20120222.jpg",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "author": "Mylius"
     },
-    "paidSources": 0,
+    "paidSources": 1,
     "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+     "title": "Deutsche Börse Frankfurt",
+     "url": "https://de.wikipedia.org/wiki/Deutsche_B%C3%B6rse_Frankfurt",
+     "text": "Die Deutsche Börse Frankfurt ( Marktidentifikationscode XFRA, bis 2025 nur Börse Frankfurt ) ist ein börslicher Handelsplatz der Frankfurter Wertpapierbörse (FWB) für Privatanleger. Die FWB betreibt außerdem den elektronischen Handelsplatz Deutsche Börse Xetra , Marktidentifikationscode XETR, der für den professionellen Handel konzipiert ist. Mit Deutsche Börse Xetra gehört sie zu den größten Wertpapierbörsen der Welt. Gemessen am Wert der Unternehmen, deren Aktien gehandelt werden, ist die Börse Frankfurt die drittgrößte Börse Europas (Stand 2022). Ihr Marktanteil am Wertpapierhandel in Deutschland wird mit 90 Prozent angegeben. Träger der Frankfurter Wertpapierbörse sind die Deutsche …"
     }
    },
    {
-    "id": "a7bede200e1c",
-    "headline": "Luca Parmitano trainiert als Pilot für Nasas Artemis-Start 2027",
-    "teaser": "Der italienische Astronaut Luca Parmitano bereitet sich laut BBC News als Pilot auf den nächsten Artemis-Start der Nasa im Jahr 2027 vor.",
+    "id": "466590c289b3",
+    "headline": "Achtes Todesopfer nach Hauseinsturz in Leverkusen geborgen",
+    "teaser": "Nach dem Einsturz eines Hauses in Leverkusen ist das achte Todesopfer gefunden worden. Laut WELT verdichten sich Hinweise, dass ein 56-jähriger Bewohner den Einsturz verursacht hat.",
     "paragraphs": [],
-    "category": "Wissenschaft",
+    "category": "Unglück",
     "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T06:05:25.000Z",
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:38:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -410,136 +502,36 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss"
+      "name": "WELT",
+      "url": "https://www.welt.de/vermischtes/article6b33cf476f599241500ff1c8/leverkusen-letzte-vermisste-person-tot-in-truemmern-gefunden-bewohner-soll-hauseinsturz-verursacht-haben.html",
+      "paid": true
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Altair-orion.jpg/960px-Altair-orion.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Altair-orion.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "NASA"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Artemis-Programm",
-     "url": "https://de.wikipedia.org/wiki/Artemis-Programm",
-     "text": "Das Artemis-Programm ist ein bemanntes Raumfahrtprojekt der NASA in Zusammenarbeit mit internationalen Partnern wie der europäischen, der japanischen und der kanadischen Raumfahrtagentur ( ESA , JAXA und CSA ). Ziel des Programms ist es, erstmals seit Apollo 17 wieder Astronauten auf dem Mond zu landen . Anschließend sollen jährlich bemannte Mondlandungen stattfinden. Das Projekt wurde 2019 von US-Präsident Donald Trump initiiert. In Anspielung auf das Apollo-Programm wurde es nach Artemis benannt, der Mondgöttin und Zwillingsschwester Apollons in der griechischen Mythologie ."
-    }
-   },
-   {
-    "id": "6cb288a41d51",
-    "headline": "Magazin entfernt Texte eines australischen Autors nach KI-Vorwürfen",
-    "teaser": "Ein Magazin hat Geschichten des preisgekrönten australischen Schriftstellers Kailum Graves von seiner Website genommen, nachdem Vorwürfe laut wurden, die Texte seien KI-generiert.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T05:09:28.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "paidSources": 0,
-    "background": null
-   },
-   {
-    "id": "f8af3afce544",
-    "headline": "Singapur erhebt Anklage wegen Angriffs auf älteren Standbetreiber",
-    "teaser": "In Singapur hat die Justiz einen Mann angeklagt, der einen älteren Nudelstand-Betreiber angegriffen haben soll. Laut BBC News sorgte ein Video der mutmaßlichen Tat im August für großes Mitgefühl.",
-    "paragraphs": [],
-    "category": "Justiz",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T05:02:01.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2005_Singapore_%2830849229036%29.jpg/500px-2005_Singapore_%2830849229036%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:2005_Singapore_(30849229036).jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "Central Intelligence Agency from Washington, D.C."
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Singapur",
-     "url": "https://de.wikipedia.org/wiki/Singapur",
-     "text": "Singapur (amtlich Republik Singapur , malaiisch Republik Singapura , chinesisch .mw-parser-output .Hani{font-size:110%} 新加坡共和国 , Pinyin Xīnjiāpō Gònghéguó , meist: 新加坡 , Xīnjiāpō , IPA (hochchinesisch) .mw-parser-output .IPA a{text-decoration:none} [ɕin.tɕiɑ.pʰuɔ] , Tamil சிங்கப்பூர் குடியரசு Ciṅkappūr Kudiyarasu , englisch Republic of Singapore [ ɹɪˈpʰʌb.lɪkʰ.əv.ˈsɪŋ.(g)ə.pʰɔː ], Abkürzung: SG ) ist ein Insel- und Stadtstaat in Südostasien . Er liegt vor der Südspitze der Malaiischen Halbinsel und wird von dieser durch die Straße von Johor getrennt. Mit einer Fläche von 728,6 Quadratkilometern hat Singapur das kleinste Staatsgebiet Südostasiens. Mit sechs Millionen Einwohnern ist Singapur …"
-    }
-   },
-   {
-    "id": "0ef1625a1177",
-    "headline": "Neue Videospiele und Branchentrends für 2027 im Blick",
-    "teaser": "Die BBC stellt Spiele und Entwicklungen vor, auf die man 2027 achten sollte.",
-    "paragraphs": [],
-    "category": "Kultur",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T02:56:15.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/GT40_Lunar_Lander.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:GT40_Lunar_Lander.jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Panorama_Leverkusen-Wiesdorf1.jpg/3840px-Panorama_Leverkusen-Wiesdorf1.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Panorama_Leverkusen-Wiesdorf1.jpg",
      "license": "GFDL",
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "unbekannt"
+     "author": "DrTom"
     },
-    "paidSources": 0,
+    "paidSources": 1,
     "background": {
-     "title": "Computerspiel",
-     "url": "https://de.wikipedia.org/wiki/Computerspiel",
-     "text": "Ein Computerspiel oder Videospiel (veraltet auch Telespiel oder verkürzt aus dem englischen Game ) ist ein elektronisches Spiel , das durch Interaktion über ein Eingabegerät visuelles Feedback auf einer Anzeige ( TV , Monitor , Handy , Brille ) generiert. Es gilt als ein besonders immersives Medium , da es durch Interaktivität , Storytelling und Leveldesign ein starkes Eintauchen in die Spielwelt ermöglicht. Dabei hängt der Grad der Immersion von der Gestaltungsqualität und der Spielplattform (z. B. PC , Mobile , Spielkonsole , XR ) ab. In Deutschland wurde 2023 mit dem Gestalter für immersive Medien erstmals auch ein staatlich anerkannter Ausbildungsberuf eingeführt, der sich mit dem …"
+     "title": "Leverkusen",
+     "url": "https://de.wikipedia.org/wiki/Leverkusen",
+     "text": "Leverkusen [ .mw-parser-output .IPA a{text-decoration:none} ˈleˑvɐkuːzn̩ ] ist eine kreisfreie Stadt und Mittelzentrum im südlichen Nordrhein-Westfalen , gehört zum Regierungsbezirk Köln , liegt geographisch im Bergischen Land und gehört somit zum Rheinland . In Leverkusen mündet die Wupper in den Rhein ."
     }
    },
    {
-    "id": "46ac3fa8fd4d",
-    "headline": "Feiertagsbetrieb zum Jahreswechsel: Was an Neujahr geöffnet ist und fährt",
-    "teaser": "Ein Ratgeber der BBC beantwortet, welche Läden an Neujahr geöffnet haben und ob Züge fahren. Auch Angaben zu Hausärzten und Zahnärzten sind Teil des Überblicks.",
+    "id": "555caeee1ff0",
+    "headline": "Schlechte Ernährung mit fast 14 Prozent aller weltweiten Todesfälle verbunden",
+    "teaser": "Eine schlechte Ernährung steht laut WELT mit fast 14 Prozent aller weltweiten Todesfälle in Zusammenhang. Drei Essgewohnheiten fallen dabei besonders ins Gewicht.",
     "paragraphs": [],
-    "category": "Gesellschaft",
+    "category": "Gesundheit",
     "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T02:22:06.000Z",
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:33:08.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -548,25 +540,28 @@
     "warning": false,
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss"
+      "name": "WELT",
+      "url": "https://www.welt.de/gesundheit/article6b336cdba11b8fcd3184d0ba/falsche-ernaehrung-haengt-mit-millionen-todesfaellen-zusammen-das-sind-drei-risikofaktoren.html",
+      "paid": true
      }
     ],
     "importance": 2,
     "breaking": false,
     "image": null,
-    "paidSources": 0,
+    "paidSources": 1,
     "background": null
    },
    {
-    "id": "4701c15ec1ab",
-    "headline": "Rubio und Kuba: Wie die Lage in Havanna Washington beschäftigt",
-    "teaser": "US-Außenminister Marco Rubio könnte nach einem Bericht der Süddeutschen Zeitung politisch viel von der Entwicklung in Kuba abhängen. Das Blatt schreibt, die Lage in Havanna entscheide darüber, ob Rubio später Präsident werden könne oder politisch scheitere.",
-    "paragraphs": [],
-    "category": "Politik",
+    "id": "81c750953595",
+    "headline": "Jeff Kinney spricht über Mobbing und die Zukunft des Lesens",
+    "teaser": "Der Autor der Kinderbuchreihe Gregs Tagebuch, Jeff Kinney, hat der WELT ein Gespräch gegeben. Darin geht es um die Zukunft des Lesens und um die Hoffnung auf ein besseres Jahr 2027.",
+    "paragraphs": [
+     "Die Reihe gehört nach Angaben der WELT zu den erfolgreichsten Kinderbuchreihen weltweit. Der neue Band behandelt das Thema Mobbing."
+    ],
+    "category": "Kultur",
     "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T01:20:25.000Z",
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:32:42.000Z",
     "dateOnly": false,
     "sourceCount": 1,
     "singleSource": true,
@@ -575,8 +570,137 @@
     "warning": false,
     "sources": [
      {
-      "name": "Süddeutsche Zeitung",
-      "url": "https://www.sueddeutsche.de/politik/us-aussenpolitik-praesidentschaft-karibik-sicherheitspolitik-kongress-demokraten-republikaner-wahlen-li.3602468",
+      "name": "WELT",
+      "url": "https://www.welt.de/iconist/gesellschaft/article6b2ab5925a25007e0a368169/gregs-tagebuch-autor-jeff-kinney-man-darf-tyrannen-nicht-nachgeben.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "paidSources": 1,
+    "background": {
+     "title": "Gregs Tagebuch",
+     "url": "https://de.wikipedia.org/wiki/Gregs_Tagebuch",
+     "text": "Gregs Tagebuch ( englisch Diary of a Wimpy Kid ) (dt.: Tagebuch eines erbärmlichen Kindes) ist eine Kinderbuch-Reihe von Jeff Kinney , die ehemals für Erwachsene gedacht war. Der Autor selbst bezeichnet sein Werk als Comic-Roman ; in den Büchern wird Text mit Zeichnungen gemischt. Die einzelnen Geschichten sind von Erlebnissen aus seiner Kindheit inspiriert . Die Bücher wurden von Collin McMahon und Dietmar Schmidt übersetzt. Bislang sind in Deutschland 21 Bände erschienen sowie Freundebücher und 3 Bände der Reihe Ruperts Tagebuch . Die Buchreihe wurde weltweit über 300 Millionen Mal verkauft und gilt damit als meistverkaufte nach Harry Potter und Gänsehaut ."
+    }
+   },
+   {
+    "id": "dffa6a660cad",
+    "headline": "Ifo-Chef Fuest warnt vor Scheitern einer Reform für die Koalition",
+    "teaser": "Ifo-Präsident Clemens Fuest hat einem Regierungsvorhaben große Bedeutung beigemessen und vor einem Scheitern gewarnt. Nach seiner Einschätzung wäre dann die Koalition gefährdet.",
+    "paragraphs": [],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:31:49.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "WELT",
+      "url": "https://www.welt.de/politik/deutschland/article6b349ef3a11b8fcd3184e6d7/showdown-anfang-2027-wenn-diese-reform-scheitert-ist-die-koalition-erledigt-warnt-ifo-chef-fuest.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "paidSources": 1,
+    "background": null
+   },
+   {
+    "id": "d6f041e7979b",
+    "headline": "Warum der Philosoph René Girard heute wieder an Gewicht gewinnen könnte",
+    "teaser": "Laut WELT könnte der Philosoph René Girard heute eine ähnliche Bedeutung haben wie Sigmund Freud zu Beginn des 20. Jahrhunderts. Der Beitrag stellt zudem die These auf, dass das Christentum aus Girards Sicht Antworten auf Fragen der Gegenwart bereithält.",
+    "paragraphs": [],
+    "category": "Kultur",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:29:56.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "WELT",
+      "url": "https://www.welt.de/kultur/literarischewelt/plus6b33a3a8a11b8fcd3184d85d/rene-girard-fuer-ihn-sind-abtreibung-und-sterbehilfe-nahe-bei-heidnischen-menschenopfern.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": null,
+    "paidSources": 1,
+    "background": null
+   },
+   {
+    "id": "be6a67e65df1",
+    "headline": "Nach Stromausfall in Krywyj Rih sitzen über 220 Kumpel im Berg fest",
+    "teaser": "In der ukrainischen Stadt Krywyj Rih sind laut einem Liveblog der FAZ mehr als 220 Bergleute im Untergrund festgesetzt, nachdem ein Stromausfall die Förderung betroffen hat.",
+    "paragraphs": [],
+    "category": "Unglück",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:28:19.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-mehr-als-220-ukrainische-bergleute-unter-tage-eingeschlossen-faz-110683325.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Lodochnaya_stancia.jpg/960px-Lodochnaya_stancia.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Lodochnaya_stancia.jpg",
+     "license": "CC BY-SA 3.0",
+     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+     "author": "Dogvillan"
+    },
+    "paidSources": 1,
+    "background": {
+     "title": "Krywyj Rih",
+     "url": "https://de.wikipedia.org/wiki/Krywyj_Rih",
+     "text": "Krywyj Rih ( ukrainisch Кривий Ріг \"}}\"> \\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433 \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"Uk-\\u041a\\u0440\\u0438\\u0432\\u0438\\u0439 \\u0420\\u0456\\u0433.ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> Кривий Ріг ; russisch Кривой Рог .mw-parser-output .Latn{font-family:\"Akzidenz Grotesk\",\"Arial\",\"Avant Garde Gothic\",\"Calibri\",\"Futura\",\"Geneva\",\"Gill Sans\",\"Helvetica\",\"Lucida Grande\",\"Lucida Sans Unicode\",\"Lucida Grande\",\"Stone Sans\",\"Tahoma\",\"Trebuchet\",\"Univers\",\"Verdana\"} Kriwoi Rog ) ist eine Großstadt in der südlichen Ukraine , in der Oblast Dnipropetrowsk , Verwaltungszentrum des Rajons Krywyi Rih und der …"
+    }
+   },
+   {
+    "id": "de19ebd69654",
+    "headline": "Rubio: USA streben keine Vorherrschaft über Kuba an",
+    "teaser": "US-Außenminister Rubio betont, dass die Vereinigten Staaten keine Kontrolle über Kuba anstreben. Zugleich hält US-Präsident Trump es für möglich, dass Kuba Waffentechnologie aus dem Iran bezogen hat.",
+    "paragraphs": [
+     "Laut WELT äußerte sich Rubio zu dem Verhältnis beider Länder und sagte, die USA wollten keine Vorherrschaft über den Inselstaat erreichen. Trump sprach nach Angaben derselben Quelle von „äußerst guten Gesprächen“ Rubios mit der kubanischen Führung.",
+     "Trump äußerte zudem Geduld mit der kubanischen Regierung sei nur begrenzt. Nach seiner Einschätzung könnte Kuba einen Teil seiner Waffentechnik aus dem Iran bezogen haben. Die Quelle berichtet, dass es dazu hinter den Kulissen Entwicklungen gegeben habe."
+    ],
+    "category": "Politik",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:25:16.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "WELT",
+      "url": "https://www.welt.de/politik/ausland/video6b34a1d6a11b8fcd3184e710/nach-us-militaerschlag-rubio-betont-keine-vorherrschaft-ueber-kuba-anzustreben-da-ist-hinter-den-kulissen-was-passiert.html",
       "paid": true
      }
     ],
@@ -589,149 +713,49 @@
      "licenseUrl": "",
      "author": "unbekannt"
     },
+    "paidSources": 2,
+    "background": {
+     "title": "Kuba",
+     "url": "https://de.wikipedia.org/wiki/Kuba",
+     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
+    }
+   },
+   {
+    "id": "8c49ecfa8f05",
+    "headline": "Frankfurter Gastronomie zwischen Sternen und Schließungen",
+    "teaser": "Die Frankfurter Gastronomie verändert sich laut einem Bericht der FAZ: An der Spitze gibt es Zuwachs, zugleich entstehen mehr Konzepte, die Hochwertiges in lockerem Ambiente anbieten.",
+    "paragraphs": [],
+    "category": "Wirtschaft",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
+    "time": "2026-12-30T06:23:15.000Z",
+    "dateOnly": false,
+    "sourceCount": 1,
+    "singleSource": true,
+    "contradiction": false,
+    "headlineOnly": false,
+    "warning": false,
+    "sources": [
+     {
+      "name": "FAZ",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/gastronomie-in-frankfurt-mehr-spitzenrestaurants-weniger-landgasthoefe-accg-201796324.html",
+      "paid": true
+     }
+    ],
+    "importance": 2,
+    "breaking": false,
+    "image": {
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg/500px-Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Frankfurt_Am_Main-Roemerberg_19-27_von_Suedosten-20110307.jpg",
+     "license": "GFDL 1.2",
+     "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+     "author": "Mylius"
+    },
     "paidSources": 1,
     "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "6002dc7b12a1",
-    "headline": "Freigegebene Regierungsakten werfen Fragen zur Finanzierung von George Bests Beerdigung auf",
-    "teaser": "Neu veröffentlichte Regierungsakten zeigen laut BBC News NI Bedenken im Zusammenhang mit der Beerdigung des nordirischen Fußballstars George Best.",
-    "paragraphs": [],
-    "category": "Gesellschaft",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T01:20:21.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/George_best_1976.jpg/960px-George_best_1976.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:George_best_1976.jpg",
-     "license": "CC0",
-     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-     "author": "Bert Verhoeff for Anefo , NL-HaNA, ANEFO / neg. stroken, 1945-1989"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "George Best",
-     "url": "https://de.wikipedia.org/wiki/George_Best",
-     "text": "George Best (* 22. Mai 1946 in Belfast ; † 25. November 2005 in London ) war ein nordirischer Fußballspieler . Er ist vor allem für seine erfolgreiche Karriere bei Manchester United bekannt."
-    }
-   },
-   {
-    "id": "f05922c27c8b",
-    "headline": "Experten streiten über Weltuntergangsszenarien und reale Bedrohungen",
-    "teaser": "Die BBC greift die Debatte auf, ob Weltuntergangsprognosen, die im Jahr 2026 kursierten, ernst zu nehmen sind. Laut Bericht gehen die Einschätzungen unter Fachleuten auseinander.",
-    "paragraphs": [],
-    "category": "Wissenschaft",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T01:03:49.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": null,
-    "paidSources": 0,
-    "background": null
-   },
-   {
-    "id": "a2033ef69953",
-    "headline": "Weltweite Kritik an US-Militärschlägen gegen Kuba",
-    "teaser": "Die BBC verweist in ihrer Presseschau darauf, dass die internationale Verurteilung der US-Militärschläge gegen Kuba im Mittelpunkt der britischen Zeitungen steht.",
-    "paragraphs": [],
-    "category": "Konflikte",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-30T00:28:54.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Cuba_satellite.jpg/500px-Cuba_satellite.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Cuba_satellite.jpg",
-     "license": "Public domain",
-     "licenseUrl": "",
-     "author": "unbekannt"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Kuba",
-     "url": "https://de.wikipedia.org/wiki/Kuba",
-     "text": "Kuba ( spanisch Cuba .mw-parser-output .IPA a{text-decoration:none} [ˈkuβa] , amtliche Bezeichnung Republik Kuba , spanisch República de Cuba ) ist ein Inselstaat in der Karibik . Er grenzt im Nordwesten an den Golf von Mexiko , im Nordosten an den Atlantischen Ozean und im Süden an das Karibische Meer . Kuba hat etwa 10 Millionen Einwohner, mehrheitlich Christen, und ist damit das nach Einwohnern drittgrößte Land der Karibik (nach Haiti und der Dominikanischen Republik ). Hauptstadt des Landes ist Havanna , die zweitgrößte Metropole der Karibik."
-    }
-   },
-   {
-    "id": "e746d8f26941",
-    "headline": "Greaves scheitert bei der Darts-WM an Ex-Weltmeister Cross",
-    "teaser": "Bei der Darts-Weltmeisterschaft hat Rob Cross die Siegesserie von Beau Greaves beendet. Laut BBC News erreicht zugleich Luke Littler das Viertelfinale, während Michael van Gerwen früh ausscheidet.",
-    "paragraphs": [],
-    "category": "Sport",
-    "ai": true,
-    "aiAt": "2026-12-30T06:47:14.887Z",
-    "time": "2026-12-29T23:45:50.000Z",
-    "dateOnly": false,
-    "sourceCount": 1,
-    "singleSource": true,
-    "contradiction": false,
-    "headlineOnly": false,
-    "warning": false,
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss"
-     }
-    ],
-    "importance": 2,
-    "breaking": false,
-    "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/APalace_1.jpg/1280px-APalace_1.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:APalace_1.jpg",
-     "license": "CC BY-SA 4.0",
-     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-     "author": "Jack Rose"
-    },
-    "paidSources": 0,
-    "background": {
-     "title": "Alexandra Palace",
-     "url": "https://de.wikipedia.org/wiki/Alexandra_Palace",
-     "text": "Der Alexandra Palace (auch bekannt unter dem Spitznamen Ally Pally ) wurde 1873 als Freizeit- und Erholungspark The People’s Palace auf einer Anhöhe im Norden des Londoner Stadtbezirks Haringey eröffnet. Benannt wurden das Gebäude und der umliegende Park nach der damaligen Prinzessin von Wales und späteren Queen Consort Alexandra von Dänemark ."
+     "title": "Frankfurt am Main",
+     "url": "https://de.wikipedia.org/wiki/Frankfurt_am_Main",
+     "text": "Frankfurt am Main ( anhören \"}}\"> anh\\u00f6ren \"},\"data\":{\"ipa\":\"\",\"text\":\"\",\"lang\":\"de\",\"wikibase\":\"\",\"file\":\"De-Frankfurt a. M..ogg\"},\"classes\":[\"noexcerpt\",\"ext-phonos-PhonosButton\"]}\"> anhören ) ist mit 760.656 Einwohnern ( 31. Dezember 2025 ) die bevölkerungsreichste Stadt des Landes Hessen und die fünftgrößte Deutschlands . Sie ist kreisfrei und bildet das Zentrum der Region Frankfurt am Main mit mehr als 2,3 Millionen Einwohnern. In der Metropolregion Frankfurt/Rhein-Main (Rhein-Main-Gebiet) leben etwa 5,8 Millionen Menschen."
     }
    }
   ],
@@ -1025,12 +1049,14 @@
    },
    {
     "id": "d9d4d15870eb",
-    "headline": "Maut, Baustellen und Co. – das ist neu im Verkehr in 2027",
-    "teaser": "",
-    "paragraphs": [],
-    "category": "",
-    "ai": false,
-    "aiAt": null,
+    "headline": "Was sich 2027 im Verkehr in Bayern ändert",
+    "teaser": "Der Sanierungsbedarf an Straßen und Schienen bleibt hoch, und die Bahn sperrt dafür monatelang ganze Streckenabschnitte. Laut BR24 soll ein Überblick zeigen, wo es 2027 eng wird und welche Neuerungen anstehen.",
+    "paragraphs": [
+     "Nach Angaben von BR24 besteht auf Straßen und Schienen in Deutschland teilweise deutlicher Sanierungsbedarf. Die Bahn sperrt dafür Streckenabschnitte teils über Monate, auf Autobahnen dauern Baustellen häufig deutlich länger als geplant."
+    ],
+    "category": "Verkehr",
+    "ai": true,
+    "aiAt": "2026-12-30T06:52:13.800Z",
     "time": "2026-12-30T04:07:31.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1047,17 +1073,17 @@
     "importance": 3,
     "breaking": false,
     "image": {
-     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Ramsau_%28ja%29.jpg/500px-Ramsau_%28ja%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ramsau_(ja).jpg",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/A2ost.jpg/1280px-A2ost.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A2ost.jpg",
      "license": "GFDL",
      "licenseUrl": "http://www.gnu.org/copyleft/fdl.html",
-     "author": "Softeis"
+     "author": "Kira Nerys at German Wikipedia"
     },
     "paidSources": 0,
     "background": {
-     "title": "Bayern",
-     "url": "https://de.wikipedia.org/wiki/Bayern",
-     "text": "Bayern ( .mw-parser-output .IPA a{text-decoration:none} [ ˈbaɪ̯ɐn ] ; Ländercode BY ; amtlich Freistaat Bayern ) ist eines der 16 Länder der Bundesrepublik Deutschland und liegt in deren Südosten. Es ist das flächengrößte Land Deutschlands und mit rund 13,2 Millionen Einwohnern das zweitbevölkerungsreichste . Die Landeshauptstadt und bevölkerungsreichste Stadt ist München mit über 1,5 Millionen Einwohnern."
+     "title": "Autobahn",
+     "url": "https://de.wikipedia.org/wiki/Autobahn",
+     "text": "Autobahnen sind große, kreuzungsfreie Kraftfahrstraßen für den Personen- und Güterfernverkehr mit Kraftfahrzeugen . Sie haben typischerweise zwei baulich getrennte Richtungsfahrbahnen mit jeweils zwei oder mehr Fahrstreifen und meistens zusätzlich einem Seitenstreifen . Die zulässige Höchstgeschwindigkeit ist auf Autobahnen meistens höher als auf anderen Straßen. In wenigen Ländern, darunter Deutschland, gibt es auf Autobahnen keine generelle Geschwindigkeitsbegrenzung für leichte Fahrzeuge."
     }
    }
   ],
@@ -1066,13 +1092,13 @@
    {
     "id": "5e765a78c0dc",
     "headline": "Frostwarnung für Berchtesgaden, Bad Reichenhall und Ramsau",
-    "teaser": "Der Deutsche Wetterdienst warnt für die Orte Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt am 30.12.2026 von 00:00 bis 09:00 Uhr.",
+    "teaser": "Der Deutsche Wetterdienst warnt für Berchtesgaden, Bad Reichenhall und Ramsau vor leichtem Frost bis minus drei Grad. Die Warnung gilt am 30. Dezember 2026 von 00:00 bis 09:00 Uhr.",
     "paragraphs": [
-     "Laut Deutschem Wetterdienst muss mit möglichen Frostschäden gerechnet werden. Als Vorsichtsmaßnahme wird empfohlen, gegebenenfalls Frostschutzmaßnahmen zu ergreifen."
+     "Laut Deutschem Wetterdienst muss mit möglichen Frostschäden gerechnet werden. Betroffene können Frostschutzmaßnahmen ergreifen."
     ],
     "category": "Wetter",
     "ai": true,
-    "aiAt": "2026-12-29T15:47:36.319Z",
+    "aiAt": "2026-12-30T06:52:13.800Z",
     "time": "2026-12-29T23:00:00.000Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1145,16 +1171,16 @@
    },
    {
     "id": "23cf90cf716e",
-    "headline": "Wunschbaum-Aktion im Landratsamt Berchtesgadener Land erfüllt Pflegekindern Weihnachtswünsche",
-    "teaser": "Im Landratsamt des Berchtesgadener Landes hat der Pflegekinderdienst erneut einen Wunschbaum aufgestellt, an dem Pflegekinder und Kinder aus stationären Einrichtungen ihre Wünsche hinterlegen konnten. Laut Landratsamt sind alle Wünsche bereits von Paten übernommen worden.",
+    "headline": "Wunschbaumaktion im Landratsamt für Pflegekinder erneut erfolgreich",
+    "teaser": "Im Landratsamt Berchtesgadener Land haben alle Wunschsterne der zweiten Wunschbaumaktion für Pflegekinder einen Paten gefunden. Der Pflegekinderdienst hatte die Aktion laut eigener Mitteilung organisiert.",
     "paragraphs": [
-     "Nach Angaben des Landratsamts stand der Baum in diesem Jahr zum zweiten Mal im Eingangsbereich, und erstmals beteiligten sich auch Kinder und Jugendliche aus stationären Jugendhilfeeinrichtungen. Im Landkreis leben derzeit rund 65 Pflegekinder, die vorübergehend oder dauerhaft nicht bei ihren Eltern wohnen können. Die Kinder schrieben ihre Wünsche auf Sterne, die sie an den Baum hängten.",
-     "Schon in den ersten Tagen seit dem ersten Advent fand jeder Stern einen Paten. Inzwischen sind die Geschenke im Landratsamt eingegangen, und zu jedem Wunsch gibt es laut Landratsamt ein passendes Geschenk, das am Heiligen Abend übergeben werden soll. Landrat Michael Koller dankte allen Unterstützern für ihr Engagement und sprach von einem großen Zusammenhalt im Landkreis.",
-     "Der Pflegekinderdienst bedankte sich ebenfalls bei allen Beteiligten und betonte, dass die Arbeit von Pflegeeltern mehr Anerkennung verdient. Außerdem soll das Bewusstsein für Pflegefamilien in der Gesellschaft gestärkt werden. Interessierte können sich telefonisch oder per E-Mail an den Pflegekinderdienst wenden; weitere Informationen gibt es auf der Website des Landratsamts."
+     "Laut Landratsamt beteiligten sich in diesem Jahr auch Kinder und Jugendliche, die stationär in einer Einrichtung untergebracht sind. Sie schrieben ihre Herzenswünsche auf Sterne, die an einen Weihnachtsbaum im Eingangsbereich gehängt wurden. Schon nach wenigen Tagen waren alle Sterne vergeben, und inzwischen liegt für jeden Wunsch ein passendes Geschenk bereit, das am Heiligen Abend übergeben werden soll.",
+     "Nach Angaben des Landratsamts leben derzeit rund 65 Pflegekinder im Landkreis, die vorübergehend oder dauerhaft nicht bei ihren Eltern wohnen können. Landrat Michael Koller lobte den Zusammenhalt und die Hilfsbereitschaft im Landkreis, das Team des Pflegekinderdienst betonte zudem, wie wichtig mehr Anerkennung für Pflegeeltern und ein stärkeres Bewusstsein für Pflegefamilien in der Gesellschaft seien.",
+     "Interessierte, die Pflegeeltern werden möchten, können sich laut Landratsamt direkt an den Pflegekinderdienst wenden, dessen Kontaktdaten auf der Website des Landratsamts zu finden sind."
     ],
     "category": "Gesellschaft",
     "ai": true,
-    "aiAt": "2026-12-23T15:05:39.121Z",
+    "aiAt": "2026-12-30T06:52:13.800Z",
     "time": "2026-12-23T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -1267,16 +1293,16 @@
    },
    {
     "id": "9e24185d089d",
-    "headline": "Landratsamt Berchtesgadener Land: geänderte Öffnungszeiten über die Feiertage",
-    "teaser": "Das Landratsamt Berchtesgadener Land weist auf geänderte Öffnungszeiten über die Feiertage hin, auch für die Einrichtungen der Kommunalen Abfallwirtschaft. Betroffen sind Amt und Wertstoffhöfe im Landkreis.",
+    "headline": "Landratsamt Berchtesgadener Land: Geänderte Öffnungszeiten über die Feiertage",
+    "teaser": "Das Landratsamt Berchtesgadener Land bittet um Beachtung der geänderten Öffnungszeiten rund um die Feiertage, auch an den Wertstoffhöfen im Landkreis.",
     "paragraphs": [
-     "Das Landratsamt und seine Außenstelle in der Bahnhofstraße 21a bleiben an Heiligabend und an Silvester jeweils ganztägig geschlossen. Zwischen den Feiertagen gelten vom 28. bis 30. Dezember sowie vom 4. bis 5. Januar wieder reguläre Zeiten, ab dem 7. Januar ist das Amt wieder zu den üblichen Zeiten erreichbar.",
-     "Auch an den Wertstoffhöfen im Landkreis kommt es laut Landratsamt zu eingeschränkten Öffnungszeiten. Die Standorte Bad Reichenhall, Bischofswiesen mit Deponie, Anger und Piding sind vom 24. bis 27. Dezember sowie vom 31. Dezember bis 3. Januar geschlossen, an den übrigen Tagen gelten die regulären Zeiten.",
-     "Das Landratsamt verweist außerdem auf die kostenlose BGL-Abfall-App mit Standorten, Leerungsterminen und einem Abfall-ABC sowie auf den regionalen Verschenkmarkt unter lra-bgl.de."
+     "Laut Mitteilung des Landratsamts sind das Landratsamt und seine Außenstelle in der Bahnhofstraße 21a an Heiligabend und Silvester ganztägig geschlossen. Zwischen den Feiertagen ist die Behörde an den Tagen vom 28. bis 30. Dezember sowie vom 4. bis 5. Januar geöffnet, ab 7. Januar gelten wieder die üblichen Zeiten.",
+     "Auch die Wertstoffhöfe im Landkreis, darunter Bad Reichenhall, Bischofswiesen mit Deponie, Anger und Piding, haben eingeschränkte Öffnungszeiten. Mehrere Standorte bleiben vom 24. bis 27. Dezember sowie vom 31. Dezember bis 3. Januar geschlossen.",
+     "Das Landratsamt verweist zudem auf die kostenlose BGL-Abfall-App mit Standorten, Leerungsterminen und einem Abfall-ABC sowie auf den regionalen Verschenkmarkt unter lra-bgl.de."
     ],
     "category": "Gemeinde",
     "ai": true,
-    "aiAt": "2026-12-17T13:48:59.306Z",
+    "aiAt": "2026-12-30T06:52:13.800Z",
     "time": "2026-12-17T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -1308,16 +1334,16 @@
    },
    {
     "id": "c7cceb4e96a1",
-    "headline": "Biotonne im Winter: Tipps gegen festgefrorenen Bioabfall",
-    "teaser": "Das Landratsamt Berchtesgadener Land gibt Hinweise, wie sich die Biotonne bei Frost problemlos leeren lässt. Die Kommunale Abfallwirtschaft rät unter anderem, feuchte Abfälle vorab zu binden und die Tonne frostgeschützt aufzustellen.",
+    "headline": "Biotonne im Winter: Tipps gegen festgefrorene Bioabfälle",
+    "teaser": "Das Landratsamt Berchtesgadener Land gibt Hinweise, wie sich die Biotonne auch bei Frost zuverlässig leeren lässt. Die Kommunale Abfallwirtschaft nennt dazu praktische Maßnahmen für den Winter.",
     "paragraphs": [
-     "Nach Angaben des Landratsamts sorgen nächtliche Minusgrade im Landkreis schon jetzt für erste Schwierigkeiten bei der Müllabfuhr, auch wenn bisher nur wenig Schnee liegt. Bei leichtem Dauerfrost können Deckel vereisen und feuchte Essensreste wie nasses Laub oder wasserhaltiges Obst und Gemüse am Behälter festfrieren, sodass sich der Inhalt beim Entleeren nicht mehr löst.",
-     "Thomas Hartenberger, Leiter der Kommunalen Abfallwirtschaft, bittet die Haushalte um Mithilfe und warnt vor Plastiktüten sowie angeblich kompostierbaren Beuteln, weil diese den Kompost verunreinigen. Laut Behörde lässt sich das Risiko mit einfachen Maßnahmen deutlich senken: Feuchte Küchenabfälle abtropfen lassen oder in Zeitungspapier einwickeln, den Boden leicht mit Zeitungspapier oder kleinen Zweigen auslegen und Schichten mit trockenem Strukturmaterial abwechseln.",
-     "Der Inhalt sollte im Winter nicht zusammengedrückt werden, da verdichteter Bioabfall zu einem festen Block gefriert. Den Deckelrand sollte man trocken halten oder eine Pappe dazwischenklemmen. Ein frostgeschützter Standplatz, etwa an einer Hauswand, ist laut Landratsamt vorteilhaft. Ein Anspruch auf eine Nachleerungstour besteht nicht; die nächste Leerung erfolgt im regulären Turnus laut Abfallkalender."
+     "Laut Landratsamt sorgen nächtliche Minusgrade bereits jetzt für erste Probleme bei der Müllabfuhr, da feuchte Abfälle schon bei leichtem Dauerfrost an Tonnenwänden und Deckeln anfrieren können. Thomas Hartenberger, Leiter der Kommunalen Abfallwirtschaft, bittet die Haushalte deshalb um Unterstützung und verweist darauf, dass auf Plastiktüten und angeblich kompostierbare Beutel verzichtet werden sollte, da diese den Kompost verunreinigen.",
+     "Als Hilfsmittel empfiehlt die Abfallwirtschaft, feuchte Küchenabfälle abtropfen zu lassen oder in Zeitungspapier einzuwickeln, den Tonnenboden mit etwas zerknülltem Papier oder kleinen Zweigen abzudecken und Küchenabfälle abwechselnd mit trockenem Strukturmaterial zu schichten. Der Inhalt sollte im Winter nicht zusammengedrückt werden, da er sonst zu einem festen Block gefriert.",
+     "Der Deckel sollte am Rand trocken gehalten werden, gegebenenfalls hilft ein kleines Stück Pappe. Ein frostgeschützter Standplatz ist vorteilhaft, dauerhafte Aufstellung in geschlossenen Räumen wird wegen möglicher Pilzsporen jedoch abgeraten. Wird die Tonne trotz aller Vorkehrungen nicht geleert, besteht laut Landratsamt kein Anspruch auf eine Nachleerung; die nächste Leerung erfolgt im regulären Turnus."
     ],
     "category": "Umwelt",
     "ai": true,
-    "aiAt": "2026-12-16T19:03:52.094Z",
+    "aiAt": "2026-12-30T06:52:13.800Z",
     "time": "2026-12-16T11:23:19.848Z",
     "dateOnly": false,
     "sourceCount": 1,
@@ -1349,16 +1375,16 @@
    },
    {
     "id": "8d75fb0387b8",
-    "headline": "Neues Führungsduo im Trägerverein der Biosphärenregion Berchtesgadener Land",
-    "teaser": "Im Trägerverein Biosphärenregion Berchtesgadener Land steht eine neue stellvertretende Vorsitzende fest: Dr. Anja Friedrich-Hussong wurde bei der Mitgliederversammlung gewählt. Landrat Michael Koller führt den Verein als Erster Vorsitzender weiter.",
+    "headline": "Neue Doppelspitze im Trägerverein der Biosphärenregion Berchtesgadener Land",
+    "teaser": "Der Trägerverein der Biosphärenregion Berchtesgadener Land hat eine neue Führungsspitze: Landrat Michael Koller leitet den Verein als Erster Vorsitzender, Dr. Anja Friedrich-Hussong ist seine Stellvertreterin. Das teilte das Landratsamt Berchtesgadener Land mit.",
     "paragraphs": [
-     "Landrat Michael Koller hatte den Vereinsvorsitz bereits zum 1. Mai von seinem Vorgänger Bernhard Kern übernommen, weil die Vereinssatzung vorsieht, dass der amtierende Landrat zugleich Vorsitzender des Trägervereins ist. Der bisherige stellvertretende Vorsitzende Anton Kern trat nach 16 Jahren im Amt nicht erneut an. Koller würdigte ihn in der Sitzung für seine langjährige Arbeit, unter anderem seit 2010 als stellvertretender Vorsitzender.",
-     "Als einzige Kandidatin für das Amt wurde Dr. Anja Friedrich-Hussong, Geschäftsführerin der Berchtesgadener Land Wirtschaftsservice GmbH, ohne Gegenstimme gewählt. Sie kündigte nach eigenen Angaben an, sich mit großem Engagement in die Vereinsarbeit einzubringen. Koller gratulierte ihr und zeigte sich zuversichtlich über die künftige Zusammenarbeit.",
-     "Der Trägerverein besteht aus Vertretern des Landkreises, der 15 Kommunen, öffentlicher Träger, Verbände sowie gesellschaftlicher Gruppen wie Land- und Forstwirtschaft oder Wirtschaft. Er setzt sich laut Landratsamt für Natur und Landschaft, nachhaltiges Wirtschaften und Bewusstseinsbildung ein."
+     "Koller hatte den Vereinsvorsitz bereits zum 1. Mai von seinem Vorgänger Bernhard Kern übernommen, weil die Vereinssatzung vorsieht, dass der amtierende Landrat automatisch den Vorsitz innehat. In der jüngsten Mitgliederversammlung wurde nun das Amt der stellvertretenden Vorsitzenden neu besetzt.",
+     "Anton Kern, der bisherige Stellvertreter, hatte im Vorfeld erklärt, nach 16 Jahren nicht erneut zu kandidieren. Koller würdigte in der Sitzung seine langjährige Arbeit und hob hervor, dass Kern seit 2010 ununterbrochen in diesem Amt tätig gewesen sei. Friedrich-Hussong, Geschäftsführerin der Berchtesgadener Land Wirtschaftsservice GmbH, war die einzige Kandidatin und wurde ohne Gegenstimme gewählt.",
+     "Der Trägerverein setzt sich aus Vertretern des Landkreises, der 15 Kommunen, Verbänden sowie Land- und Forstwirtschaft und Wirtschaft zusammen und widmet sich nach Angaben des Landratsamts den Handlungsfeldern Natur und Landschaft, nachhaltiges Wirtschaften und Bewusstseinsbildung."
     ],
-    "category": "Umwelt",
+    "category": "Gemeinde",
     "ai": true,
-    "aiAt": "2026-12-16T19:03:52.094Z",
+    "aiAt": "2026-12-30T06:52:13.800Z",
     "time": "2026-12-16T09:00:00.000Z",
     "dateOnly": true,
     "sourceCount": 1,
@@ -1449,7 +1475,7 @@
    "tab": "welt",
    "ok": true,
    "count": 30,
-   "ms": 224,
+   "ms": 145,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden"
   },
   {
@@ -1458,7 +1484,7 @@
    "tab": "welt",
    "ok": true,
    "count": 16,
-   "ms": 227,
+   "ms": 398,
    "license": "CC BY-SA 4.0 – Texte, die darauf beruhen, stehen ebenfalls unter CC BY-SA 4.0"
   },
   {
@@ -1467,7 +1493,7 @@
    "tab": "welt",
    "ok": false,
    "error": "HTTP 429",
-   "ms": 19585,
+   "ms": 19655,
    "license": "Frei nutzbar mit Nennung von GDELT und Link auf gdeltproject.org"
   },
   {
@@ -1476,7 +1502,7 @@
    "tab": "welt",
    "ok": true,
    "count": 9,
-   "ms": 505,
+   "ms": 798,
    "license": "CC BY 4.0, © Europäische Union"
   },
   {
@@ -1485,7 +1511,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 7,
-   "ms": 4262,
+   "ms": 2230,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1494,7 +1520,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 13240,
+   "ms": 7500,
    "license": "Nachdruck und Auswertung von Pressemitteilungen mit Quellenangabe gestattet"
   },
   {
@@ -1503,7 +1529,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 8,
-   "ms": 11232,
+   "ms": 9870,
    "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
   },
   {
@@ -1512,7 +1538,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 1,
-   "ms": 4502,
+   "ms": 2225,
    "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst"
   },
   {
@@ -1521,7 +1547,7 @@
    "tab": "bgl",
    "ok": true,
    "count": 10,
-   "ms": 4713,
+   "ms": 2429,
    "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
   },
   {
@@ -1530,7 +1556,7 @@
    "tab": "polizei",
    "ok": true,
    "count": 0,
-   "ms": 4351,
+   "ms": 1966,
    "license": "Offizieller RSS-Feed der Bayerischen Polizei (robots.txt erlaubt /rss/), Pressemitteilungen mit Quellenangabe"
   },
   {
@@ -1539,7 +1565,7 @@
    "tab": "top",
    "ok": true,
    "count": 34,
-   "ms": 1030,
+   "ms": 781,
    "license": "BBC-Feeds dürfen mit Quellenangabe „BBC News“ eingebunden werden; Artikel frei zugänglich"
   },
   {
@@ -1548,7 +1574,7 @@
    "tab": "top",
    "ok": true,
    "count": 16,
-   "ms": 3777,
+   "ms": 1180,
    "license": "DW-RSS für private, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
@@ -1557,34 +1583,34 @@
    "tab": "top",
    "ok": true,
    "count": 10,
-   "ms": 3885,
+   "ms": 1545,
    "license": "NPR-RSS für persönliche, nicht-kommerzielle Nutzung mit Quellenangabe; frei zugänglich"
   },
   {
    "id": "welt-de",
    "name": "WELT",
    "tab": "top",
-   "ok": false,
-   "error": "robots.txt verbietet /feeds/topnews.rss",
-   "ms": 1470,
+   "ok": true,
+   "count": 25,
+   "ms": 1468,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
    "id": "spiegel",
    "name": "DER SPIEGEL",
    "tab": "top",
-   "ok": false,
-   "error": "robots.txt verbietet /schlagzeilen/tops/index.rss",
-   "ms": 1929,
+   "ok": true,
+   "count": 20,
+   "ms": 1683,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
    "id": "faz",
    "name": "FAZ",
    "tab": "top",
-   "ok": false,
-   "error": "robots.txt verbietet /rss/aktuell/",
-   "ms": 1941,
+   "ok": true,
+   "count": 40,
+   "ms": 1241,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1593,7 +1619,7 @@
    "tab": "top",
    "ok": true,
    "count": 15,
-   "ms": 3963,
+   "ms": 1307,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1602,7 +1628,7 @@
    "tab": "top",
    "ok": false,
    "error": "robots.txt verbietet /index",
-   "ms": 2273,
+   "ms": 1083,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1611,7 +1637,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 40,
-   "ms": 4805,
+   "ms": 2552,
    "license": "Öffentlich-rechtlich, frei zugänglich; RSS mit Quellenangabe, Bericht eigenständig formuliert"
   },
   {
@@ -1620,7 +1646,7 @@
    "tab": "bayern",
    "ok": true,
    "count": 15,
-   "ms": 3124,
+   "ms": 1304,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   },
   {
@@ -1629,16 +1655,7 @@
    "tab": "bayern",
    "ok": false,
    "error": "robots.txt verbietet /bayern/rssfeed.rdf",
-   "ms": 3847,
-   "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
-  },
-  {
-   "id": "az-bayern",
-   "name": "Abendzeitung (Bayern)",
-   "tab": "bayern",
-   "ok": false,
-   "error": "HTTP 404",
-   "ms": 4088,
+   "ms": 1501,
    "license": "Bezahlangebot: genutzt werden nur Überschrift und Anreißer aus dem öffentlichen RSS-Feed als Faktenquelle; der Bericht ist eigenständig formuliert und verlinkt das Original"
   }
  ],
@@ -1681,9 +1698,9 @@
   }
  ],
  "costThisMonth": {
-  "calls": 1344,
-  "input": 2711868,
-  "output": 747745,
-  "usd": 0.645
+  "calls": 1377,
+  "input": 2800498,
+  "output": 768357,
+  "usd": 0.664
  }
 }

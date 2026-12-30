@@ -104,35 +104,6 @@
       "license": "Amtliche Mitteilungen (§ 5 UrhG), mit Quellenangabe"
     },
     {
-      "id": "dwd",
-      "tab": "bgl",
-      "type": "dwd",
-      "name": "Deutscher Wetterdienst",
-      "url": "https://api.brightsky.dev/alerts",
-      "lang": "de",
-      "region": "Berchtesgadener Land",
-      "link": "https://www.dwd.de/DE/wetter/warnungen_gemeinden/warnWetter_node.html?ort=Berchtesgaden",
-      "license": "Offene Daten des DWD (GeoNutzV) über Bright Sky, Quelle: Deutscher Wetterdienst",
-      "points": [
-        [
-          47.63,
-          13.003
-        ],
-        [
-          47.725,
-          12.877
-        ],
-        [
-          47.84,
-          12.977
-        ],
-        [
-          47.607,
-          12.895
-        ]
-      ]
-    },
-    {
       "id": "lawinen",
       "tab": "bgl",
       "type": "rss",
@@ -140,6 +111,34 @@
       "url": "https://lawinenwarndienst.bayern.de/feed/",
       "lang": "de",
       "license": "Nachdruck und Auswertung von Pressemitteilungen gestattet, Quelle: Lawinenwarndienst Bayern"
+    },
+    {
+      "id": "pnp",
+      "tab": "bgl",
+      "type": "html",
+      "name": "Passauer Neue Presse",
+      "urls": [
+        "https://www.pnp.de/lokales/landkreis-berchtesgadener-land/",
+        "https://www.pnp.de/lokales/berchtesgadener-land/"
+      ],
+      "linkPattern": "-\\d{7,}$",
+      "lang": "de",
+      "placesOnly": true,
+      "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen."
+    },
+    {
+      "id": "anzeiger",
+      "tab": "bgl",
+      "type": "html",
+      "name": "Berchtesgadener Anzeiger",
+      "urls": [
+        "https://www.berchtesgadener-anzeiger.de/region-und-lokal/lokales-berchtesgadener-land.html",
+        "https://www.berchtesgadener-anzeiger.de/"
+      ],
+      "lang": "de",
+      "placesOnly": true,
+      "license": "Nur frei sichtbare Überschrift, Anreißer und Fakten werden ausgewertet; eigener Text mit Quellenlink. Bezahlinhalte werden nicht umgangen.",
+      "linkPattern": "_arid,\\d+\\.html$"
     },
     {
       "id": "polizei-bayern",
@@ -279,6 +278,14 @@
     {
       "name": "ZEIT ONLINE, Münchner Merkur",
       "reason": "Die robots.txt sperrt die RSS-Feeds für automatische Abrufe."
+    },
+    {
+      "name": "BGLand24",
+      "reason": "Die robots.txt sperrt die ganze Seite für automatische Abrufe (Disallow: /)."
+    },
+    {
+      "name": "Deutscher Wetterdienst im Berchtesgaden-Reiter",
+      "reason": "Auf Wunsch entfernt (Frost- und Unwetterwarnungen standen immer oben). Die Warnungen bleiben im Wetter-Reiter."
     }
   ],
   "places": "(Berchtesgaden(?!er)|Sch(ö|oe)nau|K(ö|oe)nigs+ee|Ramsau|Marktschellenberg|Bischofswiesen|Jenner|Watzmann|Ro(ß|ss)feld|Obersalzberg|Kehlstein|Hintersee|Untersberg|Stangga(ß|ss)|Loipl|Wimbachklamm|Hochkalter|Scharitzkehl|Ettenberg)",
@@ -433,5 +440,6 @@
   "webcamExclude": [
     "hotel-lindenhof"
   ],
-  "paywallPattern": "(^|[/\\-_.])(plus|premium|abo|paid|paywall|subscriber)([/\\-_.]|$)"
+  "paywallPattern": "(^|[/\\-_.])(plus|premium|abo|paid|paywall|subscriber)([/\\-_.]|$)",
+  "bglMax": 15
 }

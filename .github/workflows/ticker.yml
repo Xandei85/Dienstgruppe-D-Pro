@@ -15,6 +15,10 @@ on:
         description: "Wetterbericht jetzt neu erstellen"
         type: boolean
         default: false
+  # Anstoß von außen (z. B. die geplante Helmut-Vertonung), weil GitHub die geplanten Läufe oft stundenlang verschiebt:
+  # gh api -X POST repos/Xandei85/Dienstgruppe-D-Pro/dispatches -f event_type=lagebericht
+  repository_dispatch:
+    types: [lagebericht]
   # sofort laufen, wenn Quellen oder Skript geändert werden
   push:
     branches: [main, "claude/**"]
